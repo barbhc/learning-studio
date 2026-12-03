@@ -20,6 +20,7 @@ function proverbsOnly(): string {
   topic.path = topic.path.filter((p: { lessonId: string }) => p.lessonId === "six-proverbs");
   writeFileSync(topicFile, JSON.stringify(topic, null, 2));
   for (const f of ["creation-eden.json"]) rmSync(join(dir, "bible", "lessons", f), { force: true });
+  rmSync(join(dir, "bible", "ideas.json"), { force: true });
   return (proverbsDir = dir);
 }
 

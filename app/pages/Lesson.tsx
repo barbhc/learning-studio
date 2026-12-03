@@ -10,6 +10,7 @@ import { ClaimContext, collectClaims, Claims } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
+import { SuggestionCard } from "../components/Suggestions.tsx";
 import { PathStrip, type Live } from "../components/StoryBlocks.tsx";
 import { Warmups } from "../components/Warmups.tsx";
 
@@ -189,6 +190,16 @@ export function LessonPage() {
           {(current === "learn" || current === "explore") && <PinnedSystem data={data} act={act} focus={spot.item} />}
           <StepBody step={current} data={data} act={act} finished={finished} focus={spot.item} />
         </section>
+
+        {current === "record" && finished && data.next && (
+          <section aria-labelledby="h-next" className="stack-s">
+            <h2 id="h-next">What next</h2>
+            <SuggestionCard s={data.next} seq={() => seq.current} onDone={(p) => (seq.current = Math.max(seq.current, p.seq))} />
+            <p className="small">
+              <Link to="/next">See more ideas</Link>
+            </p>
+          </section>
+        )}
 
         {current !== "record" && (
           <div className="step-nav">

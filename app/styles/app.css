@@ -202,3 +202,14 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .stage-line { margin: 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--panel); border-radius: var(--radius); }
 .stage-line.ready { border-left-color: var(--good); }
 .numbered { padding-left: 2.4em; }
+.grid-3 { display: grid; grid-template-columns: 1fr; gap: var(--gap); align-items: start; }
+@media (min-width: 900px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.own-list { padding-left: 2.4em; }
+.calendar { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.calendar li { display: grid; grid-template-columns: 8em minmax(60px, 1fr) minmax(0, 3fr); gap: 12px; align-items: center; padding: 6px 10px; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--line); }
+.calendar li.today { border-color: var(--accent); }
+.calendar .bar { display: block; height: 12px; border-radius: var(--radius-pill); background: var(--tint); overflow: hidden; }
+.calendar .bar span { display: block; height: 100%; background: var(--water); }
+@media (max-width: 640px) { .calendar li { grid-template-columns: 1fr; gap: 4px; } }
+.flag { border-left: 3px solid var(--bad); padding-left: 12px; }
+.flagged { list-style: none; margin: 0; padding: 0; }

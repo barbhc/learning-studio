@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import type { TopicContent } from "../core/check.ts";
 import { parseNotes } from "../core/notes.ts";
-import { Lesson, Topic } from "../core/schemas.ts";
+import { Idea, Lesson, Topic } from "../core/schemas.ts";
 
 /** The content folder in the repository. The app only reads it. */
 export const CONTENT_DIR = resolve(import.meta.dirname, "..", "content", "topics");
@@ -53,7 +53,14 @@ export function loadContent(dir = CONTENT_DIR): Loaded {
         else lessons.push(l.data);
       }
     }
-    set.push({ topic, lessons, notes });
+    const ideas: Idea[] = [];
+    const ideasFile = join(folder, "ideas.json");
+    if (existsSync(ideasFile)) {
+      const parsed = Idea.array().safeParse(readJson(ideasFile, errors));
+      if (!parsed.success) errors.push(...zodErrors(`topics/${name}/ideas.json`, parsed.error.issues));
+      else ideas.push(...parsed.data);
+    }
+    set.push({ topic, lessons, notes, ideas });
   }
   return { set, errors };
 }

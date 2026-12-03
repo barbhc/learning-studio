@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { shortDay } from "../../core/dates.ts";
 import type { TopicPayload } from "../../core/view.ts";
+import { SuggestionCard } from "../components/Suggestions.tsx";
 import { Placement, Plan, StageLine } from "../components/TopicPlan.tsx";
 import { api, ApiError } from "../api.ts";
 
@@ -55,6 +56,22 @@ export function TopicPage() {
         <p className="lead">{data.topic.summary}</p>
         <StageLine stage={data.stage} />
       </header>
+      {data.suggestions && (
+        <section className="stack" aria-labelledby="h-after">
+          <h2 id="h-after">You finished this topic. What next?</h2>
+          {data.suggestions.length === 0 ? (
+            <p className="muted">
+              No ideas right now. <Link to="/add">Add a topic</Link> in your own words.
+            </p>
+          ) : (
+            <div className="grid-3">
+              {data.suggestions.map((s) => (
+                <SuggestionCard key={s.id} s={s} seq={() => data.seq} onDone={(p) => setData((d) => (d ? { ...d, seq: p.seq } : d))} />
+              ))}
+            </div>
+          )}
+        </section>
+      )}
       <Placement data={data} onDone={load} onError={setError} />
       <Plan data={data} onDone={load} onError={setError} />
       <section className="stack" aria-labelledby="h-sources">

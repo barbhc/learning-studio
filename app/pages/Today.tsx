@@ -136,6 +136,7 @@ export function Today() {
         <p className="micro">Learning Studio</p>
         <div className="row">
           <Link to="/topics">Topics</Link>
+          <Link to="/next">What next</Link>
           <Link to="/add">Add a topic</Link>
           <Link to="/settings">Settings</Link>
         </div>

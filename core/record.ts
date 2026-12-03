@@ -110,7 +110,7 @@ export const LearnerRecord = z.object({
   days: z.record(day(), DayMark),
   inbox: z.array(InboxEntry),
   approvals: z.record(id(), Approvals),
-  suggestions: z.record(id(), z.object({ status: z.enum(["declined", "not-now"]), on: day() })),
+  suggestions: z.record(id(), z.object({ status: z.enum(["declined", "not-now", "added"]), on: day() })), // G3
   notes: z.array(label()).optional(), // what the server restored, shown once on the home page
 });
 export type LearnerRecord = z.infer<typeof LearnerRecord>;

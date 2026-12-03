@@ -61,6 +61,7 @@ export type LessonPayload = {
   revealed: Revealed;
   path: PathView;
   warmup?: Warmup;
+  next?: import("./suggest.ts").Suggestion; // G6: one suggestion, once she has finished
 };
 
 export type LessonSummary = {
@@ -104,6 +105,16 @@ export type TopicPayload = {
   requests: { on: string; kind: string; words: string; planRev?: number }[];
   path: LessonSummary[];
   sources: (Source & { status: SourceStatus; reason?: string; on?: string })[];
+  suggestions?: import("./suggest.ts").Suggestion[]; // G6: up to three, once the topic is finished
+};
+
+/** The What next screen (G1 to G7): up to three suggestions, and her own list in full. */
+export type SuggestionsPayload = {
+  seq: number;
+  today: string;
+  suggestions: import("./suggest.ts").Suggestion[];
+  own: { id: string; on: string; words: string; from: string; status: string }[];
+  verdicts: { type: Lesson["type"]; verdict: string; title: string }[];
 };
 
 export type Unanswered = { topicId: string; topicTitle: string; lessonId: string; lessonTitle: string; question: string; on: string };

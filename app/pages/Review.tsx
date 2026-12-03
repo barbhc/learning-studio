@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { FLAG_AFTER } from "../../core/calendar.ts";
 import { shortDay } from "../../core/dates.ts";
 import type { ReviewAnswerPayload, ReviewCard, ReviewSessionPayload } from "../../core/view.ts";
 import { api, ApiError } from "../api.ts";
@@ -52,6 +53,7 @@ export function Review() {
     <main className="wrap">
       <nav className="topbar" aria-label="Review">
         <Link to="/">Back to today</Link>
+        <Link to="/review/calendar">Calendar</Link>
         {!finished && data.cards.length > 0 && (
           <button type="button" className="btn ghost" onClick={() => setStopped(true)}>
             Stop for today
@@ -233,6 +235,14 @@ function CardView({
             <div className="feedback">
               <Claims claims={result.reason} />
             </div>
+            {result.missStreak >= FLAG_AFTER && (
+              <p className="flag" role="note" data-flag>
+                You have missed this {result.missStreak} times in a row. Going back over that part of the lesson may help more than another try.{" "}
+                <Link to={spotLink(card)} target="_blank" rel="noopener">
+                  Reopen that part of the lesson
+                </Link>
+              </p>
+            )}
             <div className="row">
               <button type="button" className="btn" onClick={onNext}>
                 {last ? "Finish" : "Next item"}

@@ -54,7 +54,21 @@ into her record; this job reads that record, never writes to it, and changes onl
   in the pull request which request each change answers. Her plan approval lapses with the new
   revision, so the plan comes back to her.
 
-## 5. Finish
+## 5. Write ideas for What next (G1, G5, G7)
+
+Two kinds of suggestion need judgement, so they are written here, in the topic's `ideas.json`:
+
+- `source-mention`: something an approved source mentions that no lesson covers. Name the source
+  and the passage (`because: { sourceId, at }`); the check fails if the passage is not in its notes.
+- `same-shape`: a new subject for a lesson type she rated as worked. Name the lesson
+  (`because: { lessonId }`), of the same type. The app offers it only while her latest verdict
+  for that type is "worked".
+
+The title names a subject and states nothing about it. `stage` is `idea` until sources for the
+lesson itself have been found, then `sources-found`; never more. The app writes the reason line
+from a template.
+
+## 6. Finish
 
 1. Run `npm run check:content -- --record --branch main`. It fails if anything outside `content/`
    changed, if a lesson is ready but waiting on her, or if too many lessons are written ahead.

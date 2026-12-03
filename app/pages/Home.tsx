@@ -71,6 +71,7 @@ export function Home() {
     <main className="wrap">
       <nav className="topbar" aria-label="Main">
         <Link to="/">Back to today</Link>
+        <Link to="/next">What next</Link>
         <Link to="/add">Add a topic</Link>
         <Link to="/settings">Settings</Link>
       </nav>

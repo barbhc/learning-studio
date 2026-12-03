@@ -12,6 +12,8 @@ import { reviewItemsOf, type Claim, type ClaimOrRef, type Lesson, type ReviewIte
 import { warmupItems } from "../core/warmup.ts";
 import { topicStage } from "../core/stage.ts";
 import { itemHomes, pickSession } from "../core/session.ts";
+import { reviewCalendar } from "../core/calendar.ts";
+import { latestVerdicts, nextAfter, pickSuggestions, allSuggestions } from "../core/suggest.ts";
 import {
   lessonView,
   pickKeys,
@@ -23,6 +25,7 @@ import {
   type ReviewAnswerPayload,
   type ReviewCard,
   type ReviewSessionPayload,
+  type SuggestionsPayload,
   type TopicPayload,
 } from "../core/view.ts";
 import { ConflictError, TooLargeError, type Store } from "./store.ts";
@@ -173,8 +176,10 @@ export function createApp(o: AppOptions) {
       finished: !!r.topics[t.topic.id]?.lessons[e.lessonId]?.finishedOn,
       written: t.lessons.some((l) => l.id === e.lessonId),
     }));
+    const next = progress?.finishedOn ? nextAfter(o.content(), r, t.topic.id, lesson.id, today) : undefined;
     return {
       path,
+      ...(next ? { next } : {}),
       ...(wu
         ? { warmup: { fromLesson: wu.from.id, fromTitle: wu.from.title, items: wu.items.map(({ answer: _a, ...it }) => it), sources: numbered(t, wu.from, r) } }
         : {}),
@@ -195,9 +200,17 @@ export function createApp(o: AppOptions) {
   const unanswered = (r: LearnerRecord) =>
     o.content().flatMap((t) =>
       (r.topics[t.topic.id]?.asked ?? [])
-        .filter((q) => !q.covered && !r.inbox.some((e) => e.from === "ask" && e.words === q.question))
+        .filter((q) => !q.covered && !r.inbox.some((e) => e.words === q.question))
         .map((q) => ({ topicId: t.topic.id, topicTitle: t.topic.title, lessonId: q.lessonId, lessonTitle: t.lessons.find((l) => l.id === q.lessonId)?.title ?? q.lessonId, question: q.question, on: q.on })),
     );
+
+  /** G6: a topic ends when every lesson on its path is finished, or she marks it done. */
+  const topicFinished = (t: TopicContent, r: LearnerRecord) => {
+    const ts = r.topics[t.topic.id];
+    if (ts?.placement === "done") return true;
+    const on = t.topic.path.filter((e) => e.onPath);
+    return on.length > 0 && on.every((e) => !!ts?.lessons[e.lessonId]?.finishedOn);
+  };
 
   /** A1: every read and write of a lesson checks the gate against the record itself. */
   const gate = (topic: Topic, lesson: Lesson, r: LearnerRecord) => {
@@ -263,6 +276,8 @@ export function createApp(o: AppOptions) {
         const a = ap?.sources[s.id];
         return { ...s, status: sourceStatus(r, t.topic.id, s), ...(a?.reason ? { reason: a.reason } : {}), ...(a ? { on: a.on } : {}) };
       }),
+      // G6: at the end of a topic, the three
+      ...(topicFinished(t, r) ? { suggestions: pickSuggestions(o.content(), r, o.store.today()) } : {}),
     };
     return c.json(payload);
   });
@@ -422,6 +437,47 @@ export function createApp(o: AppOptions) {
     return c.json({ seq: r.seq, inbox: r.inbox, unanswered: unanswered(r) });
   });
 
+  /* ----------------------------------------------------------- what next */
+
+  const suggestionsPayload = (r: LearnerRecord): SuggestionsPayload => {
+    const today = o.store.today();
+    return {
+      seq: r.seq,
+      today,
+      suggestions: pickSuggestions(o.content(), r, today),
+      own: r.inbox.filter((e) => e.status === "waiting"),
+      verdicts: [...latestVerdicts(o.content(), r)].map(([type, v]) => ({ type, verdict: v.verdict, title: v.title })),
+    };
+  };
+
+  app.get("/api/suggestions", (c) => c.json(suggestionsPayload(o.store.read())));
+
+  /**
+   * G3, G4: add to Up next, not now, or not interested. Adding puts it on her list in its own
+   * words, where it waits for a plan like any request of hers. Nothing starts.
+   */
+  app.post("/api/suggestions/:id", async (c) => {
+    const id = decodeURIComponent(c.req.param("id"));
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), action: z.enum(["add", "not-now", "not-interested"]) }));
+    const r = o.store.update((rec, today) => {
+      const s = allSuggestions(o.content(), rec).find((x) => x.id === id);
+      if (!s || s.kind === "next-on-path") throw new HttpError(404, "There is no such suggestion.");
+      if (b.action === "add") {
+        if (rec.suggestions[id]?.status === "added") throw new HttpError(409, "It is already on your list.");
+        rec.inbox.push({
+          id: `in-${rec.seq + 1}-${rec.inbox.length + 1}`,
+          on: today,
+          words: s.title,
+          from: "suggestion",
+          ...(s.lessonId ? { lessonId: s.lessonId } : {}),
+          status: "waiting",
+        });
+      }
+      rec.suggestions[id] = { status: b.action === "add" ? "added" : b.action === "not-now" ? "not-now" : "declined", on: today };
+    }, b.seq);
+    return c.json(suggestionsPayload(r));
+  });
+
   /* -------------------------------------------------------------- settings */
 
   app.get("/api/settings", (c) => {
@@ -539,6 +595,13 @@ export function createApp(o: AppOptions) {
       else delete e.retired;
     }, b.seq);
     return c.json({ seq: r.seq });
+  });
+
+  /** R9, R10: what returns on which day for the next 60 days, and the items she keeps missing. */
+  app.get("/api/review/calendar", (c) => {
+    const set = o.content();
+    const titles = new Map(set.map((t) => [t.topic.id, t.topic.title]));
+    return c.json(reviewCalendar(o.store.read(), itemHomes(set), titles, o.store.today()));
   });
 
   /* ------------------------------------------------------------------- ask */

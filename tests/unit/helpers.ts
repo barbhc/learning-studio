@@ -24,6 +24,7 @@ export function realContent(): TopicContent[] {
   t.topic.sources = t.topic.sources.filter((s) => used.has(s.id));
   t.topic.path = t.topic.path.filter((p) => p.lessonId === lesson.id);
   t.notes = new Map([...t.notes].filter(([k]) => used.has(k)));
+  t.ideas = [];
   return [t];
 }
 

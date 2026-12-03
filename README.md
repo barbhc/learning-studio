@@ -66,3 +66,13 @@ Proverbs lesson (`LEARNING_STUDIO_CONTENT`); the phase 3 tests use all of it.
   for opens nothing until she accepts its plan, and a revised plan comes back to her. A one-tap
   verdict ends each lesson. `npm run inbox` and `docs/authoring.md` (with the `author-lesson`
   skill) are the authoring job's side. L2, A2 to A8, S10.
+- **Phase 5:** What next. `/next` shows up to three suggestions (something she asked that Ask
+  could not answer, a deep dive, the same shape on a new subject, something a source mentions),
+  each with a one-line reason built from a template, its type, rough size and stage, and her own
+  list in full. Each can go on her list, wait two weeks, or go for good; nothing starts by itself.
+  A finished lesson offers one (the next on its path), a finished topic offers three. Ideas that
+  need judgement live in a topic's `ideas.json` and must name the lesson or source passage they
+  came from. The review calendar (`/review/calendar`) shows the next 60 days, and an item missed
+  three times in a row is flagged with a link back to its spot. G1 to G7, R9, R10. Not built: a
+  start button for the authoring job (it still runs from Claude), images and pinned answers in
+  Ask, and the Review phone polish.

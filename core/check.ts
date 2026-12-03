@@ -13,6 +13,7 @@ import {
   type Block,
   type Claim,
   type ClaimOrRef,
+  type Idea,
   type Lesson,
   type Quote,
   type ReviewItem,
@@ -25,6 +26,7 @@ export type TopicContent = {
   topic: Topic;
   lessons: Lesson[];
   notes: Map<string, NotesFile>; // by source id
+  ideas?: Idea[]; // suggestions the authoring job wrote for this topic
 };
 
 export type CheckOptions = {
@@ -108,8 +110,20 @@ export function checkContent(set: TopicContent[], opts: CheckOptions = {}): stri
   const errors: string[] = [];
   const lessonIds = new Set<string>();
 
-  for (const { topic, lessons, notes } of set) {
+  for (const { topic, lessons, notes, ideas } of set) {
     const T = `topic ${topic.id}`;
+    // ideas name what they came from, and that must exist (G1, G5)
+    for (const i of ideas ?? []) {
+      const I = `${T}: idea ${i.id}`;
+      if (i.kind === "source-mention") {
+        if (!i.because.sourceId || !topic.sources.some((s) => s.id === i.because.sourceId)) errors.push(`${I} must name one of the topic's sources`);
+        else if (!i.because.at || !notes.get(i.because.sourceId)?.passages.has(i.because.at)) errors.push(`${I} must point at a passage in ${i.because.sourceId}'s notes`);
+      } else {
+        const l = lessons.find((x) => x.id === i.because.lessonId);
+        if (!l) errors.push(`${I} must name a lesson of this topic`);
+        else if (l.type !== i.type) errors.push(`${I} is a ${i.type} idea, but ${l.id} is a ${l.type} lesson`);
+      }
+    }
     const sourceIds = new Set(topic.sources.map((s) => s.id));
     if (sourceIds.size !== topic.sources.length) errors.push(`${T}: a source id is used twice`);
 

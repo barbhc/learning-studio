@@ -15,6 +15,8 @@ import { Review } from "./pages/Review.tsx";
 import { SettingsPage } from "./pages/Settings.tsx";
 import { Today } from "./pages/Today.tsx";
 import { TopicPage } from "./pages/Topic.tsx";
+import { CalendarPage } from "./pages/Calendar.tsx";
+import { WhatNext } from "./pages/WhatNext.tsx";
 
 function NotFound() {
   return (
@@ -35,6 +37,8 @@ createRoot(document.getElementById("root")!).render(
         <Route path="/topics" element={<Home />} />
         <Route path="/add" element={<AddTopic />} />
         <Route path="/review" element={<Review />} />
+        <Route path="/review/calendar" element={<CalendarPage />} />
+        <Route path="/next" element={<WhatNext />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="/topics/:topicId" element={<TopicPage />} />
         <Route path="/lessons/:topicId/:lessonId" element={<LessonPage />} />

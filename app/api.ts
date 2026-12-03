@@ -1,6 +1,7 @@
 import type { Settings } from "../core/record.ts";
 import type { TodayPlan } from "../core/queue.ts";
-import type { HomePayload, LessonPayload, ReviewAnswerPayload, ReviewSessionPayload, TopicPayload, Unanswered } from "../core/view.ts";
+import type { ReviewCalendar } from "../core/calendar.ts";
+import type { HomePayload, LessonPayload, ReviewAnswerPayload, ReviewSessionPayload, SuggestionsPayload, TopicPayload, Unanswered } from "../core/view.ts";
 
 /** Every call carries the app header; the server refuses /api calls without it. */
 const HEADERS = { "x-learning-studio": "1" };
@@ -79,5 +80,8 @@ export const api = {
   session: () => call<ReviewSessionPayload>("/api/review/session"),
   answer: (seq: number, topicId: string, itemId: string, a: { choice?: number | number[]; mark?: "got" | "partly" | "missed" }) =>
     post<ReviewAnswerPayload>("/api/review/answer", { seq, topicId, itemId, ...a }),
+  suggestions: () => call<SuggestionsPayload>("/api/suggestions"),
+  suggest: (seq: number, id: string, action: "add" | "not-now" | "not-interested") => post<SuggestionsPayload>(`/api/suggestions/${encodeURIComponent(id)}`, { seq, action }),
+  calendar: () => call<ReviewCalendar>("/api/review/calendar"),
   retire: (seq: number, topicId: string, itemId: string, retired: boolean) => post<{ seq: number }>("/api/review/retire", { seq, topicId, itemId, retired }),
 };

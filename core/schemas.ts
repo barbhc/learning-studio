@@ -94,6 +94,25 @@ export const Topic = z.object({
 });
 export type Topic = z.infer<typeof Topic>;
 
+/* ------------------------------------------------------------------ ideas */
+
+/**
+ * Suggestions that need judgement (spec: "Suggestions"), written by the authoring job into a topic's
+ * ideas.json. Each names what it came from: a lesson whose shape she rated well, or a passage in an
+ * approved source that mentions something no lesson covers. Its title names a subject and states nothing.
+ */
+export const Idea = z.object({
+  id: id(),
+  kind: z.enum(["same-shape", "source-mention"]),
+  title: label(),
+  type: z.enum(LESSON_TYPES),
+  sizeLessons: z.number().int().positive(), // rough, in lessons (G1)
+  because: z.object({ lessonId: id().optional(), sourceId: id().optional(), at: locator().optional() }),
+  stage: z.enum(["idea", "sources-found"]), // G5: never claims sources it has not found
+  addedOn: day(),
+});
+export type Idea = z.infer<typeof Idea>;
+
 /* ------------------------------------------------------------ review items */
 
 export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain"] as const;
