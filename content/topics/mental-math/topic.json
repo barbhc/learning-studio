@@ -16,7 +16,92 @@
       "decidedOn": "2026-12-03"
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "id": "benjamin-shermer",
+      "publisher": "Three Rivers Press",
+      "title": "Secrets of Mental Math",
+      "author": "Arthur Benjamin and Michael Shermer",
+      "published": "2008 (paperback)",
+      "url": "https://www.penguinrandomhouse.com/books/11339/secrets-of-mental-math-by-arthur-benjamin-and-michael-shermer-with-a-foreword-by-bill-nye/9780307347466/",
+      "kind": "primary",
+      "usedFor": "The methods themselves, in the course teacher's own words, with worked examples and exercises",
+      "readInFull": false,
+      "limits": "Read so far: the contents and Chapter 1 up to Two-Digit Subtraction. Later chapters are read as each lesson needs them.",
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/benjamin-shermer.md",
+      "notesHash": "ef760bb479f6f72b"
+    },
+    {
+      "id": "cornell-mec",
+      "publisher": "Cornell University, Department of Mathematics",
+      "title": "Math Explorer's Club: Tips for Mental Computations",
+      "published": "Winter 2009",
+      "url": "https://pi.math.cornell.edu/%7Emec/Winter2009/Blanco/index.html",
+      "kind": "reference",
+      "usedFor": "A second written account of the methods, with why each one works",
+      "readInFull": false,
+      "limits": "Lessons 5 and 6 not read. The pages have some arithmetic slips, so every number is checked by hand.",
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/cornell-mec.md",
+      "notesHash": "41de291aea101fa3"
+    },
+    {
+      "id": "cut-the-knot",
+      "publisher": "Cut the Knot",
+      "title": "Fast Arithmetic Tips",
+      "author": "Alexander Bogomolny",
+      "url": "https://www.cut-the-knot.org/arithmetic/rapid/rapid.shtml",
+      "kind": "reference",
+      "usedFor": "Shortcuts for multiplying by 5, 25 and 125, and for squares",
+      "readInFull": false,
+      "limits": "Read to the start of Multiplying by 11; linked example pages not read.",
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/cut-the-knot.md",
+      "notesHash": "b1d94d3f54aa2c5f"
+    },
+    {
+      "id": "hmc-squaring",
+      "publisher": "Harvey Mudd College, Math Fun Facts",
+      "title": "Squaring Quickly",
+      "author": "Francis E. Su et al.",
+      "url": "https://math.hmc.edu/funfacts/squaring-quickly/",
+      "kind": "reference",
+      "usedFor": "Squaring any number by going up and down to an easy number",
+      "readInFull": true,
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/hmc-squaring.md",
+      "notesHash": "0170ef35e97720f8"
+    },
+    {
+      "id": "benjamin-cmj",
+      "publisher": "The College Mathematics Journal",
+      "title": "Squaring, Cubing, and Cube Rooting",
+      "author": "Arthur T. Benjamin",
+      "published": "January 2012",
+      "url": "https://scholarship.claremont.edu/hmc_fac_pub/253/",
+      "kind": "scholar",
+      "usedFor": "Benjamin's own methods for big squares, cubes and cube roots (deep dive)",
+      "readInFull": false,
+      "limits": "Only the record page and abstract read; the article's text could not be read in the browser yet.",
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/benjamin-cmj.md",
+      "notesHash": "92e265c0700ad2fd"
+    },
+    {
+      "id": "great-courses",
+      "publisher": "The Great Courses",
+      "title": "The Secrets of Mental Math (lecture list)",
+      "author": "Arthur T. Benjamin",
+      "url": "https://shop.thegreatcourses.com/the-secrets-of-mental-math",
+      "kind": "other",
+      "usedFor": "The order of topics only",
+      "readInFull": true,
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/great-courses.md",
+      "notesHash": "02a87f78893986b0"
+    }
+  ],
   "path": [
     {
       "lessonId": "add-left-to-right",
