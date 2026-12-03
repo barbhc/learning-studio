@@ -120,6 +120,11 @@ function CardView({
   const claims = useMemo(() => [...card.claims, ...(result?.claims ?? [])], [card.claims, result]);
   const ctx = useMemo(() => ({ sources: new Map(card.sources.map((s) => [s.id, s])), claims: new Map(claims.map((c) => [c.id, c])) }), [card.sources, claims]);
   const it = card.item;
+  /** Only the sources this answer rests on, keeping the lesson's numbers. */
+  const cited = useMemo(() => {
+    const inline = (result?.reason ?? []).flatMap((x) => ("see" in x ? [] : [x]));
+    return new Set([...claims, ...inline].flatMap((c) => c.cite.map((x) => x.src)));
+  }, [claims, result]);
 
   const send = async (a: { choice?: number; mark?: "got" | "partly" | "missed" }) => {
     try {
@@ -237,7 +242,7 @@ function CardView({
             </div>
           </div>
         )}
-        <Sources sources={card.sources} />
+        {result && <Sources sources={card.sources.filter((x) => cited.has(x.id))} />}
       </article>
     </ClaimContext.Provider>
   );

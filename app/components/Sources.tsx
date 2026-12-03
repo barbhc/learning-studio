@@ -3,6 +3,7 @@ import type { NumberedSource } from "../../core/view.ts";
 
 /** The numbered source list at the foot of every lesson page; the [n] links land here. */
 export function Sources({ sources }: { sources: NumberedSource[] }) {
+  if (!sources.length) return null;
   return (
     <footer className="stack-s" aria-labelledby="h-sources">
       <p className="micro" id="h-sources">
@@ -10,7 +11,7 @@ export function Sources({ sources }: { sources: NumberedSource[] }) {
       </p>
       <ol className="src">
         {sources.map((s) => (
-          <li key={s.id} id={`src-${s.id}`}>
+          <li key={s.id} id={`src-${s.id}`} value={s.n}>
             {s.publisher}
             {s.author ? `, ${s.author}` : ""}
             {s.published ? `, ${s.published}` : ""}.{" "}

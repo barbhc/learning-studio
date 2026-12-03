@@ -187,7 +187,9 @@ export function Today() {
                 ))}
               </ul>
             ) : (
-              <p className="small muted">None scheduled yet. Finishing a lesson puts its items here.</p>
+              <p className="small muted">
+                {plan.items.some((i) => i.kind === "review") ? "Nothing scheduled after today yet." : "None scheduled yet. Finishing a lesson puts its items here."}
+              </p>
             )}
           </section>
           <form className="card stack-s" onSubmit={save} aria-labelledby="h-capture">
