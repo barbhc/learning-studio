@@ -8,7 +8,14 @@
     "askedOn": "2026-12-03"
   },
   "planRev": 1,
-  "decisions": [],
+  "decisions": [
+    {
+      "id": "lesson-type",
+      "question": "Which lesson type should mental math lessons use?",
+      "choice": "Skill, as the first Skill prototype",
+      "decidedOn": "2026-12-03"
+    }
+  ],
   "sources": [],
   "path": [
     {
