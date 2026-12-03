@@ -34,7 +34,8 @@ if (trying) {
 } else store = openStore();
 
 // Content is read once at start. A lesson that fails the content check is not served.
-const loaded = loadContent();
+// LEARNING_STUDIO_CONTENT points at another topics folder; the end-to-end tests use it for a fixture.
+const loaded = process.env.LEARNING_STUDIO_CONTENT ? loadContent(process.env.LEARNING_STUDIO_CONTENT) : loadContent();
 const problems = [...loaded.errors, ...checkContent(loaded.set)];
 if (problems.length) {
   console.error(`The content check found ${problems.length} problem(s); the lessons involved are held back:`);

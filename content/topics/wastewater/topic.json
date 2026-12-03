@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "wastewater",
+  "title": "San Francisco wastewater",
+  "summary": "How a flush travels under San Francisco, what happens at the treatment plants, and what the city is rebuilding.",
+  "planRev": 1,
+  "decisions": [
+    {
+      "id": "place",
+      "question": "Which city should the lessons follow?",
+      "choice": "San Francisco",
+      "decidedOn": "2026-12-01"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sfpuc-collection",
+      "publisher": "San Francisco Public Utilities Commission",
+      "title": "Wastewater Collection System",
+      "url": "https://www.sfpuc.gov/about-us/our-systems/sewer-system/wastewater-collection-system",
+      "kind": "agency",
+      "usedFor": "Laterals and mains, miles of pipe and their age, catch basins, storage boxes and discharges",
+      "retrievedOn": "2026-12-03",
+      "readInFull": true,
+      "notesFile": "notes/sfpuc-collection.md",
+      "notesHash": "36f32b07300d59c5"
+    },
+    {
+      "id": "sfpuc-combined",
+      "publisher": "San Francisco Public Utilities Commission",
+      "title": "Our Combined Sewer",
+      "url": "https://www.sfpuc.gov/about-us/our-systems/sewer-system/our-combined-sewer",
+      "kind": "agency",
+      "usedFor": "That gravity moves most flow, that the hills cut pumping costs, and the combined system",
+      "retrievedOn": "2026-12-03",
+      "readInFull": true,
+      "notesFile": "notes/sfpuc-combined.md",
+      "notesHash": "387b2af187e93885"
+    },
+    {
+      "id": "sfpuc-seacliff",
+      "publisher": "San Francisco Public Utilities Commission",
+      "title": "Seacliff 1 & 2 Pump Stations and Force Main Upgrades",
+      "url": "https://www.sfpuc.gov/construction-contracts/construction-projects/seacliffpumps",
+      "kind": "agency",
+      "usedFor": "A San Francisco pump station and force main, their age, and why they are being rebuilt",
+      "retrievedOn": "2026-12-03",
+      "readInFull": true,
+      "notesFile": "notes/sfpuc-seacliff.md",
+      "notesHash": "8d39aa38d8adcae5"
+    },
+    {
+      "id": "epa-cso",
+      "publisher": "US Environmental Protection Agency",
+      "title": "Combined Sewer Overflow Basics",
+      "url": "https://www.epa.gov/npdes/combined-sewer-overflow-basics",
+      "kind": "agency",
+      "usedFor": "Separate and combined sewer systems, and combined sewer overflows",
+      "retrievedOn": "2026-12-03",
+      "readInFull": true,
+      "notesFile": "notes/epa-cso.md",
+      "notesHash": "ba63e206ebcfe1cf"
+    },
+    {
+      "id": "pe-sewers",
+      "publisher": "Practical Engineering",
+      "title": "How Sewers Work",
+      "author": "Grady Hillhouse",
+      "published": "6 July 2021",
+      "url": "https://practical.engineering/blog/2021/7/1/how-sewers-work",
+      "kind": "other",
+      "usedFor": "Gravity, slope, the self-cleaning speed, trench depth, siphons and fatbergs (an engineer's explainer)",
+      "retrievedOn": "2026-12-03",
+      "readInFull": true,
+      "notesFile": "notes/pe-sewers.md",
+      "notesHash": "d6ec011aaef0dcd5"
+    },
+    {
+      "id": "pe-pump",
+      "publisher": "Practical Engineering",
+      "title": "Can You Pump Sewage?",
+      "author": "Grady Hillhouse",
+      "published": "1 February 2022",
+      "url": "https://practical.engineering/blog/2022/1/27/can-you-pump-sewage",
+      "kind": "other",
+      "usedFor": "Why lift stations exist and how they work, clogs, and backup pumps and generators (an engineer's explainer)",
+      "retrievedOn": "2026-12-03",
+      "readInFull": true,
+      "notesFile": "notes/pe-pump.md",
+      "notesHash": "e7be184d1a61136f"
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "journey-of-a-flush",
+      "title": "The Journey of a Flush",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "It follows water through a system of connected parts, so the parts stay in view while you work.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "sewers-slope-pumps",
+      "title": "Sewers, Slope and Pumps",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "It explains how pipes, slope and pumps work together, so the chain of parts stays pinned above the work.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "primary-treatment",
+      "title": "Primary: Cleaning with Gravity",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "It explains a stage of the plant as a set of working parts.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "secondary-treatment",
+      "title": "Secondary: Putting Microbes to Work",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "It explains a stage of the plant as a set of working parts.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "solids-biogas-reuse",
+      "title": "Solids, Biogas and Reuse",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "It explains what happens to what the plant removes, as a chain of steps.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "storms-and-rebuild",
+      "title": "Storms and the City's Rebuild",
+      "minutes": 25,
+      "type": "story",
+      "typeReason": "It tells how the system changed over time, so your place on the path stays in view.",
+      "onPath": true,
+      "stage": "outlined"
+    }
+  ]
+}

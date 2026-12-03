@@ -11,15 +11,28 @@ export type ItemView = Omit<ReviewItem, "answer">;
 export type PassageView = Omit<Passage, "relation">;
 type DeskBlock = Extract<Block, { block: "ReadingDesk" }>;
 export type DeskView = Omit<DeskBlock, "props"> & { props: Omit<DeskBlock["props"], "passages"> & { passages: PassageView[] } };
-export type BlockView = Exclude<Block, DeskBlock> | DeskView;
+type SorterBlock = Extract<Block, { block: "Sorter" }>;
+export type SorterView = Omit<SorterBlock, "props"> & {
+  props: Omit<SorterBlock["props"], "items"> & { items: Omit<SorterBlock["props"]["items"][number], "answer">[] };
+};
+type WhatIfBlock = Extract<Block, { block: "WhatIf" }>;
+export type WhatIfView = Omit<WhatIfBlock, "props"> & { props: Omit<WhatIfBlock["props"], "answer"> };
+export type BlockView = Exclude<Block, DeskBlock | SorterBlock | WhatIfBlock> | DeskView | SorterView | WhatIfView;
 
-export type LessonView = Omit<Lesson, "predict" | "learn" | "explore" | "rebuild" | "quiz" | "review" | "borrowed"> & {
+/** A topic's path as the PathStrip shows it (S3, Story). */
+export type PathView = { lessonId: string; title: string; type: Lesson["type"]; onPath: boolean; here: boolean; finished: boolean; written: boolean }[];
+
+/** S9: two questions from the lesson before, with no answers until she answers. */
+export type Warmup = { fromLesson: string; fromTitle: string; items: ItemView[]; sources: NumberedSource[] };
+
+export type LessonView = Omit<Lesson, "predict" | "learn" | "explore" | "rebuild" | "quiz" | "review" | "borrowed" | "watch"> & {
   predict: PredictView[];
   learn: BlockView[];
   explore: BlockView[];
   rebuild: ItemView[];
   quiz: ItemView[];
   borrowed?: BlockView[];
+  watch?: BlockView[];
   reviewCount: number;
 };
 
@@ -31,6 +44,10 @@ export type Revealed = {
   predict: Record<string, number>;
   items: Record<string, number | number[] | null>;
   relations: Record<string, string>;
+  /** Sorter items and what-if blocks she has answered, by their work key. */
+  picks: Record<string, number>;
+  /** Warm-up items she has answered: the right answer and its reason. */
+  warmups: Record<string, { answer: number | number[] | null; reason: import("./schemas.ts").ClaimOrRef[]; claims: import("./schemas.ts").Claim[] }>;
 };
 
 export type LessonPayload = {
@@ -41,6 +58,8 @@ export type LessonPayload = {
   sources: NumberedSource[];
   progress: LessonProgress | null;
   revealed: Revealed;
+  path: PathView;
+  warmup?: Warmup;
 };
 
 export type LessonSummary = {
@@ -73,14 +92,31 @@ export type TopicPayload = {
   sources: (Source & { status: SourceStatus; reason?: string; on?: string })[];
 };
 
+/** Strip every right answer a block holds, so the page cannot give it away. */
 const stripDesk = (b: Block): BlockView => {
-  if (b.block !== "ReadingDesk") return b;
-  return { ...b, props: { ...b.props, passages: b.props.passages.map(({ relation: _r, ...p }) => p) } };
+  if (b.block === "ReadingDesk") return { ...b, props: { ...b.props, passages: b.props.passages.map(({ relation: _r, ...p }) => p) } };
+  if (b.block === "Sorter") return { ...b, props: { ...b.props, items: b.props.items.map(({ answer: _a, ...it }) => it) } };
+  if (b.block === "WhatIf") {
+    const { answer: _a, ...props } = b.props;
+    return { ...b, props };
+  }
+  return b;
 };
+
+/** The work key under which a pick is saved, and the right answer when there is one. */
+export function pickKeys(l: Lesson): Map<string, number | null> {
+  const m = new Map<string, number | null>();
+  for (const b of [...l.learn, ...l.explore, ...(l.borrowed ?? [])]) {
+    if (b.block === "Sorter") for (const it of b.props.items) m.set(`sort-${it.id}`, it.answer);
+    if (b.block === "WhatIf") m.set(`whatif-${b.id}`, b.props.answer);
+    if (b.block === "Debate") m.set(`debate-${b.id}`, null); // S6: no answer is marked right
+  }
+  return m;
+}
 const stripItem = ({ answer: _a, ...it }: ReviewItem): ItemView => it;
 
 export function lessonView(l: Lesson): LessonView {
-  const { predict, learn, explore, rebuild, quiz, review, borrowed, ...rest } = l;
+  const { predict, learn, explore, rebuild, quiz, review, borrowed, watch: _w, ...rest } = l;
   return {
     ...rest,
     predict: predict.map(({ answer: _a, ...p }) => p),
@@ -89,14 +125,16 @@ export function lessonView(l: Lesson): LessonView {
     rebuild: rebuild.map(stripItem),
     quiz: quiz.map(stripItem),
     ...(borrowed ? { borrowed: borrowed.map(stripDesk) } : {}),
+    ...(l.watch ? { watch: l.watch } : {}),
     reviewCount: review.use.length + review.extra.length,
   };
 }
 
 /** The right answers for whatever she has already answered in this lesson. */
 export function revealed(l: Lesson, p: LessonProgress | null): Revealed {
-  const out: Revealed = { predict: {}, items: {}, relations: {} };
+  const out: Revealed = { predict: {}, items: {}, relations: {}, picks: {}, warmups: {} };
   if (!p) return out;
+  for (const [key, answer] of pickKeys(l)) if (answer !== null && key in p.work) out.picks[key] = answer;
   for (const pr of l.predict) if (pr.id in p.guesses && pr.answer !== undefined) out.predict[pr.id] = pr.answer;
   for (const it of [...l.rebuild, ...l.quiz]) if (it.id in p.answers) out.items[it.id] = it.answer;
   for (const b of [...l.learn, ...l.explore])

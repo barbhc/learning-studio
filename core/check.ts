@@ -1,5 +1,7 @@
 import { lessonAvailability } from "./gate.ts";
+import { INTERACTIVES } from "./interactives.ts";
 import { passageHas } from "./notes.ts";
+import { normalise } from "./text.ts";
 import type { LearnerRecord } from "./record.ts";
 import {
   ANCHOR_BLOCKS,
@@ -7,6 +9,7 @@ import {
   allBlocks,
   reviewItemsOf,
   allItems,
+  type Block,
   type Claim,
   type ClaimOrRef,
   type Lesson,
@@ -44,9 +47,56 @@ export function claimsOf(lesson: Lesson): Claim[] {
         p.weigh.notes.forEach(add);
       }
     }
+    blockClaims(b).forEach(add);
   }
   for (const it of allItems(lesson).values()) it.reason.forEach(add);
   return out;
+}
+
+/** The claims held by the phase 3 blocks. */
+export function blockClaims(b: Block): Claim[] {
+  switch (b.block) {
+    case "BeatReader":
+      return b.props.beats.map((x) => x.summary);
+    case "Cast":
+      return b.props.people.map((x) => x.claim);
+    case "Compare":
+      return b.props.claims;
+    case "Debate":
+      return b.props.notes;
+    case "Sorter":
+      return [...b.props.items.flatMap((x) => x.notes), ...(b.props.note ? [b.props.note] : [])];
+    case "Timeline":
+      return [...b.props.rows.map((r) => r.claim), ...(b.props.claims ?? [])];
+    case "Sequence":
+      return b.props.columns.flatMap((c) => c.steps);
+    case "SystemPicture":
+      return b.props.parts.map((x) => x.claim);
+    case "WorkingModel":
+      return [...b.props.controls.flatMap((c) => c.states.flatMap((st) => st.claims)), ...(b.props.after ?? [])];
+    case "WhatIf":
+      return b.props.reason;
+    case "Facts":
+      return [...b.props.facts.map((f) => f.claim), ...(b.props.note ? [b.props.note] : [])];
+    default:
+      return [];
+  }
+}
+
+/** The things inside a block that a review item can point at (R7). */
+export function spotsIn(b: Block): string[] {
+  switch (b.block) {
+    case "ReadingDesk":
+      return b.props.passages.map((p) => p.id);
+    case "BeatReader":
+      return b.props.beats.map((x) => x.id);
+    case "Sorter":
+      return b.props.items.map((x) => x.id);
+    case "SystemPicture":
+      return b.props.parts.map((x) => x.id);
+    default:
+      return [];
+  }
 }
 
 /**
@@ -121,7 +171,10 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
   // A source that a claim or a quote rests on must have been read in full. A source used only
   // as a link (a video to watch, say) need not be, and its limits say so.
   const restsOn = new Set<string>(claims.flatMap((c) => c.cite.map((ct) => ct.src)));
-  for (const b of allBlocks(lesson)) if (b.block === "ReadingDesk") restsOn.add(b.props.textSource);
+  for (const b of allBlocks(lesson)) {
+    if (b.block === "ReadingDesk" || b.block === "BeatReader") restsOn.add(b.props.textSource);
+    if (b.block === "Compare" || b.block === "Debate") [b.props.a, b.props.b].forEach((x) => restsOn.add(x.quote.src));
+  }
   for (const sid of lesson.sources) {
     const s = topicSources.get(sid);
     if (!s) {
@@ -219,6 +272,51 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
     }
   }
 
+  // phase 3 blocks
+  for (const b of blocks) {
+    const B = `block ${b.id}`;
+    switch (b.block) {
+      case "BeatReader":
+        for (const beat of b.props.beats) for (const v of beat.verses) checkQuote({ text: v.text, src: b.props.textSource, at: v.at }, `${B} beat ${beat.id}`);
+        break;
+      case "Compare":
+      case "Debate":
+        checkQuote(b.props.a.quote, `${B} side a`);
+        checkQuote(b.props.b.quote, `${B} side b`);
+        if (b.block === "Debate") {
+          const sides = new Set(b.props.notes.filter((c) => c.kind === "debated").map((c) => c.side));
+          if (sides.size < 2) errors.push(`${L}: ${B} needs at least two named views (S6)`);
+        }
+        break;
+      case "Sorter":
+        for (const it of b.props.items) if (it.answer >= b.props.columns.length) errors.push(`${L}: ${B} item ${it.id} answer is out of range`);
+        break;
+      case "WhatIf":
+        if (b.props.answer >= b.props.options.length) errors.push(`${L}: ${B} answer is out of range`);
+        break;
+      case "Timeline":
+        for (const r of b.props.rows)
+          if (r.from > r.to || r.from < b.props.from || r.to > b.props.to) errors.push(`${L}: ${B} row ${r.claim.id} falls outside its line`);
+        break;
+      case "Facts":
+        for (const f of b.props.facts) if (!normalise(f.claim.text).includes(normalise(f.big))) errors.push(`${L}: ${B}: the figure "${f.big}" is not in the words of claim ${f.claim.id}`);
+        break;
+      case "WorkingModel": {
+        const reg = INTERACTIVES[b.props.interactive];
+        if (!reg) {
+          errors.push(`${L}: ${B} names interactive ${b.props.interactive}, which is not registered`);
+          break;
+        }
+        for (const [cid, states] of Object.entries(reg.controls)) {
+          const c = b.props.controls.find((x) => x.id === cid);
+          if (!c) errors.push(`${L}: ${B} is missing control ${cid}`);
+          else if (c.states.map((x) => x.id).join() !== states.join()) errors.push(`${L}: ${B} control ${cid} needs states ${states.join(", ")}`);
+        }
+        break;
+      }
+    }
+  }
+
   // predictions
   for (const p of lesson.predict) {
     if (p.answer !== undefined && p.answer >= p.options.length) errors.push(`${L}: predict ${p.id} answer is out of range`);
@@ -230,10 +328,7 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
     for (const r of it.reason) if (!("kind" in r) && !claimIds.has(r.see)) errors.push(`${I} refers to claim ${r.see}, which does not exist`);
     const spot = blockIds.get(it.spot.block);
     if (!spot) errors.push(`${I} points at block ${it.spot.block}, which does not exist`);
-    else if (it.spot.item) {
-      const ok = spot.block === "ReadingDesk" && spot.props.passages.some((p) => p.id === it.spot.item);
-      if (!ok) errors.push(`${I} points at ${it.spot.item} in ${it.spot.block}, which does not exist`);
-    }
+    else if (it.spot.item && !spotsIn(spot).includes(it.spot.item)) errors.push(`${I} points at ${it.spot.item} in ${it.spot.block}, which does not exist`);
     const n = it.options?.length ?? 0;
     if (it.form === "explain") {
       if (it.answer !== null) errors.push(`${I}: an explain item has no marked answer`);

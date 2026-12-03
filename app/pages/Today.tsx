@@ -7,7 +7,7 @@ import { api } from "../api.ts";
 const STEP_NAMES: Record<string, string> = { guess: "Guess", learn: "Learn", explore: "Read closely", rebuild: "Rebuild", quiz: "Quiz", explain: "Explain", record: "Save" };
 const WEEKDAY = (d: string) => shortDay(d).slice(0, 3);
 
-function Item({ item }: { item: QueueItem }) {
+function Item({ item, onLesson }: { item: QueueItem; onLesson?: (a: "skip" | "swap") => void }) {
   switch (item.kind) {
     case "review":
       return (
@@ -31,16 +31,32 @@ function Item({ item }: { item: QueueItem }) {
       return (
         <li className="card queue-item" data-kind="lesson">
           <div className="stack-s">
-            <p className="micro">Lesson · {item.topicTitle}</p>
+            <p className="micro">
+              {item.optional ? "A second lesson, if you have time" : "Lesson"} · {item.topicTitle}
+            </p>
             <h3>{item.title}</h3>
             {item.doneToday && <p className="small verdict right">Finished today. Its items come back in two days.</p>}
           </div>
           {!item.doneToday && (
-            <div className="row">
-              <span className="mins">about {item.minutes} min</span>
-              <Link className="btn" to={`/lessons/${item.topicId}/${item.lessonId}`}>
-                {item.resumeAt ? `Continue at ${STEP_NAMES[item.resumeAt] ?? item.resumeAt}` : "Start lesson"}
-              </Link>
+            <div className="stack-s">
+              <div className="row">
+                <span className="mins">about {item.minutes} min</span>
+                <Link className={item.optional ? "btn ghost" : "btn"} to={`/lessons/${item.topicId}/${item.lessonId}`}>
+                  {item.resumeAt ? `Continue at ${STEP_NAMES[item.resumeAt] ?? item.resumeAt}` : "Start lesson"}
+                </Link>
+              </div>
+              {!item.optional && onLesson && (
+                <div className="row">
+                  {item.alternative && (
+                    <button type="button" className="btn ghost" onClick={() => onLesson("swap")}>
+                      Swap for {item.alternative.title}
+                    </button>
+                  )}
+                  <button type="button" className="btn ghost" onClick={() => onLesson("skip")}>
+                    Skip for today
+                  </button>
+                </div>
+              )}
             </div>
           )}
         </li>
@@ -90,6 +106,15 @@ export function Today() {
       </main>
     );
   const { plan } = data;
+
+  const changeLesson = async (a: "skip" | "swap" | "undo") => {
+    try {
+      await api.todayLesson(data.seq, a);
+      await load();
+    } catch (err) {
+      setError((err as Error).message);
+    }
+  };
 
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -145,13 +170,21 @@ export function Today() {
           {plan.items.length ? (
             <ol className="queue">
               {plan.items.map((it, i) => (
-                <Item key={i} item={it} />
+                <Item key={i} item={it} onLesson={changeLesson} />
               ))}
             </ol>
           ) : (
             <p className="card">Nothing is due and no lesson is ready. New lessons appear here once they are written and you have approved their sources.</p>
           )}
           {plan.nothingDue && plan.items.length > 0 && <p className="muted">Nothing to learn or review today beyond what is waiting on you.</p>}
+          {plan.lessonChanged && (
+            <div className="row">
+              <span className="muted small">You changed today's lesson.</span>
+              <button type="button" className="btn ghost" onClick={() => changeLesson("undo")}>
+                Undo
+              </button>
+            </div>
+          )}
         </section>
         <aside className="stack" aria-label="Your week">
           <section className="card stack-s" aria-labelledby="h-week">

@@ -1,12 +1,14 @@
+import { useId } from "react";
 import { shortDay } from "../../core/dates.ts";
 import type { NumberedSource } from "../../core/view.ts";
 
 /** The numbered source list at the foot of every lesson page; the [n] links land here. */
 export function Sources({ sources }: { sources: NumberedSource[] }) {
+  const h = useId();
   if (!sources.length) return null;
   return (
-    <footer className="stack-s" aria-labelledby="h-sources">
-      <p className="micro" id="h-sources">
+    <footer className="stack-s" aria-labelledby={h}>
+      <p className="micro" id={h}>
         Sources
       </p>
       <ol className="src">

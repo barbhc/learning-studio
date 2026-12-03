@@ -5,11 +5,26 @@ import type { TopicContent } from "../../core/check.ts";
 import { emptyRecord, type LearnerRecord } from "../../core/record.ts";
 import { loadContent } from "../../server/content.ts";
 
-/** The real content, loaded fresh, so a test can change its copy freely. */
-export function realContent(): TopicContent[] {
+/** All the real content, loaded fresh, so a test can change its copy freely. */
+export function allContent(): TopicContent[] {
   const { set, errors } = loadContent();
   if (errors.length) throw new Error(errors.join("\n"));
   return set;
+}
+
+/**
+ * The real content narrowed to the Proverbs lesson and the sources it cites: the fixture the
+ * phase 1 and 2 tests were written against, so new lessons do not move their counts.
+ */
+export function realContent(): TopicContent[] {
+  const t = allContent().find((x) => x.topic.id === "bible")!;
+  const lesson = t.lessons.find((l) => l.id === "six-proverbs")!;
+  const used = new Set(lesson.sources);
+  t.lessons = [lesson];
+  t.topic.sources = t.topic.sources.filter((s) => used.has(s.id));
+  t.topic.path = t.topic.path.filter((p) => p.lessonId === lesson.id);
+  t.notes = new Map([...t.notes].filter(([k]) => used.has(k)));
+  return [t];
 }
 
 export function bible(set = realContent()) {

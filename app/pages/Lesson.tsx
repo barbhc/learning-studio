@@ -8,16 +8,32 @@ import { Ask } from "../components/Ask.tsx";
 import { BlockView } from "../components/Blocks.tsx";
 import { ClaimContext, collectClaims, Claims } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
+import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
+import { PathStrip, type Live } from "../components/StoryBlocks.tsx";
+import { Warmups } from "../components/Warmups.tsx";
 
 type Shown = Exclude<Step, "done">;
 const SHOWN = STEPS.filter((s): s is Shown => s !== "done");
-const NAMES: Record<Shown, string> = { guess: "Guess", learn: "Learn", explore: "Read closely", rebuild: "Rebuild", quiz: "Quiz", explain: "Explain", record: "Save" };
+const NAMES: Record<Shown, string> = {
+  guess: "Guess",
+  learn: "Learn",
+  explore: "Read closely",
+  rebuild: "Rebuild",
+  quiz: "Quiz",
+  explain: "Explain",
+  record: "Save",
+};
+/** S3: what the explore step works beside, by lesson type. */
+const EXPLORE_INTROS: Record<string, string> = {
+  mechanism: "The system stays pinned above while you try it: change one thing at a time and see what follows.",
+  story: "The path stays pinned above. Line up the passages, weigh the readings, and pick your own before you see the views.",
+};
 const INTROS: Record<Shown, string> = {
   guess: "Commit to a guess on each before any teaching. Being wrong now makes the answer stick later.",
   learn: "First, how this lesson works and what to look for.",
   explore: "The text stays in front of you while you work through it. Finish one passage before moving to the next.",
-  rebuild: "Without looking back, pick the line that finishes each one.",
+  rebuild: "Without looking back, rebuild what you just read from memory.",
   quiz: "Think it through. Each answer comes with its reasons and sources.",
   explain: "Explain it back in your own words, then check what you covered.",
   record: "What gets saved, and what comes back for review.",
@@ -28,7 +44,10 @@ export function LessonPage() {
   const [params] = useSearchParams();
   const spot = { block: params.get("block"), item: params.get("item") };
   const [data, setData] = useState<LessonPayload | null>(null);
-  const [error, setError] = useState<{ message: string; closed?: boolean } | null>(null);
+  const [error, setError] = useState<{
+    message: string;
+    closed?: boolean;
+  } | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
   const [view, setView] = useState<Shown | null>(null);
   const queue = useRef<Promise<unknown>>(Promise.resolve());
@@ -79,7 +98,13 @@ export function LessonPage() {
   }, [data, spot.block]);
 
   const ctx = useMemo(
-    () => (data ? { sources: new Map(data.sources.map((s) => [s.id, s])), claims: collectClaims(data.lesson) } : null),
+    () =>
+      data
+        ? {
+            sources: new Map(data.sources.map((s) => [s.id, s])),
+            claims: collectClaims(data.lesson),
+          }
+        : null,
     [data],
   );
 
@@ -128,12 +153,12 @@ export function LessonPage() {
         <header className="stack-s">
           <h1>{lesson.title}</h1>
           <p className="lead">{lesson.summary}</p>
-          <p className="small muted">
-            Every statement shows a tag and numbered sources: <span className="tag text">The text</span>words you can check in the text itself,{" "}
-            <span className="tag context">Context</span>scholarship, <span className="tag debated">Debated</span>where sources disagree, named, and{" "}
-            <span className="tag reasoning">My reasoning</span>a step of logic from those, not a new fact.
-          </p>
+          <TagLegend kinds={new Set([...ctx.claims.values()].map((c) => c.kind))} type={lesson.type} />
         </header>
+
+        {data.lesson.learn.some((b) => b.block === "PathStrip" && b.id === lesson.anchor) && (
+          <PathStrip path={data.path} heading={(data.lesson.learn.find((b) => b.id === lesson.anchor)?.props as { heading?: string }).heading} />
+        )}
 
         <ol className="steps" aria-label="Steps">
           {SHOWN.map((s, i) => (
@@ -160,7 +185,8 @@ export function LessonPage() {
 
         <section aria-labelledby="h-step" className="stack">
           <h2 id="h-step">{NAMES[current]}</h2>
-          <p className="muted">{INTROS[current]}</p>
+          <p className="muted">{(current === "explore" && EXPLORE_INTROS[lesson.type]) || INTROS[current]}</p>
+          {(current === "learn" || current === "explore") && <PinnedSystem data={data} act={act} focus={spot.item} />}
           <StepBody step={current} data={data} act={act} finished={finished} focus={spot.item} />
         </section>
 
@@ -188,34 +214,68 @@ type Act = (a: Action) => Promise<Record<string, unknown> | undefined>;
 function spotStepOf(data: LessonPayload, block: string | null, reached: Shown): Shown | null {
   if (!block) return null;
   const { lesson } = data;
-  const step: Shown | null = lesson.explore.some((b) => b.id === block)
-    ? "explore"
-    : lesson.learn.some((b) => b.id === block) || lesson.borrowed?.some((b) => b.id === block)
-      ? "learn"
-      : lesson.rebuild.some((i) => i.id === block)
-        ? "rebuild"
-        : lesson.quiz.some((i) => i.id === block)
-          ? "quiz"
-          : null;
+  const step: Shown | null =
+    lesson.explore.some((b) => b.id === block) || lesson.borrowed?.some((b) => b.id === block)
+      ? "explore"
+      : lesson.learn.some((b) => b.id === block)
+        ? "learn"
+        : lesson.rebuild.some((i) => i.id === block)
+          ? "rebuild"
+          : lesson.quiz.some((i) => i.id === block)
+            ? "quiz"
+            : null;
   return step && SHOWN.indexOf(step) <= SHOWN.indexOf(reached) ? step : null;
 }
 
 function StepBody({ step, data, act, finished, focus }: { step: Shown; data: LessonPayload; act: Act; finished: boolean; focus?: string | null }) {
   const { lesson, progress, revealed } = data;
+  const live: Live = {
+    work: progress?.work ?? {},
+    picks: revealed.picks,
+    act,
+    focus: focus ?? null,
+  };
+  const blocks = (list: typeof lesson.learn) =>
+    list
+      .filter((b) => b.block !== "PathStrip" && !(b.block === "SystemPicture" && b.id === lesson.anchor)) // pinned instead
+      .map((b) => (
+        <BlockView
+          key={b.id}
+          block={b}
+          sources={data.sources}
+          live={live}
+          path={data.path}
+          desk={{
+            work: progress?.work ?? {},
+            revealed: revealed.relations,
+            act,
+            focus,
+          }}
+        />
+      ));
   switch (step) {
     case "guess":
       return (
         <div className="stack">
+          {data.warmup && <Warmups warmup={data.warmup} work={progress?.work ?? {}} revealed={revealed.warmups} act={act} />}
           {lesson.predict.map((p) => {
             const picked = progress?.guesses[p.id];
             const answer = revealed.predict[p.id];
             return (
               <div className="card stack" key={p.id}>
                 <p className="verdict">{p.prompt}</p>
-                <Options label={p.prompt} options={p.options} picked={picked} answer={answer} onPick={(i) => void act({ kind: "guess", predictId: p.id, choice: i })} />
+                <Options
+                  label={p.prompt}
+                  options={p.options}
+                  picked={picked}
+                  answer={answer}
+                  onPick={(i) => void act({ kind: "guess", predictId: p.id, choice: i })}
+                />
                 {picked !== undefined && (
                   <div className="stack-s" aria-live="polite">
-                    <p className={`verdict ${picked === answer ? "right" : "wrong"}`}>{picked === answer ? "Good guess." : "Not this time. Keep it in mind as you read."}</p>
+                    <p className={`verdict ${picked === answer ? "right" : "wrong"}`}>
+                      {picked === answer ? "Good guess." : "Not this time. Keep it in mind as you read."}
+                    </p>
                     <div className="feedback">
                       <Claims claims={p.reveal} />
                     </div>
@@ -227,26 +287,26 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
         </div>
       );
     case "learn":
-      return (
-        <div className="stack">
-          {lesson.learn.map((b) => (
-            <BlockView key={b.id} block={b} sources={data.sources} />
-          ))}
-          {lesson.borrowed?.map((b) => (
-            <BlockView key={b.id} block={b} sources={data.sources} />
-          ))}
-        </div>
-      );
+      return <div className="stack">{blocks(lesson.learn)}</div>;
     case "explore":
+      // L5: a block borrowed from another lesson type comes after the main work, folded shut
       return (
         <div className="stack">
-          {lesson.explore.map((b) => (
-            <BlockView key={b.id} block={b} sources={data.sources} desk={{ work: progress?.work ?? {}, revealed: revealed.relations, act, focus }} />
-          ))}
+          {blocks(lesson.explore)}
+          {lesson.borrowed?.map((b) =>
+            b.block === "Claims" && b.props.folded ? (
+              blocks([b])
+            ) : (
+              <details key={b.id} className="card fold" id={`${b.id}-fold`}>
+                <summary>{(b.props as { heading?: string }).heading ?? "One more view"}</summary>
+                {blocks([b])}
+              </details>
+            ),
+          )}
         </div>
       );
     case "rebuild":
-      return <Items items={lesson.rebuild} data={data} act={act} serif finished={finished} />;
+      return <Items items={lesson.rebuild} data={data} act={act} serif={lesson.rebuild.every((i) => i.form === "finish-line")} finished={finished} />;
     case "quiz":
       return <Items items={lesson.quiz} data={data} act={act} finished={finished} />;
     case "explain":
@@ -255,7 +315,6 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
       return <Record data={data} act={act} />;
   }
 }
-
 
 function Items({ items, data, act, serif = false, finished }: { items: ItemView[]; data: LessonPayload; act: Act; serif?: boolean; finished: boolean }) {
   const answers = data.progress?.answers ?? {};
@@ -277,15 +336,26 @@ function Items({ items, data, act, serif = false, finished }: { items: ItemView[
             ) : (
               <p className="verdict">{it.prompt}</p>
             )}
-            <Options
-              label={it.prompt}
-              options={it.options ?? []}
-              picked={picked}
-              answer={typeof ans === "number" ? ans : undefined}
-              serif={serif}
-              two={!serif}
-              onPick={(i) => (finished ? undefined : void act({ kind: "answer", itemId: it.id, choice: i }))}
-            />
+            {it.form === "order" ? (
+              <OrderItem
+                label={it.prompt}
+                options={it.options ?? []}
+                picked={Array.isArray(a?.choice) ? a.choice : undefined}
+                answer={Array.isArray(ans) ? ans : undefined}
+                disabled={finished}
+                onCheck={(order) => void act({ kind: "answer", itemId: it.id, choice: order })}
+              />
+            ) : (
+              <Options
+                label={it.prompt}
+                options={it.options ?? []}
+                picked={picked}
+                answer={typeof ans === "number" ? ans : undefined}
+                serif={serif}
+                two={!serif}
+                onPick={(i) => (finished ? undefined : void act({ kind: "answer", itemId: it.id, choice: i }))}
+              />
+            )}
             {a && (
               <div className="stack-s" aria-live="polite">
                 <p className={`verdict ${a.correct ? "right" : "wrong"}`}>{a.correct ? "Yes." : "Not quite."}</p>
@@ -316,7 +386,14 @@ function Explain({ data, act, finished }: { data: LessonPayload; act: Act; finis
   return (
     <div className="stack">
       <label htmlFor="explain-box">{lesson.explain.prompt}</label>
-      <textarea id="explain-box" value={text} readOnly={finished} placeholder="Write it in your own words first." onChange={(e) => setText(e.target.value)} onBlur={() => save()} />
+      <textarea
+        id="explain-box"
+        value={text}
+        readOnly={finished}
+        placeholder="Write it in your own words first."
+        onChange={(e) => setText(e.target.value)}
+        onBlur={() => save()}
+      />
       <div className="row">
         <button
           type="button"
@@ -438,4 +515,37 @@ function Record({ data, act }: { data: LessonPayload; act: Act }) {
       )}
     </div>
   );
+}
+
+const TAG_NOTES: Record<string, (type: string) => string> = {
+  text: () => "words you can check in the text itself",
+  context: (type) => (type === "mechanism" ? "what the sources say" : "scholarship"),
+  debated: () => "where sources disagree, named",
+  reasoning: () => "a step of logic from those, not a new fact",
+};
+const TAG_NAMES: Record<string, string> = { text: "The text", context: "Context", debated: "Debated", reasoning: "My reasoning" };
+
+/** S5: what each tag means, for the tags this lesson uses. */
+function TagLegend({ kinds, type }: { kinds: Set<string>; type: string }) {
+  const used = Object.keys(TAG_NAMES).filter((k) => kinds.has(k));
+  return (
+    <p className="small muted">
+      Every statement shows a tag and numbered sources:{" "}
+      {used.map((k, i) => (
+        <span key={k}>
+          <span className={`tag ${k}`}>{TAG_NAMES[k]}</span>
+          {TAG_NOTES[k]!(type)}
+          {i < used.length - 2 ? ", " : i === used.length - 2 ? ", and " : "."}
+        </span>
+      ))}
+    </p>
+  );
+}
+
+/** S3: a Mechanism lesson's system picture stays pinned above both the teaching and the trying. */
+function PinnedSystem({ data, act, focus }: { data: LessonPayload; act: Act; focus?: string | null }) {
+  const b = data.lesson.learn.find((x) => x.id === data.lesson.anchor);
+  if (!b || b.block !== "SystemPicture") return null;
+  const live: Live = { work: data.progress?.work ?? {}, picks: data.revealed.picks, act, focus: focus ?? null };
+  return <BlockView block={b} sources={data.sources} live={live} />;
 }

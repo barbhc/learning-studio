@@ -49,3 +49,13 @@ off. The startup line says which one is in use.
 - **Phase 1:** one lesson, checked and saved: *Six Proverbs, Read Slowly*. L1, S1 to S6, S8, S11, T10, A1.
 - **Phase 2:** Today (the queue, the budget, the week, quick capture), review sessions, settings, and
   Ask. R1 to R8, R11, T1 to T3, T6 to T9, S7.
+- **Phase 3:** three lesson shapes over two topics. *Creation and Eden* (Story: the path strip,
+  beat reader, cast, two debates, a sorter against the Enuma elish, a dating timeline) and
+  *Sewers, Slope and Pumps* (Mechanism: the pinned system picture, a slope-and-depth model,
+  what-ifs, order questions). Two topics take turns; Today can swap, skip or add a second lesson;
+  a lesson after a finished one opens with two warm-ups. L3, L5, S9, T4, T5. The new sources wait
+  for her approval in the app. The SFPUC 2021 Sewer System Management Plan and the headworks
+  fact sheet (both PDFs) could not be read, so nothing rests on them.
+
+The end-to-end tests for phases 1 and 2 run against a copy of the content narrowed to the
+Proverbs lesson (`LEARNING_STUDIO_CONTENT`); the phase 3 tests use all of it.

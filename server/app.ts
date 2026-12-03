@@ -6,12 +6,14 @@ import { lessonAvailability, sourceStatus } from "../core/gate.ts";
 import { approvalsFor, markDay, STEPS, topicState, type LearnerRecord, type LessonProgress, type Step } from "../core/record.ts";
 import { claimsOf } from "../core/check.ts";
 import { fingerprint } from "../core/fingerprint.ts";
-import { buildToday } from "../core/queue.ts";
+import { afterFinish, buildToday, pickLesson } from "../core/queue.ts";
 import { entriesForFinishedLesson, reschedule } from "../core/schedule.ts";
-import { reviewItemsOf, type Claim, type ClaimOrRef, type Lesson, type Topic } from "../core/schemas.ts";
+import { reviewItemsOf, type Claim, type ClaimOrRef, type Lesson, type ReviewItem, type Topic } from "../core/schemas.ts";
+import { warmupItems } from "../core/warmup.ts";
 import { itemHomes, pickSession } from "../core/session.ts";
 import {
   lessonView,
+  pickKeys,
   revealed,
   withAncestors,
   type HomePayload,
@@ -46,6 +48,8 @@ const Action = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("step"), step }),
   z.object({ kind: z.literal("explain"), text: z.string().max(20_000), checklist: z.array(z.number().int().nonnegative()) }),
   z.object({ kind: z.literal("finish") }),
+  z.object({ kind: z.literal("pick"), key: z.string().regex(/^[a-z0-9-]+$/), choice: z.number().int().nonnegative() }),
+  z.object({ kind: z.literal("warmup"), itemId: z.string(), choice: z.number().int().nonnegative() }),
 ]);
 type Action = z.infer<typeof Action>;
 const Write = z.object({ seq: z.number().int().nonnegative(), action: Action });
@@ -138,9 +142,36 @@ export function createApp(o: AppOptions) {
     };
   };
 
+  const numbered = (t: TopicContent, l: Lesson, r: LearnerRecord) =>
+    l.sources.flatMap((sid, i) => {
+      const s = t.topic.sources.find((x) => x.id === sid);
+      return s ? [{ ...s, n: i + 1, status: sourceStatus(r, t.topic.id, s) }] : [];
+    });
+
   const lessonPayload = (t: TopicContent, lesson: Lesson, r: LearnerRecord, today: string): LessonPayload => {
     const progress = r.topics[t.topic.id]?.lessons[lesson.id] ?? null;
+    const shown = revealed(lesson, progress);
+    const wu = warmupItems(t, lesson, r);
+    if (wu && progress)
+      for (const it of wu.items)
+        if (`warm-${it.id}` in progress.work) {
+          const all = new Map(claimsOf(wu.from).map((x) => [x.id, x]));
+          shown.warmups[it.id] = { answer: it.answer, reason: it.reason, claims: withAncestors(it.reason.map((x) => ("see" in x ? x.see : x.id)), all) };
+        }
+    const path = t.topic.path.map((e) => ({
+      lessonId: e.lessonId,
+      title: e.title,
+      type: e.type,
+      onPath: e.onPath,
+      here: e.lessonId === lesson.id,
+      finished: !!r.topics[t.topic.id]?.lessons[e.lessonId]?.finishedOn,
+      written: t.lessons.some((l) => l.id === e.lessonId),
+    }));
     return {
+      path,
+      ...(wu
+        ? { warmup: { fromLesson: wu.from.id, fromTitle: wu.from.title, items: wu.items.map(({ answer: _a, ...it }) => it), sources: numbered(t, wu.from, r) } }
+        : {}),
       seq: r.seq,
       today,
       topicTitle: t.topic.title,
@@ -150,7 +181,7 @@ export function createApp(o: AppOptions) {
         return s ? [{ ...s, n: i + 1, status: sourceStatus(r, t.topic.id, s) }] : [];
       }),
       progress,
-      revealed: revealed(lesson, progress),
+      revealed: shown,
     };
   };
 
@@ -234,7 +265,8 @@ export function createApp(o: AppOptions) {
     let result: Record<string, unknown> = {};
     const r = o.store.update((rec, today) => {
       gate(t.topic, l, rec);
-      result = apply(rec, today, t.topic, l, b.action);
+      result = apply(rec, today, t.topic, l, b.action, warmupItems(t, l, rec));
+      if (b.action.kind === "finish") afterFinish(o.content(), rec, t.topic.id);
     }, b.seq);
     return c.json({ ...lessonPayload(t, l, r, o.store.today()), result });
   });
@@ -244,6 +276,42 @@ export function createApp(o: AppOptions) {
   app.get("/api/today", (c) => {
     const r = o.store.read();
     return c.json({ seq: r.seq, notes: r.notes ?? [], trying: o.trying, plan: buildToday(o.content(), r, o.store.today()) });
+  });
+
+  /** T5: skip today's lesson, or swap it for the other topic's. Both last for today only. */
+  app.post("/api/today/lesson", async (c) => {
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), action: z.enum(["skip", "swap", "undo"]) }));
+    const r = o.store.update((rec, today) => {
+      const mark = rec.days[today] ?? { reviewed: 0, stepsDone: 0 };
+      const choice = pickLesson(o.content(), rec, today);
+      if (b.action === "undo") {
+        delete mark.skipped;
+        delete mark.swappedTo;
+      } else if (!choice.lesson) throw new HttpError(409, "There is no lesson today to change.");
+      else if (b.action === "skip") mark.skipped = [...new Set([...(mark.skipped ?? []), choice.lesson.lessonId])];
+      else {
+        if (!choice.alternative) throw new HttpError(409, "The other topic has no lesson ready to swap in.");
+        mark.swappedTo = choice.alternative.lessonId;
+      }
+      rec.days[today] = mark;
+    }, b.seq);
+    return c.json({ seq: r.seq, plan: buildToday(o.content(), r, o.store.today()) });
+  });
+
+  /** T4: activate, pause or park a topic. At most the active limit are active at once. */
+  app.post("/api/topics/:topicId/placement", async (c) => {
+    const { t } = find(c.req.param("topicId"));
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), placement: z.enum(["active", "paused", "up-next"]) }));
+    const r = o.store.update((rec) => {
+      const ts = topicState(rec, t.topic.id);
+      if (b.placement === "active" && ts.placement !== "active") {
+        const active = Object.values(rec.topics).filter((x) => x.placement === "active").length;
+        if (active >= rec.settings.activeLimit) throw new HttpError(409, `${active} topics are already active. Pause one first, or put this one in Up next.`);
+      }
+      ts.placement = b.placement;
+      if (b.placement !== "active" && rec.nextTopic === t.topic.id) delete rec.nextTopic;
+    }, b.seq);
+    return c.json({ seq: r.seq, placement: r.topics[t.topic.id]!.placement });
   });
 
   app.post("/api/inbox", async (c) => {
@@ -423,7 +491,7 @@ function progressFor(rec: LearnerRecord, today: string, topicId: string, l: Less
 }
 
 /** One action of hers, applied to the record inside a single write. Returns what the page needs to show. */
-export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson, a: Action): Record<string, unknown> {
+export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson, a: Action, warmup?: { items: ReviewItem[] } | null): Record<string, unknown> {
   const p = progressFor(rec, today, topic.id, l);
   if (p.finishedOn && a.kind !== "step") throw new HttpError(409, "This lesson is finished; its answers are saved.");
 
@@ -449,8 +517,24 @@ export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson
       return { correct: p.work[key] === ps.relation, answer: ps.relation };
     }
     case "work": {
+      // picks and warm-ups reveal an answer, so they are saved only through their own actions
+      if (pickKeys(l).has(a.key) || /^(rel|warm)-/.test(a.key)) throw new HttpError(400, "use the pick action for this");
       p.work[a.key] = a.value;
       return {};
+    }
+    case "pick": {
+      const keys = pickKeys(l);
+      if (!keys.has(a.key)) throw new HttpError(400, "no such choice in this lesson");
+      if (!(a.key in p.work)) p.work[a.key] = a.choice; // the first pick is the one kept
+      const answer = keys.get(a.key) ?? null;
+      return { answer, correct: answer === null ? null : p.work[a.key] === answer };
+    }
+    case "warmup": {
+      const wu = warmup?.items.find((x) => x.id === a.itemId);
+      if (!wu) throw new HttpError(400, "no such warm-up");
+      const key = `warm-${wu.id}`;
+      if (!(key in p.work)) p.work[key] = a.choice;
+      return { answer: wu.answer, correct: isCorrect(wu.answer, p.work[key] as number) };
     }
     case "explain": {
       p.explanation = a.text;

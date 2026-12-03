@@ -5,6 +5,7 @@ import type { ReviewAnswerPayload, ReviewCard, ReviewSessionPayload } from "../.
 import { api, ApiError } from "../api.ts";
 import { ClaimContext, Claims } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
+import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
 
 const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
@@ -113,6 +114,7 @@ function CardView({
   last: boolean;
 }) {
   const [picked, setPicked] = useState<number | undefined>();
+  const [order, setOrder] = useState<number[]>([]);
   const [text, setText] = useState("");
   const [shown, setShown] = useState(false);
   const [retired, setRetired] = useState(false);
@@ -126,7 +128,7 @@ function CardView({
     return new Set([...claims, ...inline].flatMap((c) => c.cite.map((x) => x.src)));
   }, [claims, result]);
 
-  const send = async (a: { choice?: number; mark?: "got" | "partly" | "missed" }) => {
+  const send = async (a: { choice?: number | number[]; mark?: "got" | "partly" | "missed" }) => {
     try {
       onAnswered(await api.answer(seq, card.topicId, it.id, a));
     } catch (e) {
@@ -190,6 +192,17 @@ function CardView({
               </div>
             )}
           </div>
+        ) : it.form === "order" ? (
+          <OrderItem
+            label={it.prompt}
+            options={it.options ?? []}
+            picked={result ? order : undefined}
+            answer={result && Array.isArray(result.answer) ? result.answer : undefined}
+            onCheck={(o) => {
+              setOrder(o);
+              void send({ choice: o });
+            }}
+          />
         ) : (
           <Options
             label={it.prompt}

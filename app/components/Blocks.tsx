@@ -1,9 +1,23 @@
-import type { BlockView, DeskView, NumberedSource } from "../../core/view.ts";
+import type { BlockView, DeskView, NumberedSource, PathView, SorterView, WhatIfView } from "../../core/view.ts";
 import { Claims } from "./Claim.tsx";
+import { Facts, SystemPicture, WhatIf, WorkingModel } from "./MechanismBlocks.tsx";
 import { ReadingDesk, type DeskProps } from "./ReadingDesk.tsx";
+import { BeatReader, Cast, Compare, Debate, PathStrip, Sequence, Sorter, Timeline, type Live } from "./StoryBlocks.tsx";
 
 /** The block registry: a lesson can name no block that is not here. */
-export function BlockView({ block, desk, sources }: { block: BlockView; desk?: Omit<DeskProps, "block">; sources: NumberedSource[] }) {
+export function BlockView({
+  block,
+  desk,
+  sources,
+  live,
+  path,
+}: {
+  block: BlockView;
+  desk?: Omit<DeskProps, "block">;
+  sources: NumberedSource[];
+  live?: Live;
+  path?: PathView;
+}) {
   switch (block.block) {
     case "Claims": {
       const body = <Claims claims={block.props.claims} />;
@@ -47,5 +61,29 @@ export function BlockView({ block, desk, sources }: { block: BlockView; desk?: O
     }
     case "ReadingDesk":
       return desk ? <ReadingDesk block={block as DeskView} {...desk} /> : null;
+    case "PathStrip":
+      return path ? <PathStrip path={path} heading={block.props.heading} /> : null;
+    case "BeatReader":
+      return <BeatReader block={block} live={live} />;
+    case "Cast":
+      return <Cast block={block} />;
+    case "Compare":
+      return <Compare block={block} />;
+    case "Debate":
+      return <Debate block={block} live={live} />;
+    case "Sorter":
+      return <Sorter block={block as SorterView} live={live} />;
+    case "Timeline":
+      return <Timeline block={block} />;
+    case "Sequence":
+      return <Sequence block={block} />;
+    case "SystemPicture":
+      return <SystemPicture block={block} live={live} />;
+    case "WorkingModel":
+      return <WorkingModel block={block} />;
+    case "WhatIf":
+      return <WhatIf block={block as WhatIfView} live={live} />;
+    case "Facts":
+      return <Facts block={block} />;
   }
 }

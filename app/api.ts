@@ -36,7 +36,9 @@ export type Action =
   | { kind: "work"; key: string; value: string | number }
   | { kind: "step"; step: string }
   | { kind: "explain"; text: string; checklist: number[] }
-  | { kind: "finish" };
+  | { kind: "finish" }
+  | { kind: "pick"; key: string; choice: number }
+  | { kind: "warmup"; itemId: string; choice: number };
 
 export type AskResult = {
   seq?: number;
@@ -57,6 +59,7 @@ export const api = {
   act: (topicId: string, lessonId: string, seq: number, action: Action) => post<ActResult>(`/api/lessons/${topicId}/${lessonId}/progress`, { seq, action }),
   ask: (topicId: string, lessonId: string, question: string) => post<AskResult>("/api/ask", { topicId, lessonId, question }),
   today: () => call<{ seq: number; notes: string[]; trying?: string; plan: TodayPlan }>("/api/today"),
+  todayLesson: (seq: number, action: "skip" | "swap" | "undo") => post<{ seq: number; plan: TodayPlan }>("/api/today/lesson", { seq, action }),
   capture: (seq: number, words: string) => post<{ seq: number }>("/api/inbox", { seq, words }),
   inbox: () => call<{ seq: number; inbox: { id: string; on: string; words: string; status: string }[] }>("/api/inbox"),
   settings: () => call<{ seq: number; settings: Settings }>("/api/settings"),

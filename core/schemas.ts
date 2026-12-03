@@ -159,8 +159,156 @@ export const ReadingDeskBlock = z.object({
   }),
 });
 
+/* Story blocks (phase 3) */
+
+/** Story anchor (S3): her place on the topic's path. The path itself comes from the topic. */
+export const PathStripBlock = z.object({ ...blockBase, block: z.literal("PathStrip"), props: z.object({ heading: label().optional() }) });
+
+/** The source text in beats, verse by verse, each beat with a sourced one-line summary. */
+export const BeatReaderBlock = z.object({
+  ...blockBase,
+  block: z.literal("BeatReader"),
+  props: z.object({
+    textSource: id(),
+    textLabel: label(), // such as "World English Bible"
+    beats: z
+      .array(
+        z.object({
+          id: id(),
+          name: label(),
+          range: label(), // such as "1:1 to 2:3"
+          verses: z.array(z.object({ at: locator(), text: quote() })).min(1),
+          summary: Claim,
+        }),
+      )
+      .min(1),
+  }),
+});
+
+/** People in the story, each described by a claim. */
+export const CastBlock = z.object({
+  ...blockBase,
+  block: z.literal("Cast"),
+  props: z.object({ heading: label().optional(), people: z.array(z.object({ name: label(), role: label(), claim: Claim })).min(1) }),
+});
+
+const Side = z.object({ label: label(), quote: Quote });
+
+/** Two passages side by side, with what they show. */
+export const CompareBlock = z.object({
+  ...blockBase,
+  block: z.literal("Compare"),
+  props: z.object({ heading: label().optional(), a: Side, b: Side, claims: z.array(Claim).min(1) }),
+});
+
+/**
+ * Two passages in tension and a question with no marked answer (S6). She picks a reading; then
+ * each named view is shown, none marked right.
+ */
+export const DebateBlock = z.object({
+  ...blockBase,
+  block: z.literal("Debate"),
+  props: z.object({ heading: label().optional(), a: Side, b: Side, question: question(), options: z.array(label()).min(2), notes: z.array(Claim).min(2) }),
+});
+
+/** Sort statements into columns; each has a marked answer and sourced notes. */
+export const SorterBlock = z.object({
+  ...blockBase,
+  block: z.literal("Sorter"),
+  props: z.object({
+    heading: label().optional(),
+    prompt: question(),
+    columns: z.array(label()).min(2),
+    items: z.array(z.object({ id: id(), text: label(), answer: z.number().int().nonnegative(), notes: z.array(Claim).min(1) })).min(1),
+    note: Claim.optional(),
+  }),
+});
+
+/** Dated spans on a line. Each row's words are a claim. Years are negative for BCE. */
+export const TimelineBlock = z.object({
+  ...blockBase,
+  block: z.literal("Timeline"),
+  props: z.object({
+    heading: label().optional(),
+    from: z.number().int(),
+    to: z.number().int(),
+    rows: z.array(z.object({ claim: Claim, from: z.number().int(), to: z.number().int() })).min(1),
+    claims: z.array(Claim).optional(),
+  }),
+});
+
+/** One or more ordered lists of steps side by side, each step a claim. */
+export const SequenceBlock = z.object({
+  ...blockBase,
+  block: z.literal("Sequence"),
+  props: z.object({ heading: label().optional(), intro: label().optional(), columns: z.array(z.object({ label: label(), steps: z.array(Claim).min(1) })).min(1) }),
+});
+
+/* Mechanism blocks (phase 3) */
+
+/** Mechanism anchor (S3): the whole system as a labelled picture of named parts. */
+export const SystemPictureBlock = z.object({
+  ...blockBase,
+  block: z.literal("SystemPicture"),
+  props: z.object({ heading: label().optional(), parts: z.array(z.object({ id: id(), name: label(), claim: Claim })).min(2) }),
+});
+
+/**
+ * A registered interactive (spec: "One-off interactives"). The interactive draws; every sentence
+ * it shows arrives here as a claim. Each control has states, and each state has its claims.
+ */
+export const WorkingModelBlock = z.object({
+  ...blockBase,
+  block: z.literal("WorkingModel"),
+  props: z.object({
+    interactive: id(),
+    heading: label().optional(),
+    controls: z
+      .array(
+        z.object({
+          id: id(),
+          label: label(),
+          states: z.array(z.object({ id: id(), label: label(), tone: z.enum(["ok", "warn", "plain"]), claims: z.array(Claim).min(1) })).min(2),
+        }),
+      )
+      .min(1),
+    after: z.array(Claim).optional(),
+  }),
+});
+
+/** Change one thing, pick the consequence, see the reason. */
+export const WhatIfBlock = z.object({
+  ...blockBase,
+  block: z.literal("WhatIf"),
+  props: z.object({ prompt: question(), options: z.array(label()).min(2), answer: z.number().int().nonnegative(), reason: z.array(Claim).min(1) }),
+});
+
+/** A few figures, each set large, each the words of a claim. */
+export const FactsBlock = z.object({
+  ...blockBase,
+  block: z.literal("Facts"),
+  props: z.object({ heading: label().optional(), facts: z.array(z.object({ big: label(), claim: Claim })).min(1), note: Claim.optional() }),
+});
+
 /** Every registered block. A lesson can name no other. */
-export const Block = z.discriminatedUnion("block", [ClaimsBlock, MovesBlock, VideoBlock, ReadingDeskBlock]);
+export const Block = z.discriminatedUnion("block", [
+  ClaimsBlock,
+  MovesBlock,
+  VideoBlock,
+  ReadingDeskBlock,
+  PathStripBlock,
+  BeatReaderBlock,
+  CastBlock,
+  CompareBlock,
+  DebateBlock,
+  SorterBlock,
+  TimelineBlock,
+  SequenceBlock,
+  SystemPictureBlock,
+  WorkingModelBlock,
+  WhatIfBlock,
+  FactsBlock,
+]);
 export type Block = z.infer<typeof Block>;
 export type BlockName = Block["block"];
 
@@ -179,8 +327,8 @@ export const FORMS_BY_TYPE: Record<LessonType, ReviewForm[]> = {
 /** Which blocks may be a lesson's anchor, by lesson type (S3). */
 export const ANCHOR_BLOCKS: Record<LessonType, BlockName[]> = {
   literature: ["ReadingDesk"],
-  story: [],
-  mechanism: [],
+  story: ["PathStrip"],
+  mechanism: ["SystemPicture"],
   skill: [],
 };
 
