@@ -1,6 +1,7 @@
 import type { Availability, SourceStatus } from "./gate.ts";
-import type { LessonProgress, Step } from "./record.ts";
-import type { Block, Lesson, Passage, Predict, ReviewItem, Source } from "./schemas.ts";
+import type { LessonProgress, Step, TopicState } from "./record.ts";
+import type { Block, Lesson, Passage, PathEntry, Predict, ReviewItem, Source, Topic } from "./schemas.ts";
+import type { TopicStage } from "./stage.ts";
 
 /**
  * What the page receives. Right answers stay on the server until she has answered, so the
@@ -71,6 +72,10 @@ export type LessonSummary = {
   availability: Availability | { ok: false; reason: "not-written" };
   step: Step | null;
   finishedOn?: string;
+  typeReason: string; // L2
+  onPath: boolean;
+  stage: PathEntry["stage"];
+  verdict?: "worked" | "mixed" | "did-not-work"; // A8
 };
 
 export type HomePayload = {
@@ -82,15 +87,26 @@ export type HomePayload = {
     title: string;
     summary: string;
     sourcesWaiting: number;
+    stage: TopicStage;
+    placement: TopicState["placement"];
     lessons: LessonSummary[];
   }[];
 };
 
 export type TopicPayload = {
   seq: number;
-  topic: { id: string; title: string; summary: string };
+  topic: { id: string; title: string; summary: string; planRev: number; decisions: Topic["decisions"]; origin?: Topic["origin"] };
+  stage: TopicStage;
+  placement: TopicState["placement"];
+  active: { id: string; title: string }[]; // the other active topics, for A6
+  activeLimit: number;
+  plan?: { accepted: boolean; on: string; planRev: number };
+  requests: { on: string; kind: string; words: string; planRev?: number }[];
+  path: LessonSummary[];
   sources: (Source & { status: SourceStatus; reason?: string; on?: string })[];
 };
+
+export type Unanswered = { topicId: string; topicTitle: string; lessonId: string; lessonTitle: string; question: string; on: string };
 
 /** Strip every right answer a block holds, so the page cannot give it away. */
 const stripDesk = (b: Block): BlockView => {

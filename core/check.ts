@@ -1,6 +1,7 @@
 import { lessonAvailability } from "./gate.ts";
 import { INTERACTIVES } from "./interactives.ts";
 import { passageHas } from "./notes.ts";
+import { writtenAhead } from "./stage.ts";
 import { normalise } from "./text.ts";
 import type { LearnerRecord } from "./record.ts";
 import {
@@ -152,6 +153,9 @@ export function checkContent(set: TopicContent[], opts: CheckOptions = {}): stri
           errors.push(`lesson ${lesson.id}: ready, but waiting on her approval of ${a.waiting.map((w) => `${w.source.id} (${w.status})`).join(", ")}`);
         if (!a.ok && a.reason === "plan") errors.push(`lesson ${lesson.id}: ready, but the plan she approved is not the current one`);
       }
+      // A7: lessons are written one or two ahead of her, not all at once
+      const ahead = writtenAhead({ topic, lessons, notes }, opts.record);
+      if (ahead.length > 2) errors.push(`topic ${topic.id}: ${ahead.length} lessons are written ahead of her (${ahead.join(", ")}); keep it to two`);
     }
   }
 

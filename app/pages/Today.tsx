@@ -136,6 +136,7 @@ export function Today() {
         <p className="micro">Learning Studio</p>
         <div className="row">
           <Link to="/topics">Topics</Link>
+          <Link to="/add">Add a topic</Link>
           <Link to="/settings">Settings</Link>
         </div>
       </nav>
@@ -237,7 +238,7 @@ export function Today() {
               <button type="submit" className="btn ghost" disabled={!capture.trim()}>
                 Add to my list
               </button>
-              {plan.inboxWaiting > 0 && <span className="small muted">{plan.inboxWaiting} on your list</span>}
+              {plan.inboxWaiting > 0 && <Link className="small" to="/add">{plan.inboxWaiting} on your list</Link>}
             </div>
             {captured && (
               <p className="small" role="status">

@@ -24,8 +24,7 @@ export type Availability =
 export function lessonAvailability(topic: Topic, lesson: Lesson, record: LearnerRecord): Availability {
   const entry = topic.path.find((p) => p.lessonId === lesson.id);
   if (!entry || entry.stage !== "ready" || lesson.type === "skill") return { ok: false, reason: "not-ready" };
-  const plan = record.approvals[topic.id]?.plan;
-  if (plan && (!plan.accepted || plan.planRev !== topic.planRev)) return { ok: false, reason: "plan" };
+  if (!planAccepted(topic, record)) return { ok: false, reason: "plan" };
   const waiting: { source: Source; status: SourceStatus }[] = [];
   for (const sid of lesson.sources) {
     const s = topic.sources.find((x) => x.id === sid);
@@ -34,4 +33,15 @@ export function lessonAvailability(topic: Topic, lesson: Lesson, record: Learner
     if (status !== "approved") waiting.push({ source: s, status });
   }
   return waiting.length ? { ok: false, reason: "sources", waiting } : { ok: true };
+}
+
+/**
+ * A4: a topic added through the app carries her words, and nothing in it opens until she accepts
+ * its plan. An acceptance names the plan revision she saw, so a changed plan comes back to her.
+ * Topics seeded from the prototypes had their plans agreed in chat and need no acceptance.
+ */
+export function planAccepted(topic: Topic, record: LearnerRecord): boolean {
+  const plan = record.approvals[topic.id]?.plan;
+  if (!topic.origin && !plan) return true;
+  return !!plan && plan.accepted && plan.planRev === topic.planRev;
 }

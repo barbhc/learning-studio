@@ -17,7 +17,8 @@
     "check:content": "tsx scripts/check-content.ts",
     "e2e": "vite build && playwright test",
     "ask-probe": "tsx scripts/ask-probe.ts",
-    "hash-notes": "tsx scripts/hash-notes.ts"
+    "hash-notes": "tsx scripts/hash-notes.ts",
+    "inbox": "tsx scripts/inbox.ts"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.7",

@@ -59,3 +59,10 @@ off. The startup line says which one is in use.
 
 The end-to-end tests for phases 1 and 2 run against a copy of the content narrowed to the
 Proverbs lesson (`LEARNING_STUDIO_CONTENT`); the phase 3 tests use all of it.
+- **Phase 4:** adding a topic. *Add a topic* puts her words on her list and starts nothing; a
+  question Ask could not answer can join the list too. Each topic page shows where it stands, where
+  it sits (active, Up next, paused, with the choice when two are already active), the plan with
+  each lesson's type and reason, the topic's decisions, and her asks for changes. A topic she asked
+  for opens nothing until she accepts its plan, and a revised plan comes back to her. A one-tap
+  verdict ends each lesson. `npm run inbox` and `docs/authoring.md` (with the `author-lesson`
+  skill) are the authoring job's side. L2, A2 to A8, S10.

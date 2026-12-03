@@ -501,6 +501,7 @@ function Record({ data, act }: { data: LessonPayload; act: Act }) {
           ))}
         </div>
       )}
+      <Verdict progress={progress} act={act} />
       {finished ? (
         <p className="verdict right" role="status">
           Saved on {shortDay(finished)}. {lesson.reviewCount} items come back on {due}. <Link to="/">Back to today</Link>
@@ -548,4 +549,39 @@ function PinnedSystem({ data, act, focus }: { data: LessonPayload; act: Act; foc
   if (!b || b.block !== "SystemPicture") return null;
   const live: Live = { work: data.progress?.work ?? {}, picks: data.revealed.picks, act, focus: focus ?? null };
   return <BlockView block={b} sources={data.sources} live={live} />;
+}
+
+const VERDICTS = [
+  ["worked", "It worked"],
+  ["mixed", "Mixed"],
+  ["did-not-work", "It did not work"],
+] as const;
+
+/** A8: one tap on how the lesson's shape worked for her, with an optional note. It steers what comes next. */
+function Verdict({ progress, act }: { progress: LessonPayload["progress"]; act: Act }) {
+  const [note, setNote] = useState(progress?.verdictNote ?? "");
+  const v = progress?.verdict;
+  return (
+    <div className="card stack-s" aria-labelledby="h-verdict">
+      <h3 id="h-verdict">How did this kind of lesson work for you?</h3>
+      <div className="row" role="group" aria-label="Your verdict">
+        {VERDICTS.map(([k, label]) => (
+          <button key={k} type="button" className={`btn ${v === k ? "" : "ghost"}`} aria-pressed={v === k} onClick={() => void act({ kind: "verdict", verdict: k, ...(note.trim() ? { note } : {}) })}>
+            {label}
+          </button>
+        ))}
+      </div>
+      <label htmlFor="verdict-note" className="small muted">
+        A note, if you want (optional)
+      </label>
+      <textarea
+        id="verdict-note"
+        className="short"
+        value={note}
+        onChange={(e) => setNote(e.target.value)}
+        onBlur={() => v && note !== (progress?.verdictNote ?? "") && void act({ kind: "verdict", verdict: v, ...(note.trim() ? { note } : {}) })}
+      />
+      {v && <p className="small muted" role="status">Saved. Suggestions lean toward the kinds of lesson that work for you.</p>}
+    </div>
+  );
 }

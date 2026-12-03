@@ -78,7 +78,7 @@ export async function approveAll(page: Page, url: string) {
     await approve.first().click();
     await expect(approve).toHaveCount(n - 1);
   }
-  await expect(page.locator(".status.approved")).toHaveCount(8);
+  await expect(page.locator("[data-source] .status.approved")).toHaveCount(8);
 }
 
 /** Walk the lesson to the end through the API, so a test can start from a finished lesson. */

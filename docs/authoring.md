@@ -1,0 +1,65 @@
+# Authoring guide: from Barb's list to a lesson
+
+This is the procedure Claude follows when Barb asks it to work the Learning Studio list. It is the
+other half of "Adding a topic" in `technical-spec.md`. The app writes her requests and approvals
+into her record; this job reads that record, never writes to it, and changes only `content/`.
+
+## Before anything
+
+1. Start from a clean working tree, on a new branch named `content/<topic>-<what>`.
+2. Run `npm run inbox`. It prints, read-only, what waits on the job:
+   - entries on her list that are not yet topics, in her words;
+   - changes she asked for on a plan (type, path, her own sources), in her words;
+   - topics whose plan and sources she has approved and whose next lesson is not written;
+   - lessons waiting on a source she has not decided.
+3. Do one thing per branch: plan one topic, propose its sources, or write one lesson.
+
+## 1. Plan a topic (state: Requested to Planned)
+
+- Create `content/topics/<id>/topic.json` with `origin.words` copied exactly from her list entry and
+  `origin.askedOn` its date. A topic with an origin opens nothing until she accepts its plan.
+- Propose a path of lessons. For each: a title, rough minutes, a type, and `typeReason`, one line
+  on why that type fits (L2). Use the types table in `product-requirements.md`. Mark deep dives
+  `onPath: false`. Every entry starts `outlined`.
+- Record whole-topic questions as `decisions` only once she has answered them (A5). Ask her in the
+  project chat first; never record a choice she did not make.
+- Set `planRev: 1`. Each later revision of the plan raises it, which sends the plan back to her.
+
+## 2. Propose sources (state: Planned to Sources proposed)
+
+- Open every source in a real browser and read it. Never type a URL from memory or build one by
+  editing another (A3). Use the final address after any redirect.
+- Write `notes/<id>.md`: a header (publisher, author, date, URL, the day it was read and how much),
+  then `## locator` sections holding the passages lessons will cite. Copy short quotations exactly;
+  paraphrase the rest. Public-domain text and US government pages may be quoted at length.
+- Add the source to `topic.json` with `retrievedOn`, `readInFull`, `usedFor` and, when not read in
+  full, `limits` saying what was not read. Run `npm run hash-notes`.
+- Show Barb the source list in the project chat before drafting any lesson.
+
+## 3. Write a lesson (state: Approved to Ready)
+
+- Only after `npm run inbox` shows her plan accepted and every source the lesson needs approved.
+- Write at most two lessons ahead of her on a topic (A7). `npm run check:content -- --record`
+  fails when more than two on-path lessons are written and not yet started.
+- Every statement is a claim with a tag and a citation `{src, at}` to a passage in the notes.
+  Quotes, verses and debate sides must be found word for word in the notes. Labels and questions
+  state nothing. Reasoning claims name the claims they reason from.
+- A later lesson that needs a new source: add the source and its notes, and leave the lesson
+  waiting. The app shows "a new source waits on you" until she decides (A2).
+- Mark the path entry `ready` only when `npm run check` passes.
+
+## 4. Apply her changes to a plan (A4)
+
+- Read her requests in `npm run inbox`. Make each change in `topic.json`, raise `planRev`, and list
+  in the pull request which request each change answers. Her plan approval lapses with the new
+  revision, so the plan comes back to her.
+
+## 5. Finish
+
+1. Run `npm run check:content -- --record --branch main`. It fails if anything outside `content/`
+   changed, if a lesson is ready but waiting on her, or if too many lessons are written ahead.
+2. Audit the lesson: compare every claim with its passage in the notes, and read every label and
+   question for a hidden fact. Put the findings in the pull request.
+3. If a step fails, set `lastAttempt` on the topic (`on`, `step`, `ok: false`, `error`) so the app
+   tells her what was attempted and what went wrong, then open the pull request anyway.
+4. Open a pull request. Nothing reaches her queue until it is merged.

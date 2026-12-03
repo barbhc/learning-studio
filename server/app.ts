@@ -10,6 +10,7 @@ import { afterFinish, buildToday, pickLesson } from "../core/queue.ts";
 import { entriesForFinishedLesson, reschedule } from "../core/schedule.ts";
 import { reviewItemsOf, type Claim, type ClaimOrRef, type Lesson, type ReviewItem, type Topic } from "../core/schemas.ts";
 import { warmupItems } from "../core/warmup.ts";
+import { topicStage } from "../core/stage.ts";
 import { itemHomes, pickSession } from "../core/session.ts";
 import {
   lessonView,
@@ -50,6 +51,7 @@ const Action = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("finish") }),
   z.object({ kind: z.literal("pick"), key: z.string().regex(/^[a-z0-9-]+$/), choice: z.number().int().nonnegative() }),
   z.object({ kind: z.literal("warmup"), itemId: z.string(), choice: z.number().int().nonnegative() }),
+  z.object({ kind: z.literal("verdict"), verdict: z.enum(["worked", "mixed", "did-not-work"]), note: z.string().max(2_000).optional() }),
 ]);
 type Action = z.infer<typeof Action>;
 const Write = z.object({ seq: z.number().int().nonnegative(), action: Action });
@@ -136,6 +138,10 @@ export function createApp(o: AppOptions) {
       title: entry.title,
       minutes: entry.minutes,
       type: entry.type,
+      typeReason: entry.typeReason,
+      onPath: entry.onPath,
+      stage: entry.stage,
+      ...(p?.verdict ? { verdict: p.verdict } : {}),
       availability: lesson ? lessonAvailability(topic, lesson, r) : { ok: false, reason: "not-written" },
       step: p?.step ?? null,
       ...(p?.finishedOn ? { finishedOn: p.finishedOn } : {}),
@@ -185,6 +191,14 @@ export function createApp(o: AppOptions) {
     };
   };
 
+  /** S10: questions the Ask box could not answer and that are not on her list yet. */
+  const unanswered = (r: LearnerRecord) =>
+    o.content().flatMap((t) =>
+      (r.topics[t.topic.id]?.asked ?? [])
+        .filter((q) => !q.covered && !r.inbox.some((e) => e.from === "ask" && e.words === q.question))
+        .map((q) => ({ topicId: t.topic.id, topicTitle: t.topic.title, lessonId: q.lessonId, lessonTitle: t.lessons.find((l) => l.id === q.lessonId)?.title ?? q.lessonId, question: q.question, on: q.on })),
+    );
+
   /** A1: every read and write of a lesson checks the gate against the record itself. */
   const gate = (topic: Topic, lesson: Lesson, r: LearnerRecord) => {
     const a = lessonAvailability(topic, lesson, r);
@@ -204,6 +218,8 @@ export function createApp(o: AppOptions) {
         title: topic.title,
         summary: topic.summary,
         sourcesWaiting: topic.sources.filter((s) => sourceStatus(r, topic.id, s) !== "approved").length,
+        stage: topicStage({ topic, lessons, notes: new Map() }, r),
+        placement: r.topics[topic.id]?.placement ?? "up-next",
         lessons: topic.path.map((e) => summary(topic, lessons.find((l) => l.id === e.lessonId), e, r)),
       })),
     };
@@ -221,15 +237,58 @@ export function createApp(o: AppOptions) {
   app.get("/api/topics/:topicId", (c) => {
     const { t } = find(c.req.param("topicId"));
     const r = o.store.read();
+    const ap = r.approvals[t.topic.id];
+    const placement = r.topics[t.topic.id]?.placement ?? "up-next";
     const payload: TopicPayload = {
       seq: r.seq,
-      topic: { id: t.topic.id, title: t.topic.title, summary: t.topic.summary },
+      topic: {
+        id: t.topic.id,
+        title: t.topic.title,
+        summary: t.topic.summary,
+        planRev: t.topic.planRev,
+        decisions: t.topic.decisions,
+        ...(t.topic.origin ? { origin: t.topic.origin } : {}),
+      },
+      stage: topicStage(t, r),
+      placement,
+      active: o
+        .content()
+        .filter((x) => x.topic.id !== t.topic.id && r.topics[x.topic.id]?.placement === "active")
+        .map((x) => ({ id: x.topic.id, title: x.topic.title })),
+      activeLimit: r.settings.activeLimit,
+      ...(ap?.plan ? { plan: ap.plan } : {}),
+      requests: ap?.requests ?? [],
+      path: t.topic.path.map((e) => summary(t.topic, t.lessons.find((l) => l.id === e.lessonId), e, r)),
       sources: t.topic.sources.map((s) => {
-        const a = r.approvals[t.topic.id]?.sources[s.id];
+        const a = ap?.sources[s.id];
         return { ...s, status: sourceStatus(r, t.topic.id, s), ...(a?.reason ? { reason: a.reason } : {}), ...(a ? { on: a.on } : {}) };
       }),
     };
     return c.json(payload);
+  });
+
+  /** A4: she accepts the plan she is looking at. A later revision comes back to her. */
+  app.post("/api/topics/:topicId/plan", async (c) => {
+    const { t } = find(c.req.param("topicId"));
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), planRev: z.number().int().positive() }));
+    if (b.planRev !== t.topic.planRev) throw new HttpError(409, "The plan changed while you were reading it. Look at the new one.");
+    const r = o.store.update((rec, today) => {
+      approvalsFor(rec, t.topic.id).plan = { accepted: true, on: today, planRev: t.topic.planRev };
+    }, b.seq);
+    return c.json({ seq: r.seq });
+  });
+
+  /** A4: a change she asks for (type, path, a source of her own), kept in her words for the authoring job. */
+  app.post("/api/topics/:topicId/requests", async (c) => {
+    const { t } = find(c.req.param("topicId"));
+    const b = await body(
+      c,
+      z.object({ seq: z.number().int().nonnegative(), kind: z.enum(["change-type", "edit-path", "add-source", "other"]), words: z.string().trim().min(1).max(2_000) }),
+    );
+    const r = o.store.update((rec, today) => {
+      approvalsFor(rec, t.topic.id).requests.push({ on: today, kind: b.kind, words: b.words, planRev: t.topic.planRev });
+    }, b.seq);
+    return c.json({ seq: r.seq });
   });
 
   app.post("/api/topics/:topicId/sources/:sourceId", async (c) => {
@@ -301,8 +360,15 @@ export function createApp(o: AppOptions) {
   /** T4: activate, pause or park a topic. At most the active limit are active at once. */
   app.post("/api/topics/:topicId/placement", async (c) => {
     const { t } = find(c.req.param("topicId"));
-    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), placement: z.enum(["active", "paused", "up-next"]) }));
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), placement: z.enum(["active", "paused", "up-next"]), pause: z.string().optional() }));
     const r = o.store.update((rec) => {
+      // A6: she may pause an active topic to make room, in the same write
+      if (b.pause && b.placement === "active") {
+        const other = rec.topics[b.pause];
+        if (!other || other.placement !== "active") throw new HttpError(400, "That topic is not active.");
+        other.placement = "paused";
+        if (rec.nextTopic === b.pause) delete rec.nextTopic;
+      }
       const ts = topicState(rec, t.topic.id);
       if (b.placement === "active" && ts.placement !== "active") {
         const active = Object.values(rec.topics).filter((x) => x.placement === "active").length;
@@ -315,17 +381,45 @@ export function createApp(o: AppOptions) {
   });
 
   app.post("/api/inbox", async (c) => {
-    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), words: z.string().trim().min(1).max(2_000) }));
+    const b = await body(
+      c,
+      z.object({ seq: z.number().int().nonnegative(), words: z.string().trim().min(1).max(2_000), from: z.enum(["today", "add", "ask"]).optional(), lessonId: z.string().optional() }),
+    );
     const r = o.store.update((rec, today) => {
+      if (b.from === "ask") {
+        // S10: only a question the Ask box could not answer, as she asked it
+        const asked = Object.values(rec.topics).some((ts) => ts.asked.some((q) => !q.covered && q.question === b.words && q.lessonId === b.lessonId));
+        if (!asked) throw new HttpError(400, "That is not a question Ask could not answer.");
+        if (rec.inbox.some((e) => e.from === "ask" && e.words === b.words)) throw new HttpError(409, "That question is already on your list.");
+      }
       // T8: kept exactly as she typed it, and not started
-      rec.inbox.push({ id: `in-${rec.seq + 1}-${rec.inbox.length + 1}`, on: today, words: b.words, from: "today", status: "waiting" });
+      rec.inbox.push({
+        id: `in-${rec.seq + 1}-${rec.inbox.length + 1}`,
+        on: today,
+        words: b.words,
+        from: b.from ?? "today",
+        ...(b.from === "ask" && b.lessonId ? { lessonId: b.lessonId } : {}),
+        status: "waiting",
+      });
     }, b.seq);
     return c.json({ seq: r.seq, inbox: r.inbox });
   });
 
   app.get("/api/inbox", (c) => {
     const r = o.store.read();
-    return c.json({ seq: r.seq, inbox: r.inbox });
+    return c.json({ seq: r.seq, inbox: r.inbox, unanswered: unanswered(r) });
+  });
+
+  /** She takes something off her list, or puts it back. Nothing is deleted. */
+  app.post("/api/inbox/:id", async (c) => {
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), status: z.enum(["waiting", "declined"]) }));
+    const r = o.store.update((rec) => {
+      const e = rec.inbox.find((x) => x.id === c.req.param("id"));
+      if (!e) throw new HttpError(404, "no such entry");
+      if (e.status === "planned") throw new HttpError(409, "This one is already a topic.");
+      e.status = b.status;
+    }, b.seq);
+    return c.json({ seq: r.seq, inbox: r.inbox, unanswered: unanswered(r) });
   });
 
   /* -------------------------------------------------------------- settings */
@@ -493,7 +587,7 @@ function progressFor(rec: LearnerRecord, today: string, topicId: string, l: Less
 /** One action of hers, applied to the record inside a single write. Returns what the page needs to show. */
 export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson, a: Action, warmup?: { items: ReviewItem[] } | null): Record<string, unknown> {
   const p = progressFor(rec, today, topic.id, l);
-  if (p.finishedOn && a.kind !== "step") throw new HttpError(409, "This lesson is finished; its answers are saved.");
+  if (p.finishedOn && a.kind !== "step" && a.kind !== "verdict") throw new HttpError(409, "This lesson is finished; its answers are saved.");
 
   switch (a.kind) {
     case "guess": {
@@ -550,6 +644,14 @@ export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson
         markDay(rec, today, "stepsDone");
       }
       p.step = a.step;
+      return {};
+    }
+    case "verdict": {
+      // A8: one tap after the lesson, with an optional note in her words; she can change it later
+      if (stepIndex(p.reached) < stepIndex("record")) throw new HttpError(400, "give a verdict at the end of the lesson");
+      p.verdict = a.verdict;
+      if (a.note?.trim()) p.verdictNote = a.note.trim();
+      else delete p.verdictNote;
       return {};
     }
     case "finish": {

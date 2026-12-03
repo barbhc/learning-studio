@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { shortDay } from "../../core/dates.ts";
 import type { TopicPayload } from "../../core/view.ts";
+import { Placement, Plan, StageLine } from "../components/TopicPlan.tsx";
 import { api, ApiError } from "../api.ts";
 
 const STATUS: Record<string, string> = { approved: "Approved", rejected: "Rejected", proposed: "Not yet decided", lapsed: "Address changed: decide again" };
@@ -49,10 +50,16 @@ export function TopicPage() {
         <Link to="/topics">All topics</Link>
       </nav>
       <header className="stack-s">
-        <p className="micro">Sources for {data.topic.title}</p>
-        <h1>Approve the sources</h1>
-        <p className="lead">A lesson opens only after you approve every source it uses. Open each link and decide. If a source's address changes later, it comes back here for you to decide again.</p>
+        <p className="micro">Topic</p>
+        <h1>{data.topic.title}</h1>
+        <p className="lead">{data.topic.summary}</p>
+        <StageLine stage={data.stage} />
       </header>
+      <Placement data={data} onDone={load} onError={setError} />
+      <Plan data={data} onDone={load} onError={setError} />
+      <section className="stack" aria-labelledby="h-sources">
+        <h2 id="h-sources">Approve the sources</h2>
+        <p>A lesson opens only after you approve every source it uses. Open each link and decide. If a source's address changes later, it comes back here for you to decide again.</p>
       <ol className="stack plain">
         {data.sources.map((s) => (
           <li key={s.id} className="card stack-s" data-source={s.id}>
@@ -114,6 +121,7 @@ export function TopicPage() {
           </li>
         ))}
       </ol>
+      </section>
     </main>
   );
 }

@@ -70,7 +70,12 @@ export const Approvals = z.object({
   plan: z.object({ accepted: z.boolean(), on: day(), planRev: z.number().int().positive() }).optional(),
   sources: z.record(id(), SourceApproval),
   requests: z.array(
-    z.object({ on: day(), kind: z.enum(["change-type", "edit-path", "add-source", "other"]), words: words() }),
+    z.object({
+      on: day(),
+      kind: z.enum(["change-type", "edit-path", "add-source", "other"]),
+      words: words(),
+      planRev: z.number().int().positive().optional(), // the plan she was looking at when she asked
+    }),
   ),
 });
 export type Approvals = z.infer<typeof Approvals>;
@@ -79,7 +84,7 @@ export const InboxEntry = z.object({
   id: id(),
   on: day(),
   words: words(), // exactly as she typed them
-  from: z.enum(["today", "ask", "suggestion"]),
+  from: z.enum(["today", "add", "ask", "suggestion"]),
   lessonId: id().optional(),
   status: z.enum(["waiting", "planned", "declined"]),
 });

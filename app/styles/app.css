@@ -192,3 +192,13 @@ p.tone-warn { color: var(--bad); }
 .seq li.right::marker { color: var(--good); font-weight: 700; }
 .seq li.wrong { color: var(--bad); }
 .seq li.wrong::marker { font-weight: 700; }
+
+/* the plan on a topic page */
+.decisions { margin: 0; display: grid; gap: 8px; }
+.decisions dt { font-weight: 600; }
+.decisions dd { margin: 0; }
+.plan-path h3 .n { font-family: var(--font-mono); font-size: var(--t-micro); color: var(--muted); }
+select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--ink); }
+.stage-line { margin: 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--panel); border-radius: var(--radius); }
+.stage-line.ready { border-left-color: var(--good); }
+.numbered { padding-left: 2.4em; }
