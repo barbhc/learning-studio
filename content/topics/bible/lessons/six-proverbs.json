@@ -297,7 +297,7 @@
     },
     {
       "id": "q-27-17-cut",
-      "form": "what-if",
+      "form": "choice",
       "prompt": "\"Iron sharpens iron; so a man sharpens his friend's countenance.\" What would be lost if the first line were cut?",
       "options": ["Nothing; line two says it all", "The picture that tells you what kind of sharpening is meant", "The name of the speaker", "The rhyme"],
       "answer": 1,

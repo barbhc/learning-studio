@@ -4,10 +4,26 @@ import { z } from "zod";
 import type { TopicContent } from "../core/check.ts";
 import { lessonAvailability, sourceStatus } from "../core/gate.ts";
 import { approvalsFor, markDay, STEPS, topicState, type LearnerRecord, type LessonProgress, type Step } from "../core/record.ts";
-import { entriesForFinishedLesson } from "../core/schedule.ts";
-import { reviewItemsOf, type Lesson, type Topic } from "../core/schemas.ts";
-import { lessonView, revealed, type HomePayload, type LessonPayload, type LessonSummary, type TopicPayload } from "../core/view.ts";
+import { claimsOf } from "../core/check.ts";
+import { fingerprint } from "../core/fingerprint.ts";
+import { buildToday } from "../core/queue.ts";
+import { entriesForFinishedLesson, reschedule } from "../core/schedule.ts";
+import { reviewItemsOf, type Claim, type ClaimOrRef, type Lesson, type Topic } from "../core/schemas.ts";
+import { itemHomes, pickSession } from "../core/session.ts";
+import {
+  lessonView,
+  revealed,
+  withAncestors,
+  type HomePayload,
+  type LessonPayload,
+  type LessonSummary,
+  type ReviewAnswerPayload,
+  type ReviewCard,
+  type ReviewSessionPayload,
+  type TopicPayload,
+} from "../core/view.ts";
 import { ConflictError, TooLargeError, type Store } from "./store.ts";
+import { checkReply, lessonMaterial, NotConnected, type TutorClient } from "./tutor.ts";
 
 /** The header the page sends on every /api call. A page from another site cannot send it without a preflight. */
 export const APP_HEADER = "x-learning-studio";
@@ -17,7 +33,8 @@ export type AppOptions = {
   content: () => TopicContent[];
   port: number;
   devPort?: number; // the Vite dev server, which forwards /api here
-  tutor?: { status: "not-connected" };
+  tutor?: TutorClient;
+  trying?: string; // LEARNING_STUDIO_TODAY: a chosen date, against a copy of the record
 };
 
 const step = z.enum(STEPS);
@@ -222,10 +239,169 @@ export function createApp(o: AppOptions) {
     return c.json({ ...lessonPayload(t, l, r, o.store.today()), result });
   });
 
+  /* ---------------------------------------------------------------- today */
+
+  app.get("/api/today", (c) => {
+    const r = o.store.read();
+    return c.json({ seq: r.seq, notes: r.notes ?? [], trying: o.trying, plan: buildToday(o.content(), r, o.store.today()) });
+  });
+
+  app.post("/api/inbox", async (c) => {
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), words: z.string().trim().min(1).max(2_000) }));
+    const r = o.store.update((rec, today) => {
+      // T8: kept exactly as she typed it, and not started
+      rec.inbox.push({ id: `in-${rec.seq + 1}-${rec.inbox.length + 1}`, on: today, words: b.words, from: "today", status: "waiting" });
+    }, b.seq);
+    return c.json({ seq: r.seq, inbox: r.inbox });
+  });
+
+  app.get("/api/inbox", (c) => {
+    const r = o.store.read();
+    return c.json({ seq: r.seq, inbox: r.inbox });
+  });
+
+  /* -------------------------------------------------------------- settings */
+
+  app.get("/api/settings", (c) => {
+    const r = o.store.read();
+    return c.json({ seq: r.seq, settings: r.settings });
+  });
+
+  app.put("/api/settings", async (c) => {
+    const b = await body(
+      c,
+      z.object({ seq: z.number().int().nonnegative(), budgetMinutes: z.number().int().min(5).max(240), reviewCap: z.number().int().min(1).max(50) }),
+    );
+    const r = o.store.update((rec) => {
+      rec.settings.budgetMinutes = b.budgetMinutes;
+      rec.settings.reviewCap = b.reviewCap;
+    }, b.seq);
+    return c.json({ seq: r.seq, settings: r.settings });
+  });
+
+  /* ---------------------------------------------------------------- review */
+
+  const lessonClaims = (lesson: Lesson) => new Map<string, Claim>(claimsOf(lesson).map((x) => [x.id, x]));
+  const refIds = (reason: ClaimOrRef[]) => reason.map((x) => ("see" in x ? x.see : x.id));
+
+  app.get("/api/review/session", (c) => {
+    const r = o.store.read();
+    const today = o.store.today();
+    const set = o.content();
+    const homes = itemHomes(set);
+    const session = pickSession(r, homes, today, r.settings.reviewCap);
+    const cards: ReviewCard[] = session.picks.map((p) => {
+      const home = homes.get(`${p.topicId}/${p.itemId}`)!;
+      const t = set.find((x) => x.topic.id === p.topicId)!;
+      const lesson = home.lesson;
+      const { answer: _a, ...item } = home.item;
+      const explain = item.form === "explain";
+      return {
+        topicId: p.topicId,
+        topicTitle: t.topic.title,
+        lessonId: lesson.id,
+        lessonTitle: lesson.title,
+        lessonType: lesson.type,
+        item,
+        due: p.entry.due,
+        sources: lesson.sources.flatMap((sid, i) => {
+          const s = t.topic.sources.find((x) => x.id === sid);
+          return s ? [{ ...s, n: i + 1, status: sourceStatus(r, t.topic.id, s) }] : [];
+        }),
+        ...(explain
+          ? { keyPoints: lesson.explain.keyPoints, firstExplanation: r.topics[p.topicId]?.lessons[lesson.id]?.explanation ?? "" }
+          : {}),
+        claims: explain ? withAncestors(lesson.explain.keyPoints, lessonClaims(lesson)) : [],
+      };
+    });
+    const payload: ReviewSessionPayload = { seq: r.seq, today, cards, moreWaiting: session.moreWaiting, ...(o.trying ? { trying: o.trying } : {}) };
+    return c.json(payload);
+  });
+
+  app.post("/api/review/answer", async (c) => {
+    const b = await body(
+      c,
+      z.object({
+        seq: z.number().int().nonnegative(),
+        topicId: z.string(),
+        itemId: z.string(),
+        choice: z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative())]).optional(),
+        mark: z.enum(["got", "partly", "missed"]).optional(),
+      }),
+    );
+    const home = itemHomes(o.content()).get(`${b.topicId}/${b.itemId}`);
+    if (!home) throw new HttpError(404, "no such review item");
+    const it = home.item;
+    let result: "got" | "partly" | "missed";
+    if (it.form === "explain") {
+      // R6: she marks herself; nothing reads or grades her writing
+      if (!b.mark) throw new HttpError(400, "mark it got, partly or missed");
+      result = b.mark;
+    } else {
+      if (b.choice === undefined) throw new HttpError(400, "send her answer");
+      result = isCorrect(it.answer, b.choice) ? "got" : "missed";
+    }
+    let saved: ReviewAnswerPayload["nextDue"] = "";
+    let streak = 0;
+    const r = o.store.update((rec, today) => {
+      const e = rec.topics[b.topicId]?.review[b.itemId];
+      if (!e || e.retired) throw new HttpError(404, "this item is not in review");
+      if (e.due > today) throw new HttpError(409, "this item is not due yet");
+      // an item whose question or answer changed starts again (spec: "Content model")
+      const fp = fingerprint(it);
+      const base = e.fingerprint === fp ? e : { ...e, fingerprint: fp, stage: 0 as const, missStreak: 0 };
+      const next = reschedule(base, result, today);
+      rec.topics[b.topicId]!.review[b.itemId] = next;
+      markDay(rec, today, "reviewed");
+      saved = next.due;
+      streak = next.missStreak;
+    }, b.seq);
+    const payload: ReviewAnswerPayload = {
+      seq: r.seq,
+      result,
+      ...(it.form === "explain" ? {} : { answer: it.answer }),
+      reason: it.reason,
+      claims: withAncestors(refIds(it.reason), lessonClaims(home.lesson)),
+      nextDue: saved,
+      missStreak: streak,
+    };
+    return c.json(payload);
+  });
+
+  app.post("/api/review/retire", async (c) => {
+    const b = await body(c, z.object({ seq: z.number().int().nonnegative(), topicId: z.string(), itemId: z.string(), retired: z.boolean() }));
+    const r = o.store.update((rec) => {
+      const e = rec.topics[b.topicId]?.review[b.itemId];
+      if (!e) throw new HttpError(404, "this item is not in review");
+      if (b.retired) e.retired = true;
+      else delete e.retired;
+    }, b.seq);
+    return c.json({ seq: r.seq });
+  });
+
+  /* ------------------------------------------------------------------- ask */
+
   app.post("/api/ask", async (c) => {
-    await body(c, z.object({ topicId: z.string(), lessonId: z.string(), question: z.string().max(2_000) }));
-    // Phase 1: the tutor is not connected yet. Phase 2 connects it (spec: "The Ask box").
-    return c.json({ status: o.tutor?.status ?? "not-connected" });
+    const b = await body(c, z.object({ topicId: z.string(), lessonId: z.string(), question: z.string().trim().min(1).max(2_000) }));
+    const { t, lesson } = find(b.topicId, b.lessonId);
+    gate(t.topic, lesson!, o.store.read());
+    const tutor = o.tutor ?? new NotConnected();
+    if (tutor.name === "not-connected") return c.json({ status: "not-connected" });
+    let reply;
+    try {
+      reply = await tutor.answer(lessonMaterial(t, lesson!), b.question);
+    } catch (e) {
+      console.error(`Ask failed: ${(e as Error).message}`);
+      return c.json({ status: "unavailable" });
+    }
+    const { kept, dropped } = checkReply(t, lesson!, reply);
+    const covered = kept.length > 0;
+    // the question is kept with whether the sources covered it; uncovered ones feed suggestions (S10)
+    const saved = o.store.update((rec, today) => {
+      topicState(rec, t.topic.id).asked.push({ on: today, lessonId: lesson!.id, question: b.question, covered });
+    });
+    const nums = new Map(lesson!.sources.map((sid, i) => [sid, i + 1]));
+    return c.json({ seq: saved.seq, status: covered ? "answered" : "not-covered", parts: kept.map((p) => ({ ...p, n: nums.get(p.sourceId) })), dropped });
   });
 
   app.all("/api/*", (c) => c.json({ error: "not found" }, 404));

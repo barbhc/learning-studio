@@ -1,4 +1,6 @@
-import type { HomePayload, LessonPayload, TopicPayload } from "../core/view.ts";
+import type { Settings } from "../core/record.ts";
+import type { TodayPlan } from "../core/queue.ts";
+import type { HomePayload, LessonPayload, ReviewAnswerPayload, ReviewSessionPayload, TopicPayload } from "../core/view.ts";
 
 /** Every call carries the app header; the server refuses /api calls without it. */
 const HEADERS = { "x-learning-studio": "1" };
@@ -36,6 +38,13 @@ export type Action =
   | { kind: "explain"; text: string; checklist: number[] }
   | { kind: "finish" };
 
+export type AskResult = {
+  seq?: number;
+  status: "answered" | "not-covered" | "unavailable" | "not-connected";
+  parts?: { text: string; quote: string; sourceId: string; ref?: string; n?: number }[];
+  dropped?: number;
+};
+
 export type ActResult = LessonPayload & { result: Record<string, unknown> };
 
 export const api = {
@@ -46,5 +55,15 @@ export const api = {
     post<{ seq: number; status: string }>(`/api/topics/${topicId}/sources/${sourceId}`, { seq, status, ...(reason ? { reason } : {}) }),
   lesson: (topicId: string, lessonId: string) => call<LessonPayload>(`/api/lessons/${topicId}/${lessonId}`),
   act: (topicId: string, lessonId: string, seq: number, action: Action) => post<ActResult>(`/api/lessons/${topicId}/${lessonId}/progress`, { seq, action }),
-  ask: (topicId: string, lessonId: string, question: string) => post<{ status: string }>("/api/ask", { topicId, lessonId, question }),
+  ask: (topicId: string, lessonId: string, question: string) => post<AskResult>("/api/ask", { topicId, lessonId, question }),
+  today: () => call<{ seq: number; notes: string[]; trying?: string; plan: TodayPlan }>("/api/today"),
+  capture: (seq: number, words: string) => post<{ seq: number }>("/api/inbox", { seq, words }),
+  inbox: () => call<{ seq: number; inbox: { id: string; on: string; words: string; status: string }[] }>("/api/inbox"),
+  settings: () => call<{ seq: number; settings: Settings }>("/api/settings"),
+  saveSettings: (seq: number, budgetMinutes: number, reviewCap: number) =>
+    call<{ seq: number; settings: Settings }>("/api/settings", { method: "PUT", body: JSON.stringify({ seq, budgetMinutes, reviewCap }) }),
+  session: () => call<ReviewSessionPayload>("/api/review/session"),
+  answer: (seq: number, topicId: string, itemId: string, a: { choice?: number | number[]; mark?: "got" | "partly" | "missed" }) =>
+    post<ReviewAnswerPayload>("/api/review/answer", { seq, topicId, itemId, ...a }),
+  retire: (seq: number, topicId: string, itemId: string, retired: boolean) => post<{ seq: number }>("/api/review/retire", { seq, topicId, itemId, retired }),
 };

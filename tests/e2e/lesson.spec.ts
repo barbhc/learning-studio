@@ -1,12 +1,12 @@
 import { approveAll, expect, test } from "./fixtures.ts";
 
 test("A1 the lesson opens only after every source is approved", async ({ page, server }) => {
-  await page.goto(server.url);
+  await page.goto(`${server.url}/topics`);
   await expect(page.getByRole("link", { name: "Approve 8 sources to open" })).toBeVisible();
   await page.goto(`${server.url}/lessons/bible/six-proverbs`);
   await expect(page.getByRole("alert")).toContainText("not open yet");
   await approveAll(page, server.url);
-  await page.goto(server.url);
+  await page.goto(`${server.url}/topics`);
   await expect(page.getByRole("link", { name: "Start" })).toBeVisible();
 });
 
@@ -40,7 +40,7 @@ test("S1 S2 S4 S8 she can work through the whole lesson and finish it", async ({
   await expect(page.getByText("You guessed a fall.")).toBeVisible();
   await page.getByRole("button", { name: "Finish and save" }).click();
   await expect(page.getByRole("status")).toContainText("10 items come back on");
-  await page.goto(server.url);
+  await page.goto(`${server.url}/topics`);
   await expect(page.getByText(/^Finished/)).toBeVisible();
 });
 
@@ -55,7 +55,7 @@ test("T10 a lesson resumes at the step she left, after the app restarts", async 
   await page.getByRole("button", { name: "Look closely" }).click();
   await expect(page.getByText("2. Look closely")).toBeVisible();
   await server.restart();
-  await page.goto(server.url);
+  await page.goto(`${server.url}/topics`);
   await page.getByRole("link", { name: "Continue at Read closely" }).click();
   await expect(page.getByRole("heading", { name: "Read closely", level: 2 })).toBeVisible();
   await expect(page.getByLabel("Your own words for Proverbs 15:1")).toHaveValue("Soft words calm people down");
@@ -105,7 +105,7 @@ for (const scheme of ["light", "dark"] as const)
     await approveAll(page, server.url);
     await page.goto(`${server.url}/lessons/bible/six-proverbs`);
     await page.getByRole("button", { name: "a fall" }).click();
-    for (const path of ["", "/topics/bible", "/lessons/bible/six-proverbs"]) {
+    for (const path of ["", "/topics", "/topics/bible", "/lessons/bible/six-proverbs", "/review", "/settings"]) {
       await page.goto(server.url + path);
       await page.waitForLoadState("networkidle");
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);

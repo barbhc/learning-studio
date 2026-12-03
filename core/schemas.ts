@@ -97,6 +97,7 @@ export type Topic = z.infer<typeof Topic>;
 /* ------------------------------------------------------------ review items */
 
 export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain"] as const;
+export type ReviewForm = (typeof REVIEW_FORMS)[number];
 
 export const ReviewItem = z.object({
   id: id(),
@@ -162,6 +163,18 @@ export const ReadingDeskBlock = z.object({
 export const Block = z.discriminatedUnion("block", [ClaimsBlock, MovesBlock, VideoBlock, ReadingDeskBlock]);
 export type Block = z.infer<typeof Block>;
 export type BlockName = Block["block"];
+
+/**
+ * R2: the item forms each lesson type asks in review, from the Topic types table.
+ * Explain-it-again is open to every type. "choice" carries Literature's "how do the lines relate"
+ * and Story's "who, where, what came next".
+ */
+export const FORMS_BY_TYPE: Record<LessonType, ReviewForm[]> = {
+  mechanism: ["order", "choice", "what-if", "explain"],
+  story: ["order", "choice", "explain"],
+  literature: ["finish-line", "choice", "explain"],
+  skill: ["explain"],
+};
 
 /** Which blocks may be a lesson's anchor, by lesson type (S3). */
 export const ANCHOR_BLOCKS: Record<LessonType, BlockName[]> = {

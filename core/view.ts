@@ -103,3 +103,44 @@ export function revealed(l: Lesson, p: LessonProgress | null): Revealed {
     if (b.block === "ReadingDesk") for (const ps of b.props.passages) if (`rel-${ps.id}` in p.work) out.relations[ps.id] = ps.relation;
   return out;
 }
+
+/** One item in a review session, as the page receives it (no right answer until she answers). */
+export type ReviewCard = {
+  topicId: string;
+  topicTitle: string;
+  lessonId: string;
+  lessonTitle: string;
+  lessonType: Lesson["type"];
+  item: ItemView;
+  due: string;
+  sources: NumberedSource[];
+  /** Explain items (R6): the lesson's key points and her first explanation, shown after she writes. */
+  keyPoints?: string[];
+  firstExplanation?: string;
+  claims: import("./schemas.ts").Claim[];
+};
+
+export type ReviewSessionPayload = { seq: number; today: string; cards: ReviewCard[]; moreWaiting: number; trying?: string };
+
+export type ReviewAnswerPayload = {
+  seq: number;
+  result: "got" | "partly" | "missed";
+  answer?: number | number[] | null;
+  reason: import("./schemas.ts").ClaimOrRef[];
+  claims: import("./schemas.ts").Claim[];
+  nextDue: string;
+  missStreak: number;
+};
+
+/** A claim and every claim it is based on, so the page can number a reasoning claim's sources. */
+export function withAncestors(ids: string[], all: Map<string, import("./schemas.ts").Claim>): import("./schemas.ts").Claim[] {
+  const out = new Map<string, import("./schemas.ts").Claim>();
+  const visit = (id: string) => {
+    const c = all.get(id);
+    if (!c || out.has(id)) return;
+    out.set(id, c);
+    (c.basedOn ?? []).forEach(visit);
+  };
+  ids.forEach(visit);
+  return [...out.values()];
+}

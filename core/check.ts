@@ -3,7 +3,9 @@ import { passageHas } from "./notes.ts";
 import type { LearnerRecord } from "./record.ts";
 import {
   ANCHOR_BLOCKS,
+  FORMS_BY_TYPE,
   allBlocks,
+  reviewItemsOf,
   allItems,
   type Claim,
   type ClaimOrRef,
@@ -72,6 +74,15 @@ export function checkContent(set: TopicContent[], opts: CheckOptions = {}): stri
       if (l && l.type !== p.type) errors.push(`${T}: lesson ${l.id} is type ${l.type} but the path says ${p.type}`);
       if (p.stage === "ready" && p.type === "skill") errors.push(`${T}: lesson ${p.lessonId} is a Skill lesson marked ready before Skill blocks exist`);
     }
+
+    // review entries are keyed by item id within a topic, so an id is used once per topic
+    const topicItems = new Map<string, string>();
+    for (const lesson of lessons)
+      for (const it of reviewItemsOf(lesson)) {
+        const other = topicItems.get(it.id);
+        if (other && other !== lesson.id) errors.push(`${T}: review item id ${it.id} is used by lessons ${other} and ${lesson.id}`);
+        topicItems.set(it.id, lesson.id);
+      }
 
     for (const lesson of lessons) {
       const L = `lesson ${lesson.id}`;
@@ -244,6 +255,9 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
   items.forEach(checkItem);
 
   for (const u of lesson.review.use) if (!itemIds.has(u)) errors.push(`${L}: review uses ${u}, which is not a rebuild or quiz item`);
+  // R2: what comes back in review uses the forms of the lesson's type
+  const allowed = FORMS_BY_TYPE[lesson.type];
+  for (const it of reviewItemsOf(lesson)) if (!allowed.includes(it.form)) errors.push(`${L}: review item ${it.id} is a ${it.form} item, which a ${lesson.type} lesson does not ask in review`);
   for (const k of lesson.explain.keyPoints) if (!claimIds.has(k)) errors.push(`${L}: explain key point ${k} is not a claim in the lesson`);
   return errors;
 }

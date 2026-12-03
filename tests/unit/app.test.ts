@@ -160,10 +160,4 @@ describe("local server: a lesson", () => {
     const r = await post("/api/lessons/bible/six-proverbs/progress", { seq: 0, action: { kind: "step", step: "learn" } });
     expect(r.status).toBe(409);
   });
-
-  it("the Ask box says it is not connected yet (phase 2 connects it)", async () => {
-    const { post } = setup();
-    const r = await post("/api/ask", { topicId: "bible", lessonId: "six-proverbs", question: "Who was Agur?" });
-    expect(await r.json()).toEqual({ status: "not-connected" });
-  });
 });

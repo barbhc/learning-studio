@@ -10,15 +10,18 @@ export type DeskProps = {
   work: Record<string, string | number>;
   revealed: Revealed["relations"];
   act: (a: Action) => Promise<Record<string, unknown> | undefined>;
+  /** A passage to open on, when she comes from a review item (R7). */
+  focus?: string | null;
 };
 
 /**
  * The Literature anchor (S3): the passage stays on the page, pinned, while she reads it,
  * looks closely at how its lines answer each other, and weighs what it claims.
  */
-export function ReadingDesk({ block, work, revealed, act }: DeskProps) {
+export function ReadingDesk({ block, work, revealed, act, focus }: DeskProps) {
   const { passages, relations, textLabel, passageLabel, textSource } = block.props;
-  const firstOpen = Math.max(0, passages.findIndex((p) => work[`weigh-${p.id}`] === undefined));
+  const focused = focus ? passages.findIndex((p) => p.id === focus) : -1;
+  const firstOpen = focused >= 0 ? focused : Math.max(0, passages.findIndex((p) => work[`weigh-${p.id}`] === undefined));
   const [cur, setCur] = useState(firstOpen);
   const p = passages[cur]!;
   const looked = work[`looked-${p.id}`] === 1;

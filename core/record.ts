@@ -90,6 +90,7 @@ export const Settings = z.object({
   activeLimit: z.number().int().positive(),
   minutesPerItem: z.number().positive(),
   timeZone: timezone(),
+  askModel: label().optional(), // the model the Ask box uses; default claude-opus-5-5
 });
 export type Settings = z.infer<typeof Settings>;
 

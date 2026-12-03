@@ -59,6 +59,10 @@ export function Home() {
 
   return (
     <main className="wrap">
+      <nav className="topbar" aria-label="Main">
+        <Link to="/">Back to today</Link>
+        <Link to="/settings">Settings</Link>
+      </nav>
       <header className="stack-s">
         <p className="micro">Learning Studio · {shortDay(data.today)}</p>
         <h1>Your lessons</h1>

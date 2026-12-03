@@ -124,3 +124,22 @@ th { font-family: var(--font-mono); font-size: var(--t-micro); text-transform: u
 .ask { position: fixed; right: 0; bottom: 0; z-index: 6; width: min(440px, 100%); max-height: min(82%, 680px); overflow-y: auto; background: var(--panel); border: 1px solid var(--accent); border-radius: var(--radius) var(--radius) 0 0; padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; }
 .ask textarea { min-height: 76px; }
 .plain { list-style: none; margin: 0; padding: 0; }
+.ask-part { border-left: 3px solid var(--accent); padding-left: 12px; display: flex; flex-direction: column; gap: 4px; }
+.ask-part blockquote { margin: 0; }
+
+/* today */
+.queue { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.queue-item { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.mins { font-family: var(--font-mono); font-size: var(--t-small); color: var(--muted); white-space: nowrap; }
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; list-style: none; margin: 0; padding: 0; }
+.week li { display: flex; flex-direction: column; align-items: center; gap: 4px; font-family: var(--font-mono); font-size: var(--t-micro); color: var(--muted); }
+.week .day { width: 100%; height: 28px; border-radius: 6px; border: 1px solid var(--line); background: transparent; }
+.week .day.learned { background: var(--accent-fill); border-color: var(--accent-fill); }
+.grid-2 { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
+@media (min-width: 900px) { .grid-2 { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+input[type="number"], input[type="text"] { min-height: var(--target); padding: 8px 12px; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
+input[type="number"] { width: 7em; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.progress-line { font-family: var(--font-mono); font-size: var(--t-small); color: var(--muted); }
+.self-marks { display: flex; flex-wrap: wrap; gap: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

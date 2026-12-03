@@ -33,7 +33,7 @@ export function TopicPage() {
     return (
       <main className="wrap">
         <p role="alert">{error}</p>
-        <Link to="/">Home</Link>
+        <Link to="/topics">All topics</Link>
       </main>
     );
   if (!data)
@@ -46,7 +46,7 @@ export function TopicPage() {
   return (
     <main className="wrap">
       <nav className="topbar">
-        <Link to="/">Back to your lessons</Link>
+        <Link to="/topics">All topics</Link>
       </nav>
       <header className="stack-s">
         <p className="micro">Sources for {data.topic.title}</p>

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { addDays, shortDay } from "../../core/dates.ts";
 import { STEPS, type Step } from "../../core/steps.ts";
 import type { ItemView, LessonPayload } from "../../core/view.ts";
@@ -25,6 +25,8 @@ const INTROS: Record<Shown, string> = {
 
 export function LessonPage() {
   const { topicId = "", lessonId = "" } = useParams();
+  const [params] = useSearchParams();
+  const spot = { block: params.get("block"), item: params.get("item") };
   const [data, setData] = useState<LessonPayload | null>(null);
   const [error, setError] = useState<{ message: string; closed?: boolean } | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
@@ -68,6 +70,14 @@ export function LessonPage() {
     [topicId, lessonId],
   );
 
+  /** Coming from a review item (R7): bring its spot into view once the lesson is on the page. */
+  const spotted = useRef(false);
+  useEffect(() => {
+    if (!data || spotted.current || !spot.block) return;
+    spotted.current = true;
+    document.getElementById(spot.block)?.scrollIntoView({ block: "start" });
+  }, [data, spot.block]);
+
   const ctx = useMemo(
     () => (data ? { sources: new Map(data.sources.map((s) => [s.id, s])), claims: collectClaims(data.lesson) } : null),
     [data],
@@ -78,7 +88,7 @@ export function LessonPage() {
       <main className="wrap">
         <p role="alert">{error.closed ? "This lesson is not open yet. Every source it uses needs your approval first." : error.message}</p>
         <p>
-          <Link to={error.closed ? `/topics/${topicId}` : "/"}>{error.closed ? "Review the sources" : "Back to your lessons"}</Link>
+          <Link to={error.closed ? `/topics/${topicId}` : "/"}>{error.closed ? "Review the sources" : "Back to today"}</Link>
         </p>
       </main>
     );
@@ -92,7 +102,8 @@ export function LessonPage() {
   const { lesson, progress } = data;
   const finished = !!progress?.finishedOn;
   const reached = progress ? (progress.reached === "done" ? "record" : progress.reached) : "guess";
-  const current: Shown = view ?? (progress && progress.step !== "done" ? progress.step : finished ? "record" : "guess");
+  const spotStep = spotStepOf(data, spot.block, reached as Shown);
+  const current: Shown = view ?? spotStep ?? (progress && progress.step !== "done" ? progress.step : finished ? "record" : "guess");
   const ci = SHOWN.indexOf(current);
   const next = SHOWN[ci + 1];
   const guessesDone = lesson.predict.every((p) => progress?.guesses[p.id] !== undefined);
@@ -109,7 +120,7 @@ export function LessonPage() {
     <ClaimContext.Provider value={ctx}>
       <main className="wrap">
         <nav className="topbar" aria-label="Lesson">
-          <Link to="/">Back to your lessons</Link>
+          <Link to={`/topics/${topicId}`}>Back to {data.topicTitle}</Link>
           <p className="micro">
             {data.topicTitle} · {lesson.type} lesson · about {lesson.minutes} minutes
           </p>
@@ -150,7 +161,7 @@ export function LessonPage() {
         <section aria-labelledby="h-step" className="stack">
           <h2 id="h-step">{NAMES[current]}</h2>
           <p className="muted">{INTROS[current]}</p>
-          <StepBody step={current} data={data} act={act} finished={finished} />
+          <StepBody step={current} data={data} act={act} finished={finished} focus={spot.item} />
         </section>
 
         {current !== "record" && (
@@ -166,14 +177,30 @@ export function LessonPage() {
 
         <Sources sources={data.sources} />
       </main>
-      <Ask topicId={topicId} lessonId={lessonId} />
+      <Ask topicId={topicId} lessonId={lessonId} onSeq={(n) => (seq.current = Math.max(seq.current, n))} />
     </ClaimContext.Provider>
   );
 }
 
 type Act = (a: Action) => Promise<Record<string, unknown> | undefined>;
 
-function StepBody({ step, data, act, finished }: { step: Shown; data: LessonPayload; act: Act; finished: boolean }) {
+/** The step that holds a review item's spot (R7), if she has reached it. */
+function spotStepOf(data: LessonPayload, block: string | null, reached: Shown): Shown | null {
+  if (!block) return null;
+  const { lesson } = data;
+  const step: Shown | null = lesson.explore.some((b) => b.id === block)
+    ? "explore"
+    : lesson.learn.some((b) => b.id === block) || lesson.borrowed?.some((b) => b.id === block)
+      ? "learn"
+      : lesson.rebuild.some((i) => i.id === block)
+        ? "rebuild"
+        : lesson.quiz.some((i) => i.id === block)
+          ? "quiz"
+          : null;
+  return step && SHOWN.indexOf(step) <= SHOWN.indexOf(reached) ? step : null;
+}
+
+function StepBody({ step, data, act, finished, focus }: { step: Shown; data: LessonPayload; act: Act; finished: boolean; focus?: string | null }) {
   const { lesson, progress, revealed } = data;
   switch (step) {
     case "guess":
@@ -214,7 +241,7 @@ function StepBody({ step, data, act, finished }: { step: Shown; data: LessonPayl
       return (
         <div className="stack">
           {lesson.explore.map((b) => (
-            <BlockView key={b.id} block={b} sources={data.sources} desk={{ work: progress?.work ?? {}, revealed: revealed.relations, act }} />
+            <BlockView key={b.id} block={b} sources={data.sources} desk={{ work: progress?.work ?? {}, revealed: revealed.relations, act, focus }} />
           ))}
         </div>
       );
@@ -399,7 +426,7 @@ function Record({ data, act }: { data: LessonPayload; act: Act }) {
       )}
       {finished ? (
         <p className="verdict right" role="status">
-          Saved on {shortDay(finished)}. {lesson.reviewCount} items come back on {due}. <Link to="/">Back to your lessons</Link>
+          Saved on {shortDay(finished)}. {lesson.reviewCount} items come back on {due}. <Link to="/">Back to today</Link>
         </p>
       ) : (
         <div className="row">

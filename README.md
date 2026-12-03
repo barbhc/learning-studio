@@ -24,11 +24,28 @@ use another folder. The app reads `content/` and never writes to the repository.
 npm run check        # types, the content check, the design rules, requirement coverage
 npm test             # unit tests, including the record's crash tests
 npm run e2e          # browser tests against the built app
-npm run ask-probe    # phase 2 preparation: can the Agent SDK answer here, with her sign-in?
+npm run ask-probe    # can the Agent SDK answer here, with her sign-in?
 npm run hash-notes   # after checking a source's notes against the source
 ```
 
-## Phase 1 (this branch)
+## Trying a later day
 
-One lesson, checked and saved: *Six Proverbs, Read Slowly*. Requirements L1, S1 to S6, S8, S11, T10, A1.
-The Ask box is shown but not connected; phase 2 connects it.
+To see what review looks like a few days on, start the app as if it were another day. It works on a
+copy of the record in `<data>/trying/`, so her real record is not touched:
+
+```sh
+LEARNING_STUDIO_TODAY=2026-12-07 npm start
+```
+
+## Ask
+
+The Ask box uses the Claude Agent SDK with her own Claude sign-in, if the SDK is installed. It sends
+only the lesson's claims and source notes, with no tools, and keeps an answer part only when its
+quote is found word for word in one of the lesson's sources. Set `LEARNING_STUDIO_ASK=off` to turn it
+off. The startup line says which one is in use.
+
+## What is built
+
+- **Phase 1:** one lesson, checked and saved: *Six Proverbs, Read Slowly*. L1, S1 to S6, S8, S11, T10, A1.
+- **Phase 2:** Today (the queue, the budget, the week, quick capture), review sessions, settings, and
+  Ask. R1 to R8, R11, T1 to T3, T6 to T9, S7.

@@ -10,6 +10,9 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Home } from "./pages/Home.tsx";
 import { LessonPage } from "./pages/Lesson.tsx";
+import { Review } from "./pages/Review.tsx";
+import { SettingsPage } from "./pages/Settings.tsx";
+import { Today } from "./pages/Today.tsx";
 import { TopicPage } from "./pages/Topic.tsx";
 
 function NotFound() {
@@ -27,7 +30,10 @@ createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<Today />} />
+        <Route path="/topics" element={<Home />} />
+        <Route path="/review" element={<Review />} />
+        <Route path="/settings" element={<SettingsPage />} />
         <Route path="/topics/:topicId" element={<TopicPage />} />
         <Route path="/lessons/:topicId/:lessonId" element={<LessonPage />} />
         <Route path="*" element={<NotFound />} />
