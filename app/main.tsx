@@ -1,0 +1,37 @@
+import "@fontsource/source-serif-4/400.css";
+import "@fontsource/source-serif-4/400-italic.css";
+import "@fontsource/source-serif-4/600.css";
+import "@fontsource/source-serif-4/700.css";
+import "@fontsource/ibm-plex-mono/500.css";
+import "./styles/tokens.css";
+import "./styles/app.css";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { Home } from "./pages/Home.tsx";
+import { LessonPage } from "./pages/Lesson.tsx";
+import { TopicPage } from "./pages/Topic.tsx";
+
+function NotFound() {
+  return (
+    <main className="wrap">
+      <h1>Page not found</h1>
+      <p>
+        <a href="/">Back to the home page</a>
+      </p>
+    </main>
+  );
+}
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/topics/:topicId" element={<TopicPage />} />
+        <Route path="/lessons/:topicId/:lessonId" element={<LessonPage />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </BrowserRouter>
+  </StrictMode>,
+);

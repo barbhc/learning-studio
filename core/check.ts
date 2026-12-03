@@ -1,0 +1,249 @@
+import { lessonAvailability } from "./gate.ts";
+import { passageHas } from "./notes.ts";
+import type { LearnerRecord } from "./record.ts";
+import {
+  ANCHOR_BLOCKS,
+  allBlocks,
+  allItems,
+  type Claim,
+  type ClaimOrRef,
+  type Lesson,
+  type Quote,
+  type ReviewItem,
+  type Topic,
+} from "./schemas.ts";
+
+export type NotesFile = { hash: string; passages: Map<string, string> };
+
+export type TopicContent = {
+  topic: Topic;
+  lessons: Lesson[];
+  notes: Map<string, NotesFile>; // by source id
+};
+
+export type CheckOptions = {
+  record?: LearnerRecord; // run with her record: approvals are checked too
+  changedFiles?: string[]; // run on an authoring branch: only content/ may change
+};
+
+/** Every claim written in a lesson (not the {see} references), with where it sits. */
+export function claimsOf(lesson: Lesson): Claim[] {
+  const out: Claim[] = [];
+  const add = (c: ClaimOrRef) => {
+    if ("kind" in c) out.push(c);
+  };
+  lesson.predict.forEach((p) => p.reveal.forEach(add));
+  for (const b of allBlocks(lesson)) {
+    if (b.block === "Claims") b.props.claims.forEach(add);
+    if (b.block === "ReadingDesk") {
+      Object.values(b.props.relations).forEach((r) => add(r.note));
+      for (const p of b.props.passages) {
+        p.looks.forEach((l) => add(l.claim));
+        p.weigh.notes.forEach(add);
+      }
+    }
+  }
+  for (const it of allItems(lesson).values()) it.reason.forEach(add);
+  return out;
+}
+
+/**
+ * The content check. Returns a list of failures, empty when the content is sound.
+ * Schema validation happens before this, when the files are loaded.
+ */
+export function checkContent(set: TopicContent[], opts: CheckOptions = {}): string[] {
+  const errors: string[] = [];
+  const lessonIds = new Set<string>();
+
+  for (const { topic, lessons, notes } of set) {
+    const T = `topic ${topic.id}`;
+    const sourceIds = new Set(topic.sources.map((s) => s.id));
+    if (sourceIds.size !== topic.sources.length) errors.push(`${T}: a source id is used twice`);
+
+    for (const s of topic.sources) {
+      const n = notes.get(s.id);
+      if (!n) errors.push(`${T}: source ${s.id} has no notes file (${s.notesFile})`);
+      else if (n.hash !== s.notesHash) errors.push(`${T}: source ${s.id}: notesHash does not match its notes file; run npm run hash-notes after checking the notes`);
+    }
+
+    for (const p of topic.path) {
+      const l = lessons.find((x) => x.id === p.lessonId);
+      if ((p.stage === "drafted" || p.stage === "ready") && !l) errors.push(`${T}: path lesson ${p.lessonId} is ${p.stage} but has no lesson file`);
+      if (l && l.type !== p.type) errors.push(`${T}: lesson ${l.id} is type ${l.type} but the path says ${p.type}`);
+      if (p.stage === "ready" && p.type === "skill") errors.push(`${T}: lesson ${p.lessonId} is a Skill lesson marked ready before Skill blocks exist`);
+    }
+
+    for (const lesson of lessons) {
+      const L = `lesson ${lesson.id}`;
+      if (lessonIds.has(lesson.id)) errors.push(`${L}: the id is used by another lesson`);
+      lessonIds.add(lesson.id);
+      if (lesson.topicId !== topic.id) errors.push(`${L}: topicId is ${lesson.topicId} but it sits in topic ${topic.id}`);
+      if (!topic.path.some((p) => p.lessonId === lesson.id)) errors.push(`${L}: not on the topic's path`);
+      errors.push(...checkLesson(lesson, topic, notes));
+    }
+
+    if (opts.record) {
+      for (const lesson of lessons) {
+        const p = topic.path.find((x) => x.lessonId === lesson.id);
+        if (p?.stage !== "ready") continue;
+        const a = lessonAvailability(topic, lesson, opts.record);
+        if (!a.ok && a.reason === "sources")
+          errors.push(`lesson ${lesson.id}: ready, but waiting on her approval of ${a.waiting.map((w) => `${w.source.id} (${w.status})`).join(", ")}`);
+        if (!a.ok && a.reason === "plan") errors.push(`lesson ${lesson.id}: ready, but the plan she approved is not the current one`);
+      }
+    }
+  }
+
+  for (const f of opts.changedFiles ?? []) {
+    if (!f.startsWith("content/")) errors.push(`authoring branch: ${f} is outside content/`);
+  }
+  return errors;
+}
+
+function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>): string[] {
+  const errors: string[] = [];
+  const L = `lesson ${lesson.id}`;
+  const topicSources = new Map(topic.sources.map((s) => [s.id, s]));
+  const lessonSources = new Set(lesson.sources);
+
+  const claims = claimsOf(lesson);
+  // A source that a claim or a quote rests on must have been read in full. A source used only
+  // as a link (a video to watch, say) need not be, and its limits say so.
+  const restsOn = new Set<string>(claims.flatMap((c) => c.cite.map((ct) => ct.src)));
+  for (const b of allBlocks(lesson)) if (b.block === "ReadingDesk") restsOn.add(b.props.textSource);
+  for (const sid of lesson.sources) {
+    const s = topicSources.get(sid);
+    if (!s) {
+      errors.push(`${L}: cites source ${sid}, which its topic does not have`);
+      continue;
+    }
+    if (restsOn.has(sid) && !s.readInFull) errors.push(`${L}: rests on source ${sid}, which was not read in full`);
+    if (!restsOn.has(sid) && !s.readInFull && !s.limits) errors.push(`${L}: source ${sid} was not read in full and its limits do not say why`);
+  }
+
+  // ids
+  const claimIds = new Map<string, Claim>();
+  for (const c of claims) {
+    if (claimIds.has(c.id)) errors.push(`${L}: claim id ${c.id} is used twice`);
+    claimIds.set(c.id, c);
+  }
+  const blocks = allBlocks(lesson);
+  const blockIds = new Map(blocks.map((b) => [b.id, b]));
+  if (blockIds.size !== blocks.length) errors.push(`${L}: a block id is used twice`);
+  const items = [...lesson.rebuild, ...lesson.quiz, ...lesson.review.extra];
+  const itemIds = new Set<string>();
+  for (const it of items) {
+    if (itemIds.has(it.id)) errors.push(`${L}: review item id ${it.id} is used twice`);
+    itemIds.add(it.id);
+  }
+  const predictIds = new Set(lesson.predict.map((p) => p.id));
+  if (predictIds.size !== lesson.predict.length) errors.push(`${L}: a predict id is used twice`);
+
+  // citations: a source of this lesson, and a passage in that source's notes
+  const checkCite = (c: Claim) => {
+    for (const ct of c.cite) {
+      if (!lessonSources.has(ct.src)) {
+        errors.push(`${L}: claim ${c.id} cites ${ct.src}, which is not one of the lesson's sources`);
+        continue;
+      }
+      const n = notes.get(ct.src);
+      for (const at of ct.at.split(/\s*;\s*/)) {
+        if (n && !n.passages.has(at)) errors.push(`${L}: claim ${c.id} points at "${at}", which is not a passage in ${ct.src}'s notes`);
+      }
+    }
+  };
+  claims.forEach(checkCite);
+
+  // reasoning leads back to sourced claims
+  const leadsToSource = (cid: string, seen: Set<string>): boolean => {
+    if (seen.has(cid)) return false;
+    seen.add(cid);
+    const c = claimIds.get(cid);
+    if (!c) return false;
+    if (c.kind !== "reasoning") return c.cite.length > 0;
+    return (c.basedOn ?? []).every((b) => leadsToSource(b, seen));
+  };
+  for (const c of claims) {
+    if (c.kind !== "reasoning") continue;
+    for (const b of c.basedOn ?? []) if (!claimIds.has(b)) errors.push(`${L}: reasoning claim ${c.id} is based on ${b}, which does not exist`);
+    if (!leadsToSource(c.id, new Set())) errors.push(`${L}: reasoning claim ${c.id} does not lead back to a sourced claim`);
+  }
+
+  // quotes are found in the notes
+  const checkQuote = (q: Quote, where: string) => {
+    if (!lessonSources.has(q.src)) errors.push(`${L}: ${where} quotes ${q.src}, which is not one of the lesson's sources`);
+    const passage = notes.get(q.src)?.passages.get(q.at);
+    if (!passage) errors.push(`${L}: ${where} points at "${q.at}", which is not a passage in ${q.src}'s notes`);
+    else if (!passageHas(passage, q.text)) errors.push(`${L}: ${where}: "${q.text}" is not found in ${q.src} at ${q.at}`);
+  };
+
+  // anchor
+  const anchor = blockIds.get(lesson.anchor);
+  const inWork = [...lesson.learn, ...lesson.explore].some((b) => b.id === lesson.anchor);
+  if (!anchor || !inWork) errors.push(`${L}: the anchor ${lesson.anchor} is not a block in learn or explore`);
+  else if (!ANCHOR_BLOCKS[lesson.type].includes(anchor.block)) errors.push(`${L}: a ${anchor.block} block cannot be the anchor of a ${lesson.type} lesson`);
+
+  // S2: the learn step explains before anything is asked of her
+  if (!lesson.learn.some((b) => b.block === "Claims")) errors.push(`${L}: the learn step needs a Claims block that explains before the work starts`);
+
+  // blocks
+  for (const b of blocks) {
+    if (b.block === "Video") {
+      const s = topicSources.get(b.props.source);
+      if (!s || s.kind !== "video" || !lessonSources.has(b.props.source)) errors.push(`${L}: video ${b.id} needs a video source of this lesson`);
+    }
+    if (b.block === "ReadingDesk") {
+      const rel = b.props.relations;
+      const passageIds = new Set<string>();
+      for (const p of b.props.passages) {
+        if (passageIds.has(p.id)) errors.push(`${L}: passage id ${p.id} is used twice`);
+        passageIds.add(p.id);
+        if (!rel[p.relation]) errors.push(`${L}: passage ${p.id} names relation ${p.relation}, which the desk does not have`);
+        p.lines.forEach((line, i) =>
+          checkQuote({ text: line.map((s) => s.t).join(""), src: b.props.textSource, at: p.at }, `passage ${p.id} line ${i + 1}`),
+        );
+        const marks = new Set(p.lines.flat().map((s) => s.m).filter(Boolean));
+        for (const l of p.looks) if (!marks.has(l.mark)) errors.push(`${L}: passage ${p.id} has a note for mark ${l.mark} but no words carry it`);
+      }
+    }
+  }
+
+  // predictions
+  for (const p of lesson.predict) {
+    if (p.answer !== undefined && p.answer >= p.options.length) errors.push(`${L}: predict ${p.id} answer is out of range`);
+  }
+
+  // review items
+  const checkItem = (it: ReviewItem) => {
+    const I = `${L}: review item ${it.id}`;
+    for (const r of it.reason) if (!("kind" in r) && !claimIds.has(r.see)) errors.push(`${I} refers to claim ${r.see}, which does not exist`);
+    const spot = blockIds.get(it.spot.block);
+    if (!spot) errors.push(`${I} points at block ${it.spot.block}, which does not exist`);
+    else if (it.spot.item) {
+      const ok = spot.block === "ReadingDesk" && spot.props.passages.some((p) => p.id === it.spot.item);
+      if (!ok) errors.push(`${I} points at ${it.spot.item} in ${it.spot.block}, which does not exist`);
+    }
+    const n = it.options?.length ?? 0;
+    if (it.form === "explain") {
+      if (it.answer !== null) errors.push(`${I}: an explain item has no marked answer`);
+    } else if (it.form === "order") {
+      const a = Array.isArray(it.answer) ? it.answer : [];
+      if (a.length !== n || new Set(a).size !== n || a.some((x) => x >= n)) errors.push(`${I}: an order answer must list every option once`);
+    } else {
+      if (typeof it.answer !== "number" || it.answer >= n) errors.push(`${I}: answer is out of range`);
+    }
+    if (it.form === "finish-line") {
+      if (!it.cue) errors.push(`${I}: a finish-line item needs the line she is given`);
+      else {
+        checkQuote(it.cue, `review item ${it.id} cue`);
+        const right = typeof it.answer === "number" ? it.options?.[it.answer] : undefined;
+        if (right) checkQuote({ text: right, src: it.cue.src, at: it.cue.at }, `review item ${it.id} answer`);
+      }
+    }
+  };
+  items.forEach(checkItem);
+
+  for (const u of lesson.review.use) if (!itemIds.has(u)) errors.push(`${L}: review uses ${u}, which is not a rebuild or quiz item`);
+  for (const k of lesson.explain.keyPoints) if (!claimIds.has(k)) errors.push(`${L}: explain key point ${k} is not a claim in the lesson`);
+  return errors;
+}

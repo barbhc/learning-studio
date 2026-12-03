@@ -1,0 +1,30 @@
+/**
+ * Requirement coverage (spec: "Checks"). Every requirement a finished phase claims has at least one
+ * test whose name starts with its id, such as it("S8 a crash at ... ").
+ */
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+/** Requirements by the phase that delivers them. A phase is added here when it is built. */
+export const PHASES: Record<number, string[]> = {
+  1: ["L1", "S1", "S2", "S3", "S4", "S5", "S6", "S8", "S11", "T10", "A1"],
+};
+
+const files = ["tests/unit", "tests/e2e"].flatMap((d) => {
+  try {
+    return readdirSync(d).filter((f) => /\.(test|spec)\.ts$/.test(f)).map((f) => join(d, f));
+  } catch {
+    return [];
+  }
+});
+const names = files.flatMap((f) => [...readFileSync(f, "utf8").matchAll(/\b(?:it|test)\(\s*[`"']([A-Z]\d+)\s/g)].map((m) => m[1]!));
+const covered = new Map<string, number>();
+for (const n of names) covered.set(n, (covered.get(n) ?? 0) + 1);
+
+const missing = Object.values(PHASES).flat().filter((id) => !covered.has(id));
+for (const [phase, ids] of Object.entries(PHASES)) console.log(`Phase ${phase}: ${ids.map((id) => `${id} (${covered.get(id) ?? 0})`).join(", ")}`);
+if (missing.length) {
+  console.error(`No test names these requirements: ${missing.join(", ")}`);
+  process.exit(1);
+}
+console.log("Requirement coverage passed.");

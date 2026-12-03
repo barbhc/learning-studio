@@ -1,0 +1,45 @@
+/*
+ * Learning Studio design tokens: the only place colours, fonts, type sizes and radii are set.
+ * Every text pair used is measured in tests/unit/tokens.test.ts, light and dark.
+ * Values come from the approved prototypes (Literature mode, 2 December 2026).
+ */
+:root {
+  color-scheme: light dark;
+
+  /* surfaces */
+  --surface: light-dark(#f6f3ec, #17130e);
+  --panel: light-dark(#fdfbf6, #221c15);
+  --tint: light-dark(#ece5d6, #2e261c);
+  --line: light-dark(#c9bda6, #4a3f31);
+
+  /* text and marks */
+  --ink: light-dark(#2a2117, #efe7da);
+  --muted: light-dark(#5e5245, #bfb2a0);
+  --accent: light-dark(#8a4513, #f0a872);
+  --accent-fill: light-dark(#8a4513, #9a4e17);
+  --on-fill: #ffffff;
+  --water: light-dark(#285f75, #7fc0d8);
+  --gold: light-dark(#6e5400, #ddbb5e);
+  --good: light-dark(#1b6b3a, #74d197);
+  --bad: light-dark(#a12b2b, #f2a0a0);
+
+  /* fonts: two families, self-hosted (see app/main.tsx) */
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  /* type scale: six steps, nothing under 12px */
+  --t-micro: 0.75rem;
+  --t-small: 0.875rem;
+  --t-body: 1.0625rem;
+  --t-lead: 1.125rem;
+  --t-h2: 1.5rem;
+  --t-h1: 2.25rem;
+
+  /* shape */
+  --radius: 10px;
+  --radius-pill: 999px;
+  --gap: 16px;
+  --target: 44px;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }

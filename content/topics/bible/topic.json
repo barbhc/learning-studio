@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "bible",
+  "title": "Bible story path",
+  "summary": "The best-known stories of both Testaments, with deep dives into single books along the way.",
+  "planRev": 1,
+  "decisions": [
+    {
+      "id": "translation",
+      "question": "Which translation should the lessons quote?",
+      "choice": "World English Bible (public domain)",
+      "decidedOn": "2026-12-02"
+    },
+    {
+      "id": "canon",
+      "question": "Which canon should the path follow?",
+      "choice": "The Protestant 39 books, with the Hebrew Bible's order noted",
+      "decidedOn": "2026-12-02"
+    },
+    {
+      "id": "framing",
+      "question": "How should faith and history be framed?",
+      "choice": "Even-handed: what the text says, and where readers and scholars differ",
+      "decidedOn": "2026-12-02"
+    },
+    {
+      "id": "video",
+      "question": "Which videos should lessons offer?",
+      "choice": "BibleProject",
+      "decidedOn": "2026-12-02"
+    }
+  ],
+  "sources": [
+    {
+      "id": "web",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Proverbs",
+      "url": "https://bible-api.com/proverbs+15:1?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the six sayings, and the verses that name who the sayings are credited to",
+      "retrievedOn": "2026-12-02",
+      "readInFull": true,
+      "notesFile": "notes/web.md",
+      "notesHash": "a1a4f91b9f8f1245"
+    },
+    {
+      "id": "brit-lit",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Biblical literature: Proverbs",
+      "author": "Robert L. Faherty and Britannica Editors",
+      "url": "https://www.britannica.com/topic/biblical-literature/Proverbs",
+      "kind": "reference",
+      "usedFor": "What a proverb (mashal) is, the two kinds of couplet, and the book's collections",
+      "retrievedOn": "2026-12-02",
+      "readInFull": true,
+      "notesFile": "notes/brit-lit.md",
+      "notesHash": "cdf2af35e9da1f3d",
+      "limits": "The copy read stops partway through the closing discussion of the wisdom movement."
+    },
+    {
+      "id": "brit-syn",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Synonymous parallelism",
+      "url": "https://www.britannica.com/topic/synonymous-parallelism",
+      "kind": "reference",
+      "usedFor": "The definition of synonymous parallelism",
+      "retrievedOn": "2026-12-02",
+      "readInFull": true,
+      "notesFile": "notes/brit-syn.md",
+      "notesHash": "737a693f9aafe754",
+      "limits": "No full article. Only the quoted excerpt from the Psalms article is used, not the page's AI summary."
+    },
+    {
+      "id": "brit-fig",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Figure of speech",
+      "author": "Britannica Editors",
+      "url": "https://www.britannica.com/art/figure-of-speech",
+      "kind": "reference",
+      "usedFor": "What a figure of speech is, and the Bible as an example of figurative writing",
+      "retrievedOn": "2026-12-02",
+      "readInFull": true,
+      "notesFile": "notes/brit-fig.md",
+      "notesHash": "f06c581b2830bc0f"
+    },
+    {
+      "id": "brit-prov",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "The Proverbs",
+      "author": "Britannica Editors",
+      "url": "https://www.britannica.com/topic/The-Proverbs",
+      "kind": "reference",
+      "usedFor": "When the book's collections were made",
+      "retrievedOn": "2026-12-02",
+      "readInFull": true,
+      "notesFile": "notes/brit-prov.md",
+      "notesHash": "7b7d043ff59f141b"
+    },
+    {
+      "id": "wilkin",
+      "publisher": "The Gospel Coalition",
+      "title": "Don't Misread Proverbs",
+      "author": "Jen Wilkin",
+      "published": "5 August 2025",
+      "url": "https://www.thegospelcoalition.org/article/misread-proverbs/",
+      "kind": "other",
+      "usedFor": "One side of the debate: proverbs as principles and tools, not promises and rules",
+      "retrievedOn": "2026-12-02",
+      "readInFull": true,
+      "notesFile": "notes/wilkin.md",
+      "notesHash": "c1488d6b180af042"
+    },
+    {
+      "id": "krol",
+      "publisher": "The Aquila Report",
+      "title": "Why \"Proverbs Aren't Promises\" Is Misleading",
+      "author": "Peter Krol",
+      "published": "12 August 2024",
+      "url": "https://theaquilareport.com/why-proverbs-arent-promises-is-misleading/",
+      "kind": "other",
+      "usedFor": "The other side of the debate: proverbs as specific statements with a context",
+      "retrievedOn": "2026-12-02",
+      "readInFull": true,
+      "notesFile": "notes/krol.md",
+      "notesHash": "1aa7c68de6d75cac",
+      "limits": "This page reprints only the opening of the article; his view is taken from that opening."
+    },
+    {
+      "id": "bp",
+      "publisher": "BibleProject",
+      "title": "Proverbs, overview video",
+      "url": "https://bibleproject.com/videos/proverbs/",
+      "kind": "video",
+      "usedFor": "An optional overview video of the whole book",
+      "retrievedOn": "2026-12-02",
+      "readInFull": false,
+      "notesFile": "notes/bp.md",
+      "notesHash": "d1ac8d238ae0b284",
+      "limits": "The video was not watched. It is offered as a link only, and no statement rests on it."
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "six-proverbs",
+      "title": "Six Proverbs, Read Slowly",
+      "minutes": 25,
+      "type": "literature",
+      "typeReason": "The subject is a text, so the sayings stay in front of you while you work on their words.",
+      "onPath": false,
+      "stage": "ready"
+    }
+  ]
+}

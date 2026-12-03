@@ -1,0 +1,48 @@
+{
+  "name": "learning-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A personal, local-first learning companion. Every fact cites a source Barb approved.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,page \"tsx watch server/main.ts\" \"vite\"",
+    "build": "vite build",
+    "start": "vite build && tsx server/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "npm run typecheck && tsx scripts/check-content.ts && tsx scripts/check-design.ts && tsx scripts/check-coverage.ts",
+    "check:content": "tsx scripts/check-content.ts",
+    "e2e": "vite build && playwright test",
+    "ask-probe": "tsx scripts/ask-probe.ts",
+    "hash-notes": "tsx scripts/hash-notes.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.7",
+    "@fontsource/source-serif-4": "^5.2.9",
+    "@hono/node-server": "^1.19.6",
+    "hono": "^4.10.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.19.1",
+    "@types/react": "^19.2.6",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "fast-check": "^4.3.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vitest": "^4.0.18"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.335"
+  }
+}
