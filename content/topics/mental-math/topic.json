@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "mental-math",
+  "title": "Mental math",
+  "summary": "Everyday arithmetic in your head: add, subtract, multiply, divide, estimate and check, and why each method works.",
+  "origin": {
+    "words": "I just watched the first lesson in Secrets in Mental Math. There wasn't a summary at the end with all of the tips that he taught. I'm wondering if this is an efficient way to learn a topic like mental math. I think it's better for you to find a reputable source with all of the tricks written down that you can then teach me and then quiz me.",
+    "askedOn": "2026-12-03"
+  },
+  "planRev": 1,
+  "decisions": [],
+  "sources": [],
+  "path": [
+    {
+      "lessonId": "add-left-to-right",
+      "title": "Adding from Left to Right",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh sums, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "subtract-and-complements",
+      "title": "Subtracting, Complements and Making Change",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh problems, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "multiply-by-one-digit",
+      "title": "Multiplying by One Digit, and Quick Cases",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh products, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "divide-and-fractions",
+      "title": "Dividing, and Fractions as Decimals",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh divisions, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "estimate",
+      "title": "Estimating Tips, Tax and Percentages",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is a close answer fast, so you practise on fresh everyday cases and compare with the exact one.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "two-digit-multiplication",
+      "title": "Squaring and Multiplying Two-Digit Numbers",
+      "minutes": 30,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh products, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "check-your-answer",
+      "title": "Checking an Answer by Casting Out Nines",
+      "minutes": 15,
+      "type": "skill",
+      "typeReason": "The aim is to catch your own mistakes, so you check fresh answers, some of them wrong.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "memorize-numbers",
+      "title": "Memorising Numbers with a Phonetic Code",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you learn the code from an example and then encode fresh numbers.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "day-of-the-week",
+      "title": "The Day of the Week for Any Date",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you follow a worked date and then work out fresh ones.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "big-squares-and-cube-roots",
+      "title": "Three-Digit Squares and Cube Roots",
+      "minutes": 30,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh numbers, compare, and try again.",
+      "onPath": false,
+      "stage": "outlined"
+    }
+  ]
+}
