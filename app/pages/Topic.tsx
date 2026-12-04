@@ -1,30 +1,25 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { shortDay } from "../../core/dates.ts";
 import type { TopicPayload } from "../../core/view.ts";
+import { SourceCard } from "../components/SourceCard.tsx";
 import { SuggestionCard } from "../components/Suggestions.tsx";
 import { Placement, Plan, StageLine } from "../components/TopicPlan.tsx";
 import { api, ApiError } from "../api.ts";
-
-const STATUS: Record<string, string> = { approved: "Approved", rejected: "Rejected", proposed: "Not yet decided", lapsed: "Address changed: decide again" };
 
 /** A1: she approves or rejects each source. A lesson opens only when every source it uses is approved. */
 export function TopicPage() {
   const { topicId = "" } = useParams();
   const [data, setData] = useState<TopicPayload | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [reasons, setReasons] = useState<Record<string, string>>({});
-  const [rejecting, setRejecting] = useState<string | null>(null);
   const load = () => api.topic(topicId).then(setData, (e: Error) => setError(e.message));
   useEffect(() => {
     void load();
   }, [topicId]);
 
-  const decide = async (sourceId: string, status: "approved" | "rejected") => {
+  const decide = async (sourceId: string, status: "approved" | "rejected", reason?: string) => {
     if (!data) return;
     try {
-      await api.decide(topicId, sourceId, data.seq, status, status === "rejected" ? reasons[sourceId] : undefined);
-      setRejecting(null);
+      await api.decide(topicId, sourceId, data.seq, status, reason);
     } catch (e) {
       if (!(e instanceof ApiError && e.status === 409)) setError((e as Error).message);
     }
@@ -79,63 +74,7 @@ export function TopicPage() {
         <p>A lesson opens only after you approve every source it uses. Open each link and decide. If a source's address changes later, it comes back here for you to decide again.</p>
       <ol className="stack plain">
         {data.sources.map((s) => (
-          <li key={s.id} className="card stack-s" data-source={s.id}>
-            <div className="row spread">
-              <h2 className="lead">
-                <a href={s.url} target="_blank" rel="noopener noreferrer">
-                  {s.title}
-                </a>
-              </h2>
-              <span className={`status ${s.status}`}>
-                {STATUS[s.status]}
-                {s.on && s.status !== "lapsed" ? `, ${shortDay(s.on)}` : ""}
-              </span>
-            </div>
-            <p className="small">
-              {s.publisher}
-              {s.author ? `. ${s.author}` : ""}
-              {s.published ? `. ${s.published}` : ""}. Read {shortDay(s.retrievedOn)}.
-            </p>
-            <p>
-              <span className="micro">Used for</span> {s.usedFor}
-            </p>
-            {s.limits && (
-              <p className="small muted">
-                <span className="micro">Limits</span> {s.limits}
-              </p>
-            )}
-            <p className="small muted">{s.url}</p>
-            {s.reason && <p className="small">Your reason: {s.reason}</p>}
-            {rejecting === s.id ? (
-              <div className="stack-s">
-                <label className="micro" htmlFor={`why-${s.id}`}>
-                  Why not? (optional)
-                </label>
-                <textarea id={`why-${s.id}`} className="short" value={reasons[s.id] ?? ""} onChange={(e) => setReasons({ ...reasons, [s.id]: e.target.value })} />
-                <div className="row">
-                  <button type="button" className="btn" onClick={() => decide(s.id, "rejected")}>
-                    Reject this source
-                  </button>
-                  <button type="button" className="btn ghost" onClick={() => setRejecting(null)}>
-                    Cancel
-                  </button>
-                </div>
-              </div>
-            ) : (
-              <div className="row">
-                {s.status !== "approved" && (
-                  <button type="button" className="btn" onClick={() => decide(s.id, "approved")} aria-label={`Approve ${s.title}`}>
-                    Approve
-                  </button>
-                )}
-                {s.status !== "rejected" && (
-                  <button type="button" className="btn ghost" onClick={() => setRejecting(s.id)} aria-label={`Reject ${s.title}`}>
-                    Reject
-                  </button>
-                )}
-              </div>
-            )}
-          </li>
+          <SourceCard key={s.id} s={s} onDecide={(status, reason) => decide(s.id, status, reason)} />
         ))}
       </ol>
       </section>

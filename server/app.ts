@@ -13,6 +13,7 @@ import { warmupItems } from "../core/warmup.ts";
 import { topicStage } from "../core/stage.ts";
 import { itemHomes, pickSession } from "../core/session.ts";
 import { reviewCalendar } from "../core/calendar.ts";
+import { pendingApprovals } from "../core/approvals.ts";
 import { latestVerdicts, nextAfter, pickSuggestions, allSuggestions } from "../core/suggest.ts";
 import {
   answerFor,
@@ -354,7 +355,19 @@ export function createApp(o: AppOptions) {
 
   app.get("/api/today", (c) => {
     const r = o.store.read();
-    return c.json({ seq: r.seq, notes: r.notes ?? [], trying: o.trying, plan: buildToday(o.content(), r, o.store.today()) });
+    return c.json({
+      seq: r.seq,
+      notes: r.notes ?? [],
+      trying: o.trying,
+      plan: buildToday(o.content(), r, o.store.today()),
+      approvals: pendingApprovals(o.content(), r).count,
+    });
+  });
+
+  /** A10: every plan and source waiting on her, across all topics, in one place. */
+  app.get("/api/approvals", (c) => {
+    const r = o.store.read();
+    return c.json({ seq: r.seq, ...pendingApprovals(o.content(), r) });
   });
 
   /** T5: skip today's lesson, or swap it for the other topic's. Both last for today only. */

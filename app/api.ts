@@ -1,6 +1,7 @@
 import type { Settings } from "../core/record.ts";
 import type { TodayPlan } from "../core/queue.ts";
 import type { ReviewCalendar } from "../core/calendar.ts";
+import type { Approvals } from "../core/approvals.ts";
 import type { HomePayload, LessonPayload, ReviewAnswerPayload, ReviewSessionPayload, SuggestionsPayload, TopicPayload, Unanswered } from "../core/view.ts";
 
 /** Every call carries the app header; the server refuses /api calls without it. */
@@ -63,7 +64,8 @@ export const api = {
   lesson: (topicId: string, lessonId: string) => call<LessonPayload>(`/api/lessons/${topicId}/${lessonId}`),
   act: (topicId: string, lessonId: string, seq: number, action: Action) => post<ActResult>(`/api/lessons/${topicId}/${lessonId}/progress`, { seq, action }),
   ask: (topicId: string, lessonId: string, question: string) => post<AskResult>("/api/ask", { topicId, lessonId, question }),
-  today: () => call<{ seq: number; notes: string[]; trying?: string; plan: TodayPlan }>("/api/today"),
+  today: () => call<{ seq: number; notes: string[]; trying?: string; plan: TodayPlan; approvals: number }>("/api/today"),
+  approvals: () => call<{ seq: number } & Approvals>("/api/approvals"),
   todayLesson: (seq: number, action: "skip" | "swap" | "undo") => post<{ seq: number; plan: TodayPlan }>("/api/today/lesson", { seq, action }),
   capture: (seq: number, words: string, from?: "today" | "add" | "ask", lessonId?: string) =>
     post<{ seq: number }>("/api/inbox", { seq, words, ...(from ? { from } : {}), ...(lessonId ? { lessonId } : {}) }),
