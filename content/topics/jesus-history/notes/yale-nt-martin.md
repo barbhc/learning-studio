@@ -860,6 +860,167 @@ have authority over men, and will be "saved through childbearing" (1 Timothy 2:8
 (episkopos, overseer), elders (presbyteros, the root of the English word "priest") and deacons must
 be married only once and manage their own households well. Whether 1 Timothy 3:11 means women
 deacons or deacons' wives is debated. There is an enrolled order of widows, at least sixty years
-old (1 Timothy 5:3-16). The household codes ask for submission without the reciprocity found in
-Colossians and Ephesians. Martin notes Eastern Orthodox priests may marry, but only before
+old (1 Timothy 5:3-16). The household codes here ask for submission without matching duties for
+the one in charge. Martin notes Eastern Orthodox priests may marry, but only before
 ordination.
+
+## l20-noncanonical
+Lecture 20, "The 'Anti-household' Paul: Thecla". The Apocrypha printed in many Bibles is Jewish
+literature of the Second Temple period, mostly surviving in Greek; Luther, Calvin and Melanchthon
+left it out of the Protestant Bible because they wanted to follow the Hebrew Bible; it remained in
+the Roman Catholic Bible with secondary status, and what it includes varies. "New Testament
+apocrypha" is a misleading term: "there's nothing hidden about this literature at all", it is just
+not in the canon; some is orthodox, some heretical. The Acts of Paul and Thecla was written in the
+second century and was left out mainly because people knew it was later, "not so much because of
+concerns for orthodoxy". Martin teaches early Christianity "almost like ethnography".
+
+## l20-greek-novels
+The plot draws on the Greek novels (six survive almost whole; collected in English in Reardon's
+edition): elite young lovers are parted by disasters (Chariton's Chaereas and Callirhoe: apparent
+death, burial, pirates, sale into slavery) and stay faithful; the novels are full of eroticism.
+Thecla uses the same eroticism "to the opposite purpose", to teach avoiding sex.
+
+## l20-gospel-of-continence
+In the Acts of Paul and Thecla the gospel is "continence", meaning no sex at all, and it is linked
+to the resurrection (paragraph 5: "the word of God concerning continence and the resurrection").
+Paul's beatitudes there include "Blessed are they who have wives as if they had them not", close to
+Paul's own wording in 1 Corinthians 7. Thecla breaks her engagement to follow Paul. Paul is jailed
+because he teaches wives, young women and young men not to marry or have sex; the men of the city
+fear households, and so the city, will fall apart. The villains (Demas, Hermogenes, Thamyris) are
+anti-ascetic and feast with "much wine". Names like Demas come from the Pastoral Epistles, so the
+author may know them. Martin: the Pastorals and Thecla present "two diametrically opposed versions
+of Paul", one pro-household, one anti-household; whether either knew the other is an open question.
+
+## l20-why-asceticism
+Martin's claim: for the first 1500 years the churches were not "pro-family"; until the Reformation
+the official Catholic position held celibacy superior to marriage. Ascetic Christianity was
+"actually the kind of Christianity that was successful in the ancient world", attracting young
+people and women. His explanation: in the ancient mind sex, birth, death and decay formed one
+cycle (he cites an estimate that each woman reaching childbearing age needed about five births on
+average just to keep the Roman population stable). Christians proposed to "stop the cycle at sex";
+with resurrection there is no need to replace the dead.
+
+## l20-household-conflict
+The opposition in the story is not men against women but "male heads of households against
+everybody else" in their households. Thecla shames Alexander in public by tearing his cloak and
+knocking off his crown, upsetting the honour of the male head. Women in the crowd and a lioness
+side with her; the rich widow Tryphaena protects her.
+
+## l20-thecla-heroine
+Paul is an ambiguous figure: he refuses to baptise Thecla, so she baptises herself in a pool of
+"man-eating seals" (killed by lightning). At the end she inherits money, cuts her hair, dresses as
+a man and goes out as an apostle herself. Whether the text is feminist is Martin's open question
+for students. Women seeking independence had to leave the male-dominated household, which is one
+reason many became nuns. Tertullian, writing in Latin around 200, condemned the book, partly
+because Thecla baptises herself, and Martin says it was written by a priest (a man); a teaching fellow notes
+not everyone believes Tertullian.
+
+## l21-meaning-of-texts
+Lecture 21, "Interpreting Scripture: Hebrews". Martin has taught the course by the historical
+critical method because it suits a secular classroom, but says it is not the only way to read these
+texts. His book Pedagogy of the Bible (interviews with about fifty professors and fifty students at
+ten Protestant seminaries) found that future ministers were taught almost only historical
+criticism. Hermeneutics means "interpretation theory". Example: some ancient Christians added up
+the number values of the Greek letters of peristera ("dove", at Jesus' baptism) to 801, the value
+of alpha (1) plus omega (800), "the alpha and the omega" of Revelation. Martin's point: appeals to
+the text alone cannot settle a dispute unless both readers share assumptions about method; "the
+text can't control its own meaning". (He says the baptism line "Today I have begotten you" quotes
+"Psalm 22"; it is Psalm 2:7, as he said in lecture 18. Do not use the slip.)
+
+## l21-nt-reading-scripture
+The New Testament writers interpret Jewish scripture (the only scripture they had). Psalm 22, in
+its own setting about a suffering righteous king, was read by early Christians as prophecy of the
+crucifixion, and Martin says details were added to the Gospel crucifixion accounts to fit it
+(pierced hands and feet, dividing garments and casting lots, vinegar). In Mark 10 Jesus sets aside
+Deuteronomy 24, which permits divorce with a written certificate, as a concession to "hardness of
+heart", and instead quotes two passages of Genesis (1 and 2) that are about marriage and never
+mention divorce, breaking the ancient rule "interpret the obscure by reference to the clear". Paul
+in Galatians makes Hagar stand for the law and present Jerusalem.
+
+## l21-hebrews-what-it-is
+Hebrews is not a letter but a sermon, a "speech of encouragement" in Martin's words (13:22), with a letter closing added.
+It does not claim to be by Paul; it was placed after Paul's letters, which are ordered by length,
+because some thought Paul wrote it, and that belief may have helped it into the canon. Proposed
+authors (Luke, Apollos, Barnabas, Prisca) are "absolute guesses"; Origen concluded that only God
+knows. It uses Hellenistic Jewish rhetoric and a popular Platonism (real versus apparent, eternal
+versus temporal, reality versus shadow). Greeks also read Homer allegorically; Philo of Alexandria
+read Jewish scripture through allegory. The author quotes scripture in Greek translation.
+
+## l21-hebrews-structure
+Martin's outline: thesis (1:1-2: God spoke through prophets, now "by a Son"); Jesus superior to the
+angels (1:3-2:18), to Moses and Joshua (3:1-4:13), to the old high priesthood (4:15-5:10);
+digressions that foreshadow later sections; Jesus and Melchizedek (chapter 7); reality versus
+shadow, the heavenly versus earthly liturgy; then ethical instruction (paraenesis) from 10:19, with
+examples of faith (chapter 11), encouragement (12), practical advice and a call to "go outside the
+camp" (13). The form is synkrisis, a rhetorical speech of comparison taught in ancient schools. The
+Greek leitourgia (source of "liturgy") meant any public service.
+
+## l21-hebrews-method
+Proof by existence: "if that first covenant had been flawless there would have been no need to
+look for a second" (8:7). Hebrews reads the Exodus tabernacle (the tent in the desert, not the
+Jerusalem Temple) and its priesthood as really about Christ and the church. It treats God, the
+Holy Spirit or Christ as the true author of scripture, so the human author's intent matters little.
+Melchizedek (Genesis 14): "king of righteousness" (melech, zedek), king of Salem ("peace"),
+"without father, without mother, without genealogy" because the text gives none, so he
+foreshadows Jesus. Abraham gave him a tenth and was blessed by him, and Levi "was still in the loins
+of his ancestor", so the Levitical priesthood itself paid tithes to Melchizedek; Martin explains
+this with the ancient idea that all a man's descendants are already inside his body.
+
+## l22-hebrews-ending
+Lecture 22, "Interpreting Scripture: Medieval Interpreters". (At the start Martin says "Melchizedek
+gives him a tenth"; in Genesis 14 and Hebrews 7 Abraham gives the tenth. Do not use the slip.)
+Hebrews ends: "Jesus Christ is the same yesterday and today and forever" (13:8); grace, "not by
+regulations about food"; Jesus "suffered outside the city gate", so "let us then go to him outside
+the camp". Martin calls this "much more radically supersessionist than we've seen in Paul":
+supersessionism is the traditional Christian teaching that Christianity is superior to (replaces)
+Judaism. Paul saw himself as bringing Gentiles into Israel, not as starting something new. Jewish
+interpretation before the modern period was "just as creative" as Christian.
+
+## l22-historical-criticism-principles
+Martin's list of the assumptions of historical criticism: meaning is what the ancient author
+intended, or what the first readers probably took it to mean; a modern historical consciousness that
+the ancient world was very different (ancient Near Eastern studies departments arose to support
+biblical studies; read in the original languages); the Bible is not read canonically, as one book,
+and non-canonical texts are used as context; source analysis (Mark as a source for Matthew and Luke;
+the JEDP theory that the five books of Moses combine four sources, Yahwist, Elohist, Priestly and
+Deuteronomist; 2 Peter used Jude); authorship is questioned (anonymous and pseudonymous texts);
+avoid anachronism (do not read the Trinity into Genesis, as Augustine did); avoid "eisegesis",
+reading into the text; and a "gap" between the Bible's world and ours (few churches today require
+the veils of 1 Corinthians 11).
+
+## l22-history-of-method
+Before the Reformation the church's authority (bishops, the Pope) controlled interpretation;
+Ignatius says to agree with your bishop. Renaissance humanists returned to the Hebrew and Greek.
+The Reformers (Luther, Calvin, Melanchthon) put scripture alone (sola scriptura) and its literal
+sense (sensus literalis) above church authority, though their "literal sense" could still be
+prophetic (Psalm 110, "The Lord said to my Lord", as about Jesus). Protestant churches kept
+splitting. In the eighteenth and especially nineteenth centuries, mainly in Germany, the historical
+critical method was developed, partly to give Protestant doctrine and ethics a firm foundation.
+In the last thirty years or so scholars like Martin argue it has not settled disputes, since the
+same method yields opposite readings (his example: Romans 1). Feminist, literary, liberation,
+African American, Latino and queer readings now supplement it.
+
+## l22-why-other-readings
+Martin teaches historical criticism because it is the dominant academic method, but calls it "not a
+sufficient way to approach the Bible": most Christians in history, and most today, have not read it
+this way; Milton, Dante and artists matter for its cultural influence; and history alone cannot
+supply theological and ethical use. Mark can be read like a modern short story (its ending, with
+the women saying nothing, poses questions).
+
+## l22-senses-of-scripture
+Pre-modern readers found several meanings in the text itself. The main division is literal (bodily)
+and spiritual (allegorical, "higher"). Others: anagogical ("leading up", in Martin's account a
+reading that makes you a better Christian), ethical, and historia, meaning the narrative sense,
+whether or not it happened. The scheme of four senses existed but "shouldn't be exaggerated".
+
+## l22-medieval-readers
+Origen, famous as an allegorizer, insists on reading 1 Samuel 28 (Saul and the "witch of Endor"
+raising Samuel) literally: the woman really saw Samuel, who really was in Hades; yet his "literal
+sense" is that Christians will have an afterlife, and his higher sense that righteous Christians go
+straight to heaven. Augustine prays the Psalms as his own words (Confessions 9.10), the practice now
+called lectio divina; he reads the Trinity into Genesis 1 (via John 1) and reads the firmament as
+scripture (like vellum) with the angels above it. Bernard of Clairvaux, preaching on the Song of
+Songs to monks, lets the bride's voice become a monk's and uses its erotic language to revive dry
+prayer; Jewish and Christian readers alike read the Song allegorically (God and Israel, Christ and
+the church). Thomas Aquinas sets interpretations by Chrysostom and Augustine side by side without
+choosing. Martin: these "are legitimate ways to interpret this text".
