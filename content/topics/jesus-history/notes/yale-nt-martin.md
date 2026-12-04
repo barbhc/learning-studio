@@ -982,7 +982,7 @@ intended, or what the first readers probably took it to mean; a modern historica
 the ancient world was very different (ancient Near Eastern studies departments arose to support
 biblical studies; read in the original languages); the Bible is not read canonically, as one book,
 and non-canonical texts are used as context; source analysis (Mark as a source for Matthew and Luke;
-the JEDP theory that the five books of Moses combine four sources, Yahwist, Elohist, Priestly and
+the "JEPD" theory that the five books of Moses combine four sources, Yahwist, Elohist, Priestly and
 Deuteronomist; 2 Peter used Jude); authorship is questioned (anonymous and pseudonymous texts);
 avoid anachronism (do not read the Trinity into Genesis, as Augustine did); avoid "eisegesis",
 reading into the text; and a "gap" between the Bible's world and ours (few churches today require
@@ -993,7 +993,7 @@ Before the Reformation the church's authority (bishops, the Pope) controlled int
 Ignatius says to agree with your bishop. Renaissance humanists returned to the Hebrew and Greek.
 The Reformers (Luther, Calvin, Melanchthon) put scripture alone (sola scriptura) and its literal
 sense (sensus literalis) above church authority, though their "literal sense" could still be
-prophetic (Psalm 110, "The Lord said to my Lord", as about Jesus). Protestant churches kept
+prophetic (a Psalm, "The Lord said to my Lord", read as about Jesus). Protestant churches kept
 splitting. In the eighteenth and especially nineteenth centuries, mainly in Germany, the historical
 critical method was developed, partly to give Protestant doctrine and ethics a firm foundation.
 In the last thirty years or so scholars like Martin argue it has not settled disputes, since the
@@ -1024,3 +1024,125 @@ Songs to monks, lets the bride's voice become a monk's and uses its erotic langu
 prayer; Jewish and Christian readers alike read the Song allegorically (God and Israel, Christ and
 the church). Thomas Aquinas sets interpretations by Chrysostom and Augustine side by side without
 choosing. Martin: these "are legitimate ways to interpret this text".
+
+## l23-apocalypse-genre
+Lecture 23, "Apocalyptic and Resistance". Apokalypsis means "an uncovering", translated
+"revelation"; the book is "the Revelation of John", not "Revelations". An apocalypse is a genre,
+mostly Jewish and Christian: usually pseudonymous and set in the distant past (Enoch, Daniel), it
+"predicts" history up to the writer's own time and then the end of the present order (usually a
+destruction and a renewed physical world, the Kingdom of God, not the end of everything); angels,
+demons and beasts; a guided journey through layered heavens and underworlds. Daniel and Revelation
+are the Bible's two most apocalyptic books.
+
+## l23-apocalyptic-worldview
+Apocalypticism is the worldview, found even where no apocalypse is written (Paul). Three dualisms:
+ethical (God versus Satan), spatial (events on earth mirror battles in heaven; in Daniel each nation
+has its angelic "prince"; Martin names Michael for Judah) and temporal (this age versus the age to
+come). For Paul the two ages overlap: the resurrection of Jesus, "the first fruits of those who have
+died", shows the end has begun, but the full end awaits the parousia, Jesus' coming. Parousia
+("presence", "coming") was a civic term for a ruler's visit, when leading citizens went out to meet
+him and escort him in. Martin: Jesus "probably" taught as an apocalyptic prophet; historically "all
+we can say is that they believed they saw him raised from the dead".
+
+## l23-resistance
+Apocalypses often served as "cultural resistance" for people who are, or feel, oppressed and cannot
+win by force: God and his angels will intervene. In Daniel the enemy is the Greek (Seleucid) empire;
+in Jesus' and Paul's time it is Rome.
+
+## l23-revelation-author-structure
+Revelation is not pseudonymous: the author calls himself simply John, writing in his own time; he
+is not John son of Zebedee nor the author of John's Gospel or letters (style and theology differ).
+Its Greek is "almost illiterate", unlike Hebrews. It opens with seven letters to churches in Asia
+Minor. Martin calls its structure a spiral of three cycles of seven (seals, chapters 5-8; trumpets,
+8-11; bowls, chapters 15-16), each building catastrophe, interrupted by comforting digressions, and
+ending in relief (the seventh seal is "silence in heaven for about half an hour"). Then the fall of
+Rome (17-19), the final battle (19:11-21), the binding and destruction of enemies (20) and the new
+Jerusalem (21-22). The four horsemen of the first four seals are conquest, war, famine and Death.
+Martin reads it historically, not as predictions about modern wars (helicopters, nuclear war, the
+Soviet Union) as in The Late Great Planet Earth.
+
+## l23-crisis-catharsis
+Adela Yarbro Collins (Yale), Crisis and Catharsis: the book creates a sense of crisis and then
+relief; it was meant to be read aloud to a gathered church. Martin: it seems to "comfort the
+afflicted and afflict the comfortable". Unlike texts that say "honor the emperor", Revelation is
+hostile to Rome.
+
+## l23-babylon-nero
+"Babylon" is a code name for Rome: the city on seven hills (17:9). The number of the beast, 666
+(13:18), is thought by scholars to be the value of Nero's name spelled "Neron" in Hebrew letters; some manuscripts read
+616, which fits another possible spelling of Nero. Most date the book near the end of the first
+century (some to the 60s, under Nero). The Nero redivivus myth held that Nero would return, alive or
+risen, with a Parthian army. Nero was remembered as the first emperor to persecute Christians in
+Rome: blamed for the great fire (said to clear land for his Golden House palace), he blamed the
+Christians, and the story told is that he burned them as torches; Martin presents this as the story
+"circulated about Nero by later Christians and by other people too".
+
+## l23-seven-churches
+John says he was on the island of Patmos. The letters praise poverty and endurance and attack false
+apostles, the Nicolaitans (about whom nothing is known), "those who say that they are Jews and are
+not, but are a synagogue of Satan" (2:9), Pergamum as "where Satan's throne is" (perhaps the
+emperor cult), a woman prophet he calls "Jezebel", the rich, and eating meat sacrificed to idols.
+Martin's own "just a theory": John may be writing to Paul's churches (women leaders, permission to
+eat idol meat, some well off) to turn them against comfortable life under Rome.
+
+## l24-revelation-author-guess
+Lecture 24, "Apocalyptic and Accommodation". John was a very common Jewish name; the author of
+Revelation is an otherwise unknown John. Martin's admitted "pure speculation": perhaps he came from
+Palestine, lived through the Jewish war of 70 CE (Temple destroyed, thousands enslaved), and then
+found comfortable followers of Jesus in western Asia Minor whom he wanted to turn against Rome.
+
+## l24-politics-debate
+The old "Hollywood" picture of persecuted slaves in the catacombs is wrong: Rome "didn't pay that
+much attention" to the Christian groups, and there was "no coherent persecution attempt by the
+Romans against the Jesus movement" until much later. Early Christian texts differ on Rome: Romans
+13 (be subject to the governing authorities, instituted by God; the ruler "is God's servant" to
+punish wrongdoers) versus Revelation. Whether early Christianity was revolutionary or accommodating
+"is actually something where there's a live debate" among scholars, with "not one correct answer".
+
+## l24-rulers-of-this-age
+1 Corinthians 2:6-8: "the rulers of this age", "doomed to perish", who "crucified the Lord of glory".
+Martin: crucifixion was the Roman punishment; stoning was the Jewish means of execution, so Paul
+knows Rome crucified Jesus. Pilate represented the Senate and emperor. Archon ("ruler") may mean
+human rulers, superhuman angelic powers behind nations, or, as Martin holds, both.
+
+## l24-luke-acts-rome
+In Luke and Acts governor after governor declares Jesus, Paul and the movement innocent and not
+insurrectionist, which looks apologetic toward Rome; yet the Roman officials also look incompetent
+and unable to control mobs or resist accusers. Paul goes to Rome because he appeals to the emperor.
+
+## l24-second-thessalonians
+Scholars divide on whether Paul wrote 2 Thessalonians; Martin thinks probably not. Its Greek looks
+like Paul's, but its opening and closing echo 1 Thessalonians too closely for a new letter, while
+chapter 2 sets out a different timeline: do not stop working, because the day of the Lord is not
+already here; first comes the rebellion and "the lawless one" who takes his seat in the temple of
+God declaring himself God, now held back by something or someone "restraining" him (Greek katechon).
+Martin's speculation: the lawless one is a hidden Jewish false messiah, and the restrainer is the
+Roman Empire, which God will remove; then Jesus destroys the lawless one. On this reading Rome has
+a purpose in God's plan. He doubts the lawless one is the emperor, who was not hidden but visible
+everywhere in statues and temples. A pseudonymous letter that warns against letters "as though from
+us" is a known ancient irony.
+
+## l24-first-peter
+Most scholars do not think Peter wrote 1 Peter: the New Testament presents him as an uneducated
+fisherman, the Greek is too good, and the theology looks later. It addresses "exiles of the
+dispersion" in Pontus, Galatia, Cappadocia, Asia and Bithynia, Gentiles included ("ransomed from the
+futile ways inherited from your ancestors", 1:18); "exiles" and "aliens" (2:11) is a spiritual
+status. Its politics: "accept the authority of every human institution", the emperor and the
+governors he sends (the author ignores that the Senate appointed many governors); "fear God, honor
+the emperor" (2:13-17). Slaves must submit even to harsh masters and endure unjust beatings
+(2:18-20); wives must accept their husbands' authority, even unbelieving husbands, with "a gentle
+and quiet spirit" (3:1-7); the younger must accept the authority of elders (5:5). Martin calls this
+"political quietism, political accommodation", aimed at a good reputation among outsiders ("Conduct
+yourselves honorably among the Gentiles", 2:12). It is still apocalyptic ("The end of all things is
+near", 4:7; the "fiery ordeal", 4:12), but the apocalyptic hope teaches endurance, not resistance.
+
+## l24-second-peter
+Martin: 2 Peter was written by neither Peter nor the author of 1 Peter, perhaps in the second
+century, decades after Paul. It is "post-apostolic": it looks back to "your apostles"; it recalls
+the transfiguration ("This is my Son, my Beloved", "on the holy mountain", 1:16-18), so the author
+knows a written Gospel; it calls Paul's letters, "hard to understand", part of "the other
+scriptures" (3:15-16), whereas Paul himself meant only Jewish scripture by "scripture". 2 Peter
+2:10-22 copies Jude but drops Jude's quotation of Enoch (Jude 14), as if Enochic writings no longer
+counted as scripture. Its apocalyptic is calm: scoffers ask "where is the promise of his coming?";
+"with the Lord one day is like a thousand years" (3:3-10). Martin: apocalyptic "is a political
+ideology", but it can strengthen resistance to Rome or teach people to be quiet.
