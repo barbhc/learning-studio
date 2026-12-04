@@ -790,3 +790,174 @@ four-digit squares to his largest public problem, multiplying two different five
 comfortable and reasonably fast with the phonetic code. The book's two premises: all mental
 calculation skills can be learned by almost anyone, and the key is simplifying every problem into
 easier problems that can be done quickly.
+No problem in the chapter cannot be mastered with the simplification techniques already learned; the
+chapter teaches mainly by illustration, and many embedded problems are from earlier chapters.
+
+## ch8-four-by-one
+Four-digit squares need 4-by-1 problems first, done as two 2-by-1s: 4,867 × 9 = 9 × 4,800 + 9 × 67
+= 43,200 + 603 = 43,803; 2,781 × 4 = 10,800 + 324 = 11,124; 6,718 × 8 = 53,600 + 144 = 53,744;
+4,269 × 5 = 21,000 + 345 = 21,345.
+
+## ch8-four-digit-squares
+4,267²: round down 267 to 4,000 and up to 4,534, multiply 4,534 × 4,000 (a 4-by-1), and add 267².
+After 4,534 × 4 = 18,136, say "Eighteen million…" aloud: the number is always rounded to the nearest
+thousand, so the largest three-digit square left is 500² = 250,000, and since 136,000 is less than
+750,000 the millions digit will not change. Hold 136,000 as the word "damage" (d = 1, m = 3, j = 6;
+three zeros always follow). If you forget the problem, glance at it or ask the audience to repeat it.
+267² = 300 × 234 + 33² = 70,200 + 1,089 = 71,289; he raises fingers for the hundreds digit (2), and
+the last two digits can be recovered by squaring 67 (4,489). Add to damage: 136,000 + 71,289 =
+207,289, so 18,207,289. 8,431²: 8 × 8,862 = 70,896; 896 is above 750 and 431² is more than 400² =
+160,000, so there will be a carry: say "Seventy-one million…"; hold "foppish" (896); 431² = 462 × 400
++ 31² = 184,800 + 961 = 185,761; 896 + 185 = 1,081, say "…81 thousand…761": 71,081,761. 2,753²:
+round up to 3,000, other factor 2,506: double 753 to get 1,506 and take its last three digits, since
+the two numbers add to twice 2,753; 3,000 × 2,506 = 7,518,000; 518 is "light off", below 750 so no
+carry, say "Seven million…"; 247² (the complement of 753) = 294 × 200 + 47² = 58,800 + 2,209 =
+61,009; total 7,579,009.
+
+## ch8-fuller
+Sidebar: Thomas Fuller, born in Africa in 1710, enslaved in Virginia, never educated, taught himself
+to count to 100 and beyond (grains of wheat, seeds of flax, hairs in a cow's tail, 2,872). Challenged
+in old age to compute six sows each having six female pigs a year, all increasing alike, for eight
+years (7⁸ × 6), he answered 34,588,806, correct, within ten minutes. He died in 1790.
+
+## ch8-four-digit-squares-exercises
+Exercise, four-digit squares: 1234², 8639², 5312², 9863², 3618², 2971².
+
+## ch8-three-by-two-factoring
+3-by-2 multiplication: several methods; take a moment to pick the one with the least strain.
+Easiest: a factorable two-digit number. 637 × 56 = 637 × 8 × 7 = 5,096 × 7 = 35,672: a 3-by-1 then a
+4-by-1, no addition and no stored partial results. More than half of two-digit numbers factor into
+numbers 11 and below. 853 × 44 = 853 × 11 × 4 = 9,383 × 4 = 37,532; 853 × 11 is done as (850 + 3) × 11.
+(850 × 11 = 9,350, + 3 × 11 = 33, gives 9,383; 9,383 × 4 = 9,300 × 4 + 83 × 4 = 37,200 + 332.)
+If the two-digit number does not factor into small numbers, try the three-digit one: 76 × 144 =
+76 × 6 × 6 × 4 = 456 × 6 × 4 = 2,736 × 4 = 10,944 (a 2-by-1, a 3-by-1, then a 4-by-1).
+53 × 462 = 53 × 11 × 7 × 6 = 583 × 7 × 6 = 4,081 × 6 = 24,486; with a factor of 11 use the elevens
+method (53 × 11 = 583), so recognize divisibility by 11 (Chapter 4). If the three-digit number
+factors only into a 2-by-1: 83 × 423 = 83 × 47 × 9 = 3,901 × 9 = 35,109 (423 is divisible by 9;
+83 × 47 = 80 × 47 + 3 × 47 = 3,760 + 141).
+
+## ch8-three-by-two-addition
+The addition method, when neither number factors conveniently: 721 × 37 = 720 × 37 + 1 × 37 =
+26,640 + 37 = 26,677 (72 as 9 × 8). It adds a 2-by-2 (times 10) to a 2-by-1, harder than factoring
+because you hold a five-digit number while doing the 2-by-1; here factoring 721 = 103 × 7 is easier:
+37 × 103 × 7 = 3,811 × 7 = 26,677. 732 × 57 = 730 × 57 + 2 × 57 = 41,610 + 114 = 41,724. Sometimes
+break up the two-digit number instead, especially when it ends in 1 or 2: 386 × 51 = 50 × 386 +
+386 = 19,300 + 386 = 19,686 (a 5 times an even number gives an extra 0, so only one digit overlaps).
+835 × 62 = 60 × 835 + 2 × 835 = 50,100 + 1,670 = 51,770.
+
+## ch8-three-by-two-subtraction
+The subtraction method: 629 × 38 = 630 × 38 − 38 = 23,940 − 38 = 23,902 (63 = 9 × 7). 758 × 43 =
+760 × 43 − 2 × 43 = 32,680 − 86 = 32,594; by addition it is 750 × 43 + 8 × 43 = 32,250 + 344. He
+prefers subtraction here: he tries to leave the easiest possible addition or subtraction for the
+end, and would rather subtract 86 than add 344. Also for numbers just below a multiple of 100 or near
+1,000: 293 × 87 = 300 × 87 − 7 × 87 = 26,100 − 609 = 25,491; 988 × 68 = 68,000 − 816 = 67,184
+(12 = 6 × 2); the last three digits come from complements (of 609 − 100 = 509, and of 816).
+Breaking up the two-digit number: 736 × 59 = 60 × 736 − 736 = 44,160 − 736; subtract 1,000 and add
+back the complement 264: 43,424.
+
+## ch8-three-by-two-exercises
+Exercise, 3-by-2 by factoring, addition or subtraction (factoring, when possible, is usually
+easier): 858 × 15, 796 × 19, 148 × 62, 773 × 42, 906 × 46, 952 × 26, 411 × 93, 967 × 51, 484 × 75,
+126 × 87, 157 × 33, 616 × 37, 841 × 72, 361 × 41, 218 × 68, 538 × 53, 817 × 61, 668 × 63,
+499 × 25, 144 × 56, 281 × 44, 988 × 22, 383 × 49. These also appear in later five-digit squares and
+5-by-5 problems: 589 × 87, 286 × 64, 853 × 32, 878 × 24, 423 × 45, 154 × 19, 834 × 34, 545 × 27,
+653 × 69, 216 × 78, 822 × 95.
+
+## ch8-five-digit-squares
+Five-digit squares simplify into a 3-by-2, a two-digit square and a three-digit square. 46,792² =
+(46,000 + 792)², by the distributive law 46² × 1 million + 46 × 792 × 2000 + 792². He starts in the
+middle, getting the hard 3-by-2 out of the way first: 792 × 46 = 800 × 46 − 8 × 46 = 36,800 − 368 =
+36,432; doubled 72,864, stored as "72 Fisher" (864). Then 46² × 1 million = 2,116,000,000: say "Two
+billion…". Add 72 to 116 million for 188 million, but first check for a carry from Fisher (864,000)
+plus 792²: 800² = 640,000 is enough, so say "…189 million…". Square 792 (800 × 784 + 8² = 627,264),
+add 627 to 864 to get 1,491, drop the 1 (already carried): "…491 thousand 264." To keep the last
+three digits he stores the 2 of 264 on fingers and remembers 64 (or squares the last two digits of
+the original number, 92² = 8,464; or uses a word like "nature"). Total 2,189,491,264. 83,522²: order
+83 × 522 × 2,000, then 83² × 1 million, then 522². 522 = 58 × 9, so 83 × 58 × 9 = 4,814 × 9 =
+43,326; doubled 86,652, stored as "86 Julian"; 83² = 6,889: "Six billion…"; 889 + 86 = 975, and
+522² ≈ 270,000 (500 × 540) will not carry with Julian (652,000): "…975 million…"; 522² = 544 × 500 +
+22² = 272,484; add to 652,000: "…924,484." Total 6,975,924,484.
+
+## ch8-five-digit-squares-exercises
+Exercise, five-digit squares: 45,795², 21,231², 58,324², 62,457², 89,854², 76,934².
+
+## ch8-three-by-three-factoring
+3-by-3 multiplication, the last hurdle before 5-by-5. Factoring method (most three-digit numbers do
+not factor into one-digit numbers, but when they do it is not bad): 829 × 288 = 829 × 9 × 8 × 4 =
+7,461 × 8 × 4 = 59,688 × 4 = 238,752, a 3-by-1, a 4-by-1, then a 5-by-1, with nothing to add or
+store. The 5-by-1 splits as 59,000 × 4 + 688 × 4.
+(59,000 × 4 = 236,000; 688 × 4 = 2,752; total 238,752.) Both factorable into 2-by-1s: 513 × 246 =
+57 × 41 × 9 × 6 = 2,337 × 9 × 6 = 21,033 × 6 = 126,198; do the hard 2-by-2 first. Often only one
+factors, giving a 3-by-2-by-1: 526 × 459 = 526 × 51 × 9 = 26,826 × 9 = 241,434 (526 × (50 + 1)).
+A 3-by-2 in disguise: 624 × 435: halve 624 and double 435 to get 312 × 870 = 87 × 52 × 6 × 10 =
+4,524 × 6 × 10 = 271,440.
+
+## ch8-close-together
+Close-together method (introduced in Chapter 0): (z + a)(z + b) = z(z + a + b) + ab, for any z, a,
+b; use it when both numbers are near an easy number z with lots of zeros. 107 × 111 = 100 × 118 +
+7 × 11 = 11,800 + 77 = 11,877; 118 is 107 + 11 or 111 + 7, since (z + a) + b = (z + b) + a.
+109 × 104 = 100 × 113 + 36 = 11,336. 408 × 409 = 400 × 417 + 72 = 166,872. Also for 2-by-2s:
+78 × 73 = 70 × 81 + 24 = 5,694. Both below the base: 396 × 387 = 400 × 383 + (−4)(−13) = 153,200 +
+52 = 153,252; 97 × 94 = 100 × 91 + 18 = 9,118; 79 × 78 = 80 × 77 + 2 = 6,162. Base between them:
+396 × 413 = 400 × 409 − 52 = 163,548 (opposite signs, so subtract). With a 2-by-2 second step:
+621 × 637 = 600 × 658 + 21 × 37 = 394,800 + 777 = 395,577; the first step is itself a reasonable
+estimate, and the method goes from estimate to exact answer. 876 × 853 = 900 × 829 + 24 × 47 =
+746,100 + 1,128 = 747,228. The two numbers multiplied first have the same sum as the originals
+(900 + 829 = 1729 = 876 + 853), so the last two digits of 76 + 53 = 129 give 829. 827 × 761: the sum
+is 1588, so 800 × 788 = 630,400, minus 27 × 39 = 1,053: 629,347.
+If the numbers are not close, sometimes divide one and multiply the other by the same number to
+bring them together: 672 × 157 = 336 × 314 = 300 × 350 + 36 × 14 = 105,000 + 504 = 105,504. When
+the numbers are equal it gives the usual squaring procedure: 347² = 300 × 394 + 47² = 118,200 +
+2,209 = 120,409.
+
+## ch8-three-by-three-addition
+Addition method, when the first two digits of one number are easy: 373 × 641 = 640 × 373 + 373 =
+238,720 + 373 = 239,093 (64 = 8 × 8). 656 × 427 = 420 × 656 + 7 × 656 = 275,520 + 4,592 = 280,112,
+often adding in two steps (+ 4,200, then + 392). These are strenuous, so he looks for a simple last
+computation; here factoring is how he would do it: 656 × 61 × 7 = 40,016 × 7 = 280,112. Simplest:
+one number with a 0 in the middle: 732 × 308 = 300 × 732 + 8 × 732 = 219,600 + 5,856 = 225,456; it
+pays to convert to such a problem (244 × 924 or 366 × 616 become 732 × 308), or use 308 × 366 × 2
+with the closeness of 308 and 366. A toughie: 739 × 443 = 440 × 739 + 3 × 739 = 325,160 + 2,100 +
+117 = 327,377.
+
+## ch8-three-by-three-subtraction
+Subtraction method, when a number rounds up to a convenient number ending in 0: 719 × 247 = 720 ×
+247 − 247 = 177,840 − 247 = 177,593 (247 × 9 × 8 × 10). 538 × 346 = 540 × 346 − 692 = 186,840 −
+692 = 186,148.
+
+## ch8-when-all-else-fails
+The when-all-else-fails method, fool-proof: break the 3-by-3 into a 3-by-1, a 2-by-1 and a 2-by-2,
+summing as you go. These are difficult, especially without seeing the numbers; in his shows the
+problems are written down but all calculation is mental. 851 × 527 = 500 × 851 + 27 × 800 + 27 × 51
+= 425,500 + 21,600 + 1,377 = 448,477. In practice: 5 × 851 = 4,255, + 8 × 27 = 216, gives 4,471,
+times 100 = 447,100 (store 447 as "our rug", the hundreds digit 1 on fingers), + 51 × 27 = 1,377.
+He usually breaks up the larger number so the addition is easier: 923 × 673: 9 × 673 = 6,057,
++ 6 × 23 = 138, = 6,195 ("shut up"), × 100 = 619,500, + 73 × 23 = 1,679, = 621,179.
+
+## ch8-three-by-three-exercises
+Exercise, 3-by-3: 644 × 286, 596 × 167, 853 × 325, 343 × 226, 809 × 527, 942 × 879, 692 × 644,
+446 × 176, 658 × 468, 273 × 138, 824 × 206, 642 × 249, 783 × 589, 871 × 926, 341 × 715, 417 × 298,
+557 × 756, 976 × 878, 765 × 350; embedded in the 5-by-5s: 154 × 423, 545 × 834, 216 × 653,
+393 × 822.
+
+## ch8-five-by-five
+5-by-5, the largest problem: needs 2-by-2s, 2-by-3s, 3-by-3s and the phonetic code. 27,639 × 52,196
+= (27,000 + 639)(52,000 + 196) = (27 × 52) million + [(27 × 196) + (52 × 639)] thousand + 639 × 196.
+Start in the middle with the harder 3-by-2: 52 × 639 = 52 × 71 × 9 = 3,692 × 9 = 33,228, stored as
+"Mom, no knife". Then 27 × 196 = 27 × (200 − 4) = 5,400 − 108 = 5,292; add: 38,520, stored as
+"Movie lines" (38 million, 520 thousand). Then 52 × 27 = 52 × 9 × 3 = 1,404, i.e. 1 billion 404
+million; 404 million will not carry, so say "One billion…". 404 + movie (38) = 442: say "…442
+million…" after peeking ahead: lines is 520,000 and 639 × 196 will not exceed 500,000 (about
+600 × 200 = 120,000), so no carry. 639 × 196 = 639 × 7 × 7 × 4 = 4,473 × 7 × 4 = 31,311 × 4 =
+125,244 (244 could be "nearer"); add to lines (520,000): "…645,244." Total 1,442,645,244. He assumes
+the problem is written down; if not, make a mnemonic for each number (27,639 "neck jump", 52,196
+"lion dopish") and multiply lion × jump, dopish × neck, lion × neck, dopish × jump. Second example,
+79,838 × 45,547: 547 × 79 = 547 × (80 − 1) = 43,760 − 547 = 43,213 ("Rome anatomy"); 838 × 45 =
+838 × 5 × 9 = 4,190 × 9 = 37,710; sum 80,923 ("Face Panama"); 79 × 45 = 79 × 9 × 5 = 711 × 5 =
+3,555: "Three billion…"; 555 + face (80) = 635, but Panama (923) needs only 77,000 to carry and
+838 × 547 will exceed that, so "…636 million…"; 838 × 547 by addition = 540 × 838 + 7 × 800 +
+7 × 38 = 452,520 + 5,600 + 266 = 458,386; 923,000 + 458,386 = 1,381,386; the 1 was already carried:
+"…381 thousand…386." Total 3,636,381,386.
+
+## ch8-five-by-five-exercises
+Exercise, 5-by-5: 65,154 × 19,423; 34,545 × 27,834; 69,216 × 78,653; 95,393 × 81,822.
