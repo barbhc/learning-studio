@@ -12,7 +12,7 @@ import { lessonView, pickKeys } from "../../core/view.ts";
 import { warmupItems } from "../../core/warmup.ts";
 import { createApp } from "../../server/app.ts";
 import { openStore } from "../../server/store.ts";
-import { allContent, tempDir } from "./helpers.ts";
+import { builtContent, tempDir } from "./helpers.ts";
 
 const DAY = "2026-12-03";
 const PORT = 4321;
@@ -42,14 +42,14 @@ const lessonOf = (set: TopicContent[], id: string) => set.flatMap((t) => t.lesso
 
 describe("three lesson types", () => {
   it("L3 the first build ships Mechanism, Story and Literature lessons, and every one passes the content check", () => {
-    const set = allContent();
+    const set = builtContent();
     expect(checkContent(set)).toEqual([]);
     const types = new Set(set.flatMap((t) => t.lessons.map((l) => l.type)));
     for (const ty of ["mechanism", "story", "literature"]) expect(types).toContain(ty);
   });
 
   it("S3 each type pins its own anchor: the path strip for Story, the system picture for Mechanism", () => {
-    const set = allContent();
+    const set = builtContent();
     for (const l of set.flatMap((t) => t.lessons)) {
       const anchor = allBlocks(l).find((b) => b.id === l.anchor)!;
       expect(ANCHOR_BLOCKS[l.type]).toContain(anchor.block);
@@ -59,7 +59,7 @@ describe("three lesson types", () => {
   });
 
   it("S4 no right answer for a Sorter, a What if or a Debate reaches the page before she picks", () => {
-    const set = allContent();
+    const set = builtContent();
     for (const id of ["creation-eden", "sewers-slope-pumps"]) {
       const l = lessonOf(set, id);
       const page = JSON.stringify(lessonView(l));
@@ -74,7 +74,7 @@ describe("three lesson types", () => {
   });
 
   it("S6 a Debate names at least two views, and the check refuses one that names only one", () => {
-    const set = allContent();
+    const set = builtContent();
     const bad = structuredClone(set);
     const l = bad.find((t) => t.topic.id === "bible")!.lessons.find((x) => x.id === "creation-eden")!;
     const d = l.explore.find((b) => b.id === "days")!;
@@ -84,7 +84,7 @@ describe("three lesson types", () => {
   });
 
   it("L5 a lesson may borrow one block from another type, and no more", () => {
-    const set = allContent();
+    const set = builtContent();
     const sewers = lessonOf(set, "sewers-slope-pumps");
     expect(sewers.borrowed).toHaveLength(1);
     expect(sewers.borrowed![0]!.block).toBe("Timeline"); // a Story block in a Mechanism lesson
@@ -94,7 +94,7 @@ describe("three lesson types", () => {
   });
 
   it("A1 every new source is read in full or says why not, and every Facts figure is in its claim's words", () => {
-    const set = allContent();
+    const set = builtContent();
     const bad = structuredClone(set);
     const l = bad.find((t) => t.topic.id === "wastewater")!.lessons[0]!;
     const f = l.explore.find((b) => b.block === "Facts")!;
@@ -106,7 +106,7 @@ describe("three lesson types", () => {
 
 describe("warm-ups", () => {
   it("S9 the first lesson on a path has no warm-up; the next lesson opens with two one-tap questions from the one before", () => {
-    const set = allContent();
+    const set = builtContent();
     const t = set.find((x) => x.topic.id === "bible")!;
     const r = approvedAll(set);
     const eden = lessonOf(set, "creation-eden");
@@ -121,7 +121,7 @@ describe("warm-ups", () => {
   });
 
   it("S9 over the server, a warm-up arrives without its answer, and her first tap is kept and revealed", async () => {
-    const set = allContent();
+    const set = builtContent();
     const store = openStore({ dir: tempDir(), timeZone: "America/Los_Angeles", now: () => new Date(`${DAY}T20:00:00Z`) });
     store.update((r) => {
       Object.assign(r.approvals, approvedAll(set).approvals);
@@ -149,7 +149,7 @@ describe("warm-ups", () => {
 
 describe("two topics take turns", () => {
   it("T4 up to two topics are active, and the new lesson alternates between them", () => {
-    const set = allContent();
+    const set = builtContent();
     const r = approvedAll(set);
     expect(r.settings.activeLimit).toBe(2);
     expect(turnTopics(set, r).map((t) => t.topic.id)).toHaveLength(2);
@@ -162,7 +162,7 @@ describe("two topics take turns", () => {
   });
 
   it("T4 a paused topic offers nothing, and its place goes to the other", () => {
-    const set = allContent();
+    const set = builtContent();
     const r = approvedAll(set);
     topicState(r, "bible").placement = "paused";
     const plan = buildToday(set, r, DAY);
@@ -172,7 +172,7 @@ describe("two topics take turns", () => {
   });
 
   it("T4 over the server, activating a third topic is refused until one is paused", async () => {
-    const set = allContent();
+    const set = builtContent();
     const third = structuredClone(set[0]!);
     third.topic.id = "third";
     set.push(third);
@@ -194,7 +194,7 @@ describe("two topics take turns", () => {
 
 describe("changing today's lesson", () => {
   function server() {
-    const set = allContent();
+    const set = builtContent();
     const store = openStore({ dir: tempDir(), timeZone: "America/Los_Angeles", now: () => new Date(`${DAY}T20:00:00Z`) });
     store.update((r) => void Object.assign(r.approvals, approvedAll(set).approvals), 0);
     const app = createApp({ store, content: () => set, port: PORT });
@@ -232,7 +232,7 @@ describe("changing today's lesson", () => {
   });
 
   it("T5 once today's lesson is finished, a second one is offered, not counted in the day's minutes", () => {
-    const set = allContent();
+    const set = builtContent();
     const r = approvedAll(set);
     const first = pickLesson(set, r, DAY).lesson!;
     finish(set, r, first.t.topic.id, first.lessonId, DAY);

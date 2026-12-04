@@ -213,3 +213,27 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 @media (max-width: 640px) { .calendar li { grid-template-columns: 1fr; gap: 4px; } }
 .flag { border-left: 3px solid var(--bad); padding-left: 12px; }
 .flagged { list-style: none; margin: 0; padding: 0; }
+
+/* Skill blocks (L4): the tape, step-by-step practice and typed answers */
+.tape { display: flex; flex-direction: column; gap: 8px; }
+.tape-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.tape-row { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; justify-content: space-between; padding: 8px 12px; border-left: 3px solid var(--line); background: var(--tint); border-radius: 0 var(--radius) var(--radius) 0; }
+.tape-row.final { border-left-color: var(--good); }
+.tape-sum { font-family: var(--font-mono); font-size: var(--t-lead); font-variant-numeric: tabular-nums; }
+.tape-row.final .tape-sum { font-weight: 600; color: var(--good); }
+.tape-note { font-family: var(--font-mono); font-size: var(--t-small); color: var(--muted); }
+.held { display: flex; gap: 4px; margin-top: 6px; }
+.held i { display: block; width: 8px; height: 8px; border-radius: 50%; background: var(--water); }
+.say { font-style: italic; }
+.problem { font-family: var(--font-mono); font-size: var(--t-h2); font-variant-numeric: tabular-nums; font-weight: 600; }
+.practice { display: grid; grid-template-columns: 1fr; gap: var(--gap); align-items: start; }
+@media (min-width: 900px) { .practice { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.num-step { display: grid; grid-template-columns: minmax(0, max-content) 7em 1.6em; justify-content: start; gap: 10px 16px; align-items: center; }
+.num-step label { font-family: var(--font-mono); font-variant-numeric: tabular-nums; min-width: 9em; }
+.numin { width: 100%; min-height: var(--target); padding: 8px 12px; font-family: var(--font-mono); font-size: var(--t-lead); text-align: right; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
+.numin.ok { border-color: var(--good); border-width: 2px; }
+.numin.no { border-color: var(--bad); border-width: 2px; }
+.numin:disabled { opacity: 1; color: var(--ink); }
+.mark { font-weight: 700; text-align: center; }
+.mark.ok { color: var(--good); }
+.mark.no { color: var(--bad); }

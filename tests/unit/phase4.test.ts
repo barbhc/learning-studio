@@ -7,7 +7,7 @@ import { topicStage } from "../../core/stage.ts";
 import type { HomePayload, TopicPayload, Unanswered } from "../../core/view.ts";
 import { createApp } from "../../server/app.ts";
 import { openStore } from "../../server/store.ts";
-import { allContent, tempDir } from "./helpers.ts";
+import { builtContent, tempDir } from "./helpers.ts";
 
 const DAY = "2026-12-03";
 const PORT = 4321;
@@ -28,7 +28,7 @@ function asked(set: TopicContent[]) {
   return t;
 }
 
-function server(set = allContent(), seed?: (r: LearnerRecord) => void) {
+function server(set = builtContent(), seed?: (r: LearnerRecord) => void) {
   const store = openStore({ dir: tempDir(), timeZone: "America/Los_Angeles", now: () => new Date(`${DAY}T20:00:00Z`) });
   if (seed) store.update((r) => void seed(r), 0);
   const app = createApp({ store, content: () => set, port: PORT });
@@ -51,7 +51,7 @@ describe("the plan", () => {
   });
 
   it("A4 a topic she asked for opens nothing until she accepts its plan, and a new revision comes back to her", async () => {
-    const set = allContent();
+    const set = builtContent();
     const t = asked(set);
     const s = server(set, (r) => approve(r, t));
     const lesson = t.lessons[0]!;
@@ -78,7 +78,7 @@ describe("the plan", () => {
 
 describe("sources", () => {
   it("A2 approval is per topic, and a later lesson that needs a new source waits on that source alone", () => {
-    const set = allContent();
+    const set = builtContent();
     const t = set.find((x) => x.topic.id === "wastewater")!;
     const r = emptyRecord(DAY, "America/Los_Angeles");
     expect(topicStage(t, r)).toEqual({ stage: "sources", waiting: 6 });
@@ -98,7 +98,7 @@ describe("sources", () => {
   });
 
   it("A3 a claim may rest only on a source that was read in full and has its notes", () => {
-    const set = allContent();
+    const set = builtContent();
     const bad = structuredClone(set);
     const t = bad.find((x) => x.topic.id === "wastewater")!;
     t.topic.sources.find((s) => s.id === "pe-pump")!.readInFull = false;
@@ -111,7 +111,7 @@ describe("sources", () => {
 
 describe("placement and pace", () => {
   it("A6 adding a third topic while two are active: park it in Up next, or pause one in the same step", async () => {
-    const set = allContent();
+    const set = builtContent();
     const third = structuredClone(set[0]!);
     third.topic.id = "third";
     set.push(third);
@@ -129,7 +129,7 @@ describe("placement and pace", () => {
   });
 
   it("A7 the check with her record fails when more than two lessons are written ahead of her", () => {
-    const set = allContent();
+    const set = builtContent();
     const t = set.find((x) => x.topic.id === "wastewater")!;
     const r = emptyRecord(DAY, "America/Los_Angeles");
     approve(r, t);
@@ -149,7 +149,7 @@ describe("placement and pace", () => {
 
 describe("after a lesson", () => {
   it("A8 she gives a one-tap verdict with an optional note, at the end, and can change it", async () => {
-    const set = allContent();
+    const set = builtContent();
     const s = server(set, (r) => approve(r, set.find((t) => t.topic.id === "wastewater")!));
     const act = (action: unknown) => s.post("/api/lessons/wastewater/sewers-slope-pumps/progress", { action });
     expect((await act({ kind: "verdict", verdict: "worked" })).status).toBe(400); // not at the end yet
@@ -168,7 +168,7 @@ describe("after a lesson", () => {
 
   it("S10 a question Ask could not answer is kept as a possible topic, and she can put it on her list", async () => {
     const question = "Who decides where a new pump station goes?";
-    const s = server(allContent(), (r) => {
+    const s = server(builtContent(), (r) => {
       topicState(r, "wastewater").asked.push({ on: DAY, lessonId: "sewers-slope-pumps", question, covered: false });
       topicState(r, "wastewater").asked.push({ on: DAY, lessonId: "sewers-slope-pumps", question: "What is a force main?", covered: true });
     });

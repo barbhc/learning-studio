@@ -1,4 +1,5 @@
 import { lessonAvailability } from "./gate.ts";
+import { isDrill, problemOf, work } from "./drills.ts";
 import { INTERACTIVES } from "./interactives.ts";
 import { passageHas } from "./notes.ts";
 import { writtenAhead } from "./stage.ts";
@@ -81,6 +82,8 @@ export function blockClaims(b: Block): Claim[] {
       return b.props.reason;
     case "Facts":
       return [...b.props.facts.map((f) => f.claim), ...(b.props.note ? [b.props.note] : [])];
+    case "WorkedExample":
+      return [b.props.say];
     default:
       return [];
   }
@@ -137,7 +140,6 @@ export function checkContent(set: TopicContent[], opts: CheckOptions = {}): stri
       const l = lessons.find((x) => x.id === p.lessonId);
       if ((p.stage === "drafted" || p.stage === "ready") && !l) errors.push(`${T}: path lesson ${p.lessonId} is ${p.stage} but has no lesson file`);
       if (l && l.type !== p.type) errors.push(`${T}: lesson ${l.id} is type ${l.type} but the path says ${p.type}`);
-      if (p.stage === "ready" && p.type === "skill") errors.push(`${T}: lesson ${p.lessonId} is a Skill lesson marked ready before Skill blocks exist`);
     }
 
     // review entries are keyed by item id within a topic, so an id is used once per topic
@@ -319,6 +321,17 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
       case "Facts":
         for (const f of b.props.facts) if (!normalise(f.claim.text).includes(normalise(f.big))) errors.push(`${L}: ${B}: the figure "${f.big}" is not in the words of claim ${f.claim.id}`);
         break;
+      case "WorkedExample":
+        if (!isDrill(b.props.drill)) errors.push(`${L}: ${B} names drill ${b.props.drill}, which is not registered`);
+        else {
+          // the example's final answer must be in the words she is told to say
+          const ans = String(work({ drill: b.props.drill, a: b.props.a, b: b.props.b }).answer);
+          if (!new RegExp(`\\b${ans}\\b`).test(b.props.say.text)) errors.push(`${L}: ${B}: the answer ${ans} is not in the words of claim ${b.props.say.id}`);
+        }
+        break;
+      case "Practice":
+        for (const lv of b.props.levels) if (!isDrill(lv.drill)) errors.push(`${L}: ${B} names drill ${lv.drill}, which is not registered`);
+        break;
       case "WorkingModel": {
         const reg = INTERACTIVES[b.props.interactive];
         if (!reg) {
@@ -348,7 +361,13 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
     if (!spot) errors.push(`${I} points at block ${it.spot.block}, which does not exist`);
     else if (it.spot.item && !spotsIn(spot).includes(it.spot.item)) errors.push(`${I} points at ${it.spot.item} in ${it.spot.block}, which does not exist`);
     const n = it.options?.length ?? 0;
-    if (it.form === "explain") {
+    if (it.form !== "exercise" && it.drill) errors.push(`${I}: only an exercise item names a drill`);
+    if (it.form === "exercise") {
+      if (!it.drill || !isDrill(it.drill)) errors.push(`${I}: an exercise item needs a registered drill`);
+      else problemOf(it.drill, "check"); // a drill that cannot make a problem throws here, not in front of her
+      if (it.answer !== null) errors.push(`${I}: an exercise item's answer is worked out by its drill, so it is null`);
+      if (it.options) errors.push(`${I}: an exercise item has no options; she types the answer`);
+    } else if (it.form === "explain") {
       if (it.answer !== null) errors.push(`${I}: an explain item has no marked answer`);
     } else if (it.form === "order") {
       const a = Array.isArray(it.answer) ? it.answer : [];

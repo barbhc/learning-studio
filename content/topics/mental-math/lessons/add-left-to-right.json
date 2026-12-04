@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "id": "add-left-to-right",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Adding from Left to Right",
+  "summary": "Add two- and three-digit numbers in your head by starting with the biggest part, so each step leaves a smaller, easier problem.",
+  "minutes": 20,
+  "goals": [
+    "Add two- and three-digit numbers in your head, left to right",
+    "Say the running totals so you keep your place",
+    "Use a round number when the second number is just under one"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "cornell-mec"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "Try it cold, in your head: 68 + 45.",
+      "options": [
+        "103",
+        "113",
+        "123"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "68 + 45: add 40 to get 108, then add 5: 113.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch1-two-digit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-way",
+      "prompt": "Which way is easier for adding in your head?",
+      "options": [
+        "From the right, as on paper, so the carries come out right",
+        "From the left, with the biggest part first",
+        "It makes no difference in your head"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "why",
+          "kind": "context",
+          "text": "On paper we work right to left, which produces the answer backward and is what makes mental math hard. Working left to right starts with the most significant digits, the way we read and say numbers.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch1-why-left-to-right"
+            }
+          ]
+        },
+        {
+          "id": "estimate",
+          "kind": "context",
+          "text": "For an estimate, knowing the answer is a little over 1200 matters more than knowing it ends in 8.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch1-why-left-to-right"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: each line is a smaller problem",
+        "drill": "add-three",
+        "a": 538,
+        "b": 327,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud, the way Benjamin practises: 538 plus 327 is 838 plus 27 is 858 plus 7 is 865.",
+          "cite": [],
+          "basedOn": [
+            "three",
+            "hear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "break",
+      "block": "Claims",
+      "props": {
+        "heading": "Break it up",
+        "claims": [
+          {
+            "id": "simplify",
+            "kind": "context",
+            "text": "Break the problem into smaller parts. Benjamin calls this the key to almost every method in his book: simplify, simplify, simplify.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-simplify"
+              }
+            ]
+          },
+          {
+            "id": "two",
+            "kind": "context",
+            "text": "67 + 28: add 20 to get 87, then add 8 to get 95. Nothing needs writing down.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-two-digit"
+              }
+            ]
+          },
+          {
+            "id": "cornell45",
+            "kind": "context",
+            "text": "45 + 32 is 45 + 30 + 2. Try to see only the running totals, 45, 75, 77, rather than repeating every step.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "addition-left-to-right"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "biggest",
+      "block": "Claims",
+      "props": {
+        "heading": "Biggest part first",
+        "claims": [
+          {
+            "id": "three",
+            "kind": "context",
+            "text": "538 + 327: add 300 (838 + 27), add 20 (858 + 7), add 7: 865. Keep simplifying until you are adding one digit.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-three-digit"
+              }
+            ]
+          },
+          {
+            "id": "held",
+            "kind": "context",
+            "text": "538 + 327 means holding six digits; 838 + 27 needs five and 858 + 7 only four. As you simplify, the problem gets easier.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-three-digit"
+              }
+            ]
+          },
+          {
+            "id": "hear",
+            "kind": "context",
+            "text": "Benjamin hears the numbers rather than sees them: 858 plus 634 is 1458 plus 34 is 1488 plus 4 is 1492. Saying the running totals keeps your place. He suggests practising out loud at first.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-hear"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shortcuts",
+      "block": "Claims",
+      "props": {
+        "heading": "Shortcuts",
+        "claims": [
+          {
+            "id": "roundup",
+            "kind": "context",
+            "text": "759 + 496 carries at every step. Adding 500 is easier: 1259, then take away the extra 4, giving 1255.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-round-up"
+              }
+            ]
+          },
+          {
+            "id": "roundup2",
+            "kind": "context",
+            "text": "The same idea for small numbers: to add 8, add 10 and take away 2; 43 + 8 is 43 + 10 − 2 = 51.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "addition-round"
+              }
+            ]
+          },
+          {
+            "id": "switch",
+            "kind": "context",
+            "text": "Break up the second number, and do it the same way every time so you never stop to decide. When the second number is much simpler, switch them: 207 + 528 becomes 528 + 207, then 728 + 7 = 735.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-switch"
+              }
+            ]
+          },
+          {
+            "id": "zeros",
+            "kind": "context",
+            "text": "Numbers ending in 0 are common. 3240 + 72: since 40 + 72 passes 100, the answer is 33 hundred and something; 40 + 72 = 112, so 3312.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-four-digit"
+              }
+            ]
+          },
+          {
+            "id": "memory",
+            "kind": "context",
+            "text": "Most people can hold only about seven or eight digits at a time, so a three-digit number plus a four-digit one is about the largest sum to try without aids.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-four-digit"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "expansion",
+            "kind": "context",
+            "text": "A number is a sum of its places: 246 is 2 × 100 + 4 × 10 + 6.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "intro"
+              }
+            ]
+          },
+          {
+            "id": "whyreason",
+            "kind": "reasoning",
+            "text": "So 327 is 300 + 20 + 7, and adding it in three parts gives the same total as adding it at once. Going biggest part first means each running total is already close to the answer.",
+            "cite": [],
+            "basedOn": [
+              "expansion",
+              "three"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "add-two",
+            "name": "Two-digit",
+            "note": "Two-digit sums, usually with a carry."
+          },
+          {
+            "drill": "add-three",
+            "name": "Three-digit",
+            "note": "Three-digit sums: hundreds, then tens, then ones."
+          },
+          {
+            "drill": "add-round",
+            "name": "Round up",
+            "note": "The second number is just under a round hundred."
+          },
+          {
+            "drill": "add-zeros",
+            "name": "Ends in 0",
+            "note": "A four-digit number ending in 0, plus a three-digit number."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "add-rb-1",
+      "form": "exercise",
+      "drill": "add-two",
+      "prompt": "Add it in your head, left to right, and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "two"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "add-rb-2",
+      "form": "exercise",
+      "drill": "add-three",
+      "prompt": "Add it in your head, left to right, and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "three"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "add-rb-3",
+      "form": "exercise",
+      "drill": "add-three",
+      "prompt": "Add it in your head, left to right, and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "three"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "add-rb-4",
+      "form": "exercise",
+      "drill": "add-round",
+      "prompt": "Add it in your head, left to right, and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "roundup"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "add-rb-5",
+      "form": "exercise",
+      "drill": "add-zeros",
+      "prompt": "Add it in your head, left to right, and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "zeros"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "add-q-1",
+      "form": "choice",
+      "prompt": "When you only need a rough answer, why does starting from the left help?",
+      "options": [
+        "You make fewer mistakes with carrying",
+        "You get the biggest part of the answer first",
+        "The last digit is the most important"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "estimate"
+        },
+        {
+          "see": "why"
+        }
+      ],
+      "spot": {
+        "block": "biggest"
+      }
+    },
+    {
+      "id": "add-q-2",
+      "form": "choice",
+      "prompt": "538 + 327 becomes 838 + 27, then 858 + 7. Why is each line easier than the one before?",
+      "options": [
+        "The numbers get smaller",
+        "There are fewer digits to hold in your head",
+        "You stop needing to carry"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "held"
+        }
+      ],
+      "spot": {
+        "block": "biggest"
+      }
+    },
+    {
+      "id": "add-q-3",
+      "form": "choice",
+      "prompt": "For 759 + 496, why might you add 500 and then take away 4?",
+      "options": [
+        "Left to right would mean a carry at every step",
+        "496 can't be broken into parts",
+        "It gives a closer estimate"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "roundup"
+        }
+      ],
+      "spot": {
+        "block": "shortcuts"
+      }
+    },
+    {
+      "id": "add-q-4",
+      "form": "choice",
+      "prompt": "For 3240 + 72, how can you know it is 33 hundred and something before finishing?",
+      "options": [
+        "Because 72 is less than 100",
+        "Because 40 + 72 goes past 100",
+        "Because 3240 ends in 0"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "zeros"
+        }
+      ],
+      "spot": {
+        "block": "shortcuts"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd add 623 + 159 in your head, and why you'd start from the left.",
+    "checklist": [
+      "Did I add the hundreds first, then the tens, then the ones?",
+      "Did I give the running totals: 723, 773, 782?",
+      "Did I say why the left helps: the biggest part comes first and there are fewer digits to hold?"
+    ],
+    "keyPoints": [
+      "three",
+      "held",
+      "hear",
+      "why"
+    ]
+  },
+  "review": {
+    "use": [
+      "add-rb-2",
+      "add-q-2",
+      "add-rb-4",
+      "add-rb-5",
+      "add-q-3"
+    ],
+    "extra": [
+      {
+        "id": "add-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you add two three-digit numbers in your head, and why start from the left?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "three"
+          },
+          {
+            "see": "why"
+          }
+        ],
+        "spot": {
+          "block": "biggest"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "id": "subtract-and-complements",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Subtracting with Complements",
+  "summary": "Subtract in your head from the left, and when a problem would need borrowing, take away a round number and add back its complement.",
+  "minutes": 20,
+  "goals": [
+    "Subtract two- and three-digit numbers in your head, left to right",
+    "Find how far a number is from 100 at a glance",
+    "Turn a hard subtraction into a round subtraction and an easy addition"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "cornell-mec"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "Try it cold, in your head: 81 − 37.",
+      "options": [
+        "34",
+        "44",
+        "54"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "81 − 37: 7 is bigger than 1, so round 37 up to 40. 81 − 40 = 41, then add back 3: 44.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch1-borrow-rule"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-comp",
+      "prompt": "How far is 68 from 100?",
+      "options": [
+        "42",
+        "32",
+        "22"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-comp-r",
+          "kind": "context",
+          "text": "68 + 32 makes 100, so 32 is how far 68 is from 100. The first digits add to 9 and the last digits to 10.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch1-complements"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: overshoot, then add back the complement",
+        "drill": "sub-three",
+        "a": 725,
+        "b": 468,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 725 minus 500 is 225, plus 32 is 257.",
+          "cite": [],
+          "basedOn": [
+            "compsub"
+          ]
+        }
+      }
+    },
+    {
+      "id": "left",
+      "block": "Claims",
+      "props": {
+        "heading": "Still from the left",
+        "claims": [
+          {
+            "id": "intro",
+            "kind": "context",
+            "text": "Adding is easier than subtracting for most people, but if you keep working from the left and breaking problems into simpler parts, subtraction becomes almost as easy.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-subtraction-intro"
+              }
+            ]
+          },
+          {
+            "id": "two",
+            "kind": "context",
+            "text": "86 − 25: subtract 20 (66), then subtract 5: 61. Simplify until you are taking away one digit.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-two-digit-subtraction"
+              }
+            ]
+          },
+          {
+            "id": "cornell92",
+            "kind": "context",
+            "text": "92 − 36 from the left: 92 − 30 = 62, then 62 − 6 = 56.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "subtraction-left-to-right"
+              }
+            ]
+          },
+          {
+            "id": "nob",
+            "kind": "context",
+            "text": "958 − 417 needs no borrowing, because each digit of 417 is smaller than the one above it, so go place by place: 558 − 17, 548 − 7, 541.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-three-digit-subtraction"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "round",
+      "block": "Claims",
+      "props": {
+        "heading": "Round up, add back",
+        "claims": [
+          {
+            "id": "borrow",
+            "kind": "context",
+            "text": "The rule: if a two-digit subtraction would need borrowing, round the second number up to a multiple of ten, subtract that, then add back the difference. 54 − 28: 8 is bigger than 4, so take away 30 (24) and add back 2: 26.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-borrow-rule"
+              }
+            ]
+          },
+          {
+            "id": "cornell48",
+            "kind": "context",
+            "text": "To subtract 48, subtract 50 and add 2.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "subtraction-round"
+              }
+            ]
+          },
+          {
+            "id": "close100",
+            "kind": "context",
+            "text": "747 − 598: subtract 600 (147), then add back 2: 149. And 853 − 692: subtract 700 (153), which took away 8 too many, so add 8: 161.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-three-digit-subtraction"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "complements",
+      "block": "Claims",
+      "props": {
+        "heading": "Complements",
+        "claims": [
+          {
+            "id": "comp",
+            "kind": "context",
+            "text": "A number's complement is how far it is from 100: 43 for 57, 32 for 68. The first digits add to 9 and the last digits add to 10. For 37: 3 needs 6 to make 9, and 7 needs 3 to make 10, so 63.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-complements"
+              }
+            ]
+          },
+          {
+            "id": "compleft",
+            "kind": "context",
+            "text": "Complements are found from left to right, like everything else here. Numbers ending in 0 are the exception (30 + 70 = 100), and those are simple.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-complements"
+              }
+            ]
+          },
+          {
+            "id": "compsub",
+            "kind": "context",
+            "text": "725 − 468: subtract 500 (225). 468 is as far from 500 as 68 is from 100, and the complement of 68 is 32, so add 32: 257.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-complements-subtraction"
+              }
+            ]
+          },
+          {
+            "id": "four",
+            "kind": "context",
+            "text": "A four-digit number is not much harder. 1246 − 579: subtract 600 (646), then add back the complement of 79, which is 21: 667.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch1-complements-subtraction"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "expansion",
+            "kind": "context",
+            "text": "A number is a sum of its places: 246 is 2 × 100 + 4 × 10 + 6.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "intro"
+              }
+            ]
+          },
+          {
+            "id": "why9",
+            "kind": "reasoning",
+            "text": "So when the first digits add to 9 and the last digits to 10, the pair makes 9 tens plus 10 ones: 90 + 10 = 100. That is why 57 and 43 are complements.",
+            "cite": [],
+            "basedOn": [
+              "expansion",
+              "comp"
+            ]
+          },
+          {
+            "id": "whyback",
+            "kind": "reasoning",
+            "text": "Taking away 500 instead of 468 takes away 32 too many, and 500 − 468 is the same as 100 − 68 because both numbers share the 400. Adding the complement back puts the extra 32 back.",
+            "cite": [],
+            "basedOn": [
+              "compsub"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "comp-100",
+            "name": "Complements",
+            "note": "How far is the number from 100?"
+          },
+          {
+            "drill": "sub-two",
+            "name": "Two-digit",
+            "note": "Two-digit problems that would need borrowing."
+          },
+          {
+            "drill": "sub-places",
+            "name": "No borrowing",
+            "note": "Every digit below is smaller than the one above it."
+          },
+          {
+            "drill": "sub-three",
+            "name": "Three-digit",
+            "note": "Three-digit problems that would need borrowing."
+          },
+          {
+            "drill": "sub-four",
+            "name": "Four-digit",
+            "note": "A three-digit number from a four-digit one."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "sub-rb-1",
+      "form": "exercise",
+      "drill": "comp-100",
+      "prompt": "Type the complement: how far the number is from 100.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "comp"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "sub-rb-2",
+      "form": "exercise",
+      "drill": "sub-two",
+      "prompt": "Subtract it in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "borrow"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "sub-rb-3",
+      "form": "exercise",
+      "drill": "sub-three",
+      "prompt": "Subtract it in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "compsub"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "sub-rb-4",
+      "form": "exercise",
+      "drill": "sub-three",
+      "prompt": "Subtract it in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "compsub"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "sub-rb-5",
+      "form": "exercise",
+      "drill": "sub-four",
+      "prompt": "Subtract it in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "four"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sub-q-1",
+      "form": "choice",
+      "prompt": "For 54 − 28, why round 28 up to 30?",
+      "options": [
+        "30 is closer to 54",
+        "Taking away 28 would need borrowing; taking away 30 doesn't",
+        "It gives an estimate, not the exact answer"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "borrow"
+        }
+      ],
+      "spot": {
+        "block": "round"
+      }
+    },
+    {
+      "id": "sub-q-2",
+      "form": "choice",
+      "prompt": "Why do the first digits of a number and its complement add to 9, not 10?",
+      "options": [
+        "Because the last digits already make 10, which carries one more ten",
+        "Because complements only work for odd numbers",
+        "It's a coincidence of these examples"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "comp"
+        },
+        {
+          "see": "why9"
+        }
+      ],
+      "spot": {
+        "block": "complements"
+      }
+    },
+    {
+      "id": "sub-q-3",
+      "form": "choice",
+      "prompt": "958 − 417 is done place by place, but 747 − 598 is not. Why?",
+      "options": [
+        "958 is bigger",
+        "958 − 417 needs no borrowing, while 598 is just under 600",
+        "Three-digit problems always need complements"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "nob"
+        },
+        {
+          "see": "close100"
+        }
+      ],
+      "spot": {
+        "block": "left"
+      }
+    },
+    {
+      "id": "sub-q-4",
+      "form": "choice",
+      "prompt": "For 1246 − 579, after taking away 600, what do you add back, and why?",
+      "options": [
+        "79, the last two digits",
+        "21, because 579 is 21 short of 600",
+        "100, to undo the rounding"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "four"
+        },
+        {
+          "see": "whyback"
+        }
+      ],
+      "spot": {
+        "block": "complements"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd work out 821 − 259 in your head, and why complements help.",
+    "checklist": [
+      "Did I take away 300 first, giving 521?",
+      "Did I add back the complement of 59, which is 41, giving 562?",
+      "Did I say why: 259 is as far from 300 as 59 is from 100?"
+    ],
+    "keyPoints": [
+      "borrow",
+      "compsub",
+      "whyback",
+      "comp"
+    ]
+  },
+  "review": {
+    "use": [
+      "sub-rb-3",
+      "sub-q-2",
+      "sub-rb-1",
+      "sub-rb-2",
+      "sub-rb-5",
+      "sub-q-4"
+    ],
+    "extra": [
+      {
+        "id": "sub-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you take a three-digit number from another in your head when it would need borrowing?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "compsub"
+          },
+          {
+            "see": "whyback"
+          }
+        ],
+        "spot": {
+          "block": "complements"
+        }
+      }
+    ]
+  }
+}

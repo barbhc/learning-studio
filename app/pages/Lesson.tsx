@@ -11,6 +11,7 @@ import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
 import { SuggestionCard } from "../components/Suggestions.tsx";
+import { ExerciseAnswer } from "../components/SkillBlocks.tsx";
 import { PathStrip, type Live } from "../components/StoryBlocks.tsx";
 import { Warmups } from "../components/Warmups.tsx";
 
@@ -29,6 +30,17 @@ const NAMES: Record<Shown, string> = {
 const EXPLORE_INTROS: Record<string, string> = {
   mechanism: "The system stays pinned above while you try it: change one thing at a time and see what follows.",
   story: "The path stays pinned above. Line up the passages, weigh the readings, and pick your own before you see the views.",
+  skill: "Work each problem step by step. The app marks every step, then shows the model beside your answers.",
+};
+/** What each step is called, where a lesson type calls it something else. */
+const TYPE_NAMES: Partial<Record<string, Partial<Record<Shown, string>>>> = { skill: { explore: "Practice" } };
+/** What each step asks, where a lesson type asks something else. */
+const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
+  skill: {
+    guess: "Try it cold, before any teaching. Being wrong now makes the method stick later.",
+    learn: "The method, from the sources, with the worked example kept in view.",
+    rebuild: "No steps shown this time. Do each one in your head, saying the running totals, and type only the answer.",
+  },
 };
 const INTROS: Record<Shown, string> = {
   guess: "Commit to a guess on each before any teaching. Being wrong now makes the answer stick later.",
@@ -126,6 +138,7 @@ export function LessonPage() {
     );
 
   const { lesson, progress } = data;
+  const name = (s: Shown) => TYPE_NAMES[lesson.type]?.[s] ?? NAMES[s];
   const finished = !!progress?.finishedOn;
   const reached = progress ? (progress.reached === "done" ? "record" : progress.reached) : "guess";
   const spotStep = spotStepOf(data, spot.block, reached as Shown);
@@ -172,7 +185,7 @@ export function LessonPage() {
                 onClick={() => go(s)}
               >
                 <span className="n">{i + 1}</span>
-                {NAMES[s]}
+                {name(s)}
               </button>
             </li>
           ))}
@@ -185,8 +198,8 @@ export function LessonPage() {
         )}
 
         <section aria-labelledby="h-step" className="stack">
-          <h2 id="h-step">{NAMES[current]}</h2>
-          <p className="muted">{(current === "explore" && EXPLORE_INTROS[lesson.type]) || INTROS[current]}</p>
+          <h2 id="h-step">{name(current)}</h2>
+          <p className="muted">{(current === "explore" && EXPLORE_INTROS[lesson.type]) || TYPE_INTROS[lesson.type]?.[current] || INTROS[current]}</p>
           {(current === "learn" || current === "explore") && <PinnedSystem data={data} act={act} focus={spot.item} />}
           <StepBody step={current} data={data} act={act} finished={finished} focus={spot.item} />
         </section>
@@ -205,7 +218,7 @@ export function LessonPage() {
           <div className="step-nav">
             {next ? (
               <button type="button" className="btn" disabled={!canNext} onClick={() => go(next)}>
-                Next: {NAMES[next]}
+                Next: {name(next)}
               </button>
             ) : null}
             {current === "guess" && !guessesDone && <span className="muted small">Make every guess first.</span>}
@@ -248,7 +261,7 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
   };
   const blocks = (list: typeof lesson.learn) =>
     list
-      .filter((b) => b.block !== "PathStrip" && !(b.block === "SystemPicture" && b.id === lesson.anchor)) // pinned instead
+      .filter((b) => b.block !== "PathStrip" && !((b.block === "SystemPicture" || b.block === "WorkedExample") && b.id === lesson.anchor)) // pinned instead
       .map((b) => (
         <BlockView
           key={b.id}
@@ -347,7 +360,16 @@ function Items({ items, data, act, serif = false, finished }: { items: ItemView[
             ) : (
               <p className="verdict">{it.prompt}</p>
             )}
-            {it.form === "order" ? (
+            {it.form === "exercise" && it.problem ? (
+              <ExerciseAnswer
+                id={it.id}
+                problem={it.problem}
+                picked={typeof a?.choice === "number" ? a.choice : undefined}
+                answer={typeof ans === "number" ? ans : undefined}
+                disabled={finished}
+                onCheck={(n) => void act({ kind: "answer", itemId: it.id, choice: n })}
+              />
+            ) : it.form === "order" ? (
               <OrderItem
                 label={it.prompt}
                 options={it.options ?? []}
@@ -480,6 +502,19 @@ function Record({ data, act }: { data: LessonPayload; act: Act }) {
             </tr>
           </thead>
           <tbody>
+            {Object.entries(progress?.work ?? {})
+              .filter(([k, v]) => k.startsWith("practice-") && typeof v === "string")
+              .map(([k, v]) => {
+                const [r, t] = String(v).split("/");
+                return (
+                  <tr key={k}>
+                    <td>Step-by-step practice</td>
+                    <td>
+                      {r} of {t} problems with every step right
+                    </td>
+                  </tr>
+                );
+              })}
             <tr>
               <td>Rebuild from memory</td>
               <td>{scored(lesson.rebuild)} right</td>
@@ -531,7 +566,7 @@ function Record({ data, act }: { data: LessonPayload; act: Act }) {
 
 const TAG_NOTES: Record<string, (type: string) => string> = {
   text: () => "words you can check in the text itself",
-  context: (type) => (type === "mechanism" ? "what the sources say" : "scholarship"),
+  context: (type) => (type === "mechanism" || type === "skill" ? "what the sources say" : "scholarship"),
   debated: () => "where sources disagree, named",
   reasoning: () => "a step of logic from those, not a new fact",
 };
@@ -554,10 +589,10 @@ function TagLegend({ kinds, type }: { kinds: Set<string>; type: string }) {
   );
 }
 
-/** S3: a Mechanism lesson's system picture stays pinned above both the teaching and the trying. */
+/** S3: a Mechanism lesson's system picture, or a Skill lesson's worked example, stays above both the teaching and the trying. */
 function PinnedSystem({ data, act, focus }: { data: LessonPayload; act: Act; focus?: string | null }) {
   const b = data.lesson.learn.find((x) => x.id === data.lesson.anchor);
-  if (!b || b.block !== "SystemPicture") return null;
+  if (!b || (b.block !== "SystemPicture" && b.block !== "WorkedExample")) return null;
   const live: Live = { work: data.progress?.work ?? {}, picks: data.revealed.picks, act, focus: focus ?? null };
   return <BlockView block={b} sources={data.sources} live={live} />;
 }
