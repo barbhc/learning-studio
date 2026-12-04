@@ -335,3 +335,309 @@ Matthew was written after 70, probably in the 80s ("we're guessing"). Martin: Ma
 not a new religion but "a different Jewish sect", the right way to be Jewish, in conflict with
 other Jews such as the Pharisees. The course theme: the diversity of early Christianities;
 Matthew's view of the law differs sharply from Paul's.
+
+## l8-thomas-tradition
+Lecture 8, "The Gospel of Thomas." Many scholars speak of early "Christianities" rather than one
+Christianity. In one strand of tradition, popular in Syria and the East, the apostle Didymus
+Judas Thomas ("twin" in Greek and in Semitic languages) was Jesus's twin brother. Christians of
+south-west India trace their church to Thomas. Other Thomas texts include the Infancy Gospel of
+Thomas (the boy Jesus brings clay birds to life on the Sabbath and strikes a playmate dead), the
+Acts of Thomas, and the Hymn of the Pearl; most date from the second century.
+
+## l8-nag-hammadi
+In 1945 an Egyptian peasant near the village of Nag Hammadi found thirteen codices, probably
+buried in the fourth century when some forms of Christianity were being outlawed; scrap papyrus
+in the bindings dates the books to around 350. Before this, Thomas was known from writers who
+condemned it and from three Greek fragments from Oxyrhynchus. The find gave first-hand texts from
+groups known before only through their opponents' accusations. The complete Thomas is in Coptic,
+translated from Greek.
+
+## l8-date
+Most scholars date Thomas before 200; some put it in the first century, as early as Mark or Q.
+Martin thinks the majority place it in Greek between 100 and 150, adding that it is "a complete
+guess". Some of its sayings may preserve older forms than the canonical gospels (for example
+the shorter parable of the sower, saying 9), so historical Jesus researchers sometimes use it;
+this is debated.
+
+## l8-sayings
+Thomas has 114 sayings (logia), introduced as "the hidden sayings that the living Jesus uttered"
+(Layton's translation). There is no birth, death or resurrection story. Some sayings are close to
+the synoptics (8, 9, 48, 86); others are strange (7, 13, 15, 97, 98, 105). The kingdom is
+present, not future: "the kingdom of the father is spread out over the earth and people do not
+see it" (113; also 3). Thomas is "not at all eschatological". Saying 114 has Peter say Mary
+should leave, and Jesus says he will make her male. Recurring pairs: light and darkness, male and
+female, spirit and body, divided and integrated; "acquaintance" translates gnosis.
+
+## l8-gnosticism
+Scholars disagree whether Thomas is "Gnostic"; some want to drop the word "Gnosticism" because no
+one can define it or locate a Gnostic church. Martin uses it for a second-to-fourth-century
+intellectual movement that read Jewish and Christian scripture through popular Platonism: the
+material world is bad, a divine spark is trapped in some human bodies, salvation is secret
+knowledge of one's origin, and a redeemer (Jesus) comes to awaken it. One myth has Sophia
+producing a clumsy or evil creator god. Thomas lacks the evil creator and the myths, which is
+why some say it is not Gnostic. Some sayings (21, 24, 37, 56) read naturally against that
+background. "Proto-orthodox" means Christians of the first and second centuries whose views
+later won out; "orthodox" for that time is anachronistic. Clement of Alexandria (around 200)
+called himself a "Gnostic" Christian, meaning one who knows.
+
+## l9-prologue
+Lecture 9, "The Gospel of Luke." Luke and Acts were written by the same author ("almost no
+scholar doubts" it) as two volumes. Luke 1:1-4 shows the author was not an eyewitness and
+compiled written and oral sources (Mark, probably Q). Martin does not take the "we" passages in
+Acts as eyewitness. "Orderly account" is not a claim to better chronology: Luke moves events for
+his own purposes. Luke writes in the ancient genre of a "life" (bios), which opens with a
+miraculous birth, and Acts reads like an ancient history. Theophilus ("God-lover") may be a real
+patron or a figure for any reader; "we really don't know".
+
+## l9-geography
+Luke's plan is geographical: it starts in Judea (in Luke the family lives in Galilee and travels
+to Bethlehem for a census; in Matthew they simply live in Bethlehem), then the Galilean ministry
+(3:23-9:50), then a ten-chapter journey to Jerusalem found only in Luke (from 9:51, "he set his
+face to go to Jerusalem"), then Jerusalem. In Luke and Acts all resurrection appearances happen
+in and around Jerusalem; in Matthew they happen in Galilee. Acts 1:8 gives the outline of Acts:
+witnesses "in Jerusalem, in all Judea and Samaria, and to the ends of the earth", ending with
+Paul in Rome.
+
+## l9-nazareth-sermon
+Luke moves the rejection at Nazareth (Mark 6:1-6) to the start of Jesus's ministry and expands it
+into an inaugural sermon (Luke 4:16-30). A slip shows the move: the townspeople mention what he
+did in Capernaum, where he has not yet been. The sermon carries Luke's themes: Jesus as a good
+Jew ("as was his custom"; only Luke has his circumcision and presentation in the temple); the
+Spirit; good news to the poor and a reversal of rich and poor (as in Mary's song, the
+Magnificat); the "year of the Lord's favor"; Jesus as a prophet like Elijah and Elisha, who
+helped foreigners; and rejection by his own people, foreshadowing the mission to the Gentiles in
+Acts.
+
+## l9-acts-source
+Acts 8:4 and 11:19 look like two halves of one source: after Stephen's stoning, scattered
+anonymous believers preached as far as Antioch, at last to Greeks (Gentiles). Luke splits it to
+insert Philip in Samaria and Peter's vision and baptism of Cornelius (Acts 10), so that Peter
+becomes the first to bring in Gentiles, and only when compelled by God. Stephen's name is Greek
+(stephanos, "crown"). Martin concludes Luke orders events for theology, not chronology.
+
+## l9-date
+Luke 21:20-24 rewrites Mark 13 to add "Jerusalem surrounded by armies", Jews falling by the sword
+and taken captive, and Jerusalem "trampled on by the Gentiles until the times of the Gentiles are
+fulfilled". So Luke was written after the destruction of Jerusalem in 70.
+
+## l10-not-history
+Lecture 10, "The Acts of the Apostles." "The chronological and geographical structure of
+Luke-Acts is thematic and theological, not historical." Acts looks like history by ancient
+standards, which is what fools people, but every text has a slant. The first followers were a
+small group of Jews who believed Jesus was the Messiah and were shocked by his crucifixion; they
+"basically had to invent a new concept" of the Messiah.
+
+## l10-stephen
+Stephen, one of the seven chosen to serve the Greek-speaking believers, is accused of speaking
+against the temple and the law (Acts 6:11-14); Acts calls the accusers false witnesses. Yet his
+speech (Acts 7) retells Israel's story to stress Moses rejected by his people, says "the Most
+High does not dwell in houses made with human hands", and says the law was given through angels
+(a common Jewish idea also held by Paul), distancing God from it. Elsewhere Luke shows the
+disciples worshipping in the temple and Paul making a vow there, so the anti-temple speech came
+from an earlier source. Martin: one book thus contains two kinds of early Christianity.
+
+## l10-jew-first
+Luke opens with Jewish piety: Zechariah and Elizabeth echo Abraham and Sarah and Hannah; Mary's
+Magnificat is modelled on Hannah's song (1 Samuel 2); John the Baptist is portrayed like Elijah;
+Anna and Simeon wait in the temple; Simeon calls Jesus "a light for revelation to the Gentiles".
+Only Luke tells of Jesus's circumcision and presentation according to the law (2:21-24). Martin
+thinks the author was probably a Gentile writing in the style of the Greek Bible. In Acts Paul
+preaches "first" to Jews, is rejected, then turns to Gentiles (13:46, 18:6, 28:28), yet keeps
+returning to synagogues.
+
+## l10-paul-ending
+Acts ends with Paul under guard in Rome for two years, preaching "without hindrance". By
+tradition Paul was beheaded in Rome, probably in the 60s, and Peter crucified upside down; Acts
+does not tell Paul's death. Paul never says in his letters that he was a Roman citizen; Acts
+does.
+
+## l10-prophet-martyr
+In Luke-Acts prophets are rejected and martyred, and declared innocent: John the Baptist, Jesus
+(at the transfiguration Moses and Elijah speak of his "departure", Greek exodus, Luke 9:31),
+Stephen, Paul.
+
+## l10-law-views
+Views of the Jewish law differ: Matthew, all followers keep it; Mark, Jesus "declared all foods
+clean"; Luke-Acts, the law is the good ethnic law of Jews, kept by Jewish believers (even Paul;
+Paul circumcises Timothy) but not binding on Gentiles, who keep the rules of Acts 15; Paul's
+letters, Gentiles must not take it on.
+
+## l10-death-meaning
+Mark 10:45 ("a ransom for many"; also Matthew 20:28) treats Jesus's death as saving; Luke has
+nothing that makes the death an atonement for sins. In Luke it is the death of an innocent
+prophet-martyr. "Christology" means any teaching about who Jesus was. Martin: there were early
+Christians who did not see Jesus's death as atonement, some who said every Christian must keep
+the Jewish law, and some who thought the creator God evil.
+
+## l11-different-world
+Lecture 11, "Johannine Christianity: the Gospel." John's prologue ("In the beginning was the
+word") sounds philosophical and creedal, unlike the synoptics (Matthew, Mark, Luke), Acts or
+Thomas. John has more talk and less action: scenes turn into dialogues and then long speeches.
+Some characters are fuller (Nicodemus; the Samaritan woman with five husbands). The Gospel and the
+letters of John share enough style and themes to represent one form of early Christianity,
+"Johannine Christianity". The prologue introduces Jesus's pre-existence and divinity ("In no other
+Gospel do we get the idea that Jesus existed before his birth"), light and darkness, the hostile
+world (cosmos), birth from God, Father and Son, John the Baptist as the lesser witness, and seeing
+and knowing.
+
+## l11-narrative-differences
+How John's story differs from the synoptics:
+- Jesus's and John the Baptist's ministries overlap (both baptize); in the synoptics Jesus starts
+  after John's arrest.
+- The temple cleansing is near the start (chapter 2), not in the last week.
+- Three Passovers (2:13, 6:4, 13:1), so a ministry of about three years; the synoptics suggest
+  about one. The tradition that Jesus began at thirty and died at thirty-three combines Luke and
+  John; no gospel says it.
+- No birth in Bethlehem: in 7:41-42 (Martin cites 7:31) people object that the Messiah does not
+  come from Galilee, and John does not correct them.
+- The Last Supper is not a Passover meal and does not institute the Eucharist; Jesus washes the
+  disciples' feet. Maundy Thursday combines both.
+- At the arrest the soldiers fall down when Jesus says "I am he"; at trial he discusses truth
+  with Pilate, while in the synoptics he says little.
+- Jesus is crucified on the day before Passover, as the lambs are slaughtered; in the synoptics,
+  on the first day of Passover.
+- The "beloved disciple" appears only in John; tradition says John son of Zebedee, but the gospel
+  does not say, and he may be a literary figure.
+
+## l11-themes
+Recurring themes: the redeemer who descends and ascends (1:51, 3:13, 3:31); being "lifted up"
+(3:14, 8:28, 12:32), a deliberate riddle (cross, resurrection or ascension?); seeing and knowing
+(1:18; "blessed are those who have not seen and yet believe"); where Jesus comes from and goes;
+and "signs" instead of miracles (water into wine is "the first of his signs", 2:11; "the second
+sign", 4:54), which led some scholars to propose a "signs source". There is not one exorcism in
+John.
+
+## l11-sectarianism
+John's community was sectarian: sharp lines between insiders and outsiders, light and dark,
+children of God and of Satan. In John 9, the healing of a man born blind turns into a conflict
+story: his parents fear "the Jews", who "had already agreed that anyone who confessed Jesus to be
+the Messiah would be put out of the synagogue" (9:22). Martin calls this "outright anachronistic"
+for Jesus's lifetime; it reflects the writer's own time, decades later. The story becomes an
+allegory of John's church separating from a neighbouring synagogue over Christology.
+
+## l11-christology
+John makes Jesus equal to God: the narrator adds that calling God his Father was "making himself
+equal to God" (5:18); "before Abraham was, I am" (8:58) echoes God's name given to Moses at the
+burning bush. Martin: "way more radical than anything we've seen in any of the other Gospels".
+
+## l12-riddles
+Lecture 12, "Johannine Christianity: the Letters." Historical criticism reads the text "against
+the very intention of the text", as clues to the community behind it. John has the "highest"
+Christology of the gospels. In John, Jesus talks in riddles and conversations end in division:
+Nicodemus (John 3) hears "born from above", a Greek word that also means "born again" (the one
+real source of "born again" language), and pneuma means both spirit and wind. In John 8 Jesus
+calls Jews "who had believed in him" children of the devil; it ends with "before Abraham was, I
+am" and stones. In John "the Jews" are treated as others though everyone in the story is Jewish.
+
+## l12-spread-diversity
+Christianity spread messily, mostly through anonymous believers. Martin: historians doubt that
+Peter founded the church in Rome; anonymous Christians probably got there first. Different
+regions had different Christianities: law-keeping Jewish believers in Jerusalem led by James,
+Jesus's brother (reflected perhaps in Matthew); Gentile, non-law-keeping (Mark); law for Jews only
+(Luke); and Thomas and John, where the law is not at issue.
+
+## l12-christologies
+Christologies compared: Mark, the Messiah and Son of God who must suffer, his death a ransom;
+Matthew, much like Mark plus Jesus as teacher and true interpreter of Moses's law; Luke, the
+martyr prophet, no atonement; Thomas, the revealer of hidden knowledge, no death at all; John,
+fully God, equal to the Father, "I am", descending and ascending redeemer, and lamb of God taking
+away sin. The Council of Nicaea, called by Constantine in 325, set much of orthodox Christology in
+the Nicene Creed (Jesus "God from God... begotten not made", always divine). John comes closest
+to it. Martin dates John "maybe" to the 90s.
+
+## l12-first-john
+1 John shares John's language (light and darkness, seeing, born of God, eternal life). It seems
+to contradict itself on sin (1:8 all sin; 3:6-9, 5:18 the born of God do not sin). It urges love
+of "one another", that is, brothers in the community, and "Do not love the world" (2:15), while
+John 3:16 says God "so loved the world" (same Greek words). Martin: there is nothing in 1 John
+about loving outsiders; it is "a radically sectarian kind of stance".
+
+## l12-docetism
+1 John calls "antichrists" people who "went out from us" (2:18-19): some denied Jesus is the
+Christ; others denied that "Jesus Christ has come in the flesh" (4:2). Docetism (from Greek
+dokeo, "to seem"): the view that Christ only seemed to have a body, since a divine being cannot
+be flesh that rots. 1 John holds together a fully divine and a fully fleshly Jesus.
+
+## l12-second-third-john
+2 John, from "the elder" to "the elect lady" (probably a church), warns against deceivers who
+deny Jesus came in the flesh and forbids hosting them. 3 John, to Gaius, complains that
+Diotrephes "likes to put himself first", rejects the elder's authority and refuses his
+messengers. Martin reads the Gospel and three letters, probably not all by one author but from
+one school, as stages of a community splitting, first over Christology and perhaps finally over
+leadership. He stresses this is "just one historical reconstruction" and speculation.
+
+## l13-birth-narratives
+Lecture 13, "The Historical Jesus." In Matthew the family simply lives in Bethlehem, the Magi
+come from the East, the family flees to Egypt and later settles in Galilee to avoid Herod's son.
+In Luke the family is from Nazareth, goes to Bethlehem for a census, Jesus is born where there is
+"no room in the inn", is presented in the temple about a month later, and the family returns to
+Nazareth. The two cannot be fitted together: "no reputable historian will accept this". Martin:
+"Most of us think we don't know anything about the birth of Jesus"; Jesus was probably from
+Nazareth ("Jesus of Nazareth"), and the Bethlehem birth stories are probably later traditions
+developed to fulfil prophecy.
+
+## l13-trial
+The trial accounts differ: in Mark (14:53-15:5) Jesus says almost nothing ("I am", a line from
+Daniel, then "You say so" to Pilate); in John (18:19-38) he talks at length and Pilate asks "What
+is truth?". (Martin also places a trial before Herod in John; it is in Luke 23:6-12. Do not use
+his attribution.) The disciples had fled; no follower, court record or reporter could have known
+what was said. Most historians say the trial scenes were "very much made up by later
+Christians", imagining what must have happened. There may have been no formal trial at all: "the
+Romans didn't need elaborate trials in order to crucify Jews who were rabble rousers in the first
+century, they did it all the time."
+
+## l13-so-what
+Critical history threatens some believers and is misused by some critics. Bruno Bauer in the
+nineteenth century denied Jesus existed, but "reputable historical scholars all admit that Jesus
+of Nazareth existed"; the evidence is "just not controvertible". Whether God was in Christ is not
+something history can test either way. The "historical Jesus" is not the theological Jesus of
+the creeds; Martin compares the historical Socrates (known through Plato and Xenophon, who
+disagree) and the George Washington of popular piety (the cherry tree story was invented by a
+preacher).
+
+## l13-past-vs-history
+"Past" is what happened; "history" is an account of it constructed by historians. The past
+itself is gone and inaccessible. So the historical Jesus is "a construction" made with the
+ordinary tools of modern historians, not "the real Jesus" and not the Jesus of faith.
+
+## l13-criteria
+Criteria scholars use:
+- Multiple attestation: a saying or event found in more than one independent source (Mark, Q,
+  John, Thomas, Paul; Matthew and Luke copying Mark count once) gets more weight.
+- Dissimilarity: something that goes against the tendency of early Christians is more likely
+  historical, since they would not invent it.
+- Social coherence: it fits Jesus's setting (the church rules of Matthew 18 do not, because there
+  was no church in Jesus's lifetime).
+- Coherence: it fits what is already established (a weak criterion).
+Martin calls the first two the strongest.
+
+## l13-examples
+Examples Martin judges historical:
+- The sign on the cross, "King of the Jews" (Mark 15:26, John 19:19; INRI): two independent
+  sources, and not a title Christians used for Jesus.
+- Jesus's baptism by John: the gospels downplay it because it makes Jesus look like John's
+  disciple.
+- Jesus's teaching against divorce: Mark 10, Q (Matthew 5:32 and Luke 16:18), and Paul
+  (1 Corinthians 7:10-11, "not I but the Lord"). It is also stricter than the writers' own
+  practice.
+- Swords at the arrest (Mark 14:47): the gospels insist Jesus was not a rebel, yet followers
+  armed at Passover could be crucified for it.
+- "Why do you call me good? No one is good but God alone" (Mark 10:18): unlikely to be invented by
+  people who believed Jesus was God.
+
+## l13-portrait
+Martin's conclusions, some of which he calls "very controversial":
+- Jesus was "an apocalyptic Jewish prophet", his life framed by his baptism by the apocalyptic
+  John (so Jesus began as John's follower) and his execution for sedition as "King of the Jews":
+  "Only the Roman senate got to make kings."
+- The temple incident is historical, probably a prophetic act enacting the temple's coming
+  destruction by God ("more debatable").
+- Jesus was a lower-class Jewish peasant who spoke mainly Aramaic. He chose twelve disciples as an
+  inner core, for the twelve tribes to be restored at the end. Women were part of his inner circle
+  (Mary Magdalene), though later Christianity pushed women out of leadership.
+- He never taught the end of the Jewish law but a liberalizing version, putting ethics above
+  details such as kosher food, hand-washing and the Sabbath.
+- Whether he thought himself the Messiah: "I don't know." He makes no open claim in the synoptics
+  (only in John, which is less reliable here), but the Romans executed him as King of the Jews.
+- He "never saw himself as the founder of Christianity"; he was preparing Israel for God's
+  coming kingdom. Martin says Bart Ehrman's book on Jesus as an apocalyptic prophet largely agrees.
