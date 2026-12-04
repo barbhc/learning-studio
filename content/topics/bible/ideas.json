@@ -1,0 +1,22 @@
+[
+  {
+    "id": "the-raven",
+    "kind": "same-shape",
+    "title": "The Raven, read closely",
+    "type": "literature",
+    "sizeLessons": 2,
+    "because": { "lessonId": "six-proverbs" },
+    "stage": "idea",
+    "addedOn": "2026-12-03"
+  },
+  {
+    "id": "akitu",
+    "kind": "source-mention",
+    "title": "The Akitu festival",
+    "type": "story",
+    "sizeLessons": 1,
+    "because": { "sourceId": "brit-ee", "at": "akitu" },
+    "stage": "idea",
+    "addedOn": "2026-12-03"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "token_files": ["app/styles/tokens.css"],
+  "min_text_px": 12,
+  "dark_mode": true,
+  "rules_off": []
+}

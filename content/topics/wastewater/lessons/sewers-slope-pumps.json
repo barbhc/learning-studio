@@ -1,0 +1,1149 @@
+{
+  "schemaVersion": 1,
+  "id": "sewers-slope-pumps",
+  "topicId": "wastewater",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Sewers, Slope and Pumps",
+  "summary": "Follow a flush through pipes that run on gravity alone, see why a sewer's slope is a balancing act, and step inside the pump stations that take over where gravity runs out.",
+  "minutes": 25,
+  "goals": [
+    "Explain why a sewer's slope is a balance between too slow, too fast and too deep",
+    "Put the steps inside a lift station in order",
+    "Say how San Francisco's combined system fits the general picture"
+  ],
+  "sources": [
+    "sfpuc-collection",
+    "sfpuc-combined",
+    "sfpuc-seacliff",
+    "epa-cso",
+    "pe-sewers",
+    "pe-pump"
+  ],
+  "predict": [
+    {
+      "id": "p-mover",
+      "prompt": "Sewage has to travel a long way under a city to reach a treatment plant. What moves most of it?",
+      "options": [
+        "Pumps push it the whole way",
+        "Gravity: the pipes are laid on a downhill slope",
+        "Pressure from the water supply in buildings",
+        "Suction from the treatment plant"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-mover-r1",
+          "kind": "context",
+          "text": "Almost all sewage collection systems rely mostly on gravity, which is free.",
+          "cite": [
+            {
+              "src": "pe-sewers",
+              "at": "gravity"
+            }
+          ]
+        },
+        {
+          "id": "p-mover-r2",
+          "kind": "context",
+          "text": "In San Francisco, water flows through most of the sewers using gravity.",
+          "cite": [
+            {
+              "src": "sfpuc-combined",
+              "at": "gravity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-slow",
+      "prompt": "A sewer pipe is laid with too little slope. What do you expect to happen to it over time?",
+      "options": [
+        "Nothing; the water still gets there in the end",
+        "Solids settle on the bottom, build up and can block it",
+        "The pipe bursts from the pressure",
+        "The pipe fills with air"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-slow-r",
+          "kind": "context",
+          "text": "When the slope is too low, the water moves too slowly and solids settle on the bottom. They build up, reduce the pipe's capacity, and can clog it completely.",
+          "cite": [
+            {
+              "src": "pe-sewers",
+              "at": "too-slow"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "From a home to an uphill manhole",
+        "parts": [
+          {
+            "id": "lateral",
+            "name": "Lateral",
+            "claim": {
+              "id": "sys-lateral",
+              "kind": "context",
+              "text": "Sewage flows from homes and businesses into sewer lateral pipes, and from them into the sewer mains under the street.",
+              "cite": [
+                {
+                  "src": "sfpuc-collection",
+                  "at": "laterals-and-mains"
+                }
+              ]
+            }
+          },
+          {
+            "id": "catch-basin",
+            "name": "Catch basin",
+            "claim": {
+              "id": "sys-catch",
+              "kind": "context",
+              "text": "The grate at almost every street corner. In San Francisco it is the main entryway for rainwater and street runoff into the same pipes as sewage.",
+              "cite": [
+                {
+                  "src": "sfpuc-collection",
+                  "at": "catch-basins"
+                }
+              ]
+            }
+          },
+          {
+            "id": "gravity-sewer",
+            "name": "Gravity sewer",
+            "claim": {
+              "id": "sys-gravity",
+              "kind": "context",
+              "text": "A sloping pipe that sewage runs down, usually only partly full, like an underground creek.",
+              "cite": [
+                {
+                  "src": "pe-pump",
+                  "at": "gravity-sewers"
+                }
+              ]
+            }
+          },
+          {
+            "id": "wet-well",
+            "name": "Wet well",
+            "claim": {
+              "id": "sys-well",
+              "kind": "context",
+              "text": "The concrete chamber of a typical lift station. Sewage flows in by gravity and fills it over time.",
+              "cite": [
+                {
+                  "src": "pe-pump",
+                  "at": "how-it-works"
+                }
+              ]
+            }
+          },
+          {
+            "id": "pump",
+            "name": "Pump",
+            "claim": {
+              "id": "sys-pump",
+              "kind": "context",
+              "text": "Turns on once the sewage in the wet well reaches a set depth.",
+              "cite": [
+                {
+                  "src": "pe-pump",
+                  "at": "how-it-works"
+                }
+              ]
+            }
+          },
+          {
+            "id": "force-main",
+            "name": "Force main",
+            "claim": {
+              "id": "sys-force",
+              "kind": "context",
+              "text": "A specialized sewer pipe that carries the pumped sewage under pressure.",
+              "cite": [
+                {
+                  "src": "pe-pump",
+                  "at": "how-it-works"
+                }
+              ]
+            }
+          },
+          {
+            "id": "manhole",
+            "name": "Uphill manhole",
+            "claim": {
+              "id": "sys-manhole",
+              "kind": "context",
+              "text": "Where the force main ends, and the sewage continues its journey downward by gravity once again.",
+              "cite": [
+                {
+                  "src": "pe-pump",
+                  "at": "how-it-works"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gravity",
+      "block": "Claims",
+      "props": {
+        "heading": "Gravity does almost all the work",
+        "claims": [
+          {
+            "id": "g-1",
+            "kind": "context",
+            "text": "Most sewers flow by gravity from each home or business toward a wastewater treatment plant. They are pipes, but they usually flow only partly full, like underground creeks.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "gravity-sewers"
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "context",
+            "text": "Gravity is free and consistent, but it only works in one direction: down. That one fact shapes the design of sewer systems more than any other.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "gravity"
+              },
+              {
+                "src": "pe-pump",
+                "at": "gravity-sewers"
+              }
+            ]
+          },
+          {
+            "id": "g-3",
+            "kind": "context",
+            "text": "In San Francisco, sewage flows from homes and businesses into laterals, then into sewer mains, and water moves through most of the sewers using gravity.",
+            "cite": [
+              {
+                "src": "sfpuc-collection",
+                "at": "laterals-and-mains"
+              },
+              {
+                "src": "sfpuc-combined",
+                "at": "gravity"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "slope",
+      "block": "Claims",
+      "props": {
+        "heading": "Slope is a balancing act",
+        "claims": [
+          {
+            "id": "s-1",
+            "kind": "context",
+            "text": "Engineers cannot control when people flush. The only things they can control are the size of the pipe and its slope.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "control"
+              }
+            ]
+          },
+          {
+            "id": "s-2",
+            "kind": "context",
+            "text": "Too little slope and the water moves too slowly: solids settle on the bottom, build up, reduce the pipe's capacity and can clog it completely.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "too-slow"
+              }
+            ]
+          },
+          {
+            "id": "s-3",
+            "kind": "context",
+            "text": "Raising the slope without changing the flow makes the water faster, which keeps solids suspended and scours away what has settled. The minimum speed that keeps a line clear is the self-cleaning velocity; most cities require at least three feet, or one meter, per second.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "self-cleaning"
+              }
+            ]
+          },
+          {
+            "id": "s-4",
+            "kind": "context",
+            "text": "More slope is not simply better. Flow that is too fast can damage the joints or walls of the pipe. A sewer steeper than the ground above it ends up too deep, and one shallower than the ground ends up too close to the surface. Choosing a slope is a balance.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "control; ground"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lift",
+      "block": "Claims",
+      "props": {
+        "heading": "When the pipe gets too deep: the lift station",
+        "claims": [
+          {
+            "id": "l-1",
+            "kind": "context",
+            "text": "Because a sewer must always slope, it often ends up well below the ground, especially toward its downstream end. The deeper a trench must be dug, the more difficult, dangerous, disruptive and expensive construction becomes, until going deeper stops being feasible.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "gravity-sewers; trenches"
+              }
+            ]
+          },
+          {
+            "id": "l-2",
+            "kind": "context",
+            "text": "The alternative is a pumping station, also called a lift station, that lifts raw sewage back closer to the surface. They range from small ones serving a few apartment complexes to huge ones that pump a significant share of a city's flow.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "lift-station"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lift-steps",
+      "block": "Sequence",
+      "props": {
+        "heading": "Inside a lift station, in order",
+        "columns": [
+          {
+            "label": "Lift station",
+            "steps": [
+              {
+                "id": "ls-1",
+                "kind": "context",
+                "text": "Sewage flows into the wet well by gravity and fills it over time.",
+                "cite": [
+                  {
+                    "src": "pe-pump",
+                    "at": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "id": "ls-2",
+                "kind": "context",
+                "text": "When the sewage reaches a set depth, a pump turns on.",
+                "cite": [
+                  {
+                    "src": "pe-pump",
+                    "at": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "id": "ls-3",
+                "kind": "context",
+                "text": "The pump pushes the sewage into a force main, where it travels under pressure.",
+                "cite": [
+                  {
+                    "src": "pe-pump",
+                    "at": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "id": "ls-4",
+                "kind": "context",
+                "text": "The force main ends at an uphill manhole, and the sewage continues downward by gravity.",
+                "cite": [
+                  {
+                    "src": "pe-pump",
+                    "at": "how-it-works"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pumps",
+      "block": "Claims",
+      "props": {
+        "heading": "Bursts, clogs and backups",
+        "claims": [
+          {
+            "id": "pu-1",
+            "kind": "context",
+            "text": "Pumping in bursts is deliberate: it keeps the liquid moving swiftly, so there are no slow trickles in quiet hours for solids to settle out of.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "bursts"
+              }
+            ]
+          },
+          {
+            "id": "pu-2",
+            "kind": "context",
+            "text": "No sewage pump is clog-proof. With wipes marketed as flushable in the flow, clogs at lift stations can be a daily occurrence, and a clog that is not cleared can back raw sewage up into buildings.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "clogs"
+              }
+            ]
+          },
+          {
+            "id": "pu-3",
+            "kind": "context",
+            "text": "So lift stations usually have several pumps, and often backup generators, to keep sewage moving if a pump fails or the grid power is lost.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "backups"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "complications",
+      "block": "Claims",
+      "props": {
+        "heading": "Three complications",
+        "claims": [
+          {
+            "id": "c-1",
+            "kind": "context",
+            "text": "Crossing a creek or river: the line dips under it and comes back up in an inverted siphon. Siphons flow full and slow, so solids settle; they often split the flow into two or three smaller pipes to keep the speed above the self-cleaning limit.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "siphon"
+              }
+            ]
+          },
+          {
+            "id": "c-2",
+            "kind": "context",
+            "text": "Rain: even where sewers are separate from storm drains, rain gets in through loose manholes and cracked pipes, and can overwhelm the system during storms.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "inflow"
+              }
+            ]
+          },
+          {
+            "id": "c-3",
+            "kind": "context",
+            "text": "San Francisco's combined system takes rain in on purpose, through close to 25,000 catch basins, and carries it to the plant in the same pipes as sewage.",
+            "cite": [
+              {
+                "src": "sfpuc-collection",
+                "at": "catch-basins"
+              }
+            ]
+          },
+          {
+            "id": "c-4",
+            "kind": "context",
+            "text": "Grease: fat and grease combine with wet wipes to make fatbergs, which do not travel easily through sewer lines.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "fatbergs"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "slope-and-depth",
+        "heading": "See it work: slope and depth",
+        "controls": [
+          {
+            "id": "flow",
+            "label": "How fast the flow runs",
+            "states": [
+              {
+                "id": "slow",
+                "label": "Too slow",
+                "tone": "warn",
+                "claims": [
+                  {
+                    "id": "wm-slow",
+                    "kind": "context",
+                    "text": "When the slope is too low, solids settle on the bottom, build up, and can clog the pipe completely.",
+                    "cite": [
+                      {
+                        "src": "pe-sewers",
+                        "at": "too-slow"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ok",
+                "label": "Self-cleaning",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-ok",
+                    "kind": "context",
+                    "text": "Fast enough to keep solids suspended and scour away what has settled: most cities require at least three feet, or one meter, per second.",
+                    "cite": [
+                      {
+                        "src": "pe-sewers",
+                        "at": "self-cleaning"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "fast",
+                "label": "Too fast",
+                "tone": "warn",
+                "claims": [
+                  {
+                    "id": "wm-fast",
+                    "kind": "context",
+                    "text": "Flow should not be so fast that it damages the joints or walls of the pipe.",
+                    "cite": [
+                      {
+                        "src": "pe-sewers",
+                        "at": "control"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "depth",
+            "label": "How deep the pipe ends up",
+            "states": [
+              {
+                "id": "shallow",
+                "label": "Shallow",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-shallow",
+                    "kind": "context",
+                    "text": "A sewer whose slope is too shallow compared with the ground can get too close to the surface, losing the protection of the soil above it.",
+                    "cite": [
+                      {
+                        "src": "pe-sewers",
+                        "at": "ground"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mid",
+                "label": "Getting deep",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-mid",
+                    "kind": "context",
+                    "text": "Because gravity only pulls one way, a sewer must always slope, so it often ends up well below the ground toward its downstream end.",
+                    "cite": [
+                      {
+                        "src": "pe-pump",
+                        "at": "gravity-sewers"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "deep",
+                "label": "Very deep",
+                "tone": "warn",
+                "claims": [
+                  {
+                    "id": "wm-deep",
+                    "kind": "context",
+                    "text": "Past a certain depth the trench walls must be laid back or shored to stop them collapsing, and at some point going deeper stops being feasible.",
+                    "cite": [
+                      {
+                        "src": "pe-sewers",
+                        "at": "ground"
+                      },
+                      {
+                        "src": "pe-pump",
+                        "at": "trenches"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "after": [
+          {
+            "id": "wm-lift",
+            "kind": "context",
+            "text": "That is where a lift station comes in: it lifts raw sewage from its depths back closer to the surface.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "lift-station"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-slope",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "A pipe's slope is raised, but the amount of water flowing stays the same. What changes?",
+        "options": [
+          "The water slows down, so fewer solids move",
+          "The water speeds up, which keeps solids suspended and scours away what had settled",
+          "Nothing changes unless the pipe is made wider",
+          "The pipe fills completely and overflows"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-slope-r",
+            "kind": "context",
+            "text": "Raising the slope without changing the flow rate makes the water faster. That keeps solids in suspension and scours away solids that have already settled.",
+            "cite": [
+              {
+                "src": "pe-sewers",
+                "at": "self-cleaning"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-pump",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "One of a lift station's pumps clogs in the middle of the night. What keeps the sewage moving?",
+        "options": [
+          "Nothing; it backs up until a crew arrives",
+          "Lift stations usually have several pumps, so another keeps working",
+          "The force main runs backward by gravity",
+          "The wet well drains into the street"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-pump-r",
+            "kind": "context",
+            "text": "Lift stations usually have multiple pumps so they can keep operating if one fails, and most have a high-level alarm to warn of a clog.",
+            "cite": [
+              {
+                "src": "pe-pump",
+                "at": "backups; clogs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sf-facts",
+      "block": "Facts",
+      "props": {
+        "heading": "San Francisco by the numbers",
+        "facts": [
+          {
+            "big": "About 1,900",
+            "claim": {
+              "id": "f-miles",
+              "kind": "context",
+              "text": "SFPUC owns and operates about 1,900 miles of sewer mains and laterals under the city's streets.",
+              "cite": [
+                {
+                  "src": "sfpuc-collection",
+                  "at": "laterals-and-mains"
+                }
+              ]
+            }
+          },
+          {
+            "big": "Over 300",
+            "claim": {
+              "id": "f-old",
+              "kind": "context",
+              "text": "Over 300 of those miles are more than 100 years old.",
+              "cite": [
+                {
+                  "src": "sfpuc-collection",
+                  "at": "laterals-and-mains"
+                }
+              ]
+            }
+          },
+          {
+            "big": "Close to 25,000",
+            "claim": {
+              "id": "f-basins",
+              "kind": "context",
+              "text": "San Francisco has close to 25,000 catch basins letting rain into the system.",
+              "cite": [
+                {
+                  "src": "sfpuc-collection",
+                  "at": "catch-basins"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sf",
+      "block": "Claims",
+      "props": {
+        "heading": "San Francisco's own system",
+        "claims": [
+          {
+            "id": "sf-1",
+            "kind": "context",
+            "text": "San Francisco is the only coastal city in California with a combined sewer system, which collects and treats wastewater and stormwater in the same pipes. Most U.S. communities have separate sanitary sewers.",
+            "cite": [
+              {
+                "src": "sfpuc-combined",
+                "at": "combined"
+              },
+              {
+                "src": "epa-cso",
+                "at": "separate"
+              }
+            ]
+          },
+          {
+            "id": "sf-2",
+            "kind": "context",
+            "text": "SFPUC says the city's hilly geography reduces the energy and maintenance costs of mechanical pumping.",
+            "cite": [
+              {
+                "src": "sfpuc-combined",
+                "at": "gravity"
+              }
+            ]
+          },
+          {
+            "id": "sf-3",
+            "kind": "context",
+            "text": "SFPUC says its combined system is mostly gravity operated, but in some parts of the city pump stations are necessary. It calls force mains the pressurized pipes that move flows from the pump station through the system.",
+            "cite": [
+              {
+                "src": "sfpuc-seacliff",
+                "at": "what-is"
+              }
+            ]
+          },
+          {
+            "id": "sf-4",
+            "kind": "context",
+            "text": "The Seacliff 1 and 2 pump stations, originally built in the 1930s and 40s, connect ultimately to the Oceanside Treatment Plant. They are being upgraded to meet seismic standards and increase reliability, and Seacliff 2's 80-year-old force main is being replaced and upsized.",
+            "cite": [
+              {
+                "src": "sfpuc-seacliff",
+                "at": "overview; benefits; seacliff-2"
+              }
+            ]
+          },
+          {
+            "id": "sf-5",
+            "kind": "context",
+            "text": "In long, intense storms, underground storage boxes hold about 200 million gallons for later treatment. Discharges to the shore now average 10 a year, down from more than 80 a year before the boxes were built.",
+            "cite": [
+              {
+                "src": "sfpuc-collection",
+                "at": "storage-boxes; discharges"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "borrowed": [
+    {
+      "id": "seacliff-time",
+      "block": "Timeline",
+      "props": {
+        "heading": "A Seacliff pump station over time",
+        "from": 1930,
+        "to": 2026,
+        "rows": [
+          {
+            "from": 1930,
+            "to": 1949,
+            "claim": {
+              "id": "t-built",
+              "kind": "context",
+              "text": "Seacliff 1 and 2 were originally built in the 1930s and 40s.",
+              "cite": [
+                {
+                  "src": "sfpuc-seacliff",
+                  "at": "overview"
+                }
+              ]
+            }
+          },
+          {
+            "from": 2025,
+            "to": 2026,
+            "claim": {
+              "id": "t-rebuild",
+              "kind": "context",
+              "text": "Construction to replace Seacliff 1 and rehabilitate Seacliff 2 started in summer 2025 and is listed as ending in late 2026.",
+              "cite": [
+                {
+                  "src": "sfpuc-seacliff",
+                  "at": "schedule; seacliff-1; seacliff-2"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "rb-lift",
+      "form": "order",
+      "prompt": "Put the five things that happen at a lift station in order.",
+      "options": [
+        "A pump turns on",
+        "At the uphill manhole, gravity takes over",
+        "Sewage flows into the wet well by gravity",
+        "The force main carries it uphill under pressure",
+        "The level reaches a set depth"
+      ],
+      "answer": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "reason": [
+        {
+          "id": "rb-lift-r",
+          "kind": "context",
+          "text": "Gravity fills the wet well, the level reaching a set depth turns the pump on, the force main carries the flow up under pressure, and at the uphill manhole gravity takes over again.",
+          "cite": [
+            {
+              "src": "pe-pump",
+              "at": "how-it-works"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "lift-steps"
+      }
+    },
+    {
+      "id": "rb-path",
+      "form": "order",
+      "prompt": "Put the parts in the order sewage meets them, from a home to the uphill manhole.",
+      "options": [
+        "Force main",
+        "Lateral",
+        "Pump",
+        "Uphill manhole",
+        "Gravity sewer",
+        "Wet well"
+      ],
+      "answer": [
+        1,
+        4,
+        5,
+        2,
+        0,
+        3
+      ],
+      "reason": [
+        {
+          "see": "sys-lateral"
+        },
+        {
+          "see": "sys-well"
+        },
+        {
+          "see": "sys-force"
+        },
+        {
+          "see": "sys-manhole"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "lateral"
+      }
+    },
+    {
+      "id": "rb-control",
+      "form": "choice",
+      "prompt": "Which two things can engineers control about how a sewer flows?",
+      "options": [
+        "How much people flush, and when",
+        "The size of the pipe and its slope",
+        "The weather, and the ground",
+        "The speed of the pumps at the plant, and nothing else"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s-1"
+        }
+      ],
+      "spot": {
+        "block": "slope"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-self",
+      "form": "choice",
+      "prompt": "Why do most cities require sewage to move at least three feet per second?",
+      "options": [
+        "Slower water lets solids settle and build up until the pipe loses capacity or clogs",
+        "Faster water is easier to disinfect at the plant",
+        "Slow water freezes in winter",
+        "Pumps cannot start below that speed"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "id": "q-self-r",
+          "kind": "context",
+          "text": "Below the self-cleaning velocity, solids settle out and build up, reducing the pipe's capacity, and can clog it completely. Pipes without enough slope need frequent, costly maintenance to keep them clear.",
+          "cite": [
+            {
+              "src": "pe-sewers",
+              "at": "too-slow; self-cleaning"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "slope"
+      }
+    },
+    {
+      "id": "q-steep",
+      "form": "what-if",
+      "prompt": "If steeper pipes clean themselves, what would go wrong if every sewer were laid as steep as possible?",
+      "options": [
+        "Steep pipes cannot carry rainwater",
+        "Flow that is too fast can damage the pipe, and a pipe steeper than the ground gets deeper and costlier to dig",
+        "Steep pipes let sewer gas escape",
+        "Nothing would go wrong"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-steep-r",
+          "kind": "context",
+          "text": "Flow that is too fast can damage joints and walls. And a sewer steeper than the ground eventually becomes too deep: deep trenches are expensive and need their walls laid back or shored. Choosing a slope is a balance.",
+          "cite": [
+            {
+              "src": "pe-sewers",
+              "at": "control; ground"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "q-bursts",
+      "form": "what-if",
+      "prompt": "What if a lift station pumped a steady trickle instead of letting the wet well fill and pumping it down in bursts?",
+      "options": [
+        "It would be quieter, with no other change",
+        "The flow would move slowly enough for solids to settle out",
+        "The pumps would wear out at once",
+        "The wet well would overflow straight away"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "pu-1"
+        }
+      ],
+      "spot": {
+        "block": "pumps"
+      }
+    },
+    {
+      "id": "q-rain",
+      "form": "choice",
+      "prompt": "It rains in San Francisco and water runs into the grate at the street corner. Where does it go?",
+      "options": [
+        "Straight into the Bay, untreated",
+        "Into the same pipes as sewage, and on to a treatment plant",
+        "Into a separate storm drain network everywhere in the city",
+        "Into a reservoir for drinking water"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-catch"
+        },
+        {
+          "see": "sf-1"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "catch-basin"
+      }
+    },
+    {
+      "id": "q-weigh",
+      "form": "choice",
+      "prompt": "SFPUC says its hills reduce the energy and maintenance costs of pumping. What would you need to test that claim?",
+      "options": [
+        "Nothing more: SFPUC runs the system, so its word settles it",
+        "Figures on how much flow is pumped and what it costs, from someone other than SFPUC, against a flatter city",
+        "A count of the city's hills",
+        "The age of the pipes"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sf-2"
+        },
+        {
+          "id": "q-weigh-r",
+          "kind": "reasoning",
+          "text": "A claim about cost is tested with cost figures. The page states the claim without figures for how much flow is pumped or what that costs, so you would want those, ideally from a source other than the agency, and a comparison with a flatter city.",
+          "cite": [],
+          "basedOn": [
+            "sf-2"
+          ]
+        }
+      ],
+      "spot": {
+        "block": "sf"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In three or four sentences, explain to a friend why a city that relies on gravity still needs pump stations, and what happens inside one.",
+    "checklist": [
+      "I said why a sewer must always slope",
+      "I said why a sloping pipe cannot just keep going deeper",
+      "I put the lift station's steps in order",
+      "I named a San Francisco example"
+    ],
+    "keyPoints": [
+      "g-2",
+      "l-1",
+      "rb-lift-r",
+      "sf-3"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-lift",
+      "rb-path",
+      "rb-control",
+      "q-self",
+      "q-steep",
+      "q-bursts",
+      "q-rain",
+      "q-weigh"
+    ],
+    "extra": [
+      {
+        "id": "x-siphon",
+        "form": "what-if",
+        "prompt": "What if a sewer line has to cross under a creek?",
+        "options": [
+          "It is pumped over on a bridge",
+          "It dips under in an inverted siphon, often split into smaller pipes to keep the flow fast",
+          "It is not allowed, so the line is rerouted",
+          "It empties into the creek"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "see": "c-1"
+          }
+        ],
+        "spot": {
+          "block": "complications"
+        }
+      },
+      {
+        "id": "x-explain",
+        "form": "explain",
+        "prompt": "Explain why a city that relies on gravity still needs pump stations, and what happens inside one.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "g-2"
+          },
+          {
+            "see": "l-1"
+          },
+          {
+            "see": "rb-lift-r"
+          }
+        ],
+        "spot": {
+          "block": "lift-steps"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+import { createContext, useContext } from "react";
+import type { Claim, ClaimOrRef } from "../../core/schemas.ts";
+import type { NumberedSource } from "../../core/view.ts";
+
+/** What a claim needs to show its numbered sources: the lesson's sources and every claim by id. */
+export type ClaimCtx = { sources: Map<string, NumberedSource>; claims: Map<string, Claim> };
+export const ClaimContext = createContext<ClaimCtx>({ sources: new Map(), claims: new Map() });
+
+const TAGS: Record<Claim["kind"], string> = { text: "The text", context: "Context", debated: "Debated", reasoning: "My reasoning" };
+
+/** Every claim in a lesson payload, found by shape. */
+export function collectClaims(node: unknown, out = new Map<string, Claim>()): Map<string, Claim> {
+  if (Array.isArray(node)) node.forEach((n) => collectClaims(n, out));
+  else if (node && typeof node === "object") {
+    const o = node as Record<string, unknown>;
+    if (typeof o.id === "string" && typeof o.text === "string" && Array.isArray(o.cite) && typeof o.kind === "string" && o.kind in TAGS) out.set(o.id, o as Claim);
+    Object.values(o).forEach((v) => collectClaims(v, out));
+  }
+  return out;
+}
+
+/** The sources a claim rests on. Reasoning rests on the sources of the claims it is based on. */
+function sourcesOf(c: Claim, claims: Map<string, Claim>, seen = new Set<string>()): string[] {
+  if (seen.has(c.id)) return [];
+  seen.add(c.id);
+  if (c.kind !== "reasoning") return c.cite.map((x) => x.src);
+  return (c.basedOn ?? []).flatMap((id) => {
+    const b = claims.get(id);
+    return b ? sourcesOf(b, claims, seen) : [];
+  });
+}
+
+/** S5: a statement always shows its tag and its numbered sources. S6: a debated one names whose view it is. */
+export function ClaimView({ claim, className = "" }: { claim: ClaimOrRef; className?: string }) {
+  const ctx = useContext(ClaimContext);
+  const c = "kind" in claim ? claim : ctx.claims.get(claim.see);
+  if (!c) return null;
+  const nums = [...new Set(sourcesOf(c, ctx.claims))]
+    .map((id) => ctx.sources.get(id))
+    .filter((s): s is NumberedSource => !!s)
+    .sort((a, b) => a.n - b.n);
+  const where = c.kind === "text" ? c.cite.map((x) => x.at).join("; ") : "";
+  return (
+    <p className={`claim ${c.kind === "reasoning" ? "reasoning" : ""} ${className}`} data-claim={c.id}>
+      <span className={`tag ${c.kind}`}>{TAGS[c.kind]}</span>
+      {c.text}
+      {where && <span className="muted small"> ({where})</span>}
+      <span className="cite">
+        {nums.map((s) => (
+          <a key={s.id} href={`#src-${s.id}`} aria-label={`Source ${s.n}: ${s.publisher}, ${s.title}`}>
+            [{s.n}]
+          </a>
+        ))}
+      </span>
+    </p>
+  );
+}
+
+export function Claims({ claims }: { claims: ClaimOrRef[] }) {
+  return (
+    <div className="stack-s">
+      {claims.map((c, i) => (
+        <ClaimView key={"kind" in c ? c.id : `${c.see}-${i}`} claim={c} />
+      ))}
+    </div>
+  );
+}

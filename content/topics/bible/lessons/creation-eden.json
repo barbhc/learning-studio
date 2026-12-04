@@ -1,0 +1,1684 @@
+{
+  "schemaVersion": 1,
+  "id": "creation-eden",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Creation and Eden",
+  "summary": "Read Genesis 1 to 3 in six beats, meet the cast, then look at the two places where careful readers split: one account or two, and what the seven days are.",
+  "minutes": 30,
+  "goals": [
+    "Retell the six beats of Genesis 1 to 3 in order",
+    "Name what the two creation chapters put in a different order",
+    "Lay out two named views on each of the two big questions, with a source for each"
+  ],
+  "sources": [
+    "web-gen",
+    "brit-gen",
+    "brit-ae",
+    "brit-eden",
+    "brit-ee",
+    "shaw",
+    "mast",
+    "mccabe",
+    "walton",
+    "bp-gen"
+  ],
+  "predict": [
+    {
+      "id": "p-fruit",
+      "prompt": "What kind of fruit does Genesis say the woman ate?",
+      "options": [
+        "An apple",
+        "A fig",
+        "A pomegranate",
+        "It doesn't say"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-fruit-r",
+          "kind": "text",
+          "text": "The text says only that she took some of its fruit and ate. The one plant named nearby is the fig, whose leaves they sew into coverings.",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "3:6; 3:7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-first",
+      "prompt": "In Genesis 1, animals are made before people. In Genesis 2, which comes first: the man or the animals?",
+      "options": [
+        "The animals",
+        "The man",
+        "They are made together",
+        "Genesis 2 doesn't mention animals"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-first-r",
+          "kind": "text",
+          "text": "Yahweh God forms the man from dust first (2:7). Later, because the man should not be alone, he forms every animal and bird and brings them to the man to name (2:18-19).",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "2:7; 2:18; 2:19"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Genesis is the first book of the Bible, named from its opening words, \"In the beginning.\"",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "name"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Chapters 1 to 11 tell the primeval history of the world: Creation, Eden, Cain and Abel, Noah and the Flood, and the Tower of Babel. Chapters 12 to 50 follow Abraham's family.",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "contents"
+              }
+            ]
+          },
+          {
+            "id": "where-3",
+            "kind": "context",
+            "text": "In the Hebrew Bible, Genesis also stands first, as the opening book of the Torah or Pentateuch, the five books traditionally understood as one unit.",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "torah"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-gen",
+        "textLabel": "World English Bible, Genesis 1 to 3",
+        "beats": [
+          {
+            "id": "days",
+            "name": "Seven days",
+            "range": "1:1 to 2:3",
+            "verses": [
+              {
+                "at": "1:1",
+                "text": "1:1 In the beginning, God created the heavens and the earth."
+              },
+              {
+                "at": "1:2",
+                "text": "1:2 The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters."
+              },
+              {
+                "at": "1:3",
+                "text": "1:3 God said, “Let there be light,” and there was light."
+              },
+              {
+                "at": "1:4",
+                "text": "1:4 God saw the light, and saw that it was good. God divided the light from the darkness."
+              },
+              {
+                "at": "1:5",
+                "text": "1:5 God called the light “day”, and the darkness he called “night”. There was evening and there was morning, the first day."
+              },
+              {
+                "at": "1:6",
+                "text": "1:6 God said, “Let there be an expanse in the middle of the waters, and let it divide the waters from the waters.”"
+              },
+              {
+                "at": "1:7",
+                "text": "1:7 God made the expanse, and divided the waters which were under the expanse from the waters which were above the expanse; and it was so."
+              },
+              {
+                "at": "1:8",
+                "text": "1:8 God called the expanse “sky”. There was evening and there was morning, a second day."
+              },
+              {
+                "at": "1:9",
+                "text": "1:9 God said, “Let the waters under the sky be gathered together to one place, and let the dry land appear”; and it was so."
+              },
+              {
+                "at": "1:10",
+                "text": "1:10 God called the dry land “earth”, and the gathering together of the waters he called “seas”. God saw that it was good."
+              },
+              {
+                "at": "1:11",
+                "text": "1:11 God said, “Let the earth yield grass, herbs yielding seeds, and fruit trees bearing fruit after their kind, with their seeds in it, on the earth”; and it was so."
+              },
+              {
+                "at": "1:12",
+                "text": "1:12 The earth yielded grass, herbs yielding seed after their kind, and trees bearing fruit, with their seeds in it, after their kind; and God saw that it was good."
+              },
+              {
+                "at": "1:13",
+                "text": "1:13 There was evening and there was morning, a third day."
+              },
+              {
+                "at": "1:14",
+                "text": "1:14 God said, “Let there be lights in the expanse of the sky to divide the day from the night; and let them be for signs to mark seasons, days, and years;"
+              },
+              {
+                "at": "1:15",
+                "text": "1:15 and let them be for lights in the expanse of the sky to give light on the earth”; and it was so."
+              },
+              {
+                "at": "1:16",
+                "text": "1:16 God made the two great lights: the greater light to rule the day, and the lesser light to rule the night. He also made the stars."
+              },
+              {
+                "at": "1:17",
+                "text": "1:17 God set them in the expanse of the sky to give light to the earth,"
+              },
+              {
+                "at": "1:18",
+                "text": "1:18 and to rule over the day and over the night, and to divide the light from the darkness. God saw that it was good."
+              },
+              {
+                "at": "1:19",
+                "text": "1:19 There was evening and there was morning, a fourth day."
+              },
+              {
+                "at": "1:20",
+                "text": "1:20 God said, “Let the waters abound with living creatures, and let birds fly above the earth in the open expanse of the sky.”"
+              },
+              {
+                "at": "1:21",
+                "text": "1:21 God created the large sea creatures and every living creature that moves, with which the waters swarmed, after their kind, and every winged bird after its kind. God saw that it was good."
+              },
+              {
+                "at": "1:22",
+                "text": "1:22 God blessed them, saying, “Be fruitful, and multiply, and fill the waters in the seas, and let birds multiply on the earth.”"
+              },
+              {
+                "at": "1:23",
+                "text": "1:23 There was evening and there was morning, a fifth day."
+              },
+              {
+                "at": "1:24",
+                "text": "1:24 God said, “Let the earth produce living creatures after their kind, livestock, creeping things, and animals of the earth after their kind”; and it was so."
+              },
+              {
+                "at": "1:25",
+                "text": "1:25 God made the animals of the earth after their kind, and the livestock after their kind, and everything that creeps on the ground after its kind. God saw that it was good."
+              },
+              {
+                "at": "1:26",
+                "text": "1:26 God said, “Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the birds of the sky, and over the livestock, and over all the earth, and over every creeping thing that creeps on the earth.”"
+              },
+              {
+                "at": "1:27",
+                "text": "1:27 God created man in his own image. In God’s image he created him; male and female he created them."
+              },
+              {
+                "at": "1:28",
+                "text": "1:28 God blessed them. God said to them, “Be fruitful, multiply, fill the earth, and subdue it. Have dominion over the fish of the sea, over the birds of the sky, and over every living thing that moves on the earth.”"
+              },
+              {
+                "at": "1:29",
+                "text": "1:29 God said, “Behold, I have given you every herb yielding seed, which is on the surface of all the earth, and every tree, which bears fruit yielding seed. It will be your food."
+              },
+              {
+                "at": "1:30",
+                "text": "1:30 To every animal of the earth, and to every bird of the sky, and to everything that creeps on the earth, in which there is life, I have given every green herb for food;” and it was so."
+              },
+              {
+                "at": "1:31",
+                "text": "1:31 God saw everything that he had made, and, behold, it was very good. There was evening and there was morning, a sixth day."
+              },
+              {
+                "at": "2:1",
+                "text": "2:1 The heavens, the earth, and all their vast array were finished."
+              },
+              {
+                "at": "2:2",
+                "text": "2:2 On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done."
+              },
+              {
+                "at": "2:3",
+                "text": "2:3 God blessed the seventh day, and made it holy, because he rested in it from all his work of creation which he had done."
+              }
+            ],
+            "summary": {
+              "id": "beat-days",
+              "kind": "text",
+              "text": "God speaks the world into order over six days, calls it very good, and rests on the seventh.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "1:3; 1:31; 2:2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "garden",
+            "name": "The man and the garden",
+            "range": "2:4 to 2:17",
+            "verses": [
+              {
+                "at": "2:4",
+                "text": "2:4 This is the history of the generations of the heavens and of the earth when they were created, in the day that Yahweh God made the earth and the heavens."
+              },
+              {
+                "at": "2:5",
+                "text": "2:5 No plant of the field was yet in the earth, and no herb of the field had yet sprung up; for Yahweh God had not caused it to rain on the earth. There was not a man to till the ground,"
+              },
+              {
+                "at": "2:6",
+                "text": "2:6 but a mist went up from the earth, and watered the whole surface of the ground."
+              },
+              {
+                "at": "2:7",
+                "text": "2:7 Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul."
+              },
+              {
+                "at": "2:8",
+                "text": "2:8 Yahweh God planted a garden eastward, in Eden, and there he put the man whom he had formed."
+              },
+              {
+                "at": "2:9",
+                "text": "2:9 Out of the ground Yahweh God made every tree to grow that is pleasant to the sight, and good for food, including the tree of life in the middle of the garden and the tree of the knowledge of good and evil."
+              },
+              {
+                "at": "2:10",
+                "text": "2:10 A river went out of Eden to water the garden; and from there it was parted, and became the source of four rivers."
+              },
+              {
+                "at": "2:11",
+                "text": "2:11 The name of the first is Pishon: it flows through the whole land of Havilah, where there is gold;"
+              },
+              {
+                "at": "2:12",
+                "text": "2:12 and the gold of that land is good. Bdellium and onyx stone are also there."
+              },
+              {
+                "at": "2:13",
+                "text": "2:13 The name of the second river is Gihon. It is the same river that flows through the whole land of Cush."
+              },
+              {
+                "at": "2:14",
+                "text": "2:14 The name of the third river is Hiddekel. This is the one which flows in front of Assyria. The fourth river is the Euphrates."
+              },
+              {
+                "at": "2:15",
+                "text": "2:15 Yahweh God took the man, and put him into the garden of Eden to cultivate and keep it."
+              },
+              {
+                "at": "2:16",
+                "text": "2:16 Yahweh God commanded the man, saying, “You may freely eat of every tree of the garden;"
+              },
+              {
+                "at": "2:17",
+                "text": "2:17 but you shall not eat of the tree of the knowledge of good and evil; for in the day that you eat of it, you will surely die.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-garden",
+              "kind": "text",
+              "text": "Yahweh God forms a man from dust, plants a garden in Eden, and forbids one tree.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "2:7; 2:8; 2:17"
+                }
+              ]
+            }
+          },
+          {
+            "id": "woman",
+            "name": "The woman",
+            "range": "2:18 to 2:25",
+            "verses": [
+              {
+                "at": "2:18",
+                "text": "2:18 Yahweh God said, “It is not good for the man to be alone. I will make him a helper comparable to him.”"
+              },
+              {
+                "at": "2:19",
+                "text": "2:19 Out of the ground Yahweh God formed every animal of the field, and every bird of the sky, and brought them to the man to see what he would call them. Whatever the man called every living creature became its name."
+              },
+              {
+                "at": "2:20",
+                "text": "2:20 The man gave names to all livestock, and to the birds of the sky, and to every animal of the field; but for man there was not found a helper comparable to him."
+              },
+              {
+                "at": "2:21",
+                "text": "2:21 Yahweh God caused the man to fall into a deep sleep. As the man slept, he took one of his ribs, and closed up the flesh in its place."
+              },
+              {
+                "at": "2:22",
+                "text": "2:22 Yahweh God made a woman from the rib which he had taken from the man, and brought her to the man."
+              },
+              {
+                "at": "2:23",
+                "text": "2:23 The man said, “This is now bone of my bones, and flesh of my flesh. She will be called ‘woman,’ because she was taken out of Man.”"
+              },
+              {
+                "at": "2:24",
+                "text": "2:24 Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh."
+              },
+              {
+                "at": "2:25",
+                "text": "2:25 The man and his wife were both naked, and they were not ashamed."
+              }
+            ],
+            "summary": {
+              "id": "beat-woman",
+              "kind": "text",
+              "text": "No animal is a fit helper, so a woman is made from the man's rib.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "2:20; 2:21; 2:22"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fruit",
+            "name": "The serpent and the fruit",
+            "range": "3:1 to 3:7",
+            "verses": [
+              {
+                "at": "3:1",
+                "text": "3:1 Now the serpent was more subtle than any animal of the field which Yahweh God had made. He said to the woman, “Has God really said, ‘You shall not eat of any tree of the garden?’”"
+              },
+              {
+                "at": "3:2",
+                "text": "3:2 The woman said to the serpent, “We may eat fruit from the trees of the garden,"
+              },
+              {
+                "at": "3:3",
+                "text": "3:3 but not the fruit of the tree which is in the middle of the garden. God has said, ‘You shall not eat of it. You shall not touch it, lest you die.’”"
+              },
+              {
+                "at": "3:4",
+                "text": "3:4 The serpent said to the woman, “You won’t really die,"
+              },
+              {
+                "at": "3:5",
+                "text": "3:5 for God knows that in the day you eat it, your eyes will be opened, and you will be like God, knowing good and evil.”"
+              },
+              {
+                "at": "3:6",
+                "text": "3:6 When the woman saw that the tree was good for food, and that it was a delight to the eyes, and that the tree was to be desired to make one wise, she took some of its fruit, and ate; and she gave some to her husband with her, and he ate it, too."
+              },
+              {
+                "at": "3:7",
+                "text": "3:7 Their eyes were opened, and they both knew that they were naked. They sewed fig leaves together, and made coverings for themselves."
+              }
+            ],
+            "summary": {
+              "id": "beat-fruit",
+              "kind": "text",
+              "text": "The serpent questions God's word; the woman eats, gives some to her husband, and their eyes are opened.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "3:1; 3:6; 3:7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "curses",
+            "name": "Questions and curses",
+            "range": "3:8 to 3:19",
+            "verses": [
+              {
+                "at": "3:8",
+                "text": "3:8 They heard Yahweh God’s voice walking in the garden in the cool of the day, and the man and his wife hid themselves from the presence of Yahweh God among the trees of the garden."
+              },
+              {
+                "at": "3:9",
+                "text": "3:9 Yahweh God called to the man, and said to him, “Where are you?”"
+              },
+              {
+                "at": "3:10",
+                "text": "3:10 The man said, “I heard your voice in the garden, and I was afraid, because I was naked; and I hid myself.”"
+              },
+              {
+                "at": "3:11",
+                "text": "3:11 God said, “Who told you that you were naked? Have you eaten from the tree that I commanded you not to eat from?”"
+              },
+              {
+                "at": "3:12",
+                "text": "3:12 The man said, “The woman whom you gave to be with me, she gave me fruit from the tree, and I ate it.”"
+              },
+              {
+                "at": "3:13",
+                "text": "3:13 Yahweh God said to the woman, “What have you done?”\nThe woman said, “The serpent deceived me, and I ate.”"
+              },
+              {
+                "at": "3:14",
+                "text": "3:14 Yahweh God said to the serpent,\n“Because you have done this,\nyou are cursed above all livestock,\nand above every animal of the field.\nYou shall go on your belly\nand you shall eat dust all the days of your life."
+              },
+              {
+                "at": "3:15",
+                "text": "3:15 I will put hostility between you and the woman,\nand between your offspring and her offspring.\nHe will bruise your head,\nand you will bruise his heel.”"
+              },
+              {
+                "at": "3:16",
+                "text": "3:16 To the woman he said,\n“I will greatly multiply your pain in childbirth.\nIn pain you will bear children.\nYour desire will be for your husband,\nand he will rule over you.”"
+              },
+              {
+                "at": "3:17",
+                "text": "3:17 To Adam he said,\n“Because you have listened to your wife’s voice,\nand ate from the tree,\nabout which I commanded you, saying, ‘You shall not eat of it,’\nthe ground is cursed for your sake.\nYou will eat from it with much labor all the days of your life."
+              },
+              {
+                "at": "3:18",
+                "text": "3:18 It will yield thorns and thistles to you;\nand you will eat the herb of the field."
+              },
+              {
+                "at": "3:19",
+                "text": "3:19 By the sweat of your face will you eat bread until you return to the ground,\nfor out of it you were taken.\nFor you are dust,\nand to dust you shall return.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-curses",
+              "kind": "text",
+              "text": "God asks \"Where are you?\"; each passes the blame, and each receives a sentence.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "3:9; 3:12; 3:13; 3:14; 3:16; 3:17"
+                }
+              ]
+            }
+          },
+          {
+            "id": "out",
+            "name": "Out of the garden",
+            "range": "3:20 to 3:24",
+            "verses": [
+              {
+                "at": "3:20",
+                "text": "3:20 The man called his wife Eve because she would be the mother of all the living."
+              },
+              {
+                "at": "3:21",
+                "text": "3:21 Yahweh God made coats of animal skins for Adam and for his wife, and clothed them."
+              },
+              {
+                "at": "3:22",
+                "text": "3:22 Yahweh God said, “Behold, the man has become like one of us, knowing good and evil. Now, lest he reach out his hand, and also take of the tree of life, and eat, and live forever—”"
+              },
+              {
+                "at": "3:23",
+                "text": "3:23 Therefore Yahweh God sent him out from the garden of Eden, to till the ground from which he was taken."
+              },
+              {
+                "at": "3:24",
+                "text": "3:24 So he drove out the man; and he placed cherubim at the east of the garden of Eden, and a flaming sword which turned every way, to guard the way to the tree of life."
+              }
+            ],
+            "summary": {
+              "id": "beat-out",
+              "kind": "text",
+              "text": "The woman is named Eve, God clothes them, and cherubim guard the way back to the tree of life.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "3:20; 3:21; 3:24"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "God",
+            "role": "Creator",
+            "claim": {
+              "id": "cast-god",
+              "kind": "text",
+              "text": "Speaks the world into being in chapter 1; in chapters 2 and 3 forms, plants, walks in the garden and asks questions.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "1:3; 2:7; 2:8; 3:8; 3:9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Adam",
+            "role": "The first man",
+            "claim": {
+              "id": "cast-adam",
+              "kind": "text",
+              "text": "Formed from the dust and put in the garden to cultivate and keep it. He names the animals.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "2:7; 2:15; 2:20"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Eve",
+            "role": "The first woman",
+            "claim": {
+              "id": "cast-eve",
+              "kind": "text",
+              "text": "Made from the man's rib. The man names her Eve \"because she would be the mother of all the living.\"",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "2:22; 3:20"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The serpent",
+            "role": "An animal of the field",
+            "claim": {
+              "id": "cast-serpent",
+              "kind": "text",
+              "text": "\"More subtle than any animal of the field.\" It asks the first question in the Bible.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "3:1"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The cherubim",
+            "role": "Guards",
+            "claim": {
+              "id": "cast-cherubim",
+              "kind": "text",
+              "text": "Placed at the east of the garden with a flaming sword, to guard the way to the tree of life.",
+              "cite": [
+                {
+                  "src": "web-gen",
+                  "at": "3:24"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "names",
+      "block": "Compare",
+      "props": {
+        "heading": "Two names for the creator",
+        "a": {
+          "label": "Genesis 1:1",
+          "quote": {
+            "text": "In the beginning, God created the heavens and the earth.",
+            "src": "web-gen",
+            "at": "1:1"
+          }
+        },
+        "b": {
+          "label": "Genesis 2:4",
+          "quote": {
+            "text": "This is the history of the generations of the heavens and of the earth when they were created, in the day that Yahweh God made the earth and the heavens.",
+            "src": "web-gen",
+            "at": "2:4"
+          }
+        },
+        "claims": [
+          {
+            "id": "names-1",
+            "kind": "text",
+            "text": "From 1:1 to 2:3 the creator is called \"God.\" From 2:4 to the end of chapter 3 the text says \"Yahweh God.\"",
+            "cite": [
+              {
+                "src": "web-gen",
+                "at": "1:1; 2:3; 2:4; 3:23"
+              }
+            ]
+          },
+          {
+            "id": "names-2",
+            "kind": "context",
+            "text": "Britannica explains that scholars name one strand of Genesis the Yahwist because it uses the name Yahweh for God.",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "strands"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "eden",
+      "block": "Claims",
+      "props": {
+        "heading": "The garden",
+        "claims": [
+          {
+            "id": "eden-1",
+            "kind": "text",
+            "text": "A river flows out of Eden and parts into four: the Pishon, the Gihon, the Hiddekel, which flows in front of Assyria, and the Euphrates.",
+            "cite": [
+              {
+                "src": "web-gen",
+                "at": "2:10; 2:11; 2:13; 2:14"
+              }
+            ]
+          },
+          {
+            "id": "eden-2",
+            "kind": "text",
+            "text": "Two trees stand in the middle of the garden: the tree of life and the tree of the knowledge of good and evil.",
+            "cite": [
+              {
+                "src": "web-gen",
+                "at": "2:9"
+              }
+            ]
+          },
+          {
+            "id": "eden-3",
+            "kind": "context",
+            "text": "The word Eden probably comes from the Akkadian edinu, borrowed from the Sumerian eden, meaning \"plain.\"",
+            "cite": [
+              {
+                "src": "brit-eden",
+                "at": "word"
+              }
+            ]
+          },
+          {
+            "id": "eden-4",
+            "kind": "context",
+            "text": "Sumerian records contain similar stories, which suggests an earthly-paradise theme belonged to the mythology of the ancient Middle East.",
+            "cite": [
+              {
+                "src": "brit-eden",
+                "at": "rivers-and-sumer"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "orders",
+      "block": "Sequence",
+      "props": {
+        "heading": "The order of making, chapter by chapter",
+        "intro": "Read down each column. Then look across.",
+        "columns": [
+          {
+            "label": "Genesis 1",
+            "steps": [
+              {
+                "id": "o1-plants",
+                "kind": "text",
+                "text": "Plants and trees (day 3)",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:11; 1:12; 1:13"
+                  }
+                ]
+              },
+              {
+                "id": "o1-birds",
+                "kind": "text",
+                "text": "Sea creatures and birds (day 5)",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:20; 1:21; 1:23"
+                  }
+                ]
+              },
+              {
+                "id": "o1-animals",
+                "kind": "text",
+                "text": "Land animals (day 6)",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:24; 1:25"
+                  }
+                ]
+              },
+              {
+                "id": "o1-humans",
+                "kind": "text",
+                "text": "Humans, male and female together (day 6)",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:27; 1:31"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Genesis 2",
+            "steps": [
+              {
+                "id": "o2-man",
+                "kind": "text",
+                "text": "The man, from dust",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "2:7"
+                  }
+                ]
+              },
+              {
+                "id": "o2-garden",
+                "kind": "text",
+                "text": "The garden and its trees",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "2:8; 2:9"
+                  }
+                ]
+              },
+              {
+                "id": "o2-animals",
+                "kind": "text",
+                "text": "Animals and birds, brought to the man",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "2:19"
+                  }
+                ]
+              },
+              {
+                "id": "o2-woman",
+                "kind": "text",
+                "text": "The woman, from the rib",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "2:22"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "accounts",
+      "block": "Debate",
+      "props": {
+        "heading": "One account or two?",
+        "a": {
+          "label": "Genesis 1:27",
+          "quote": {
+            "text": "God created man in his own image. In God’s image he created him; male and female he created them.",
+            "src": "web-gen",
+            "at": "1:27"
+          }
+        },
+        "b": {
+          "label": "Genesis 2:7",
+          "quote": {
+            "text": "Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",
+            "src": "web-gen",
+            "at": "2:7"
+          }
+        },
+        "question": "How do Genesis 1 and Genesis 2 relate?",
+        "options": [
+          "One account: chapter 1 is the whole map, and chapter 2 zooms in on day six",
+          "Two accounts from different sources, best read side by side without forcing them to agree",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "acc-shaw",
+            "kind": "debated",
+            "text": "Genesis 1 summarises all of creation and Genesis 2 focuses on the sixth day, like a state map with an inset of one city. Shaw says the two-source view came from Enlightenment scepticism, while reading one unified account has been the church's view for millennia.",
+            "cite": [
+              {
+                "src": "shaw",
+                "at": "map; the-question"
+              }
+            ],
+            "side": "Benjamin Shaw"
+          },
+          {
+            "id": "acc-mast",
+            "kind": "debated",
+            "text": "The order really differs: in Genesis 2 the animals are formed after the man, and attempts to harmonise the chapters, such as reading 2:19 as domestic animals only, do not fit the Hebrew. Mastnjak argues the tension should be noticed, not explained away.",
+            "cite": [
+              {
+                "src": "mast",
+                "at": "order; domestic; read-the-tension"
+              }
+            ],
+            "side": "Nathan Mastnjak"
+          },
+          {
+            "id": "acc-brit",
+            "kind": "context",
+            "text": "Britannica assigns Genesis 1:1 to 2:4 to the Priestly history and the garden story to the Yahwist narrative.",
+            "cite": [
+              {
+                "src": "brit-ae",
+                "at": "two-accounts"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "days",
+      "block": "Debate",
+      "props": {
+        "heading": "What are the seven days?",
+        "a": {
+          "label": "Genesis 1:5",
+          "quote": {
+            "text": "God called the light “day”, and the darkness he called “night”. There was evening and there was morning, the first day.",
+            "src": "web-gen",
+            "at": "1:5"
+          }
+        },
+        "b": {
+          "label": "Genesis 2:2",
+          "quote": {
+            "text": "On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done.",
+            "src": "web-gen",
+            "at": "2:2"
+          }
+        },
+        "question": "What are the seven days?",
+        "options": [
+          "Seven ordinary 24-hour days",
+          "A picture of God setting up the world as his home, which says nothing about how long it took",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "days-mccabe",
+            "kind": "debated",
+            "text": "McCabe gives four reasons for literal days: the Hebrew word yom in the singular, the definition of a day as light set apart from darkness in 1:5, the numbered days, and the pairing of \"evening\" and \"morning.\"",
+            "cite": [
+              {
+                "src": "mccabe",
+                "at": "claim; singular; light; numbered; evening-morning"
+              }
+            ],
+            "side": "Bob McCabe"
+          },
+          {
+            "id": "days-walton",
+            "kind": "debated",
+            "text": "Walton argues ancient readers heard creation as being about order and function, not material objects, so the length of a day is irrelevant to the age of the earth. He compares the seven days to the dedication of a temple, with God's rest as taking up his rule.",
+            "cite": [
+              {
+                "src": "walton",
+                "at": "order-not-objects; temple"
+              }
+            ],
+            "side": "John H. Walton"
+          }
+        ]
+      }
+    },
+    {
+      "id": "echo",
+      "block": "Sorter",
+      "props": {
+        "heading": "A neighbour's creation story",
+        "prompt": "Britannica compares Genesis with the Enuma elish, a Babylonian creation epic. Sort each feature: is it in Genesis 1, in the Enuma elish, or in both?",
+        "columns": [
+          "Genesis 1",
+          "Enuma elish",
+          "Both"
+        ],
+        "items": [
+          {
+            "id": "waters",
+            "text": "The world begins as dark, formless water",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "echo-waters-g",
+                "kind": "text",
+                "text": "\"Darkness was on the surface of the deep\" and God's Spirit hovered \"over the surface of the waters.\"",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:2"
+                  }
+                ]
+              },
+              {
+                "id": "echo-waters-e",
+                "kind": "context",
+                "text": "The Enuma elish begins with the universe as a watery chaos with no sky or land.",
+                "cite": [
+                  {
+                    "src": "brit-ee",
+                    "at": "beginning"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "split",
+            "text": "Waters are split to make the sky",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "echo-split-g",
+                "kind": "text",
+                "text": "God makes an expanse that divides the waters above from the waters below, and calls it sky.",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:6; 1:7; 1:8"
+                  }
+                ]
+              },
+              {
+                "id": "echo-split-e",
+                "kind": "context",
+                "text": "Marduk cuts the sea goddess Tiamat in two, making earth from one half and heaven from the other.",
+                "cite": [
+                  {
+                    "src": "brit-ee",
+                    "at": "battle"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "battle",
+            "text": "Gods are born and fight a battle",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "echo-battle-e",
+                "kind": "context",
+                "text": "In the Enuma elish the gods are born from the mingled waters, and Marduk kills Tiamat in battle.",
+                "cite": [
+                  {
+                    "src": "brit-ee",
+                    "at": "beginning; battle"
+                  }
+                ]
+              },
+              {
+                "id": "echo-battle-g",
+                "kind": "text",
+                "text": "Genesis 1 has no battle: God says \"Let there be light,\" and there is light.",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "humans",
+            "text": "Human beings are made once the world is ordered",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "echo-humans-g",
+                "kind": "text",
+                "text": "Humans are made on the sixth day, after sky, sea, land, plants and animals.",
+                "cite": [
+                  {
+                    "src": "web-gen",
+                    "at": "1:26; 1:27; 1:31"
+                  }
+                ]
+              },
+              {
+                "id": "echo-humans-e",
+                "kind": "context",
+                "text": "After organising the cosmos, Marduk creates human beings.",
+                "cite": [
+                  {
+                    "src": "brit-ee",
+                    "at": "after"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "echo-note",
+          "kind": "context",
+          "text": "Britannica says Genesis has many similarities with the Enuma elish, which may date from the 14th century BCE, and that Middle Eastern creation myths often start with chaos or a primordial sea and end with the making of humans.",
+          "cite": [
+            {
+              "src": "brit-ee",
+              "at": "origins; date"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dates",
+      "block": "Timeline",
+      "props": {
+        "heading": "When the strands were written, by Britannica's dating",
+        "from": -1500,
+        "to": -300,
+        "rows": [
+          {
+            "from": -1400,
+            "to": -1301,
+            "claim": {
+              "id": "tl-ee",
+              "kind": "context",
+              "text": "The Enuma elish: possibly the 14th century BCE, though Britannica calls the date undetermined.",
+              "cite": [
+                {
+                  "src": "brit-ee",
+                  "at": "date"
+                }
+              ]
+            }
+          },
+          {
+            "from": -1000,
+            "to": -901,
+            "claim": {
+              "id": "tl-j",
+              "kind": "context",
+              "text": "The Yahwist strand, which tells the garden story: the 10th century BCE, perhaps as early as 950.",
+              "cite": [
+                {
+                  "src": "brit-ae",
+                  "at": "two-accounts"
+                },
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          },
+          {
+            "from": -900,
+            "to": -700,
+            "claim": {
+              "id": "tl-e",
+              "kind": "context",
+              "text": "The Elohist strand, from the northern kingdom of Israel: 900 to 700 BCE.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          },
+          {
+            "from": -600,
+            "to": -401,
+            "claim": {
+              "id": "tl-p",
+              "kind": "context",
+              "text": "The Priestly strand, which tells the seven days: the 5th century BCE in one Britannica article, the 5th or 6th in another.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                },
+                {
+                  "src": "brit-ae",
+                  "at": "two-accounts"
+                }
+              ]
+            }
+          }
+        ],
+        "claims": [
+          {
+            "id": "tl-older",
+            "kind": "context",
+            "text": "Britannica adds that each strand preserves material much older than when it was written down.",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "older"
+              }
+            ]
+          },
+          {
+            "id": "tl-shaw",
+            "kind": "debated",
+            "text": "Shaw rejects the idea that separate accounts were joined by a much later editor, and reads chapters 1 and 2 as one account.",
+            "cite": [
+              {
+                "src": "shaw",
+                "at": "the-question"
+              }
+            ],
+            "side": "Benjamin Shaw"
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-gen",
+        "title": "BibleProject: Genesis 1-11",
+        "length": "7:42",
+        "what": "An overview of Genesis 1 to 11. Watch for what it says about the two creation accounts."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-days",
+      "form": "order",
+      "prompt": "Put the seven days in order, from the first to God's rest.",
+      "options": [
+        "Sun, moon and stars",
+        "Light, divided from darkness",
+        "Land animals, then humans",
+        "God rests",
+        "An expanse, the sky, dividing the waters",
+        "Sea creatures and birds",
+        "Dry land, seas and plants"
+      ],
+      "answer": [
+        1,
+        4,
+        6,
+        0,
+        5,
+        2,
+        3
+      ],
+      "reason": [
+        {
+          "id": "rb-days-r",
+          "kind": "text",
+          "text": "Light (day 1), the expanse called sky (day 2), dry land, seas and plants (day 3), the lights in the sky (day 4), sea creatures and birds (day 5), land animals and humans (day 6), and rest on the seventh day.",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "1:3; 1:8; 1:9; 1:11; 1:16; 1:20; 1:24; 1:27; 2:2"
+            }
+          ]
+        },
+        {
+          "id": "rb-days-pairs",
+          "kind": "reasoning",
+          "text": "Days 1 and 4 both deal with light, days 2 and 5 with sky and waters, and days 3 and 6 with land. That pairing can help you remember the order; none of this lesson's sources discusses it.",
+          "cite": [],
+          "basedOn": [
+            "rb-days-r"
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "days"
+      }
+    },
+    {
+      "id": "rb-beats",
+      "form": "order",
+      "prompt": "Put the six beats of the story in order.",
+      "options": [
+        "The serpent and the fruit",
+        "The woman",
+        "Out of the garden",
+        "Seven days",
+        "Questions and curses",
+        "The man and the garden"
+      ],
+      "answer": [
+        3,
+        5,
+        1,
+        0,
+        4,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-days"
+        },
+        {
+          "see": "beat-garden"
+        },
+        {
+          "see": "beat-woman"
+        },
+        {
+          "see": "beat-fruit"
+        },
+        {
+          "see": "beat-curses"
+        },
+        {
+          "see": "beat-out"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "rb-names",
+      "form": "choice",
+      "prompt": "Who names the animals?",
+      "options": [
+        "God",
+        "The man",
+        "The woman",
+        "The serpent"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-names-r",
+          "kind": "text",
+          "text": "Yahweh God brings every animal and bird to the man, and whatever the man calls each one becomes its name.",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "2:19; 2:20"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "woman"
+      }
+    },
+    {
+      "id": "rb-next",
+      "form": "choice",
+      "prompt": "The woman and the man have eaten the fruit. What happens next?",
+      "options": [
+        "Their eyes are opened and they sew fig leaves together",
+        "They are sent out of the garden at once",
+        "God curses the serpent",
+        "The man names the woman Eve"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "id": "rb-next-r",
+          "kind": "text",
+          "text": "\"Their eyes were opened, and they both knew that they were naked. They sewed fig leaves together, and made coverings for themselves.\"",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "3:7"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "fruit"
+      }
+    },
+    {
+      "id": "rb-where",
+      "form": "choice",
+      "prompt": "Where does God place the cherubim?",
+      "options": [
+        "At the east of the garden of Eden",
+        "At the source of the four rivers",
+        "Beside the tree of the knowledge of good and evil",
+        "At the gate of a city"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "cast-cherubim"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "out"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-touch",
+      "form": "choice",
+      "prompt": "In 3:3 the woman tells the serpent what God said. Compare God's command in 2:16-17. What does her version add?",
+      "options": [
+        "Nothing; she quotes it exactly",
+        "\"You shall not touch it\"",
+        "A second forbidden tree",
+        "A promise of a reward"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-touch-r1",
+          "kind": "text",
+          "text": "God's command forbids eating from the tree (2:17). Her version adds \"You shall not touch it\" (3:3).",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "2:17; 3:3"
+            }
+          ]
+        },
+        {
+          "id": "q-touch-r2",
+          "kind": "text",
+          "text": "God gave the command to the man before the woman was made.",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "2:16; 2:17; 2:22"
+            }
+          ]
+        },
+        {
+          "id": "q-touch-r3",
+          "kind": "reasoning",
+          "text": "The text does not say who added \"touch\": the woman, or the man when he passed the command on. Readers have to fill that gap.",
+          "cite": [],
+          "basedOn": [
+            "q-touch-r1",
+            "q-touch-r2"
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "fruit"
+      }
+    },
+    {
+      "id": "q-sin",
+      "form": "choice",
+      "prompt": "Where does Genesis 3 use the phrase \"original sin\"?",
+      "options": [
+        "In 3:6, when she eats",
+        "In 3:16, in the curse",
+        "Nowhere; the idea comes from later Christian theology",
+        "In 3:24, at the gate"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "q-sin-r1",
+          "kind": "text",
+          "text": "The account of the eating and the sentences that follow never uses the word \"sin\"; it does not appear anywhere in Genesis 1 to 3.",
+          "cite": [
+            {
+              "src": "web-gen",
+              "at": "3:6; 3:14; 3:16; 3:17"
+            }
+          ]
+        },
+        {
+          "id": "q-sin-r2",
+          "kind": "context",
+          "text": "Britannica: the concept of original sin took hold in later Christian theology, based on Paul, and has not been accepted by a number of Christian groups, especially those who read the story more as metaphor than fact.",
+          "cite": [
+            {
+              "src": "brit-ae",
+              "at": "original-sin; paul"
+            }
+          ]
+        },
+        {
+          "id": "q-sin-r3",
+          "kind": "context",
+          "text": "In the Qur'anic version, Adam's sin was his alone and did not make all people sinners.",
+          "cite": [
+            {
+              "src": "brit-ae",
+              "at": "quran"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "curses"
+      }
+    },
+    {
+      "id": "q-names",
+      "form": "choice",
+      "prompt": "Chapter 1 calls the creator \"God.\" From 2:4 the text says \"Yahweh God.\" Why do many scholars think that change matters?",
+      "options": [
+        "It is a translation error",
+        "They take it as a sign of two source traditions, written centuries apart",
+        "It introduces a second god",
+        "It marks a new day of creation"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-names-r1",
+          "kind": "context",
+          "text": "Britannica: the Yahwist strand uses the name Yahweh and may date to about 950 BCE; the Priestly strand is usually dated to the 5th century BCE.",
+          "cite": [
+            {
+              "src": "brit-gen",
+              "at": "strands"
+            }
+          ]
+        },
+        {
+          "id": "q-names-r2",
+          "kind": "debated",
+          "text": "Shaw reads the chapters as one account with different emphases, and traces the two-source view to Enlightenment scepticism.",
+          "cite": [
+            {
+              "src": "shaw",
+              "at": "the-question"
+            }
+          ],
+          "side": "Benjamin Shaw"
+        }
+      ],
+      "spot": {
+        "block": "names"
+      }
+    },
+    {
+      "id": "q-ee",
+      "form": "choice",
+      "prompt": "Britannica says Genesis has many similarities with the Babylonian Enuma elish. Which of these is a real difference?",
+      "options": [
+        "Only Genesis begins with dark, formless waters",
+        "In the Enuma elish the world is made from a defeated goddess's body; in Genesis 1 God speaks",
+        "Only the Enuma elish includes the making of human beings",
+        "The Enuma elish has no sky or earth"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "echo-split-e"
+        },
+        {
+          "see": "echo-battle-g"
+        }
+      ],
+      "spot": {
+        "block": "echo",
+        "item": "battle"
+      }
+    },
+    {
+      "id": "q-days",
+      "form": "choice",
+      "prompt": "McCabe and Walton read \"day\" in Genesis 1 differently. What is each argument built on?",
+      "options": [
+        "Both rely mainly on modern science",
+        "McCabe on how the Hebrew word for day is used; Walton on how ancient readers understood creation",
+        "McCabe on Babylonian texts; Walton on Hebrew grammar",
+        "Neither gives reasons"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-days-r1",
+          "kind": "debated",
+          "text": "McCabe: yom with a number, and with \"evening\" and \"morning,\" always means a literal day elsewhere in the Old Testament.",
+          "cite": [
+            {
+              "src": "mccabe",
+              "at": "numbered; evening-morning"
+            }
+          ],
+          "side": "Bob McCabe"
+        },
+        {
+          "id": "q-days-r2",
+          "kind": "debated",
+          "text": "Walton: \"The Bible was written for us, but not written to us\"; Genesis 1 is the story of a home, not of how the house was built.",
+          "cite": [
+            {
+              "src": "walton",
+              "at": "written-for-us; house-and-home"
+            }
+          ],
+          "side": "John H. Walton"
+        }
+      ],
+      "spot": {
+        "block": "days"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what happens in Genesis 1 to 3, and describe two things readers disagree about.",
+    "checklist": [
+      "I gave the six days of ordered making, ending with humans, and God resting on the seventh",
+      "I told the garden story: the man, the woman, the forbidden tree, the serpent, and being sent out",
+      "I said readers disagree whether chapters 1 and 2 are one account or two, and named a view on each side",
+      "I said readers disagree whether the days are literal days or a picture of God ordering his world"
+    ],
+    "keyPoints": [
+      "beat-days",
+      "beat-fruit",
+      "beat-out",
+      "acc-shaw",
+      "acc-mast",
+      "days-mccabe",
+      "days-walton"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-days",
+      "rb-beats",
+      "rb-names",
+      "rb-next",
+      "rb-where",
+      "q-touch",
+      "q-sin",
+      "q-names",
+      "q-days"
+    ],
+    "extra": [
+      {
+        "id": "x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Genesis 1 to 3 from memory, and name the two places where readers disagree.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-days"
+          },
+          {
+            "see": "beat-fruit"
+          },
+          {
+            "see": "acc-shaw"
+          },
+          {
+            "see": "acc-mast"
+          },
+          {
+            "see": "days-mccabe"
+          },
+          {
+            "see": "days-walton"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

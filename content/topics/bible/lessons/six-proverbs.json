@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "id": "six-proverbs",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "literature",
+  "title": "Six Proverbs, Read Slowly",
+  "summary": "Read six well-known sayings slowly. Work out how each second line answers its first, then weigh whether a proverb is a promise.",
+  "minutes": 25,
+  "goals": [
+    "See which words in line two answer which words in line one",
+    "Name how the two lines relate: opposite, said again, picture to point, or result",
+    "Weigh whether a proverb is a promise or a description, with a source on each side"
+  ],
+  "sources": ["web", "brit-lit", "brit-syn", "brit-fig", "brit-prov", "wilkin", "krol", "bp"],
+
+  "predict": [
+    {
+      "id": "pr-16-18",
+      "prompt": "Proverbs 16:18 begins \"Pride goes before…\" What comes next?",
+      "options": ["a fall", "destruction", "wisdom", "honor"],
+      "answer": 1,
+      "reveal": [
+        { "id": "pr-16-18-r", "kind": "text", "text": "The first line ends with \"destruction.\" \"A fall\" is how the second line ends.", "cite": [{ "src": "web", "at": "16:18" }] }
+      ]
+    },
+    {
+      "id": "pr-26-4",
+      "prompt": "Proverbs 26:4 says not to answer a fool according to his folly. What do you expect the very next verse to say?",
+      "options": ["Something about fools staying silent", "The opposite: answer a fool according to his folly", "A saying about wealth", "A prayer"],
+      "answer": 1,
+      "reveal": [
+        { "id": "pr-26-4-r", "kind": "text", "text": "26:5 tells the reader to answer a fool according to his folly, and gives its own reason.", "cite": [{ "src": "web", "at": "26:4-5" }] }
+      ]
+    }
+  ],
+
+  "learn": [
+    {
+      "id": "moves",
+      "block": "Moves",
+      "props": {
+        "moves": [
+          { "name": "Read it", "text": "Say both lines aloud, then put the saying in your own words before you see any notes." },
+          { "name": "Look closely", "text": "See which words in line two answer which words in line one, and name how the lines relate." },
+          { "name": "Weigh it", "text": "Decide what the saying is really claiming, then see what the text and the sources support." }
+        ]
+      }
+    },
+    {
+      "id": "how",
+      "block": "Claims",
+      "props": {
+        "heading": "How a proverb is built",
+        "claims": [
+          { "id": "how-1", "kind": "context", "text": "In its simplest and oldest form a proverb is a couplet: two parallel lines that relate either by contrast or by the second building on the first.", "cite": [{ "src": "brit-lit", "at": "mashal" }] },
+          { "id": "how-2", "kind": "context", "text": "These sayings were made for oral teaching, so they are short and easy to memorise.", "cite": [{ "src": "brit-lit", "at": "mashal" }] },
+          { "id": "how-3", "kind": "context", "text": "Britannica gives the Bible as an example of writing rich in simile, metaphor, personification and parallelism, which is often used in Hebrew poetry.", "cite": [{ "src": "brit-fig", "at": "bible" }] }
+        ]
+      }
+    }
+  ],
+
+  "explore": [
+    {
+      "id": "desk",
+      "block": "ReadingDesk",
+      "props": {
+        "textSource": "web",
+        "textLabel": "World English Bible",
+        "passageLabel": "Proverbs",
+        "relations": {
+          "opp": { "label": "It says the opposite", "note": { "id": "rel-opp", "kind": "context", "text": "Britannica calls this the contrast couplet (antithetic): two parallel lines related by contrast.", "cite": [{ "src": "brit-lit", "at": "mashal" }] } },
+          "again": { "label": "It says it again in other words", "note": { "id": "rel-again", "kind": "context", "text": "This is synonymous parallelism: the second part repeats what the first expressed, simply varying the words.", "cite": [{ "src": "brit-syn", "at": "psalms-excerpt" }] } },
+          "picture": { "label": "It turns a picture into a point", "note": { "id": "rel-picture", "kind": "context", "text": "The Hebrew word for proverb, mashal, means comparison or parable.", "cite": [{ "src": "brit-lit", "at": "mashal" }] } },
+          "result": { "label": "It gives the result", "note": { "id": "rel-result", "kind": "context", "text": "This is Britannica's other couplet type (synthetic): the second line builds on the first.", "cite": [{ "src": "brit-lit", "at": "mashal" }] } }
+        },
+        "passages": [
+          {
+            "id": "p-15-1",
+            "at": "15:1",
+            "short": "A gentle answer",
+            "lines": [
+              [{ "t": "A " }, { "t": "gentle answer", "m": "a" }, { "t": " " }, { "t": "turns away", "m": "b" }, { "t": " " }, { "t": "wrath", "m": "c" }, { "t": "," }],
+              [{ "t": "but a " }, { "t": "harsh word", "m": "a" }, { "t": " " }, { "t": "stirs up", "m": "b" }, { "t": " " }, { "t": "anger", "m": "c" }, { "t": "." }]
+            ],
+            "looks": [
+              { "mark": "a", "claim": { "id": "p-15-1-a", "kind": "text", "text": "Two kinds of reply are set side by side: gentle and harsh.", "cite": [{ "src": "web", "at": "15:1" }] } },
+              { "mark": "b", "claim": { "id": "p-15-1-b", "kind": "text", "text": "The verbs point in opposite directions. One turns anger away, the other stirs it up.", "cite": [{ "src": "web", "at": "15:1" }] } },
+              { "mark": "c", "claim": { "id": "p-15-1-c", "kind": "text", "text": "Anger is in both lines. The only thing that changes is the reply.", "cite": [{ "src": "web", "at": "15:1" }] } }
+            ],
+            "relation": "opp",
+            "hint": "Look at the first word of line two.",
+            "weigh": {
+              "prompt": "The saying never says whose anger it is. Who do you picture?",
+              "options": ["Someone who is angry with me", "Two other people, and I step in", "My own anger"],
+              "notes": [
+                { "id": "p-15-1-n1", "kind": "text", "text": "The saying names no speaker and no listener: only an answer, a word, and anger.", "cite": [{ "src": "web", "at": "15:1" }] },
+                { "id": "p-15-1-n2", "kind": "reasoning", "text": "Because nobody is named, all three pictures fit the words. Leaving the people out is what lets one saying travel to many situations.", "cite": [], "basedOn": ["p-15-1-n1"] }
+              ]
+            }
+          },
+          {
+            "id": "p-16-18",
+            "at": "16:18",
+            "short": "Pride before a fall",
+            "lines": [
+              [{ "t": "Pride", "m": "a" }, { "t": " goes " }, { "t": "before", "m": "b" }, { "t": " " }, { "t": "destruction", "m": "c" }, { "t": "," }],
+              [{ "t": "and a " }, { "t": "haughty spirit", "m": "a" }, { "t": " " }, { "t": "before", "m": "b" }, { "t": " " }, { "t": "a fall", "m": "c" }, { "t": "." }]
+            ],
+            "looks": [
+              { "mark": "a", "claim": { "id": "p-16-18-a", "kind": "text", "text": "\"Pride\" and \"a haughty spirit\" name the same thing twice.", "cite": [{ "src": "web", "at": "16:18" }] } },
+              { "mark": "b", "claim": { "id": "p-16-18-b", "kind": "text", "text": "\"Before\" is repeated. Line two has no verb of its own and borrows \"goes\" from line one.", "cite": [{ "src": "web", "at": "16:18" }] } },
+              { "mark": "c", "claim": { "id": "p-16-18-c", "kind": "text", "text": "\"Destruction\" and \"a fall\" are the same ending, said two ways.", "cite": [{ "src": "web", "at": "16:18" }] } }
+            ],
+            "relation": "again",
+            "hint": "Compare \"pride\" with \"haughty spirit\", and \"destruction\" with \"a fall\".",
+            "weigh": {
+              "prompt": "Does the saying claim pride causes the fall?",
+              "options": ["Yes, pride is the cause", "No, it only says pride comes first", "Not sure"],
+              "notes": [
+                { "id": "p-16-18-n1", "kind": "text", "text": "The only link the words give is \"before\": an order in time. The saying does not say why the fall follows.", "cite": [{ "src": "web", "at": "16:18" }] },
+                { "id": "p-16-18-n2", "kind": "reasoning", "text": "The reader supplies the cause. That gap is where the saying makes you think, and it is why both readings are possible.", "cite": [], "basedOn": ["p-16-18-n1"] }
+              ]
+            }
+          },
+          {
+            "id": "p-27-17",
+            "at": "27:17",
+            "short": "Iron sharpens iron",
+            "lines": [
+              [{ "t": "Iron", "m": "a" }, { "t": " " }, { "t": "sharpens", "m": "b" }, { "t": " " }, { "t": "iron", "m": "a" }, { "t": ";" }],
+              [{ "t": "so", "m": "c" }, { "t": " " }, { "t": "a man", "m": "a" }, { "t": " " }, { "t": "sharpens", "m": "b" }, { "t": " " }, { "t": "his friend’s countenance", "m": "a" }, { "t": "." }]
+            ],
+            "looks": [
+              { "mark": "a", "claim": { "id": "p-27-17-a", "kind": "text", "text": "Line one has no people in it, only metal on metal. Line two puts a man and his friend in the same two places.", "cite": [{ "src": "web", "at": "27:17" }] } },
+              { "mark": "b", "claim": { "id": "p-27-17-b", "kind": "text", "text": "The verb is the same in both lines, so what iron does to iron is what a friend does to a friend.", "cite": [{ "src": "web", "at": "27:17" }] } },
+              { "mark": "c", "claim": { "id": "p-27-17-c", "kind": "text", "text": "\"So\" is the hinge. It turns a workshop picture into a statement about people.", "cite": [{ "src": "web", "at": "27:17" }] } }
+            ],
+            "relation": "picture",
+            "hint": "What job does the word \"so\" do?",
+            "weigh": {
+              "prompt": "What does it mean to \"sharpen\" a friend's face?",
+              "options": ["Friends make each other better", "Friends challenge each other, and the friction is useful", "Not sure"],
+              "notes": [
+                { "id": "p-27-17-n1", "kind": "text", "text": "The saying gives the picture and stops. It does not explain what sharpening means for people.", "cite": [{ "src": "web", "at": "27:17" }] },
+                { "id": "p-27-17-n2", "kind": "context", "text": "A comparison like this is a figure of speech: Britannica notes that figures extend something familiar to something less well known.", "cite": [{ "src": "brit-fig", "at": "familiar-to-unknown" }] },
+                { "id": "p-27-17-n3", "kind": "reasoning", "text": "No source in this lesson settles which reading is meant, so the choice is yours to defend from the words.", "cite": [], "basedOn": ["p-27-17-n1", "p-27-17-n2"] }
+              ]
+            }
+          },
+          {
+            "id": "p-17-22",
+            "at": "17:22",
+            "short": "A cheerful heart",
+            "lines": [
+              [{ "t": "A " }, { "t": "cheerful heart", "m": "a" }, { "t": " makes " }, { "t": "good medicine", "m": "b" }, { "t": "," }],
+              [{ "t": "but a " }, { "t": "crushed spirit", "m": "a" }, { "t": " " }, { "t": "dries up the bones", "m": "b" }, { "t": "." }]
+            ],
+            "looks": [
+              { "mark": "a", "claim": { "id": "p-17-22-a", "kind": "text", "text": "Heart and spirit are paired, and so are cheerful and crushed.", "cite": [{ "src": "web", "at": "17:22" }] } },
+              { "mark": "b", "claim": { "id": "p-17-22-b", "kind": "text", "text": "Both lines end in the body: medicine in one, bones in the other.", "cite": [{ "src": "web", "at": "17:22" }] } }
+            ],
+            "relation": "opp",
+            "hint": "Look at the first word of line two.",
+            "weigh": {
+              "prompt": "Is \"dries up the bones\" meant literally?",
+              "options": ["Yes, it is a claim about the body", "No, it is a picture of how a crushed spirit feels", "Not sure"],
+              "notes": [
+                { "id": "p-17-22-n1", "kind": "context", "text": "Britannica defines a figure of speech as an intentional departure from literal statement that emphasises or clarifies, and a metaphor as an implied resemblance.", "cite": [{ "src": "brit-fig", "at": "definition" }] },
+                { "id": "p-17-22-n2", "kind": "reasoning", "text": "Line one already speaks in a figure, since a heart is not medicine, so line two is most naturally read the same way. The saying does not rule out a bodily effect either.", "cite": [], "basedOn": ["p-17-22-n1", "p-17-22-b"] }
+              ]
+            }
+          },
+          {
+            "id": "p-22-6",
+            "at": "22:6",
+            "short": "Train up a child",
+            "lines": [
+              [{ "t": "Train up", "m": "a" }, { "t": " a child in " }, { "t": "the way he should go", "m": "b" }, { "t": "," }],
+              [{ "t": "and when he is old he " }, { "t": "will not depart", "m": "a" }, { "t": " " }, { "t": "from it", "m": "b" }, { "t": "." }]
+            ],
+            "looks": [
+              { "mark": "a", "claim": { "id": "p-22-6-a", "kind": "text", "text": "Line one is a command: \"Train up.\" Line two is a statement about the future: \"will not depart.\"", "cite": [{ "src": "web", "at": "22:6" }] } },
+              { "mark": "b", "claim": { "id": "p-22-6-b", "kind": "text", "text": "Life is pictured as a road. \"The way\" in line one is the \"it\" he does not leave in line two.", "cite": [{ "src": "web", "at": "22:6" }] } }
+            ],
+            "relation": "result",
+            "hint": "Line one tells you to do something. What does line two tell you?",
+            "weigh": {
+              "prompt": "Is line two a promise?",
+              "options": ["Yes: do line one and line two will follow", "No: it describes what usually happens", "Not sure yet"],
+              "notes": [
+                { "id": "p-22-6-n1", "kind": "debated", "side": "Jen Wilkin", "text": "Wilkin: proverbs are principles, not promises. They describe how life typically works, and faithful parenting does not always produce the hoped-for result.", "cite": [{ "src": "wilkin", "at": "principles-not-promises" }] },
+                { "id": "p-22-6-n2", "kind": "debated", "side": "Peter Krol", "text": "Krol: agrees this verse must never be used against hurting parents, but argues that \"proverbs aren't promises\" goes too far. He reads proverbs as specific statements with a context, and says other passages in the book make no sense as mere probabilities.", "cite": [{ "src": "krol", "at": "22-6-misuse; context; 1-23-and-2-1-5" }] },
+                { "id": "p-22-6-n3", "kind": "text", "text": "The saying itself gives no condition and no exception. It is one command and one outcome.", "cite": [{ "src": "web", "at": "22:6" }] }
+              ]
+            }
+          },
+          {
+            "id": "p-26-4-5",
+            "at": "26:4-5",
+            "short": "Answering a fool",
+            "lines": [
+              [{ "t": "Don’t answer", "m": "a" }, { "t": " a fool according to his folly," }],
+              [{ "t": "lest you also be like him", "m": "b" }, { "t": "." }],
+              [{ "t": "Answer", "m": "a" }, { "t": " a fool according to his folly," }],
+              [{ "t": "lest he be wise in his own eyes", "m": "b" }, { "t": "." }]
+            ],
+            "looks": [
+              { "mark": "a", "claim": { "id": "p-26-4-5-a", "kind": "text", "text": "Two verses that differ by one word at the start: \"Don't answer\" and \"Answer.\"", "cite": [{ "src": "web", "at": "26:4-5" }] } },
+              { "mark": "b", "claim": { "id": "p-26-4-5-b", "kind": "text", "text": "Each gives its own reason. One protects you from becoming like him; the other stops him thinking he is wise.", "cite": [{ "src": "web", "at": "26:4-5" }] } }
+            ],
+            "relation": "opp",
+            "hint": "Compare the first words of the two verses.",
+            "weigh": {
+              "prompt": "Someone says something foolish in a meeting. Which verse do you reach for?",
+              "options": ["26:4: stay out of it", "26:5: answer it", "It depends on the person and the moment"],
+              "notes": [
+                { "id": "p-26-4-5-n1", "kind": "debated", "side": "Jen Wilkin", "text": "Wilkin: which one applies depends on the fool in front of you. She calls proverbs tools that need discernment, not rules to apply the same way every time.", "cite": [{ "src": "wilkin", "at": "tools-not-rules" }] },
+                { "id": "p-26-4-5-n2", "kind": "debated", "side": "Peter Krol", "text": "Krol: proverbs are specific, particular statements aimed at the small details of life, which is why they can sound contradictory.", "cite": [{ "src": "krol", "at": "context" }] },
+                { "id": "p-26-4-5-n3", "kind": "text", "text": "The two verses stand next to each other, so the book itself puts the choice in front of the reader.", "cite": [{ "src": "web", "at": "26:4-5" }] }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+
+  "anchor": "desk",
+
+  "rebuild": [
+    {
+      "id": "fl-15-1",
+      "form": "finish-line",
+      "prompt": "Finish the saying.",
+      "cue": { "text": "A gentle answer turns away wrath,", "src": "web", "at": "15:1" },
+      "options": ["but a harsh word stirs up anger.", "but a crushed spirit dries up the bones.", "so a man sharpens his friend’s countenance."],
+      "answer": 0,
+      "reason": [{ "id": "fl-15-1-r", "kind": "text", "text": "Proverbs 15:1 ends \"but a harsh word stirs up anger.\"", "cite": [{ "src": "web", "at": "15:1" }] }],
+      "spot": { "block": "desk", "item": "p-15-1" }
+    },
+    {
+      "id": "fl-16-18",
+      "form": "finish-line",
+      "prompt": "Finish the saying.",
+      "cue": { "text": "Pride goes before destruction,", "src": "web", "at": "16:18" },
+      "options": ["and a haughty spirit before a fall.", "but a crushed spirit dries up the bones.", "and when he is old he will not depart from it."],
+      "answer": 0,
+      "reason": [{ "id": "fl-16-18-r", "kind": "text", "text": "Proverbs 16:18 ends \"and a haughty spirit before a fall.\"", "cite": [{ "src": "web", "at": "16:18" }] }],
+      "spot": { "block": "desk", "item": "p-16-18" }
+    },
+    {
+      "id": "fl-27-17",
+      "form": "finish-line",
+      "prompt": "Finish the saying.",
+      "cue": { "text": "Iron sharpens iron;", "src": "web", "at": "27:17" },
+      "options": ["but a harsh word stirs up anger.", "so a man sharpens his friend’s countenance.", "and when he is old he will not depart from it."],
+      "answer": 1,
+      "reason": [{ "id": "fl-27-17-r", "kind": "text", "text": "Proverbs 27:17 ends \"so a man sharpens his friend's countenance.\"", "cite": [{ "src": "web", "at": "27:17" }] }],
+      "spot": { "block": "desk", "item": "p-27-17" }
+    },
+    {
+      "id": "fl-17-22",
+      "form": "finish-line",
+      "prompt": "Finish the saying.",
+      "cue": { "text": "A cheerful heart makes good medicine,", "src": "web", "at": "17:22" },
+      "options": ["but a harsh word stirs up anger.", "and a haughty spirit before a fall.", "but a crushed spirit dries up the bones."],
+      "answer": 2,
+      "reason": [{ "id": "fl-17-22-r", "kind": "text", "text": "Proverbs 17:22 ends \"but a crushed spirit dries up the bones.\"", "cite": [{ "src": "web", "at": "17:22" }] }],
+      "spot": { "block": "desk", "item": "p-17-22" }
+    },
+    {
+      "id": "fl-22-6",
+      "form": "finish-line",
+      "prompt": "Finish the saying.",
+      "cue": { "text": "Train up a child in the way he should go,", "src": "web", "at": "22:6" },
+      "options": ["and a haughty spirit before a fall.", "so a man sharpens his friend’s countenance.", "and when he is old he will not depart from it."],
+      "answer": 2,
+      "reason": [{ "id": "fl-22-6-r", "kind": "text", "text": "Proverbs 22:6 ends \"and when he is old he will not depart from it.\"", "cite": [{ "src": "web", "at": "22:6" }] }],
+      "spot": { "block": "desk", "item": "p-22-6" }
+    }
+  ],
+
+  "quiz": [
+    {
+      "id": "q-16-18-pairs",
+      "form": "choice",
+      "prompt": "In 16:18, which words in line two answer \"pride\" and \"destruction\" in line one?",
+      "options": ["\"before\" and \"and\"", "\"haughty spirit\" and \"a fall\"", "\"goes\" and \"spirit\"", "None; line two is a new idea"],
+      "answer": 1,
+      "reason": [
+        { "id": "q-16-18-pairs-r1", "kind": "text", "text": "Line two swaps in \"a haughty spirit\" for pride and \"a fall\" for destruction, and keeps \"before.\"", "cite": [{ "src": "web", "at": "16:18" }] },
+        { "id": "q-16-18-pairs-r2", "kind": "context", "text": "Repeating an idea while varying the words is synonymous parallelism.", "cite": [{ "src": "brit-syn", "at": "psalms-excerpt" }] }
+      ],
+      "spot": { "block": "desk", "item": "p-16-18" }
+    },
+    {
+      "id": "q-27-17-cut",
+      "form": "choice",
+      "prompt": "\"Iron sharpens iron; so a man sharpens his friend's countenance.\" What would be lost if the first line were cut?",
+      "options": ["Nothing; line two says it all", "The picture that tells you what kind of sharpening is meant", "The name of the speaker", "The rhyme"],
+      "answer": 1,
+      "reason": [
+        { "id": "q-27-17-cut-r1", "kind": "text", "text": "Line two takes its verb from line one, and \"so\" points back to the iron. Without the first line, the sharpening has nothing to be compared with.", "cite": [{ "src": "web", "at": "27:17" }] },
+        { "see": "rel-picture" }
+      ],
+      "spot": { "block": "desk", "item": "p-27-17" }
+    },
+    {
+      "id": "q-22-6-views",
+      "form": "choice",
+      "prompt": "A parent did everything they could, and their grown child still went another way. How do Wilkin and Krol each treat Proverbs 22:6?",
+      "options": [
+        "Both say the parent must have failed",
+        "Wilkin: a description, not a guarantee. Krol: never use it against the parent, yet proverbs can still be promises",
+        "Wilkin says it is a promise; Krol says it is not",
+        "Both say the verse is a mistake"
+      ],
+      "answer": 1,
+      "reason": [
+        { "id": "q-22-6-views-r1", "kind": "debated", "side": "Jen Wilkin", "text": "Wilkin says proverbs offer observations about how life typically works, not assurances of an outcome.", "cite": [{ "src": "wilkin", "at": "principles-not-promises" }] },
+        { "id": "q-22-6-views-r2", "kind": "debated", "side": "Peter Krol", "text": "Krol calls using the verse against parents of wayward children a misuse of Scripture, yet rejects the conclusion that proverbs are not promises.", "cite": [{ "src": "krol", "at": "22-6-misuse" }] }
+      ],
+      "spot": { "block": "desk", "item": "p-22-6" }
+    },
+    {
+      "id": "q-26-4-5-both",
+      "form": "choice",
+      "prompt": "Why can Proverbs 26:4 and 26:5 both stand, one after the other?",
+      "options": ["One is a copying mistake", "Each names a different danger, so the reader has to judge which matters more in the moment", "The second cancels the first", "They are about two different kinds of people"],
+      "answer": 1,
+      "reason": [
+        { "id": "q-26-4-5-both-r1", "kind": "text", "text": "Each verse gives its own reason: so you won't become like him, and so he won't think himself wise.", "cite": [{ "src": "web", "at": "26:4-5" }] },
+        { "id": "q-26-4-5-both-r2", "kind": "debated", "side": "Jen Wilkin and Peter Krol", "text": "Wilkin reads the pair as a call for discernment; Krol says proverbs speak to particular situations.", "cite": [{ "src": "wilkin", "at": "tools-not-rules" }, { "src": "krol", "at": "context" }] }
+      ],
+      "spot": { "block": "desk", "item": "p-26-4-5" }
+    }
+  ],
+
+  "explain": {
+    "prompt": "Pick one of the six sayings. Explain how its second line works on its first, and say whether you read it as a promise or as a description of how life usually goes.",
+    "checklist": [
+      "I quoted or closely paraphrased both lines",
+      "I named how the lines relate: opposite, said again, picture to point, or result",
+      "I pointed to specific words that pair up across the lines",
+      "I gave a reason for my promise-or-principle reading"
+    ],
+    "keyPoints": ["how-1", "rel-opp", "rel-again", "rel-picture", "rel-result", "p-22-6-n1", "p-22-6-n2"]
+  },
+
+  "review": {
+    "use": ["fl-15-1", "fl-16-18", "fl-27-17", "fl-17-22", "fl-22-6", "q-16-18-pairs", "q-27-17-cut", "q-22-6-views", "q-26-4-5-both"],
+    "extra": [
+      {
+        "id": "ex-saying",
+        "form": "explain",
+        "prompt": "Pick one of the six sayings. Say how its second line works on its first, and whether you read it as a promise or a description.",
+        "answer": null,
+        "reason": [{ "see": "how-1" }, { "see": "p-22-6-n1" }, { "see": "p-22-6-n2" }],
+        "spot": { "block": "desk" }
+      }
+    ]
+  },
+
+  "borrowed": [
+    {
+      "id": "bg",
+      "block": "Claims",
+      "props": {
+        "heading": "Where these sayings come from",
+        "folded": true,
+        "claims": [
+          { "id": "bg-1", "kind": "text", "text": "The book credits its sayings to several people: Solomon, \"the wise,\" the men of King Hezekiah who copied proverbs out, Agur and King Lemuel.", "cite": [{ "src": "web", "at": "1:1; 22:17; 25:1; 30:1; 31:1" }] },
+          { "id": "bg-2", "kind": "context", "text": "The collection in 10:1 to 22:16, where 15:1, 16:18 and 17:22 sit, holds 375 two-line sayings arranged in no apparent order.", "cite": [{ "src": "brit-lit", "at": "10:1-22:16" }] },
+          { "id": "bg-3", "kind": "context", "text": "The collection in chapters 25 to 29, where 26:4-5 and 27:17 sit, is credited to the scribes of Hezekiah's court around 700 BCE.", "cite": [{ "src": "brit-lit", "at": "25-29" }] },
+          { "id": "bg-4", "kind": "debated", "side": "Britannica's two articles", "text": "Britannica's shorter article says all the collections come from after Solomon's time; its longer article says some units go back to his era.", "cite": [{ "src": "brit-prov", "at": "collections" }, { "src": "brit-lit", "at": "solomon-era" }] },
+          { "id": "bg-5", "kind": "debated", "side": "Jen Wilkin", "text": "Wilkin argues the book is cohesive, not disjointed: chapters 1 to 9 set Wisdom against Folly, and the sayings that follow show Wisdom's character in detail.", "cite": [{ "src": "wilkin", "at": "cohesive" }] }
+        ]
+      }
+    }
+  ],
+
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": { "source": "bp", "title": "BibleProject: Proverbs", "length": "8:07", "what": "An overview of the whole book, if you want the wider picture after the close reading." }
+    }
+  ]
+}
