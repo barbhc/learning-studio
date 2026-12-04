@@ -4,9 +4,95 @@ Arthur Benjamin and Michael Shermer, Secrets of Mental Math: The Mathemagician's
 Calculation and Amazing Math Tricks, Three Rivers Press (Penguin Random House), paperback 2008,
 304 pages. Foreword by Bill Nye.
 Publisher page: https://www.penguinrandomhouse.com/books/11339/secrets-of-mental-math-by-arthur-benjamin-and-michael-shermer-with-a-foreword-by-bill-nye/9780307347466/
-Read on 3 December 2026 from Barb's library loan (Libby ebook, page images). Read so far: the
-contents and all of Chapter 1 (read 3 and 4 December 2026). Paraphrased; short phrases in
-quotation marks are the book's words. Locators name the chapter and section.
+Read in full on 3 and 4 December 2026 from Barb's library loan (Libby ebook, page images): the
+forewords, prologue, introduction, Chapters 0 to 9, the epilogue, the answers and the back matter.
+Paraphrased; short phrases in quotation marks are the book's words. Locators name the chapter and
+section.
+
+## front-nye
+Foreword by Bill Nye. People counted on their fingers, which is why numbers are called "digits".
+Math is the language of nature, as in the Fibonacci and logarithmic spirals found in nature.
+He praises the book's habit of thinking aloud. He lists days of the week the reader will be
+able to work out: July 4, 1776 was a Thursday; April 15, 1912 (the Titanic) a Monday; July 20, 1969
+(the moon landing) a Sunday; September 11, 2001 a Tuesday.
+
+## front-randi
+Foreword by James Randi. As a child he multiplied by 25 by adding two 0s and dividing by 4, and he
+learned casting out nines and cross-multiplying. He knows both authors; he recalls Benjamin
+performing at the Magic Castle and matching his skills against a calculating savant on Tokyo
+television. He closes with a quotation from Samuel Johnson.
+
+## prologue
+Prologue by Michael Shermer. Benjamin, a mathematics professor at Harvey Mudd College, performs
+"mathemagics" at the Magic Castle in Hollywood. He can add, subtract, multiply and divide in his
+head, square two-, three- and four-digit numbers and find square and cube roots, all without
+writing anything down. Unlike most magicians he reveals his methods, to get people excited about
+math. At one show audience members with calculators check him: 57 × 23 = 1311; the squares of 24,
+38, 67 and 97 are 576, 1444, 4489 and 9409; 572² = 327,184; 389² = 151,321; 262² = 68,644;
+991² = 982,081; 1036² = 1,073,296; 2843² = 8,082,649. He was studied by a cognitive psychologist at
+Carnegie Mellon and appears in Steven Smith's The Great Mental Calculators. Born in Cleveland on
+March 19, 1961 (a Sunday, which he works out with the Chapter 9 method). Shermer says both authors
+are credentialed academics and would not make such claims if they were untrue: the skill "works"
+and almost anyone can learn it, because "math genius" is a learned skill.
+
+## intro
+Introduction by Arthur Benjamin. He has loved numbers since childhood, performed as a magician as a
+teenager, and combined math and magic in a show called Mathemagics. He teaches at Harvey Mudd and
+says mathemagicians, unlike magicians, share their secrets: mathematics should be awe inspiring,
+not mysterious. The book will teach doing math in your head faster, a better memory for numbers,
+and math as fun. Math is too often taught as rigid rules; there are often several ways to solve a
+problem, large problems can be broken into smaller ones, and special features can make a problem
+easier. Asked whether math talent is inborn, he says that from long teaching experience rapid math
+is a skill anyone can learn, which takes practice and dedication, done "the right way".
+
+## ch0-intro
+Chapter 0 is "Quick Tricks: Easy (and Impressive) Calculations": easy but impressive calculations
+the reader can do right away, before the more serious methods of later chapters.
+
+## ch0-eleven
+Multiplying a two-digit number by 11: add its two digits and put the sum between them.
+32 × 11: 3 + 2 = 5, so 352. 53 × 11 = 583. 81 × 11 = 891. If the digits sum to 10 or more, put
+the last digit of the sum in the middle and carry the 1 into the first digit: 85 × 11, 8 + 5 = 13,
+so not 8135 but 935. 57 × 11: 5 + 7 = 12, so 627. 77 × 11 = 847. 99 × 11: 9 + 9 = 18, so 1089.
+It works for bigger numbers too: 314 × 11 begins with 3 and ends with 4, with 3 + 1 = 4 and
+1 + 4 = 5 in between, so 3454 (bigger problems are saved for later). Multiplying by other numbers
+such as 12, 13 or 36 is taught in Chapters 2, 3, 6 and 8; a handful of techniques is enough, with
+no special rule to memorize for every number.
+
+## ch0-squaring-fives
+The square of a number is the number times itself: 7² = 7 × 7 = 49. To square a two-digit number
+ending in 5, remember two things: the answer begins with the first digit times the next higher
+digit, and it ends in 25. 35²: 3 × 4 = 12, so 1225. 85²: 8 × 9 = 72, so 7225.
+
+## ch0-same-first-digit
+The same trick works for two two-digit numbers with the same first digit whose last digits sum to
+10: begin with the first digit times the next higher digit, then write the product of the last
+digits. 83 × 87: 8 × 9 = 72 and 3 × 7 = 21, so 7221. 84 × 86 = 7224. 26 × 24: 2 × 3 = 6 and
+6 × 4 = 24, so 624. So 31 × 39 = 1209, 32 × 38 = 1216, 33 × 37 = 1221, 34 × 36 = 1224,
+35 × 35 = 1225. When the last digits do not sum to 10 (22 × 23), Chapter 8's close-together method
+does it: 20 × 25 + 2 × 3 = 500 + 6 = 506.
+
+## ch0-preview
+The method of Chapter 1 in three words: "Left to right." Preview: 1241 − 587. Instead of
+subtracting 587, subtract 600: 1241 − 600 = 641. That took away 13 too much (Chapter 1 shows how to
+find the 13 quickly), so add it back: 641 + 13 = 654. Chapter 9 shows how to sum ten numbers
+instantly (9, 5, 14, 19, 33, 52, 85, 137, 222, 359 sum to 935) and to give the quotient of the last
+two, 359 ÷ 222 = 1.61 to three digits. Chapter 6 has tricks on paper; Chapter 4 does division,
+decimals and fractions.
+
+## ch0-tips
+A 15% tip on $42: 10% is $4.20, half of that is $2.10 (5%), and together they make $6.30, exactly
+15%. Chapter 5 covers sales tax, discounts, compound interest and estimation.
+
+## ch0-memory-and-dates
+Chapter 7 teaches turning numbers into words to memorize them. The day of the week for January 1
+of any year in the twenty-first century: number the days Monday 1, Tuesday 2, Wednesday 3, Thursday
+4, Friday 5, Saturday 6, Sunday 7 or 0. Treat the last two digits of the year as a restaurant bill,
+add a 25% tip keeping no change (halve twice, dropping fractions), then subtract the biggest
+multiple of 7. January 1, 2030: 30 + 7 = 37, 37 − 35 = 2, a Tuesday. January 1, 2043: 43 + 10 = 53,
+53 − 49 = 4, a Thursday. In a leap year take $1 off the tip: January 1, 2032: 32 + 8 − 1 = 39,
+39 − 35 = 4, a Thursday. Chapter 9 does any date in history, and may be read first. Asked why this
+isn't taught in school, he says it is a question even he cannot answer.
 
 ## ch1-intro
 Chapter 1 is "A Little Give and Take: Mental Addition and Subtraction". Benjamin says he has
@@ -1126,3 +1212,171 @@ questions for deciding whether we are too open- or closed-minded about a claim. 
 the source? (Daniel Kevles, The Baltimore Affair, 1999: mistakes are normal noise in science; David
 Baltimore was exonerated.) 2. Does this source often make similar claims? (Pseudoscientists go well
 beyond the facts; Thomas Gold of Cornell had radical ideas but was right often enough to be heard.)
+3. Have the claims been verified by another source? (Pons and Fleischman announced cold fusion at a
+press conference before other laboratories verified it.) 4. How does the claim fit with what we know
+about how the world works? (Pyramids built by a lost advanced race: where are their artifacts?)
+5. Has anyone tried to disprove the claim, or only sought confirmation? (The confirmation bias is
+almost impossible to avoid, hence science's checking, replication and attempts to falsify.)
+6. Does the preponderance of evidence converge on the claimant's conclusion? (Evolution rests on a
+convergence of evidence from independent lines of inquiry.) 7. Is the claimant using accepted rules
+of reason and research? (UFOlogists ignore that 90 to 95 percent of sightings have prosaic
+explanations.) 8. Has the claimant offered a different explanation, or only denied the existing one?
+(Big Bang skeptics.) 9. Does a new explanation account for as many phenomena as the old? (HIV-AIDS
+skeptics ignore the rise of AIDS among hemophiliacs after HIV entered the blood supply.) 10. Do
+personal beliefs and biases drive the conclusions, or vice versa? (Peer review roots out biases; do
+not work in an intellectual vacuum.) There is no definitive set of criteria, but calculating the
+odds of weird things and asking these questions is a start.
+
+## answers-ch1
+Answers section. Chapter 1 answers work each problem left to right, as in the chapter. Two-digit
+addition: 23 + 16 = 23 + 10 + 6 = 33 + 6 = 39; 64 + 43 = 104 + 3 = 107; 95 + 32 = 127; 34 + 26 = 60;
+89 + 78 = 159 + 8 = 167; 73 + 58 = 123 + 8 = 131; 47 + 36 = 77 + 6 = 83; 19 + 17 = 36; 55 + 49 =
+95 + 9 = 104; 39 + 38 = 69 + 8 = 77. Three-digit addition: 242 + 137 = 342 + 30 + 7 = 379; 312 + 256
+= 568; 635 + 814 = 1435 + 10 + 4 = 1449; 457 + 241 = 698; 912 + 475 = 1387; 852 + 378 = 1152 + 70 +
+8 = 1230; 457 + 269 = 726; 878 + 797 = 1675 (or 878 + 800 − 3 = 1678 − 3); 276 + 689 = 965;
+877 + 539 = 1416; 5400 + 252 = 5652; 1800 + 855 = 2655; 6120 + 136 = 6256; 7830 + 348 = 8178;
+4240 + 371 = 4611. Two-digit subtraction: 38 − 23 = 18 − 3 = 15; 84 − 59 = 84 − 60 + 1 = 25;
+92 − 34 = 92 − 40 + 6 = 58; 67 − 48 = 17 + 2 = 19; 79 − 29 = 50 (59 − 9, or 79 − 30 + 1);
+63 − 46 = 13 + 4 = 17; 51 − 27 = 21 + 3 = 24; 89 − 48 = 49 − 8 = 41; 125 − 79 = 45 + 1 = 46;
+148 − 86 = 148 − 90 + 4 = 62.
+Three-digit subtraction: 583 − 271 = 583 − 200 − 70 − 1 = 383 − 70 − 1 = 313 − 1 = 312; 936 − 725 =
+236 − 20 − 5 = 211; 587 − 298 = 587 − 300 + 2 = 289; 763 − 486 = 763 − 500 + 14 = 263 + 14 = 277;
+204 − 185 = 204 − 200 + 15 = 19 (printed "04 + 15"); 793 − 402 = 793 − 400 − 2 = 391; 219 − 176 =
+219 − 200 + 24 = 43; 978 − 784 = 978 − 800 + 16 = 194; 455 − 319 = 455 − 400 + 81 = 136; 772 − 596
+= 772 − 600 + 4 = 176; 873 − 357 = 873 − 400 + 43 = 516; 564 − 228 = 564 − 300 + 72 = 336;
+1428 − 571 = 1428 − 600 + 29 = 857; 2345 − 678 = 2345 − 700 + 22 = 1667; 1776 − 987 = 1776 − 1000 +
+13 = 789.
+
+## answers-ch2
+Chapter 2 answers. 2-by-1, worked left to right (82 × 9 = 720 + 18 = 738; 43 × 7 = 301; 67 × 5 =
+335; 71 × 3 = 213; 93 × 8 = 744; 49 × 9 = 441, or 450 − 9; 28 × 4 = 112; 53 × 5 = 265; 84 × 5 = 420;
+58 × 6 = 348; 97 × 4 = 388; 78 × 2 = 156; 96 × 9 = 864; 75 × 4 = 300; 57 × 7 = 399; 37 × 6 = 222;
+46 × 2 = 92; 76 × 8 = 608; 29 × 3 = 87; 64 × 8 = 512). 3-by-1, hundreds then tens then ones (431 ×
+6 = 2400 + 180 + 6 = 2586; 637 × 5 = 3185; 862 × 4 = 3448; 957 × 6 = 5742; 927 × 7 = 6489; 728 × 2 =
+1456; 328 × 6 = 1968; 529 × 9 = 4761; 807 × 9 = 7263; 587 × 4 = 2348; 184 × 7 = 1288; 214 × 8 =
+1712; 757 × 8 = 6056; 259 × 7 = 1813; 297 × 8 = 2376, or 2400 − 24; 751 × 9 = 6759; 457 × 7 = 3199;
+339 × 8 = 2712; 134 × 8 = 1072; 611 × 3 = 1833; 578 × 9 = 5202; 247 × 5 = 1235; 188 × 6 = 1128;
+968 × 6 = 5808; 499 × 9 = 4491, or 4500 − 9; 670 × 4 = 2680; 429 × 3 = 1287; 862 × 5 = 4310; 285 ×
+6 = 1710; 488 × 9 = 4392; 693 × 6 = 4158; 722 × 9 = 6498; 457 × 9 = 4113; 767 × 3 = 2301; 312 × 9 =
+2808; 691 × 3 = 2073). With some problems you can say the answer aloud as you go. Two-digit squares
+by up-and-down: 14² = 18 × 10 + 4² = 196; 27² = 30 × 24 + 9 = 729; 65² = 70 × 60 + 25 = 4225;
+89² = 90 × 88 + 1 = 7921; 98² = 100 × 96 + 4 = 9604; 31² = 961; 41² = 1681; 59² = 60 × 58 + 1 =
+3481; 26² = 30 × 22 + 16 = 676; 53² = 56 × 50 + 9 = 2809; 21² = 441; 64² = 68 × 60 + 16 = 4096;
+42² = 44 × 40 + 4 = 1764.
+More squares: 55² = 60 × 50 + 25 = 3025; 75² = 5625; 45² = 2025; 84² = 88 × 80 + 16 = 7056; 67² =
+70 × 64 + 9 = 4489; 103² = 106 × 100 + 9 = 10,609; 208² = 216 × 200 + 64 = 43,264.
+
+## answers-ch3
+Chapter 3 answers. Times 11: 35 × 11 = 385 (3 + 5 = 8 in the middle); 48 × 11 = 528 (12, carry);
+94 × 11 = 1034. 2-by-2 addition method, splitting one number by place: 31 × 41 = 30 × 41 + 41 =
+1271; 27 × 18 = 360 + 126 = 486; 59 × 26 = 1300 + 234 = 1534; 53 × 58 = 2900 + 174 = 3074; 77 × 43
+= 3080 + 231 = 3311; 23 × 84 = 1932; 62 × 94 = 5828; 88 × 76 = 6688; 92 × 35 = 3220; 34 × 11 = 374;
+85 × 11 = 935. Subtraction method, rounding up: 29 × 45 = 1350 − 45 = 1305; 98 × 43 = 4300 − 86 =
+4214; 47 × 59 = 2820 − 47 = 2773; 68 × 38 = 2660 − 76 = 2584; 96 × 29 = 2900 − 116 = 2784; 79 × 54 =
+4320 − 54 = 4266; 37 × 19 = 740 − 37 = 703; 87 × 22 = 1980 − 66 = 1914; 85 × 38 = 3400 − 170 = 3230;
+57 × 39 = 2280 − 57 = 2223; 88 × 49 = 4400 − 88 = 4312. Factoring: 27 × 14 = 27 × 7 × 2 = 378;
+86 × 28 = 602 × 4 = 2408; 57 × 14 = 798; 81 × 48 = 3888; 56 × 29 = 1624; 83 × 18 = 1494; 72 × 17 =
+1224; 85 × 42 = 3570; 33 × 16 = 528; 62 × 77 = 682 × 7 = 4774; 45 × 36 = 1620; 37 × 48 = 1776.
+Anything goes: 53 × 39 = 2067; 81 × 57 = 4617; 73 × 18 = 1314; 89 × 55 = 4895; 77 × 36 = 2772;
+92 × 53 = 4876; 87² = 7569; 67 × 58 = 3886; 56 × 37 = 2072; 59 × 21 = 1239; 37 × 72 = 2664;
+57 × 73 = 4161; 38 × 63 = 2394; 43 × 76 = 3268; 43 × 75 = 3225; 74 × 62 = 4588; 61 × 37 = 2257;
+36 × 41 = 1476; 54 × 53 = 2862; 53² = 2809; 83 × 58 = 4814; 91 × 46 = 4186; 52 × 47 = 2444;
+29 × 26 = 754; 41 × 15 = 615; 65 × 19 = 1235; 34 × 27 = 918; 69 × 78 = 5382; 95 × 81 = 7695;
+65 × 47 = 3055; 65 × 69 = 4485; 95 × 26 = 2470; 41 × 93 = 3813.
+Three-digit squares: 409² = 418 × 400 + 81 = 167,281; 805² = 810 × 800 + 25 = 648,025; 217² = 234 ×
+200 + 17² = 47,089; 896² = 900 × 892 + 16 = 802,816; 345² = 119,025; 346² = 119,716; 276² = 300 ×
+252 + 24² = 76,176; 682² = 700 × 664 + 18² = 465,124; 431² = 185,761; 781² = 800 × 762 + 19² =
+609,961; 975² = 1,000 × 950 + 25² = 950,625. Two-digit cubes by (A − d)A(A + d) + d²A: 12³ = 1728;
+17³ = 4913; 21³ = 9261; 28³ = 21,952; 33³ = 35,937; 39³ = 59,319; 40³ = 64,000; 44³ = 85,184;
+52³ = 140,608; 56³ = 175,616; 65³ = 274,625; 71³ = 357,911; 78³ = 474,552; 85³ = 614,125;
+87³ = 658,503; 99³ = 970,299.
+
+## answers-ch4
+Chapter 4 answers. One-digit division: 318 ÷ 9 = 35 3/9; 726 ÷ 5 = 145 1/5; 428 ÷ 7 = 61 1/7; 289 ÷
+8 = 36 1/8; 1328 ÷ 3 = 442 2/3; 2782 ÷ 4 = 695 2/4. Two-digit division: 738 ÷ 17 = 43 7/17; 591 ÷
+24 = 24 15/24; 321 ÷ 79 = 4 5/79; 4268 ÷ 28 = 152 12/28; 7214 ÷ 11 = 655 9/11; 3074 ÷ 18 = 170
+14/18. Decimals: 2/5 = .40; 4/7 = .571428; 3/8 = .375; 9/12 = .75; 5/12 = .4166; 6/11 = .5454;
+14/24 = .5833; 13/27 = .481; 18/48 = .375; 10/14 = .714285; 6/32 = .1875; 19/45 = .422.
+Divisibility answers give yes or no with the digit sums (for example 83,671 by 3: 8 + 3 + 6 + 7 + 1
+= 25, no; 3,267,486: sum 36, yes; 5991 by 6: no, odd).
+Divisibility by 11 answers alternate the digits (53,867: 5 − 3 + 8 − 6 + 7 = 11, yes; 941,369 gives
+0, yes); by 7 and 17 they add or subtract multiples to reach a 0 and drop it (7336 + 14 = 7350,
+735 − 35 = 700, so yes; 13,855 + 85 = 13,940, … 17, so yes by 17). Fractions: 3/5 × 2/7 = 6/35;
+4/9 × 11/7 = 44/63; 18/28 = 9/14; 63/80; 2/5 ÷ 1/2 = 4/5; 5/18; 10/15 = 2/3; 1/3 = 4/12, 5/6 =
+10/12, 3/4 = 9/12, 5/2 = 30/12; 8/10 = 4/5, 6/15 = 2/5, 24/36 = 2/3, 20/36 = 5/9. Adding: 7/9;
+9/12 = 3/4; 11/18; 6/10 = 3/5; 1/5 + 1/10 = 3/10; 1/6 + 5/18 = 8/18 = 4/9; 8/15; 11/21; 17/12;
+36/35; 73/99. Subtracting: 5/11; 4/7; 8/18 = 4/9; 11/15; 3/10; 1/12; 13/16; 6/35; 7/18.
+
+## answers-ch5
+Chapter 5 answers. Addition: 1479 + 1105 = 2584 (≈ 1500 + 1100 = 2600, or 2580); 57,293 + 37,421 =
+94,714 (≈ 94,000 or 94,700); 312,025 + 79,419 = 391,444 (≈ 390,000 or 391,000); 8,971,011 +
+4,016,367 = 12,987,378 (≈ 13 million, 12.9 or 12.99 million). The price column totals $47.35; the
+rounded total is $47.00. Subtraction: 4926 − 1659 = 3267 (≈ 3200); 67,221 − 9,874 = 57,347
+(≈ 57,000 or 57,300); 526,978 − 42,009 = 484,969 (≈ 490,000 or 485,000); 8,349,241 − 6,103,839 =
+2,245,402 (≈ 2.2 or 2.25 million). Division: 4379 ÷ 7 = 625.57 (≈ 4400/7 = 630); 23,958 ÷ 5 =
+4,791.6 (≈ 4,800); 549,213 ÷ 13 = 42,247.15 (≈ 42,000); 5,102,357 ÷ 289 = 17,655.21 (≈ 51,000 ÷ 3 =
+17,000); 8,329,483 ÷ 203,637 = 40.90 (≈ 8000 ÷ 200 = 40). Multiplication: 98 × 27 = 2646 (≈ 100 ×
+25 = 2500); 76 × 42 = 3192 (78 × 40 = 3120); 88 × 88 = 7744 (90 × 86 = 7740); 539 × 17 = 9163 (540 ×
+17 = 9180); 312 × 98 = 30,576 (310 × 100); 639 × 107 = 68,373 (646 × 100 or 640 × 110); 428 × 313 =
+133,964 (430 × 310 = 133,300); 51,276 × 489 = 25,073,964 (51,000 × 490 = 24,990,000); 104,972 ×
+11,201 = 1,175,791,372 (≈ 1.155 billion); 5,462,741 × 203,413 = 1,111,192,535,033 (≈ 1.1 trillion).
+Square roots, exact to two places with divide-and-average guesses: √17 = 4.12 (4.1); √35 = 5.91
+(5.9); √163 = 12.76 (13.15); √4279 = 65.41 (65.5); √8039 = 89.66 (89.5). Everyday math: 15% of $88
+= $8.80 + $4.40 = $13.20; 15% of $53 = $5.30 + $2.65 = $7.95; 25% of $74 = $74 ÷ 2 ÷ 2 = $18.50; at
+10%, 70 ÷ 10 = 7 years to double; at 6%, 70 ÷ 6 = 11.67, twelve years; at 7%, 110 ÷ 7 = 15.714,
+sixteen years to triple; to quadruple at 7%, ten years to double and ten more, twenty years; the
+$100,000 loan at 9% over ten years is about $1267 a month; the $30,000 loan at 5% over four years
+about $693.
+
+## answers-ch6
+Chapter 6 answers: the column of numbers totals 11,475 (mod sums 9 and 9); the dollars total $288.72.
+Subtraction: 75,423 − 46,298 = 29,125; 876,452 − 593,876 = 282,576; 3,249,202 − 2,903,445 =
+345,757; 45,394,358 − 36,472,659 = 8,921,699, each with matching mod sums. Square roots: √15 = 3.87;
+√502 = 22.40; √439.2 = 20.95; √361 = 19 exactly. Criss-cross: 54 × 37 = 1998; 273 × 217 = 59,241;
+725 × 609 = 441,525; 3,309 × 2,868 = 9,490,212; 52,819 × 47,820 = 2,525,804,580; 3,923,759 ×
+2,674,093 = 10,492,496,475,587.
+
+## answers-ch8
+Chapter 8 answers. Four-digit squares with mnemonics: 1234² = 1,522,756 ("reach off"); 8639² =
+74,632,321 ("lesson"); 5312² = 28,217,344 ("tons"); 9863² = 97,278,769 ("nachos"); 3618² =
+13,089,924 ("prayer"); 2971² = 8,826,841 (no mnemonic needed). 3-by-2 answers include 858 × 15 =
+858 × 5 × 3 = 12,870; 796 × 19 = 15,200 − 76 = 15,124; 148 × 62 = 9,176; 773 × 42 = 773 × 7 × 6 =
+32,466; 906 × 46 = 41,676; 952 × 26 = 24,752; 411 × 93 = 38,223; 967 × 51 = 49,317; 484 × 75 =
+484 × 5 × 5 × 3 = 36,300.
+More 3-by-2 answers: 126 × 87 = 10,962; 157 × 33 = 5181; 616 × 37 = 22,792; 841 × 72 = 60,552;
+361 × 41 = 14,801; 218 × 68 = 15,260 − 436 = 14,824; 538 × 53 = 28,514; 817 × 61 = 49,837;
+668 × 63 = 42,084; 499 × 25 = 12,500 − 25 = 12,475; 144 × 56 = 8064; 281 × 44 = 12,364; 988 × 22 =
+22,000 − 264 = 21,736; 383 × 49 = 18,767; 589 × 87 = 52,200 − 957 = 51,243; 286 × 64 = 18,304;
+853 × 32 = 27,296; 878 × 24 = 21,072; 423 × 65 = 27,495; 154 × 19 = 2926; 834 × 34 = 28,356;
+545 × 27 = 14,715; 653 × 69 = 45,057; 216 × 78 = 16,848; 822 × 95 = 82,200 − 4,110 = 78,090.
+Five-digit squares: 45,795² = 2,097,182,025 ("lilies"); 21,231² = 450,755,361 ("cousin");
+58,324² = 3,401,688,976 ("liver"); 62,457² = 3,900,876,849 ("judge off"); 89,854² =
+8,073,741,316 ("stone"); 76,934² = 5,918,840,356 ("pie chief"). 3-by-3 answers mix methods: 644 ×
+286 = 184,184; 596 × 167 = 99,532; 853 × 325 = 277,225; 343 × 226 = 77,518; 809 × 527 = 426,343;
+942 × 879 = 900 × 921 − 21 × 42 = 828,018; 692 × 644 = 700 × 636 + 448 = 445,648; 446 × 176 =
+78,496; 658 × 468 = 307,944; 273 × 138 = 37,674; 824 × 206 = 412² ... = 169,744; 642 × 249 =
+159,858; 783 × 589 = 461,187; 871 × 926 = 806,546; 341 × 715 = 243,815; 417 × 298 = 124,266;
+557 × 756 = 421,092; 976 × 878 = 856,928; 765 × 350 = 267,750; 154 × 423 = 65,142; 545 × 834 =
+454,530; 216 × 653 = 141,048; 393 × 822 = 323,046.
+5-by-5 answers: 65,154 × 19,423 = 1,265,486,142; 34,545 × 27,834 = 961,525,530; 69,216 × 78,653 =
+5,444,046,048; 95,393 × 81,822 = 7,805,246,046 (each with mnemonics for the stored partial results).
+
+## answers-ch9
+Day-of-week answers: January 19, 2007 is Friday (6 + 19 + 1 = 26, − 21 = 5); February 14, 2012 is
+Tuesday (1 + 14 + 1 = 16, − 14 = 2; leap-year February); June 20, 1993 is Sunday (3 + 5 + 20 = 28,
+− 28 = 0); September 1, 1983 is Thursday (4 + 1 + 6 = 11, − 7 = 4); September 8, 1954 is Wednesday
+(4 + 8 + 5 = 17, − 14 = 3); November 19, 1863 is Thursday (2 + 19 + 4 = 25, − 21 = 4); July 4, 1776
+is Thursday (5 + 4 + 2 = 11, − 7 = 4); February 22, 2222 is Friday (2 + 22 + 2 = 26, − 21 = 5);
+June 31, 2468 does not exist (June has 30 days), but June 30, 2468 is a Saturday, so the next day
+would be Sunday; January 1, 2358 is Wednesday (6 + 1 + 3 = 10, − 7 = 3).
+
+## back-matter
+Bibliography: rapid calculation (Cutler and McShane on the Trachtenberg system, Devi's Figuring,
+Doerfler, Flansburg and Hay, Handley, Julius, Lucas, Menninger, Steven B. Smith's The Great Mental
+Calculators, Sticker, Stoddard, Tirtha's Vedic Mathematics), memory (Lorayne and Lucas, The Memory
+Book; Sanstrom), recreational mathematics (Martin Gardner, Huff's How to Lie with Statistics,
+Paulos's Innumeracy, Ian Stewart), and Benjamin's own (Proofs That Really Count with Jennifer Quinn,
+2003; "Magic 'Squares' Indeed!" with Kan Yasuda, American Mathematical Monthly 106(2), 1999).
+About the authors: Arthur Benjamin, professor of mathematics at Harvey Mudd College, PhD Johns
+Hopkins 1989, MAA Haimo Prize for teaching 2000, professional magician; Michael Shermer, Scientific
+American columnist, Skeptic publisher, Skeptics Society director.
