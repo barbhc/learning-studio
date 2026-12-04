@@ -1146,3 +1146,65 @@ scriptures" (3:15-16), whereas Paul himself meant only Jewish scripture by "scri
 counted as scripture. Its apocalyptic is calm: scoffers ask "where is the promise of his coming?";
 "with the Lord one day is like a thousand years" (3:3-10). Martin: apocalyptic "is a political
 ideology", but it can strengthen resistance to Rome or teach people to be quiet.
+
+## l25-unity-authority
+Lecture 25, "Ecclesiastical Institutions: Unity, Martyrs, and Bishops". How does a social movement
+keep unity? Paul had no offices or New Testament to appeal to; he used "charismatic authority" in
+Max Weber's sense, authority from force of character rather than office (no one gave him a diploma
+saying he was an apostle; he claimed to have seen the risen Jesus). Later ways: hierarchical
+leadership (the Catholic model), constitutional systems (Presbyterian assemblies), and free,
+autonomous churches (Martin grew up in the Churches of Christ, which have no national office yet are
+remarkably uniform). Four later "technologies of unity": bishops, creeds, liturgy and scripture.
+
+## l25-jude
+Jude claims to be the brother of James, which would make him a brother of Jesus (Mark 6:3, Matthew
+13:55); "Jude" is the English form of Judas (Hebrew Judah). Scholars think it pseudonymous because a
+man of his background could not have written this Greek. (Martin calls him "an illiterate
+fisherman"; nothing says Jesus' brother Jude was a fisherman. Use only "uneducated, probably could
+not write such Greek".) It is post-apostolic ("the faith that was once for all entrusted to the
+saints", verse 3; "remember the predictions of the apostles", verse 17) but pre-canonical: it cites
+the Assumption of Moses (Michael disputing with the devil over Moses' body, verse 9) and Enoch
+(verses 14-15; the Enoch writings began in the third century BCE and grew over centuries). Its "love
+feasts" (agapai, verse 12) were probably the Lord's Supper within a full meal, as at Corinth.
+
+## l25-ignatius-martyr
+Ignatius, bishop of Antioch, wrote letters around 110 while being taken through Asia Minor to Rome
+to be executed. To the Romans (chapter 4) he begs them not to save him: "I am his wheat, ground fine
+by the lions' teeth, to be made purest bread for Christ"; he will even force reluctant beasts
+(chapter 5). He calls his chains pearls (To the Ephesians 11). This is "the beginning of the entire
+cult of the martyrs". In most early Christianity the dead wait for the resurrection of the body (the
+Nicene Creed confesses it), but martyrs were thought to go straight to Christ and so could intercede
+for the living. Those condemned but not killed became "confessors", with charismatic authority that
+could rival bishops'.
+
+## l25-ignatius-bishops
+Ignatius is one of the earliest to claim great authority for the bishop. To the Trallians 2-3: obey
+the bishop "as though he were Jesus Christ"; never act independently of him; submit to the
+presbyters as to the apostles; respect the deacons "as Jesus Christ"; the bishop is "a type of the
+Father". To the Magnesians: the bishop's authority is that of God the Father. This is a three-tier
+hierarchy (bishop over a city, presbyters, who become priests, and deacons), which in the Pastorals
+was not yet fixed. Martin: he gives them "way more power and authority than most of us historians
+think they actually had at this point". No one should interpret scripture apart from the bishop.
+Martin's broader claim: church structures mirror their politics (Rome and medieval monarchy for the
+papacy; the rising bourgeoisie and republics for Protestant polity).
+
+## l25-didache
+The Didache ("teaching"), "The Teaching of the Twelve Apostles", was not written by them; most date
+it around 100 or a little after. It was rediscovered in 1873 in a monastery in Constantinople
+(Istanbul). It is the earliest church manual and depends on Matthew and James. Baptism: after
+instruction, "in running water" ("living water"), in the name of the Father, Son and Holy Spirit;
+otherwise other water, cold if possible, else warm; baptizer and candidate fast beforehand (chapter
+7). Fast on Wednesdays and Fridays, not Mondays and Thursdays like "the hypocrites" (probably Jews).
+Its Lord's Prayer, ending "for yours is the power and the glory forever", is closer to what churches
+pray today than the versions in Matthew or Luke. Eucharist ("thanksgiving"): the cup before the
+bread; only for the baptised; set written prayers (chapters 9-10). On the Lord's Day: confession,
+reconciliation, and the Eucharist called a "sacrifice" (chapter 14), language Paul never used. A
+travelling apostle or prophet may stay one day, two if needed; "If he stays three days he is a false
+prophet", and if he asks for money he is a false prophet (chapter 11). Travellers staying longer
+must work (chapter 12). Martin: the Didache shows an attempt at conformity amid continuing
+diversity, not proof of how all Christians acted.
+
+## l25-summary
+Martin: in its first hundred years the movement "was not anything like the religion it came to be.
+It was diverse ... There wasn't anything called orthodoxy yet and heresy yet." Monasticism, creeds
+(Nicaea, Chalcedon) and a canon came in the third to fifth centuries.
