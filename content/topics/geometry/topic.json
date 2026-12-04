@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "geometry",
+  "title": "Geometry",
+  "summary": "Plane geometry from a few starting rules: angles, triangles, area, Pythagoras and circles, and why each is true.",
+  "origin": {
+    "words": "Do you recommend me finding other basic math and science books to teach the concepts this way? I'm interested in algebra and geometry",
+    "askedOn": "2026-12-04"
+  },
+  "planRev": 1,
+  "decisions": [],
+  "sources": [
+    {
+      "id": "joyce-euclid",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "title": "Euclid's Elements",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "published": "1996–1998 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html",
+      "kind": "primary",
+      "usedFor": "The starting rules, the propositions themselves and their proofs, with Joyce's notes on history and other proofs",
+      "readInFull": false,
+      "limits": "Book I statements and guide, and the proofs of I.32 and I.47. Other proofs read as lessons need them.",
+      "retrievedOn": "2026-12-04",
+      "notesFile": "notes/joyce-euclid.md",
+      "notesHash": "4cc059e214780fde"
+    },
+    {
+      "id": "openstax-contemporary",
+      "publisher": "OpenStax, Rice University",
+      "title": "Contemporary Mathematics, Chapter 10: Geometry",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023 (web version updated 23 April 2026)",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/10-introduction",
+      "kind": "reference",
+      "usedFor": "Plain modern explanations, formulas, worked examples and practice problems",
+      "readInFull": false,
+      "limits": "Read 10.3, 10.4, 10.6, start of 10.8. Its dates for Euclid and Pythagoras are not used.",
+      "retrievedOn": "2026-12-04",
+      "notesFile": "notes/openstax-contemporary.md",
+      "notesHash": "0dbdb7acdf60b312"
+    },
+    {
+      "id": "amsi-circle-area",
+      "publisher": "Australian Mathematical Sciences Institute",
+      "title": "Area of circles (Year 8 student resource)",
+      "url": "https://www.amsi.org.au/ESA_middle_years/Year8/Year8_2cS/Year8_2cS_R2_pg1.html",
+      "kind": "reference",
+      "usedFor": "Why a circle's area is π times the radius squared, by cutting it into rings or slices",
+      "readInFull": true,
+      "retrievedOn": "2026-12-04",
+      "notesFile": "notes/amsi-circle-area.md",
+      "notesHash": "b3de6c6ea8dc4ee1"
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "starting-rules",
+      "title": "Euclid's Starting Rules",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see a whole subject built from five postulates, so one diagram of the system stays on screen.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "crossing-lines",
+      "title": "Where Lines Cross: Vertical Angles and Parallels",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why the angles must be equal, so you move the lines on one figure and watch which angles stay matched.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "triangle-angle-sum",
+      "title": "Why a Triangle's Angles Make a Straight Line",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to follow one short proof and extend it to any polygon, so the figure and the proof stay side by side.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "missing-angles",
+      "title": "Finding Missing Angles",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked figure, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "congruent-triangles",
+      "title": "When Two Triangles Must Match",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why three parts fix a triangle, so you try building triangles from given parts.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "similar-triangles",
+      "title": "Similar Triangles: Measuring What You Cannot Reach",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why same angles force same proportions, using Thales' shadow method on one figure.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "area-from-rectangles",
+      "title": "Area: From Rectangles to Triangles",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see each area formula come from cutting and moving pieces of a rectangle.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "pythagorean-theorem",
+      "title": "The Pythagorean Theorem, Two Ways",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why it is true, through the Chinese hypotenuse diagram and Euclid's squares, kept on screen.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "using-pythagoras",
+      "title": "Using Pythagoras: Missing Sides and Distances",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh triangles and map distances, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "circles",
+      "title": "Circles: Pi and Why the Area Is πr²",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see the formula fall out of slicing a circle and laying the slices flat.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "compass-and-straightedge",
+      "title": "Building with Compass and Straightedge",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do constructions yourself, so you follow one and then build fresh ones.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "right-triangle-trig",
+      "title": "Sine, Cosine and Tangent",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why a right triangle's angle fixes its side ratios, which follows from similar triangles.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "parallel-postulate",
+      "title": "The Trouble with the Fifth Postulate",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see which results lean on the parallel postulate and why it stood out.",
+      "onPath": false,
+      "stage": "outlined"
+    }
+  ]
+}
