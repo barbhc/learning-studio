@@ -1208,3 +1208,72 @@ diversity, not proof of how all Christians acted.
 Martin: in its first hundred years the movement "was not anything like the religion it came to be.
 It was diverse ... There wasn't anything called orthodoxy yet and heresy yet." Monasticism, creeds
 (Nicaea, Chalcedon) and a canon came in the third to fifth centuries.
+
+## l26-teaching-to-gospel
+Lecture 26, "The 'Afterlife' of the New Testament and Postmodern Interpretation". The word
+"Christianity" first appears in the letters of Ignatius; it is not in the Bible, and Paul did not
+call himself a Christian. Martin: "The historical Jesus did not talk about himself as the Christ"
+(only John has him do so); he may have thought he was the Messiah or its forerunner, and someone
+must have thought him a messianic figure, "because that's what the Romans executed him for". The
+topic Jesus speaks of most in the Synoptic Gospels is the kingdom of God. Very soon after his death,
+already in Paul, "the gospel of Jesus ... became the gospel about Jesus". A church existed in Rome,
+founded by unknown people, years before Paul wrote to it.
+
+## l26-parting-of-ways
+The first followers did not think they were starting a new religion; Paul thought he was continuing
+Judaism. Separation from the synagogue becomes clearer in places during the second century; by the
+fourth to sixth centuries there is a non-Jewish church and a Rabbinic Judaism that also differs
+from the Judaism of Jesus' time. Jewish followers of Jesus, some of whom did not think him divine,
+are still there in the second century and then fade from view. The canon list solidifies in the
+fourth to sixth centuries.
+
+## l26-second-century
+The second century: growth that cannot be measured numerically; more networks between churches
+(Paul's collection for Jerusalem was an early link); the "monarchical bishop", one bishop over a
+city, spreads. "Gnosticism" is an umbrella term, not a church; many Nag Hammadi texts were probably
+written in Greek in the second century and translated into Coptic by the fourth. Valentinus, a
+philosophically educated teacher in Rome in the mid-second century. Marcion's canon (an edited Luke
+and Paul's letters, no Old Testament); expelled at Rome, his churches lasted for centuries.
+Montanus and two women prophets claimed the Spirit spoke through them; strict and ascetic. Justin
+Martyr, a self-styled Christian philosopher, was martyred at Rome around 150 and wrote an apology.
+Clement of Alexandria (around 200) played down apocalyptic and the condemnation of wealth. Martin:
+popular belief in the immortal soul "comes from Platonism more than it does from anything in the
+New Testament". There was "no general empire wide persecution" in the second century, only sporadic
+local ones. Galen thought Christians gullible (a God who gets angry) but admired how they faced
+death; Celsus called them foolhardy and said they convinced only women, slaves and children.
+
+## l26-third-century
+Monasticism rises: asceticism (from the Greek for "exercise") as training of body and will, in
+athletic and military imagery; Anthony in the desert fighting demons; communal (cenobitic) and
+solitary forms. Monasteries later preserved classical learning. The first empire-wide persecution
+was under the emperor Decius around 250. Origen, later suspected of heresy (for example that even
+Satan might be saved) but orthodox in his own day, founded a school in Palestine and compiled the
+Hexapla, six parallel columns of Old Testament texts (Hebrew, the Septuagint and other Greek
+versions such as Aquila's).
+
+## l26-constantine
+Around 300 the empire had four rulers (two emperors, two Caesars). Constantine defeated his rivals,
+reunited the empire and moved the capital to Constantinople (ancient Byzantium, now Istanbul). He
+pushed bishops into councils, most famously Nicaea in 325 (the Nicene Creed, Trinitarian theology),
+later Chalcedon; emperors wanted one church to hold one empire, though disputes went on for
+centuries. Martin: "correct Trinitarian doctrine" is not in the New Testament, which contains views
+of Jesus later called heretical. Why Constantine converted is debated: his own account of a vision
+before battle, or political calculation (he already favoured the sun god). (Martin says the Nicene
+Creed "talks about Jesus being fully man, fully human"; that wording belongs to Chalcedon. Do not
+use the slip.)
+
+## l26-world-religion
+The category "world religion" was invented by scholars around 1900 (first Christianity, then
+Buddhism, Islam, Judaism and Hinduism). Before the Catholic missions in the Americas from the
+seventeenth century and the Protestant missions of the nineteenth, Christianity was basically the
+religion of Europe.
+
+## l26-why-growth
+Why Christianity grew before Constantine is "a hot one" that historians still debate: opposition to
+abortion, contraception and infant exposure; family (Martin doubts it, given monks and nuns); or,
+as Yale historian Ramsay MacMullen argued, Christians' reputation as healers and exorcists. Romans
+persecuted because refusing to sacrifice to the gods and the emperor seemed impious, dangerous and
+unpatriotic, mostly to local people. Persecution took many forms: execution, torture, forced
+surrender of scriptures (under Decius), loss of promotion. The Bishop of Rome's preeminence grew
+informally; the papacy as now understood developed in the Middle Ages. (Martin says papal
+infallibility was declared "in the early twentieth century"; it was defined in 1870. Do not use.)
