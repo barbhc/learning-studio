@@ -270,6 +270,32 @@
       "notesFile": "notes/bp-gen.md",
       "notesHash": "0a8839a5400d8bb4",
       "limits": "A link only. The video was not watched, and no lesson statement rests on it."
+    },
+    {
+      "id": "yale-ot-3",
+      "title": "The Hebrew Bible in Its Ancient Near Eastern Setting: Genesis 1-4 in Context (lecture 3 transcript)",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-3",
+      "usedFor": "How Genesis 1-3 reworks the Babylonian creation epic Enuma Elish (a Yale lecture, read as its transcript)",
+      "notesFile": "notes/yale-ot-3.md",
+      "publisher": "Open Yale Courses (Yale University)",
+      "author": "Christine Hayes",
+      "kind": "scholar",
+      "readInFull": true,
+      "retrievedOn": "2026-12-04",
+      "notesHash": "aa4019c12b12d09a"
+    },
+    {
+      "id": "yale-ot-4",
+      "title": "Doublets and Contradictions, Seams and Sources: Genesis 5-11 (lecture 4 transcript)",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-4",
+      "usedFor": "Eden beside Gilgamesh, Cain and Abel, the flood beside older flood stories, and two sources woven together",
+      "notesFile": "notes/yale-ot-4.md",
+      "publisher": "Open Yale Courses (Yale University)",
+      "author": "Christine Hayes",
+      "kind": "scholar",
+      "readInFull": true,
+      "retrievedOn": "2026-12-04",
+      "notesHash": "f9936cd929473e89"
     }
   ],
   "path": [
