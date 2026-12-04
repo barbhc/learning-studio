@@ -496,3 +496,297 @@ Multiplying or dividing top and bottom by the same number gives an equal fractio
 Equal denominators: add the numerators, 3/5 + 1/5 = 4/5, 4/7 + 2/7 = 6/7, 1/8 + 5/8 = 6/8 = 3/4.
 Exercises: 2/9 + 5/9, 5/12 + 4/12, 5/18 + 6/18, 3/10 + 3/10. Unequal denominators: rewrite with equal
 ones, 1/3 + 2/15 = 5/15 + 2/15 = 7/15.
+More: 1/2 + 7/8 = 4/8 + 7/8 = 11/8; 1/3 + 2/5 = 5/15 + 6/15 = 11/15. Exercises: 1/5 + 1/10,
+1/6 + 5/18, 1/3 + 1/5, 2/7 + 5/21, 2/3 + 3/4, 3/7 + 3/5, 2/11 + 5/9.
+
+## ch4-fractions-subtract
+Subtracting works like adding: 3/5 − 1/5 = 2/5; 4/7 − 2/7 = 2/7; 5/8 − 1/8 = 4/8 = 1/2;
+1/3 − 2/15 = 5/15 − 2/15 = 3/15 = 1/5; 7/8 − 1/2 = 7/8 − 4/8 = 3/8; 1/2 − 7/8 = −3/8;
+2/7 − 1/4 = 8/28 − 7/28 = 1/28; 2/3 − 5/8 = 16/24 − 15/24 = 1/24. Exercises: 8/11 − 3/11,
+12/7 − 8/7, 13/18 − 5/18, 4/5 − 1/15, 9/10 − 3/5, 3/4 − 2/3, 7/8 − 1/16, 4/7 − 2/5, 8/9 − 1/2.
+
+## ch5-intro
+Chapter 5 is "Good Enough: The Art of 'Guesstimation'". Often a ballpark estimate is all you need
+(refinancing quotes, splitting a restaurant bill). Addition, subtraction, division and
+multiplication all lend themselves to guesstimation, done left to right.
+
+## ch5-addition
+Round the numbers up or down. 8,367 + 5,819 ≈ 8,000 + 6,000 = 14,000 (exact 14,186). To the nearest
+hundred: 8,400 + 5,800 = 14,200, only 14 off, an error under .1%. 46,187 + 19,378 ≈ 46,200 + 19,400
+= 65,600 (exact 65,565). Rounding to the nearest hundred, the answer is always off by less than 100,
+so for answers over 10,000 the guesstimate is within 1%. 23,859,379 + 7,426,087 = 31,285,466:
+to the nearest million, 24 + 7 = 31 million, off by about 285,000; to the nearest hundred thousand,
+23.9 + 7.4 = 31.3 million, within 1%.
+
+## ch5-bidder
+Sidebar: George Parker Bidder (1806–1878) of Devonshire, the calculating engineer. Learned arithmetic
+with marbles and toured with his father at nine; at ten he mentally computed the square root of
+119,550,669,121 as 345,761 in thirty seconds; in 1818 he was matched against Zerah Colburn and
+apparently "outnumbered" him. He became a respected engineer, often a witness in railroad debates,
+and kept his ability for life.
+
+## ch5-supermarket
+Guesstimating at the supermarket: round each price to the nearest 50¢ while the cashier rings it up.
+An example list totaling $19.75 rounds to $19.50 ($1.39 → 1.50, 0.87 → 1.00, 0.61 → 0.50,
+0.20 → 0.00, 2.93 → 3.00 and so on). His final figure is usually within a dollar of the exact total.
+
+## ch5-subtraction
+Subtraction guesstimation: round the same way, preferably to the hundreds. 8,367 − 5,819 = 2,548:
+8,000 − 6,000 = 2,000 is quite a bit off; 8,400 − 5,800 = 2,600 is off by 52, a relative error of
+2%. Rounding to the second digit usually keeps the answer within 3%; to the third digit, usually
+below 1%: 439,412 − 24,926 = 414,486; 440,000 − 20,000 = 420,000, but 439,000 − 25,000 = 414,000.
+
+## ch5-division
+Division guesstimation: first, and most important, find the magnitude of the answer. 57,867 ÷ 6:
+round to 58,000; 6 × 9,000 = 54,000 is close, so the answer is 9,000 and something; 58 − 54 = 4,
+and 4/6 = 2/3 ≈ .667, so guess 9,667 (exact 9,645). $5,000,000 a year ÷ 365 days: 365 × 1000 is
+too low, 365 × 10,000 = 3,650,000 is about right, so tens of thousands; 36 into 50 is about 1 7/18,
+about 1.4, so about $14,000 a day (exact $13,698.63). Light from the sun: 92,960,130 miles ÷
+186,282 miles a second ≈ 93,000 ÷ 186: 186 into 930 is 5, append the two zeros: 500 seconds (exact
+499.02).
+
+## ch5-multiplication
+Multiplication guesstimation: 88 × 54 = 4752; rounding to 90 × 50 = 4500 is off by 252, about 5%.
+Better: round both by the same amount in opposite directions, 90 × 52 = 4680, off by 1.5%, and now
+a 2-by-1 problem. Rounding the larger number up and the smaller down (farther apart) gives a
+guesstimate a little low; rounding so the numbers move closer together gives one a little high. The
+bigger the rounding, the bigger the error. 73 × 65 = 4745 ≈ 70 × 68 = 4760 (closer, high);
+67 × 67 = 4489 ≈ 70 × 64 = 4480 (farther apart, low; the first step of squaring 67);
+83 × 52 = 4316 ≈ 85 × 50 = 4250. Most accurate when the numbers are close together.
+728 × 63 = 45,864 ≈ 731 × 60 = 43,860, within 2004, an error of 4.3%. 367 × 492 = 180,564 ≈
+359 × 500 = 179,500 (rounding both by 8); off by over 1000 because the numbers and the
+rounding are larger, but the relative error is still under 1%. Large numbers: a thousand thousand is a million, a thousand million a
+billion. 28,657,493 × 13,864 ≈ 29 million × 14 thousand; 29 × 14 = 29 × 7 × 2 = 203 × 2 = 406, so
+roughly 406 billion.
+
+## ch5-square-root
+Square root estimation, divide and average. √19: 4 × 4 = 16 and 5 × 5 = 25, so 4 point something;
+divide 4 into 19 to get 4.75; 19 = 4 × 4.75 lies between 4² and 4.75², so √19 is between 4 and
+4.75; guess halfway, 4.375 (√19 = 4.359 to three places).
+Divide 4 into 19.0 to get 4.75; average (4 + 4.75)/2 = 4.375. Another way: 4² = 16 is shy of 19 by
+3; "add the error divided by twice our guess": 4 + 3/8 = 4.375. This always gives an answer a little
+higher than the exact one. √87: 9 × 9 = 81 and 10 × 10 = 100, so 9 point something; 87 ÷ 9 = 9.66;
+average of 9 and 9.66 is 9.33, the square root to two places; or 9 + 6/18 = 9.33.
+Three- and four-digit numbers have two-digit square roots. √679: between 20 and 30; 679 ÷ 20 ≈ 34,
+average 27; better: 25² = 625, error 54, 54/50 = 1.08, so 26.08 (or from 26² = 676: error 3,
+3/52 ≈ .06, 26.06; exact 26.06). Four digits: look at the first two digits. √7369: √73 is 8
+something, so 80-something; 7369 ÷ 80 ≈ 92, guess 86; 86² = 7396 is high by 27, subtract 27/172 ≈
+.16 to get 85.84, right on the money. Five- and six-digit numbers have three-digit roots; use the
+first two digits (six digits) or first digit (five). √593,472: √59 is between 7 and 8, so the 700s;
+593,472 ÷ 700 ≈ 847, average 773.5 (exact 770.37). Since 59 is closer to 64 (8 × 8) than 49, start
+from 800: 593,472 ÷ 800 ≈ 741, average 770.5. √28,674,529: find √29: 29 ÷ 5 = 5.8, average 5.4;
+seven- and eight-digit numbers have four-digit roots, so about 5400 (exact slightly above 5354.8).
+
+## ch5-galois
+Sidebar: Évariste Galois (1811–1832), killed in a duel at twenty, founded group theory. Legend says
+he wrote his theory the night before; in fact he wrote corrections to papers accepted by the Academy
+of Sciences, and his first papers were submitted three years earlier, when he was seventeen.
+
+## ch5-tips
+More tips on tips (Chapter 0 introduced tips). 10%: multiply by 0.1, $42 → $4.20. 20%: double the
+10% tip, $8.40. 15%: multiply by 15 = 5 × 3, then divide by 100 (42 × 15 = 42 × 5 × 3 = 210 × 3 =
+630, so $6.30); or average the 10% and 20% tips (($4.20 + $8.40)/2 = $6.30); or, the most popular,
+10% plus half of it ($4.20 + $2.10 = $6.30). On $67: 67 × 3 × 5 = 1005, $10.05; ($6.70 + $13.40)/2
+= $10.05; $6.70 + $3.35 = $10.05. 25%: multiply by 25 and divide by 100 (42 × 25 = 42 × 5 × 5 =
+1050, $10.50), or divide by 4, by halving twice ($42 → $21 → $10.50); $67 ÷ 4 = 16 3/4, $16.75.
+
+## ch5-sales-tax
+Not-too-taxing calculations. 6% of $58: 58 × 6 = 348, so $3.48. 6½%: add half the dollar amount as
+cents: half of 58 is 29, so $3.48 + 29¢ = $3.77. Or divide the 6% tax by 12 and add: 348/12 is
+almost 30, so $3.78; or divide by 10 instead (computing 6.6%): $3.48 + 34¢ = $3.82. 7¼% of $124:
+124 × 7 = 868, so $8.68; a quarter percent is the dollar amount divided by 4 as cents, 31¢, total
+$8.99 exact; or $8.68 ÷ 28 (7/28 = 1/4); or ÷ 30 for about 29¢, $8.97 (that computes 7 7/30%,
+about 7.23%). 7.75%: triple the quarter-percent (31¢ × 3 = 93¢), $8.68 + .93 = $9.61; or since
+7/9 = .777 ≈ .75, divide the 7% tax by 9: $8.68/9 ≈ 96¢, $9.64, a slight overestimate. General
+formula for A.B%: multiply the sale by A%, divide by D where A/D = 0.B (D = A times the reciprocal of
+B), and add; round D to an easier number if needed. For 7.75%, D = 7 × 4/3 = 28/3 = 9 1/3, rounded
+to 9. For 6⅜%, divide the 6% tax by 16.
+(6/16 = 3/8; to divide by 16, divide by 4 twice, or by 8 then 2.)
+
+## ch5-interest
+Some "interest-ing" calculations. Rule of 70: to find the years for money to double, divide 70 by
+the interest rate. 5%: 70 ÷ 5 = 14 years ($1000 × 1.05^14 = $1979.93). 7%: about 10 years
+($1967.15). 2%: about 35 years ($1999.88). Rule of 110, for tripling: 5% gives 110 ÷ 5 = 22 years
+($1000 × 1.05^22 = $2925.26). Both rules rest on properties of e = 2.71828… and natural logarithms.
+Loan payments: $360,000 at 6% a year (0.5% a month) over thirty years: interest alone is $1,800 a
+month; 360 payments of an extra $1,000 cover the principal, so $2,800 is an upper bound. With i the
+monthly rate, the payment on $P over N months is M = P i (1 + i)^N / ((1 + i)^N − 1); here
+(1.005)^360 = 6.02 gives $1,800 × 6.02/5.02, about $2,160 a month. Car loan: $18,000 over five years
+at 4%: no interest would be $300 a month; first-year interest $720, so no more than $360; with
+i = .00333 and (1.00333)^60 = 1.22, about $60 × 1.22/0.22 = $333.
+
+## ch5-exercises
+Exercises, guesstimation. Addition: 1479 + 1105, 57,293 + 37,421, 312,025 + 79,419, 8,971,011 +
+4,016,367; a column of prices rounded to the nearest 50¢ ($2.67, 1.95, 7.35, 9.21, 0.49, 11.21,
+0.12, 6.14, 8.31). Subtraction (second or third digit): 4,926 − 1,659, 67,221 − 9,874, 526,978 −
+42,009, 8,349,241 − 6,103,839. Division: 4379 ÷ 7, 23,958 ÷ 5, 549,213 ÷ 13, 5,102,357 ÷ 289,
+8,329,483 ÷ 203,637. Multiplication: 98 × 27, 76 × 42, 88 × 88, 539 × 17, 312 × 98, 639 × 107,
+428 × 313, 51,276 × 489, 104,972 × 11,201, 5,462,741 × 203,413. Square roots by divide and
+average: √17, √35, √163, √4279, √8039. Everyday math: 15% of $88; 15% of $53; 25% of $74; years to
+double at 10%; to double at 6%; to triple at 7%; to quadruple at 7%; monthly payment on $100,000 at
+9% over ten years; on $30,000 at 5% over four years.
+
+## ch6-intro
+Chapter 6 is "Math for the Board: Pencil-and-Paper Math". Methods to speed up pencil-and-paper
+work: addition and subtraction tricks and answer checks (usable in daily life), then the lost art of
+square roots and the criss-cross method for large multiplication, mostly mental gymnastics. Readers
+eager for harder multiplication can skip to Chapter 7, which is critical for the big problems of
+Chapter 8.
+
+## ch6-columns
+Columns of numbers: 4328 + 884 + 620 + 1477 + 617 + 725 = 8651. With pencil and paper he adds top to
+bottom and right to left, as in school, and "hears" only the partial sums: the rightmost column
+8 + 4 + 0 + 7 + 7 + 5 sounds like 8…12…19…26…31; put down 1, carry 3.
+The next column sounds like 3…5…13…15…22…23…25. Then check by adding again from bottom to top: the
+first column 5 + 7 + 7 + 0 + 4 + 8 sounds like 5…12…19…23…31. Adding in a different order makes the
+same mistake twice less likely; if the answers differ, at least one is wrong.
+
+## ch6-mod-sums
+Mod sums (also called digital roots, or casting out nines, from modular arithmetic): sum a number's
+digits until one digit is left. 4328: 4 + 3 + 2 + 8 = 17, 1 + 7 = 8. For the column above the mod
+sums are 8, 2, 8, 1, 5, 5; they add to 29, then 11, then 2; the answer 8651 also has mod sum 2.
+If the answer and the mod sums are computed correctly, the final mod sums must match; if they differ
+there is definitely a mistake. A wrong answer matches by accident about 1 time in 9, so the check
+catches a mistake 8 times out of 9. The mod sum equals the remainder on dividing by 9 (8651 ÷ 9 =
+961 remainder 2), except that a multiple of 9 has mod sum 9.
+
+## ch6-subtracting
+Subtracting on paper: subtract two numbers at a time, right to left. Check by adding the answer to
+the second number to get the top number. Or check with mod sums: subtract the mod sums and compare
+with the answer's mod sum. 65,717 − 38,491 = 27,226: 8 − 7 = 1, and 27,226 → 19 → 10 → 1. If the
+difference of the mod sums is negative or 0, add 9: 42,689 − 18,764 = 23,925: 2 − 8 = −6, + 9 = 3;
+23,925 → 21 → 3.
+
+## ch6-square-roots
+Pencil-and-paper square roots, exact, a nearly lost art. √19 = 4.358…. Step 1: if the number of
+digits left of the decimal point is odd, the first digit of the answer is the largest number whose
+square is less than the first digit; if even, less than the first two digits (19 is two digits, so
+4). Step 2: subtract its square and bring down two more digits: 19 − 16 = 3, giving 300. Step 3:
+double the current quotient (ignore the decimal point) and leave a blank after it: 8_ × _. Step 4:
+the next digit is the largest that can go in both blanks with a product at most the remainder:
+83 × 3 = 249 (84 × 4 = 336 is too big), so 4.3. Step 5: subtract (300 − 249 = 51), bring down two
+digits (5100), and repeat: 86_ × _: 865 × 5 = 4325, so 4.35; then 8708 × 8 = 69664, 4.358.
+Odd digits: √839.4 = 28.97 (2² = 4; 48 × 8 = 384; 569 × 9 = 5121; 5787 × 7 = 40509). Four digits
+use the first two: √6735 = 82.06 (8² = 64; 162 × 2 = 324; 1640 × 0 = 0; 16406 × 6 = 98436). A
+perfect square ends with remainder 0 and nothing to bring down: √10.89 = 3.3 (63 × 3 = 189).
+
+## ch6-criss-cross
+Pencil-and-paper multiplication by the criss-cross method: the whole answer goes on one line with no
+partial results; many past lightning calculators earned their reputations with it. 47 × 34: Step 1,
+4 × 7 = 28, write 8, carry 2; Step 2 (the cross), 2 + (4 × 4) + (3 × 7) = 39, write 9, carry 3;
+Step 3, 3 + (3 × 4) = 15; answer 1598. 83 × 65: 5 × 3 = 15; 1 + (5 × 8) + (6 × 3) = 59;
+5 + (6 × 8) = 53; answer 5395. 3-by-3, 853 × 762 = 649,986: 2 × 3 = 6; (2 × 5) + (6 × 3) = 28;
+2 + (2 × 8) + (7 × 3) + (6 × 5) = 69; 6 + (6 × 8) + (7 × 5) = 89; 8 + (8 × 7) = 64. The steps take
+1, 2, 3, 2 and 1 multiplications. It is just the distributive law: (800 + 50 + 3) × (700 + 60 + 2)
+collected by powers of ten. Check with mod sums: multiply the mod sums (7 × 6 = 42 → 6) and compare
+with the answer's (649,986 → 42 → 6); this catches mistakes about 8 times out of 9. For 3-by-2,
+treat the missing hundreds digit as 0: 846 × 37 = 31,302 (42; 50; 73; 31; 3); in practice ignore
+the multiplications by zero. Any size works: 5-by-5 takes nine steps of 1, 2, 3, 4, 5, 4, 3, 2, 1
+multiplications, 25 in all: 42,867 × 52,049 = 2,231,184,483 (starting 9 × 7 = 63;
+6 + (9 × 6) + (4 × 7) = 88; 8 + (9 × 8) + (0 × 7) + (4 × 6) = 104; …).
+The 5-by-5 finishes with steps of 74, 98, 71, 51, 23 and 22, and checks by mod sums (9 × 2 = 18 → 9;
+2,231,184,483 → 36 → 9).
+
+## ch6-casting-out-elevens
+Casting out elevens, a second check: reduce each number by alternately subtracting and adding its
+digits from right to left (ignoring any decimal point); if the result is negative, add 11. It must
+be done right to left. 234.87 + 58.61 = 293.48: 7 − 8 + 4 − 3 + 2 = 2; 1 − 6 + 8 − 5 = −2 → 9;
+2 + 9 = 11 → 0; and 8 − 4 + 3 − 9 + 2 = 0. Subtraction: 65,717 − 38,491 = 27,226: 14 → 3, and
+−(−9) → +9, so 12 → 1; the answer reduces to 1. Multiplication: 853 × 762: 6 × 3 = 18 → 7, and
+649,986 → −4 → 7. It catches an error 10 times out of 11; a mistake slips past the elevens check 1
+time in 11, the nines check 1 in 9, and both only 1 in 99. He recommends Martin Gardner's
+recreational math books.
+
+## ch6-devi
+Sidebar: Shakuntala Devi (b. 1939). In 1976 the New York Times reported she added four numbers and
+multiplied the sum by 9,878 for a correct 5,559,369,456,432 in under twenty seconds. Her claimed
+multiplication of two thirteen-digit numbers at Imperial College, London (June 18, 1980), in twenty
+seconds, is in the Guinness Book of World Records, but the timing is questionable: 169
+multiplications and 167 additions, 336 operations, each under a tenth of a second.
+
+## ch6-ten-by-ten
+The ultimate pencil-and-paper problem, a 10-by-10 for showing off: 2,766,829,451 × 4,425,575,216
+= 12,244,811,845,244,486,416, in nineteen steps with ten criss-crosses at the tenth step; mod sums
+5 × 5 = 25 → 7, matching the answer's 7.
+
+## ch6-exercises
+Exercises: sum the column 672, 1367, 107, 7845, 358, 210, 916 (check bottom to top and by mod
+sums); sum $21.56, 19.38, 211.02, 9.16, 26.17, 1.43. Subtract, checking with mod sums and by adding:
+75,423 − 46,298; 876,452 − 593,876; 3,249,202 − 2,903,445; 45,394,358 − 36,472,659.
+Exact square roots by the doubling and dividing technique: √15, √502, √439.2, √361. Criss-cross,
+checked with mod sums: 54 × 37, 273 × 217, 725 × 609, 3,309 × 2,868, 52,819 × 47,820,
+3,923,759 × 2,674,093.
+
+## ch7-intro
+Chapter 7 is "A Memorable Chapter: Memorizing Numbers". Benjamin says he does not have an
+extraordinary memory; he uses a memory system anyone can learn, and experiments show almost anyone
+of average intelligence can be taught to greatly improve memory for numbers. Uses: dates, phone
+numbers, and holding numbers during big mental problems; Chapter 8 applies it to multiplying
+five-digit numbers in your head.
+
+## ch7-mnemonics
+A mnemonic converts hard-to-remember data, such as digit strings, into something meaningful. The
+sentence "My turtle Pancho will, my love, pick up my new mover, Ginger" encodes the first
+twenty-four digits of π (the ratio of a circle's circumference to its diameter, about 3.14 or 22/7;
+irrational, its digits never repeat in a pattern).
+
+## ch7-phonetic-code
+The phonetic code gives each digit a consonant sound: 1 t or d; 2 n; 3 m; 4 r; 5 l; 6 j, ch or sh;
+7 k or hard g; 8 f or v; 9 p or b; 0 z or s. Sounds sharing a digit are pronounced alike. Memory
+aids: t has 1 downstroke, n 2, m 3; 4 ends in r; a hand with 4 fingers up and the thumb out makes
+an L (5); J looks like a backward 6; a K is two 7s back to back; a cursive f looks like 8; 9 looks
+like a backward p or upside-down b; zero begins with z. Or remember the order with the name "Tony
+Marloshkovips". It takes about ten minutes to learn.
+
+## ch7-number-words
+Turn numbers into words by putting vowel sounds around the consonants. 32 can be man, moon, money,
+menu, minnie (the n sound is used once). Mourn, melon and mint are not 32 (they are 342, 352, 321).
+h, w and y sounds are free, so 32 can also be human or woman. The book gives a sample word for each
+number from 1 to 100 (for example 1 tie, 2 knee, 10 dice, 32 moon, 42 rain, 74 car, 86 fish,
+100 daisies) as inspiration, not to memorize. Practice answers include 42 rain, 74 car, 67 chalk,
+86 fish, 93 bomb, 10 dice, 55 lily, 826 finish, 951 pilot, 620 chains or genius, 367 magic. Exercise:
+translate dog, oven, cart, fossil, banana, garage, pencil into numbers.
+(Further exercise words: Mudd, multiplication, Cleveland, Ohio. Answers: dog 17, oven 82, cart 741,
+fossil 805, banana 922, garage 746, pencil 9,205, Mudd 31, multiplication 35,195,762, Cleveland
+758,521, Ohio nothing.)
+
+## ch7-word-to-number
+A number can usually become many words, but a word translates to only one number, which is what
+lets you recall specific numbers. Any number or series (phone, Social Security or license numbers,
+the digits of π) can become a word or sentence. The π sentence splits as 3 1415 926 5 3 58 97 9 3 2
+384 6264. With this code g is hard, as in grass; a soft g, as in Ginger, sounds like j and is 6;
+"will" is just L, 5, since w is free. Two more sentences extend it to sixty digits and two more to a
+hundred. The world record then was Hiroyuki Goto of Japan: π to 42,195 places from memory in
+seventeen hours twenty-one minutes, in 1995.
+
+## ch7-aitken
+Sidebar: Alexander Craig Aitken (1895–1967), mathematics professor at Edinburgh, knew π to 1,000
+places; he recited the first 250, then from the 551st digit for 150 more, without error. He said the
+secret was relaxation, the opposite of concentration as usually understood; he memorized auditorily
+in chunks of fifty digits with a rhythm. He could multiply five-digit numbers mentally (23,586 ×
+71,283 at a desk calculator demonstration). His mental skills deteriorated after he bought a desk
+calculator.
+
+## ch7-mnemonics-calculation
+Mnemonics can store partial results in the middle of a hard calculation. 342²: 300 × 384 = 115,200;
+hold 200 on your hand by raising two fingers and turn 115 into a word like "title" (holding digits
+on fingers is not cheating); compute 42² = 1,764 (44 × 40 = 1760, + 2² = 4); add to "title 2",
+115,200, for 116,964. 273²: 300 × 246 = 73,800; 73 becomes "gum", raise eight fingers for 800;
+27² = 729 (30 × 24 + 3²); gum 8 + 729 = 74,529. With practice converting numbers to words and back
+becomes almost second nature. If no simple word comes for a three-digit number, use an unusual word,
+a combination ("no fudge" for 286) or a nonsense word ("jam-off" for 638).
+
+## ch7-memory-magic
+Memory magic: without mnemonics the average memory, his included, holds only about seven or eight
+digits. Demonstration: someone calls out sixteen digits slowly while another writes them on a board,
+and you repeat them in order without looking. 1,2,9,7,3,6,2,7,9,3,3,2,8,2,6,1: 12 tiny, 97 book,
+362 machine, 793 kaboom, 32 moon, 8261 finished, linked in a silly story (a tiny book in a machine,
+which goes kaboom and sends him to the moon, where he is finished). The more ridiculous the story,
+the easier to remember.
+
+## ch8-intro
+Chapter 8 is "The Tough Stuff Made Easy: Advanced Multiplication", for die-hard mathemagicians: from
+four-digit squares to his largest public problem, multiplying two different five-digit numbers. Be
+comfortable and reasonably fast with the phonetic code. The book's two premises: all mental
+calculation skills can be learned by almost anyone, and the key is simplifying every problem into
+easier problems that can be done quickly.
