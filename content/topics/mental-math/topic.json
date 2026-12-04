@@ -7,7 +7,7 @@
     "words": "I just watched the first lesson in Secrets in Mental Math. There wasn't a summary at the end with all of the tips that he taught. I'm wondering if this is an efficient way to learn a topic like mental math. I think it's better for you to find a reputable source with all of the tricks written down that you can then teach me and then quiz me.",
     "askedOn": "2026-12-03"
   },
-  "planRev": 1,
+  "planRev": 2,
   "decisions": [
     {
       "id": "lesson-type",
@@ -27,10 +27,10 @@
       "kind": "primary",
       "usedFor": "The methods themselves, in the course teacher's own words, with worked examples and exercises",
       "readInFull": false,
-      "limits": "Read so far: the contents and Chapter 1 up to Two-Digit Subtraction. Later chapters are read as each lesson needs them.",
+      "limits": "Read so far: the contents and all of Chapter 1. Later chapters are read as each lesson needs them.",
       "retrievedOn": "2026-12-03",
       "notesFile": "notes/benjamin-shermer.md",
-      "notesHash": "ef760bb479f6f72b"
+      "notesHash": "ad21c39cdccb60fb"
     },
     {
       "id": "cornell-mec",
@@ -114,7 +114,7 @@
     },
     {
       "lessonId": "subtract-and-complements",
-      "title": "Subtracting, Complements and Making Change",
+      "title": "Subtracting with Complements",
       "minutes": 20,
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, try fresh problems, compare, and try again.",
