@@ -51,6 +51,35 @@
       "retrievedOn": "2026-12-04",
       "notesFile": "notes/amsi-circle-area.md",
       "notesHash": "b3de6c6ea8dc4ee1"
+    },
+    {
+      "id": "holycross-i47",
+      "publisher": "College of the Holy Cross, Mathematics and Computer Science",
+      "title": "Euclid's Proof of the Pythagorean Theorem (MATH 392, Geometry Through History)",
+      "author": "John Little",
+      "published": "Spring 2016",
+      "url": "https://mathcs.holycross.edu/~little/GeomThroughHist/EuclidPythagoras1.html",
+      "kind": "reference",
+      "usedFor": "A college lecture's step-by-step picture of Euclid's proof of the Pythagorean theorem, by sliding triangles",
+      "readInFull": true,
+      "retrievedOn": "2026-12-04",
+      "notesFile": "notes/holycross-i47.md",
+      "notesHash": "ef2ff66533274802"
+    },
+    {
+      "id": "ung-college-geometry",
+      "publisher": "University of North Georgia",
+      "title": "Course Notes for College Geometry (MATH 3120)",
+      "author": "Robb Sinn",
+      "published": "2021",
+      "url": "https://straightdraw.github.io/Geometry/Introduction.html",
+      "kind": "reference",
+      "usedFor": "A college course's account of axioms, the parallel postulate's history, and what depends on it",
+      "readInFull": false,
+      "limits": "Read the introduction, contents, 1.6 and 3.1. Other sections read as lessons need them.",
+      "retrievedOn": "2026-12-04",
+      "notesFile": "notes/ung-college-geometry.md",
+      "notesHash": "5559fbf6b585abe6"
     }
   ],
   "path": [
