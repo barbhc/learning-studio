@@ -641,3 +641,225 @@ Martin's conclusions, some of which he calls "very controversial":
   (only in John, which is less reliable here), but the Romans executed him as King of the Jews.
 - He "never saw himself as the founder of Christianity"; he was preparing Israel for God's
   coming kingdom. Martin says Bart Ehrman's book on Jesus as an apocalyptic prophet largely agrees.
+
+## l14-protean-paul
+Lecture 14, "Paul as Missionary." Paul has been read many ways: the early church saw him mainly
+as a martyr (beheaded in Rome); Augustine and Luther as a guilt-ridden man who found salvation
+"by grace through faith" apart from works; some nineteenth- and twentieth-century writers as the
+real founder of Christianity, who turned Jesus's message about God's kingdom into a message about
+Jesus (Nietzsche and George Bernard Shaw called him the corrupter of Jesus's religion). Wayne
+Meeks called him "the Protean apostle". Historians note that Jesus "the proclaimer" became, in
+Paul, "the proclaimed".
+
+## l14-what-paul-says
+From his own letters: Paul was of the tribe of Benjamin, a Pharisee (he never says he stopped
+being one; he is the one pre-70 Pharisee whose writings survive), a persecutor of the church out
+of zeal for the law, "blameless" under the law (Philippians 3:5-6), which questions the Lutheran
+picture of a man crushed by the law; he once preached circumcision (Galatians 5:11). Only Acts
+says he studied in Jerusalem under Gamaliel, was named Saul, was born a Roman citizen, spoke
+Hebrew, and went to synagogues first. Martin thinks Greek was his first language.
+
+## l14-thessalonica
+Acts 17 has Paul preach first in the synagogue at Thessalonica, win some Jews, and be driven out
+by jealous Jews. 1 Thessalonians shows a church of former idol-worshippers ("you turned to God
+from idols", 1:9) persecuted by their "own compatriots" (2:14), with no Jews mentioned. Paul and
+his companions worked with their hands "night and day" (2:9) to support themselves; only Acts
+calls him a tentmaker or leatherworker. Martin trusts the letter over Acts' pattern.
+
+## l14-letters
+Seven undisputed letters: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians,
+Philemon. Disputed (in descending likelihood of being Paul's): 2 Thessalonians, Colossians,
+Ephesians. Generally judged not Paul's: 1 and 2 Timothy and Titus (the Pastoral Epistles),
+possibly decades after his death.
+
+## l14-message
+Paul's message to Gentiles: turn from idols to the God of Israel, accept Jesus as God's Son and
+the Jewish Messiah, and wait for him to come from heaven soon to rescue them "from the wrath that
+is coming" (1:10); avoid Gentile vices, above all porneia (any sex Jews considered wrong).
+In 4:3-6 Paul addresses men only, warning them not to wrong a "brother" by taking his woman.
+
+## l14-dead-in-christ
+1 Thessalonians 4:13-18 is new teaching: members had died, and the Thessalonians did not know
+what would happen to them. Paul says the dead in Christ will rise first at the Lord's coming
+(parousia), then "we who are alive" will be caught up to meet him in the air. Paul expected to be
+alive then. Martin: these converts joined to escape the coming wrath, not for life after death.
+Following a Copenhagen scholar, he suggests this early church may have been like a men's club:
+Gentile male manual labourers in "an apocalyptic Jewish sect of Gentiles".
+
+## l15-resurrection-body
+Lecture 15, "Paul as Pastor." In 1 Corinthians 15 Paul treats Christ's resurrection as "the
+first fruits": the same kind of resurrection believers will have at his coming. Some in Corinth
+doubted a bodily resurrection (bodies rot). Paul answers with the seed image: what is raised is
+not "a physical body" but, in Greek, a body of pneuma (spirit, thought of as a fine substance
+like air), and "flesh and blood cannot inherit the kingdom of God" (15:50). Martin: Paul did not
+imagine the same flesh coming out of the tomb, though some early Christians did.
+
+## l15-corinth
+Corinth sat on the isthmus between mainland Greece and the Peloponnese, a trade hub. Rome
+destroyed it in the 140s BCE (Martin's figure) and refounded it as a colony of veterans in the
+40s BCE; public inscriptions stayed mainly Latin until around 130. Paul founded the church (Acts
+18) and wrote 1 Corinthians from Ephesus. He heard from "Chloe's people" (probably slaves or
+freed people of her household), from a letter (7:1), from Apollos (a co-worker, not an
+assistant), and from Stephanas, Fortunatus and Achaicus. Corinth had several house churches.
+
+## l15-social-status
+"Not many of you were wise ... powerful ... of noble birth" (1:26) implies some were. Martin's
+reading (in his book The Corinthian Body), now close to the scholarly consensus, is that the
+church's disputes ran along lines of wealth, power and education: party slogans ("I belong to
+Paul ... Apollos ... Cephas"), a man living with his stepmother, men visiting prostitutes,
+whether to have sex at all (7:1), lawsuits, food offered to idols (8-10), women praying without
+veils, the Lord's Supper, speaking in tongues (12-14), and the resurrection.
+
+## l15-lords-supper
+Following Gerd Theissen: meat was usually from sacrifices. At the Lord's Supper (a real meal, 1
+Corinthians 11:17-34) the better-off arrived early and ate and drank, while workers and slaves,
+free only after sundown, arrived to find nothing: "one goes hungry and another is drunk". Paul
+calls them those who have and "those who have nothing" and tells the well-off to eat at home and
+wait. In each dispute Paul asks the higher-status members to accommodate the lower-status ones.
+
+## l15-second-corinthians
+2 Corinthians combines at least two letters (chapters 1-9 and the angry 10-13), and Paul mentions
+other letters, including a "tearful" one. In 10-13 he defends himself against "super-apostles"
+and the charge that he is weak in person and a poor speaker, a mark of low status. 1 Clement
+(written in Rome around the end of the first century; Martin first says "2 Clement" and corrects
+himself) calls Corinth an ancient and great church.
+
+## l16-galatians
+Lecture 16, "Paul as Jewish Theologian." Paul founded Gentile house churches in Galatia (central
+Asia Minor). Later teachers told them to be circumcised and keep the law to belong fully to
+Abraham's people, "a perfectly natural idea" that sent Paul "way over the edge". Galatians
+separates law from faith (2:16, 3:12) and from promise: the law came 430 years after God's promise
+to Abraham (3:17), was "added because of transgressions" (3:19; compare Romans 5:20, to increase
+them), was "ordained through angels by a mediator", was a jailer and a "pedagogue" (a slave
+minder, 3:24). For Gentiles, taking on the law is like returning to the "elemental spirits"
+(stoicheia, 4:3, 4:9), the powers behind idols. His allegory makes Hagar stand for Sinai and "the
+present Jerusalem" (4:21-31). "You who want to be justified by the law have cut yourselves off
+from Christ" (5:4). Martin calls this radical for a first-century Jew. Paul never mentions Galatia
+again, so some think he lost there.
+
+## l16-romans-nuance
+In Romans Paul answers the charge that he says "let us do evil that good may come" (3:8) and that
+believers should "continue in sin" (6:1, 6:15). He softens his view: the law gives knowledge of
+sin (3:20), the law and prophets witness to God's righteousness (3:21), "we uphold the law"
+(3:31), "the law is holy" (7:12). Paul quotes Jewish scripture most in Galatians and Romans.
+
+## l16-romans-setting
+Paul did not found the Roman church. Martin thinks anonymous Jewish believers started it (Peter
+as founder is tradition without historical proof). By Paul's letter it was mainly Gentile, in
+several house churches. Paul writes to ask support for a mission to Spain (15:22-24) and before
+taking his collection from Gentile churches in Macedonia and Achaia to the poor believers in
+Jerusalem (15:25-27), fulfilling "remember the poor". He seems to fear Jerusalem may refuse it.
+Acts says nothing about the collection.
+
+## l16-all-israel
+The older Protestant reading made Romans a treatise on individual salvation by faith. Many
+scholars now read chapters 9-11 as its centre: how the nations (Gentiles) relate to Israel. In
+Jewish end-time hope the nations would come to worship Israel's God; Paul's addition is that they
+need not keep the law. Gentiles are grafted into Israel's olive tree (11:17-24); "a hardening has
+come upon part of Israel until the full number of the Gentiles has come in. And so all Israel
+will be saved" (11:25-26). "There's no 'Christianity' or 'Christians' in Paul's letters." Martin:
+Paul is "one of the most radical Jewish theologians in the ancient world", not founding a new
+religion.
+
+## l17-pseudepigraphy
+Lecture 17, "Paul's Disciples." Anonymous texts name no author (the gospels, Hebrews, 1-3 John);
+pseudonymous texts claim a false one. Examples: letters between King Abgar and Jesus (perhaps
+around 250; in Greek, sounding like John), letters between Paul and Seneca, Cynic letters, some
+letters of Plato. Writing under a famous name was common in the ancient world, not only among
+Christians. Martin: Jesus was not famous in his lifetime; there were many miracle workers and
+prophets. All copies were hand-made; no two of the thousands of Greek New Testament manuscripts
+are exactly alike, and their differences are too many to count. Since Vatican II Catholic scholars
+may judge authorship freely.
+
+## l17-colossians-ephesians
+Martin's view (some scholars disagree): Colossians was written by a disciple of Paul, and
+Ephesians by another disciple who used Colossians as a model. Main evidence is style: Colossians
+1:3-8 and Ephesians 1:3-14 are each a single long Greek sentence (Ephesians: 201 words), unlike
+Paul's plainer style. Jeremy Hultin showed Colossians allows witty speech ("seasoned with salt")
+while Ephesians condemns it. Some manuscripts of Ephesians lack "in Ephesus", so it may have been
+a circular letter, perhaps an introduction to a collection of Paul's letters. Paul's letters are
+ordered in the canon by length.
+
+## l17-realized-eschatology
+Colossians answers teachers of asceticism and "worship of angels" (2:16-23) by saying believers
+have already been "raised with Christ" (3:1). In Romans 6, Paul says believers have died and been
+buried with Christ in baptism but "will" be raised. Scholars call the first "realized
+eschatology"; Martin calls Paul's "reserved". For Paul one has been justified but salvation is
+future; Ephesians 2:8 says "by grace you have been saved".
+
+## l17-differences
+Other differences from Paul: a higher Christology ("all the fullness of God was pleased to
+dwell", Colossians 1:19) versus Paul's near "subordinationist" view (Christ below God, 1
+Corinthians 11:3, 15:28), later declared heretical; and hierarchical household codes (Colossians
+3:18-4:1, Ephesians 5:21-6:9), whereas Paul gives husband and wife authority over each other (1
+Corinthians 7). Paul is already a figure of the past whose name can promote a different message.
+
+## l18-adoptionist-texts
+Lecture 18, "Arguing with Paul?" Texts that hint Jesus became Son of God at some point: some
+manuscripts of Luke 3:22 have the voice at the baptism say "today I have begotten you" (Psalm
+2:7); Bart Ehrman, a textual critic, argues this was original and that orthodox scribes removed it
+in the second century, while others think scribes added it. Luke 9:35 ("my chosen"); Acts 2:36
+("God has made him both Lord and Messiah"); Acts 13:33 applies "today I have begotten you" to the
+resurrection; Romans 1:4 ("designated" Son of God by resurrection; Martin thinks Paul is quoting
+an earlier formula, since Philippians 2 suggests pre-existence).
+
+## l18-christology-map
+Martin's map: the historical Jesus was a prophet and was executed as a king. "Messiah" did not
+mean divine. Followers then had to choose: only human (some Jewish followers into the second
+century, who wanted strict monotheism); became divine (at birth, baptism or resurrection,
+"adoptionism", later heresy); or always divine, either not truly flesh (Docetism) or both flesh
+and divine (John, 1 John), which became orthodoxy. "Out of six choices, only one of them is
+considered orthodox by the later church." A historian cannot judge whether providence guided this.
+
+## l18-james-wisdom
+James reads like Jewish wisdom literature (compare Proverbs, Job, Wisdom of Solomon, Sirach):
+taming the tongue (3:1-12, bits and rudders), caring for the poor. "If you took out a few sentences
+here and there, the letter of James could read as a non-Christian document."
+
+## l18-faith-works
+Paul quotes Genesis 15:6 ("Abraham believed God, and it was reckoned to him as righteousness") to
+argue justification by faith, not works (Romans 4, Galatians 3). James quotes the same verse to
+argue "a person is justified by works and not by faith alone" (2:24), citing Abraham offering
+Isaac and Rahab. They may define terms differently: for Paul faith is trust and "works" mainly
+means works of the Jewish law (circumcision, kosher food, Sabbath), not Luther's broad sense of
+any human effort; for James faith is belief ("even the demons believe", 2:19) and works are
+justice for the poor. James writes to poor believers and condemns favouritism to the rich (2:1-7)
+and the rich who cheat labourers (5:1-6). Whether James is arguing against Paul himself is
+uncertain.
+
+## l19-pastorals-authorship
+Lecture 19, "The 'Household' Paul: the Pastorals". 1 and 2 Timothy and Titus are called the
+Pastoral Epistles. Most scholars think all three are pseudonymous (written in Paul's name by
+someone else); some argue 2 Timothy is genuine. Martin dates them perhaps as late as the mid-second
+century; Marcion seems not to have known them.
+
+## l19-paul-sex-marriage
+In 1 Corinthians 7 Paul gives husband and wife mutual authority over each other's bodies, prefers
+celibacy for himself and others, and allows marriage as "better to marry than to burn", which
+Martin reads as burning with desire. Paul says nothing about having children.
+
+## l19-women-texts
+1 Corinthians 11:3 sets out a hierarchy (God, Christ, man, woman). 1 Corinthians 14:34-36 ("women
+should be silent in the churches") sits at a different place in some manuscripts, so some scholars
+think a scribe added it; this is disputed. Whether Galatians 3:28 ("no longer male and female") is
+egalitarian is debated; Martin thinks it is not, in the modern sense. Romans 16:7 greets Andronicus
+and Junia, a woman, "prominent among the apostles"; for centuries translators turned her into a man
+named "Junias". (Martin once says "1 Corinthians 16" for this verse; the verse is Romans 16:7.)
+Martin's pattern: early Christian texts that favour the household tend to subordinate women; texts
+hostile to the household tend to give women larger roles.
+
+## l19-opponents
+The Pastorals oppose teachers who spread "myths and endless genealogies", forbid marriage and
+require abstinence from foods (so "take a little wine", 1 Timothy 5:23), what is "falsely called
+knowledge" (gnosis, 1 Timothy 6:20), and the claim that the resurrection has already happened
+(2 Timothy 2:18). The law is for the lawless, not the righteous (1 Timothy 1:8-10).
+
+## l19-church-household
+The church is "the household of God" (1 Timothy 3:15). Women are to learn in silence, not teach or
+have authority over men, and will be "saved through childbearing" (1 Timothy 2:8-15). Bishops
+(episkopos, overseer), elders (presbyteros, the root of the English word "priest") and deacons must
+be married only once and manage their own households well. Whether 1 Timothy 3:11 means women
+deacons or deacons' wives is debated. There is an enrolled order of widows, at least sixty years
+old (1 Timothy 5:3-16). The household codes ask for submission without the reciprocity found in
+Colossians and Ephesians. Martin notes Eastern Orthodox priests may marry, but only before
+ordination.
