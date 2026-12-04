@@ -1259,8 +1259,8 @@ later Chalcedon; emperors wanted one church to hold one empire, though disputes 
 centuries. Martin: "correct Trinitarian doctrine" is not in the New Testament, which contains views
 of Jesus later called heretical. Why Constantine converted is debated: his own account of a vision
 before battle, or political calculation (he already favoured the sun god). (Martin says the Nicene
-Creed "talks about Jesus being fully man, fully human"; that wording belongs to Chalcedon. Do not
-use the slip.)
+Creed "talks about Jesus being fully man, fully human"; that is usually tied to Chalcedon. Do not
+use it without checking another source.)
 
 ## l26-world-religion
 The category "world religion" was invented by scholars around 1900 (first Christianity, then
@@ -1276,4 +1276,5 @@ persecuted because refusing to sacrifice to the gods and the emperor seemed impi
 unpatriotic, mostly to local people. Persecution took many forms: execution, torture, forced
 surrender of scriptures (under Decius), loss of promotion. The Bishop of Rome's preeminence grew
 informally; the papacy as now understood developed in the Middle Ages. (Martin says papal
-infallibility was declared "in the early twentieth century"; it was defined in 1870. Do not use.)
+infallibility was declared "in the early twentieth century"; that date looks wrong. Do not use it
+without checking another source.)

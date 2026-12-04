@@ -1,7 +1,8 @@
 # Reza Aslan: Zealot: The Life and Times of Jesus of Nazareth
 
 Random House, 2013 (2014 Random House Trade Paperbacks edition). eBook ISBN 978-0-679-60353-5.
-Barb's own copy (epub), uploaded to the project on 4 December 2026. No public URL.
+Barb's own copy (epub), uploaded to the project on 4 December 2026. Publisher page (opened 4 December
+2026): https://www.penguinrandomhouse.com/books/201653/zealot-by-reza-aslan/
 Read on 4 December 2026, the whole book, including the endnotes; the bibliography skimmed. Copyrighted: passages are
 paraphrased, with only short quotations. Locators are the book's own chapter names; "n" marks
 the endnotes for that chapter.

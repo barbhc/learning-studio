@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "jesus-history",
+  "title": "Jesus in history",
+  "summary": "What historians can say about Jesus and the first Christians, with each debate shown from both sides.",
+  "origin": {
+    "words": "I also think this book is great with learning about the true history of the Biblical age.",
+    "askedOn": "2026-12-04"
+  },
+  "planRev": 1,
+  "decisions": [],
+  "sources": [
+    {
+      "id": "aslan-zealot",
+      "publisher": "Random House",
+      "title": "Zealot: The Life and Times of Jesus of Nazareth",
+      "author": "Reza Aslan",
+      "published": "2013",
+      "url": "https://www.penguinrandomhouse.com/books/201653/zealot-by-reza-aslan/",
+      "kind": "scholar",
+      "usedFor": "Judea under Rome, and one scholar's case for Jesus as a politically conscious Jewish revolutionary",
+      "retrievedOn": "2026-12-04",
+      "readInFull": true,
+      "notesFile": "notes/aslan-zealot.md",
+      "notesHash": "7a1503c67b3d1095",
+      "limits": "Read in your own copy; link is the publisher. His main thesis is disputed, so claims on it are tagged Debated."
+    },
+    {
+      "id": "yale-nt-martin",
+      "publisher": "Open Yale Courses, Yale University",
+      "title": "RLST 152: Introduction to New Testament History and Literature (26 lectures, Spring 2009)",
+      "author": "Dale B. Martin",
+      "published": "2009",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-152",
+      "kind": "scholar",
+      "usedFor": "The mainstream view of the Gospels, the historical Jesus, Paul and the early churches, as a check on Zealot",
+      "retrievedOn": "2026-12-04",
+      "readInFull": true,
+      "notesFile": "notes/yale-nt-martin.md",
+      "notesHash": "53353d7aaffa3a80",
+      "limits": "Transcripts of spoken lectures; a few slips of the tongue are marked in the notes and are not used."
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "how-historians-look",
+      "title": "How Historians Look for Jesus",
+      "minutes": 25,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "judea-under-rome",
+      "title": "Judea under Rome and the Temple",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "age-of-messiahs",
+      "title": "An Age of Bandits, Prophets and Messiahs",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "nazareth-and-birth",
+      "title": "Nazareth, Sepphoris and the Birth Stories",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "john-the-baptist",
+      "title": "John the Baptist and the Start in Galilee",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "healer-exorcist",
+      "title": "Healer and Exorcist",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "kingdom-of-god",
+      "title": "The Kingdom of God",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "who-was-he",
+      "title": "Messiah, Son of Man, Son of God",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "temple-and-cross",
+      "title": "The Temple, the Arrest and the Cross",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "after-easter",
+      "title": "After Easter: James, Peter and Paul",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "war-and-gospels",
+      "title": "The Jewish War and the Gospels",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "four-gospels",
+      "title": "Four Gospels Side by Side",
+      "minutes": 30,
+      "type": "literature",
+      "typeReason": "The subject is the texts themselves, so the passages stay in front of you while you compare them.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "paul-and-pseudo-paul",
+      "title": "Paul's Letters and the Letters in His Name",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "lost-gospels",
+      "title": "Thomas and the Lost Gospels",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "revelation-and-rome",
+      "title": "Revelation and Rome",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "women-early-church",
+      "title": "Thecla and Women in the Early Church",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "house-church-to-bishops",
+      "title": "From House Churches to Bishops and Creeds",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
+      "onPath": false,
+      "stage": "outlined"
+    }
+  ]
+}
