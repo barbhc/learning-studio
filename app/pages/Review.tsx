@@ -8,6 +8,7 @@ import { ClaimContext, Claims } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
+import { ExerciseAnswer } from "../components/SkillBlocks.tsx";
 
 const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
 const spotLink = (c: ReviewCard) =>
@@ -194,6 +195,18 @@ function CardView({
               </div>
             )}
           </div>
+        ) : it.form === "exercise" && it.problem ? (
+          <ExerciseAnswer
+            id={it.id}
+            problem={it.problem}
+            picked={picked}
+            answer={result && typeof result.answer === "number" ? result.answer : undefined}
+            onCheck={(n) => {
+              if (picked !== undefined) return;
+              setPicked(n);
+              void send({ choice: n });
+            }}
+          />
         ) : it.form === "order" ? (
           <OrderItem
             label={it.prompt}

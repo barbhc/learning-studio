@@ -13,6 +13,14 @@ export function allContent(): TopicContent[] {
 }
 
 /**
+ * The real content as the phase 3 to 5 tests were written against it: the Bible and wastewater
+ * topics. Topics added since (mental math) have their own tests, so they do not move these counts.
+ */
+export function builtContent(): TopicContent[] {
+  return allContent().filter((t) => t.topic.id === "bible" || t.topic.id === "wastewater");
+}
+
+/**
  * The real content narrowed to the Proverbs lesson and the sources it cites: the fixture the
  * phase 1 and 2 tests were written against, so new lessons do not move their counts.
  */

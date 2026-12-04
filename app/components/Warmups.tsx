@@ -3,6 +3,7 @@ import type { Revealed, Warmup } from "../../core/view.ts";
 import type { Action } from "../api.ts";
 import { ClaimContext, Claims } from "./Claim.tsx";
 import { Options } from "./Options.tsx";
+import { ExerciseAnswer } from "./SkillBlocks.tsx";
 import { Sources } from "./Sources.tsx";
 
 /** S9: two questions from the lesson before, to warm up. They do not count toward review. */
@@ -35,14 +36,18 @@ export function Warmups({
             <div key={it.id} className="stack-s">
               <p className="verdict">{it.prompt}</p>
               {it.cue && <p className="saying sm">{it.cue.text}</p>}
-              <Options
-                label={it.prompt}
-                options={it.options ?? []}
-                picked={picked}
-                answer={answer}
-                serif={it.form === "finish-line"}
-                onPick={(i) => void act({ kind: "warmup", itemId: it.id, choice: i })}
-              />
+              {it.form === "exercise" && it.problem ? (
+                <ExerciseAnswer id={`warm-${it.id}`} problem={it.problem} picked={picked} answer={answer} onCheck={(n) => void act({ kind: "warmup", itemId: it.id, choice: n })} />
+              ) : (
+                <Options
+                  label={it.prompt}
+                  options={it.options ?? []}
+                  picked={picked}
+                  answer={answer}
+                  serif={it.form === "finish-line"}
+                  onPick={(i) => void act({ kind: "warmup", itemId: it.id, choice: i })}
+                />
+              )}
               {picked !== undefined && r && (
                 <div className="stack-s" aria-live="polite">
                   <p className={`verdict ${picked === answer ? "right" : "wrong"}`}>{picked === answer ? "Yes, you remembered." : "Not quite."}</p>

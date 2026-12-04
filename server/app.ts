@@ -15,7 +15,12 @@ import { itemHomes, pickSession } from "../core/session.ts";
 import { reviewCalendar } from "../core/calendar.ts";
 import { latestVerdicts, nextAfter, pickSuggestions, allSuggestions } from "../core/suggest.ts";
 import {
+  answerFor,
+  itemView,
+  lessonSeed,
   lessonView,
+  reviewSeed,
+  warmupSeed,
   pickKeys,
   revealed,
   withAncestors,
@@ -165,7 +170,7 @@ export function createApp(o: AppOptions) {
       for (const it of wu.items)
         if (`warm-${it.id}` in progress.work) {
           const all = new Map(claimsOf(wu.from).map((x) => [x.id, x]));
-          shown.warmups[it.id] = { answer: it.answer, reason: it.reason, claims: withAncestors(it.reason.map((x) => ("see" in x ? x.see : x.id)), all) };
+          shown.warmups[it.id] = { answer: answerFor(it, warmupSeed(lesson.id, it.id)), reason: it.reason, claims: withAncestors(it.reason.map((x) => ("see" in x ? x.see : x.id)), all) };
         }
     const path = t.topic.path.map((e) => ({
       lessonId: e.lessonId,
@@ -181,7 +186,7 @@ export function createApp(o: AppOptions) {
       path,
       ...(next ? { next } : {}),
       ...(wu
-        ? { warmup: { fromLesson: wu.from.id, fromTitle: wu.from.title, items: wu.items.map(({ answer: _a, ...it }) => it), sources: numbered(t, wu.from, r) } }
+        ? { warmup: { fromLesson: wu.from.id, fromTitle: wu.from.title, items: wu.items.map((it) => itemView(it, warmupSeed(lesson.id, it.id))), sources: numbered(t, wu.from, r) } }
         : {}),
       seq: r.seq,
       today,
@@ -512,7 +517,7 @@ export function createApp(o: AppOptions) {
       const home = homes.get(`${p.topicId}/${p.itemId}`)!;
       const t = set.find((x) => x.topic.id === p.topicId)!;
       const lesson = home.lesson;
-      const { answer: _a, ...item } = home.item;
+      const item = itemView(home.item, reviewSeed(p.itemId, p.entry));
       const explain = item.form === "explain";
       return {
         topicId: p.topicId,
@@ -550,21 +555,24 @@ export function createApp(o: AppOptions) {
     const home = itemHomes(o.content()).get(`${b.topicId}/${b.itemId}`);
     if (!home) throw new HttpError(404, "no such review item");
     const it = home.item;
-    let result: "got" | "partly" | "missed";
+    let result: "got" | "partly" | "missed" = "missed";
     if (it.form === "explain") {
       // R6: she marks herself; nothing reads or grades her writing
       if (!b.mark) throw new HttpError(400, "mark it got, partly or missed");
       result = b.mark;
-    } else {
-      if (b.choice === undefined) throw new HttpError(400, "send her answer");
-      result = isCorrect(it.answer, b.choice) ? "got" : "missed";
-    }
+    } else if (b.choice === undefined) throw new HttpError(400, "send her answer");
     let saved: ReviewAnswerPayload["nextDue"] = "";
     let streak = 0;
+    let answer: number | number[] | null = it.answer;
     const r = o.store.update((rec, today) => {
       const e = rec.topics[b.topicId]?.review[b.itemId];
       if (!e || e.retired) throw new HttpError(404, "this item is not in review");
       if (e.due > today) throw new HttpError(409, "this item is not due yet");
+      if (it.form !== "explain") {
+        // an exercise is graded against the problem she was shown, which comes from the entry before this answer
+        answer = answerFor(it, reviewSeed(b.itemId, e));
+        result = isCorrect(answer, b.choice!) ? "got" : "missed";
+      }
       // an item whose question or answer changed starts again (spec: "Content model")
       const fp = fingerprint(it);
       const base = e.fingerprint === fp ? e : { ...e, fingerprint: fp, stage: 0 as const, missStreak: 0 };
@@ -577,7 +585,7 @@ export function createApp(o: AppOptions) {
     const payload: ReviewAnswerPayload = {
       seq: r.seq,
       result,
-      ...(it.form === "explain" ? {} : { answer: it.answer }),
+      ...(it.form === "explain" ? {} : { answer }),
       reason: it.reason,
       claims: withAncestors(refIds(it.reason), lessonClaims(home.lesson)),
       nextDue: saved,
@@ -662,9 +670,11 @@ export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson
     case "answer": {
       const it = [...l.rebuild, ...l.quiz].find((x) => x.id === a.itemId);
       if (!it) throw new HttpError(400, "no such question");
-      const correct = isCorrect(it.answer, a.choice);
+      const answer = answerFor(it, lessonSeed(l.id, it.id));
+      if (it.form === "exercise" && typeof a.choice !== "number") throw new HttpError(400, "an exercise takes one number");
+      const correct = isCorrect(answer, a.choice);
       if (!(it.id in p.answers)) p.answers[it.id] = { choice: a.choice, correct };
-      return { correct: p.answers[it.id]!.correct, answer: it.answer };
+      return { correct: p.answers[it.id]!.correct, answer };
     }
     case "relation": {
       const ps = deskPassages(l).find((x) => x.id === a.passageId);
@@ -691,7 +701,8 @@ export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson
       if (!wu) throw new HttpError(400, "no such warm-up");
       const key = `warm-${wu.id}`;
       if (!(key in p.work)) p.work[key] = a.choice;
-      return { answer: wu.answer, correct: isCorrect(wu.answer, p.work[key] as number) };
+      const answer = answerFor(wu, warmupSeed(l.id, wu.id));
+      return { answer, correct: isCorrect(answer, p.work[key] as number) };
     }
     case "explain": {
       p.explanation = a.text;

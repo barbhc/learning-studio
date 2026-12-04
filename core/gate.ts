@@ -23,7 +23,7 @@ export type Availability =
  */
 export function lessonAvailability(topic: Topic, lesson: Lesson, record: LearnerRecord): Availability {
   const entry = topic.path.find((p) => p.lessonId === lesson.id);
-  if (!entry || entry.stage !== "ready" || lesson.type === "skill") return { ok: false, reason: "not-ready" };
+  if (!entry || entry.stage !== "ready") return { ok: false, reason: "not-ready" };
   if (!planAccepted(topic, record)) return { ok: false, reason: "plan" };
   const waiting: { source: Source; status: SourceStatus }[] = [];
   for (const sid of lesson.sources) {

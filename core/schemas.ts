@@ -115,7 +115,7 @@ export type Idea = z.infer<typeof Idea>;
 
 /* ------------------------------------------------------------ review items */
 
-export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain"] as const;
+export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain", "exercise"] as const;
 export type ReviewForm = (typeof REVIEW_FORMS)[number];
 
 export const ReviewItem = z.object({
@@ -124,7 +124,9 @@ export const ReviewItem = z.object({
   prompt: question(),
   cue: Quote.optional(), // finish-line: the line she is given
   options: z.array(label()).optional(),
-  answer: z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative()), z.null()]), // null for "explain"
+  answer: z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative()), z.null()]), // null for "explain" and "exercise"
+  // "exercise" (Skill, L4): a registered drill makes a fresh problem from a seed, and its answer is worked out, not written
+  drill: id().optional(),
   reason: z.array(ClaimOrRef).min(1), // the sourced statement of the right answer (R5)
   spot: z.object({ block: id(), item: id().optional() }), // where to reopen the lesson (R7)
 });
@@ -309,6 +311,28 @@ export const FactsBlock = z.object({
   props: z.object({ heading: label().optional(), facts: z.array(z.object({ big: label(), claim: Claim })).min(1), note: Claim.optional() }),
 });
 
+/* Skill blocks (L4) */
+
+/**
+ * Skill anchor (S3): one problem from the source, worked as a tape of shrinking problems. The
+ * drill does the arithmetic; what the lesson says about the method is in the claims.
+ */
+export const WorkedExampleBlock = z.object({
+  ...blockBase,
+  block: z.literal("WorkedExample"),
+  props: z.object({ heading: label().optional(), drill: id(), a: z.number().int().nonnegative(), b: z.number().int().nonnegative(), say: Claim }),
+});
+
+/**
+ * Practice with app-graded steps. Each level is a registered drill: she types each step, the app
+ * marks each one and then shows the model tape beside her answers.
+ */
+export const PracticeBlock = z.object({
+  ...blockBase,
+  block: z.literal("Practice"),
+  props: z.object({ heading: label().optional(), levels: z.array(z.object({ drill: id(), name: label(), note: label() })).min(1) }),
+});
+
 /** Every registered block. A lesson can name no other. */
 export const Block = z.discriminatedUnion("block", [
   ClaimsBlock,
@@ -327,6 +351,8 @@ export const Block = z.discriminatedUnion("block", [
   WorkingModelBlock,
   WhatIfBlock,
   FactsBlock,
+  WorkedExampleBlock,
+  PracticeBlock,
 ]);
 export type Block = z.infer<typeof Block>;
 export type BlockName = Block["block"];
@@ -340,7 +366,7 @@ export const FORMS_BY_TYPE: Record<LessonType, ReviewForm[]> = {
   mechanism: ["order", "choice", "what-if", "explain"],
   story: ["order", "choice", "explain"],
   literature: ["finish-line", "choice", "explain"],
-  skill: ["explain"],
+  skill: ["exercise", "choice", "explain"],
 };
 
 /** Which blocks may be a lesson's anchor, by lesson type (S3). */
@@ -348,7 +374,7 @@ export const ANCHOR_BLOCKS: Record<LessonType, BlockName[]> = {
   literature: ["ReadingDesk"],
   story: ["PathStrip"],
   mechanism: ["SystemPicture"],
-  skill: [],
+  skill: ["WorkedExample"],
 };
 
 /* ----------------------------------------------------------------- lessons */

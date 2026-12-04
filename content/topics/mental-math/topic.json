@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "id": "mental-math",
+  "title": "Mental math",
+  "summary": "Everyday arithmetic in your head: add, subtract, multiply, divide, estimate and check, and why each method works.",
+  "origin": {
+    "words": "I just watched the first lesson in Secrets in Mental Math. There wasn't a summary at the end with all of the tips that he taught. I'm wondering if this is an efficient way to learn a topic like mental math. I think it's better for you to find a reputable source with all of the tricks written down that you can then teach me and then quiz me.",
+    "askedOn": "2026-12-03"
+  },
+  "planRev": 2,
+  "decisions": [
+    {
+      "id": "lesson-type",
+      "question": "Which lesson type should mental math lessons use?",
+      "choice": "Skill, as the first Skill prototype",
+      "decidedOn": "2026-12-03"
+    }
+  ],
+  "sources": [
+    {
+      "id": "benjamin-shermer",
+      "publisher": "Three Rivers Press",
+      "title": "Secrets of Mental Math",
+      "author": "Arthur Benjamin and Michael Shermer",
+      "published": "2008 (paperback)",
+      "url": "https://www.penguinrandomhouse.com/books/11339/secrets-of-mental-math-by-arthur-benjamin-and-michael-shermer-with-a-foreword-by-bill-nye/9780307347466/",
+      "kind": "primary",
+      "usedFor": "The methods themselves, in the course teacher's own words, with worked examples and exercises",
+      "readInFull": true,
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/benjamin-shermer.md",
+      "notesHash": "ce3f5b5d3e45ea61"
+    },
+    {
+      "id": "cornell-mec",
+      "publisher": "Cornell University, Department of Mathematics",
+      "title": "Math Explorer's Club: Tips for Mental Computations",
+      "published": "Winter 2009",
+      "url": "https://pi.math.cornell.edu/%7Emec/Winter2009/Blanco/index.html",
+      "kind": "reference",
+      "usedFor": "A second written account of the methods, with why each one works",
+      "readInFull": true,
+      "limits": "The pages have some arithmetic slips, so every number is checked by hand.",
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/cornell-mec.md",
+      "notesHash": "af63decd7e5852e4"
+    },
+    {
+      "id": "cut-the-knot",
+      "publisher": "Cut the Knot",
+      "title": "Fast Arithmetic Tips",
+      "author": "Alexander Bogomolny",
+      "url": "https://www.cut-the-knot.org/arithmetic/rapid/rapid.shtml",
+      "kind": "reference",
+      "usedFor": "Shortcuts for multiplying by 5, 25 and 125, and for squares",
+      "readInFull": false,
+      "limits": "Read to the start of Multiplying by 11; linked example pages not read.",
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/cut-the-knot.md",
+      "notesHash": "b1d94d3f54aa2c5f"
+    },
+    {
+      "id": "hmc-squaring",
+      "publisher": "Harvey Mudd College, Math Fun Facts",
+      "title": "Squaring Quickly",
+      "author": "Francis E. Su et al.",
+      "url": "https://math.hmc.edu/funfacts/squaring-quickly/",
+      "kind": "reference",
+      "usedFor": "Squaring any number by going up and down to an easy number",
+      "readInFull": true,
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/hmc-squaring.md",
+      "notesHash": "0170ef35e97720f8"
+    },
+    {
+      "id": "benjamin-cmj",
+      "publisher": "The College Mathematics Journal",
+      "title": "Squaring, Cubing, and Cube Rooting",
+      "author": "Arthur T. Benjamin",
+      "published": "January 2012",
+      "url": "https://scholarship.claremont.edu/hmc_fac_pub/253/",
+      "kind": "scholar",
+      "usedFor": "Benjamin's own methods for big squares, cubes and cube roots (deep dive)",
+      "readInFull": false,
+      "limits": "Only the record page and abstract read; the article's text could not be read in the browser yet.",
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/benjamin-cmj.md",
+      "notesHash": "92e265c0700ad2fd"
+    },
+    {
+      "id": "great-courses",
+      "publisher": "The Great Courses",
+      "title": "The Secrets of Mental Math (lecture list)",
+      "author": "Arthur T. Benjamin",
+      "url": "https://shop.thegreatcourses.com/the-secrets-of-mental-math",
+      "kind": "other",
+      "usedFor": "The order of topics only",
+      "readInFull": true,
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/great-courses.md",
+      "notesHash": "02a87f78893986b0"
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "add-left-to-right",
+      "title": "Adding from Left to Right",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh sums, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "subtract-and-complements",
+      "title": "Subtracting with Complements",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh problems, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "multiply-by-one-digit",
+      "title": "Multiplying by One Digit, and Quick Cases",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh products, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "divide-and-fractions",
+      "title": "Dividing, and Fractions as Decimals",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh divisions, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "estimate",
+      "title": "Estimating Tips, Tax and Percentages",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is a close answer fast, so you practise on fresh everyday cases and compare with the exact one.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "two-digit-multiplication",
+      "title": "Squaring and Multiplying Two-Digit Numbers",
+      "minutes": 30,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh products, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "check-your-answer",
+      "title": "Checking an Answer by Casting Out Nines",
+      "minutes": 15,
+      "type": "skill",
+      "typeReason": "The aim is to catch your own mistakes, so you check fresh answers, some of them wrong.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "memorize-numbers",
+      "title": "Memorising Numbers with a Phonetic Code",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you learn the code from an example and then encode fresh numbers.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "day-of-the-week",
+      "title": "The Day of the Week for Any Date",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you follow a worked date and then work out fresh ones.",
+      "onPath": false,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "big-squares-and-cube-roots",
+      "title": "Three-Digit Squares and Cube Roots",
+      "minutes": 30,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, try fresh numbers, compare, and try again.",
+      "onPath": false,
+      "stage": "outlined"
+    }
+  ]
+}

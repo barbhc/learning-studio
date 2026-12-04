@@ -16,6 +16,13 @@ export function fnv1a(text: string): string {
  */
 export function fingerprint(item: ReviewItem): string {
   return fnv1a(
-    JSON.stringify({ form: item.form, prompt: item.prompt, cue: item.cue?.text ?? null, options: item.options ?? null, answer: item.answer }),
+    JSON.stringify({
+      form: item.form,
+      prompt: item.prompt,
+      cue: item.cue?.text ?? null,
+      options: item.options ?? null,
+      answer: item.answer,
+      ...(item.drill ? { drill: item.drill } : {}), // only when present, so older items keep their fingerprints
+    }),
   );
 }

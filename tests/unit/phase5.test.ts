@@ -11,7 +11,7 @@ import { allSuggestions, hidden, nextAfter, pickSuggestions } from "../../core/s
 import type { LessonPayload, ReviewAnswerPayload, SuggestionsPayload, TopicPayload } from "../../core/view.ts";
 import { createApp } from "../../server/app.ts";
 import { openStore } from "../../server/store.ts";
-import { allContent, tempDir } from "./helpers.ts";
+import { builtContent, tempDir } from "./helpers.ts";
 
 const DAY = "2026-12-03";
 const PORT = 4321;
@@ -30,7 +30,7 @@ function verdict(r: LearnerRecord, topicId: string, lessonId: string, v: "worked
   topicState(r, topicId).lessons[lessonId] = { step: "done", reached: "done", startedOn: on, finishedOn: on, answers: {}, work: {}, verdict: v } as never;
 }
 
-function server(set = allContent(), seed?: (r: LearnerRecord) => void) {
+function server(set = builtContent(), seed?: (r: LearnerRecord) => void) {
   const store = openStore({ dir: tempDir(), timeZone: "America/Los_Angeles", now: () => new Date(`${DAY}T20:00:00Z`) });
   if (seed) store.update((r) => void seed(r), 0);
   const app = createApp({ store, content: () => set, port: PORT });
@@ -49,7 +49,7 @@ const fresh = () => emptyRecord(DAY, "America/Los_Angeles");
 
 describe("suggestions", () => {
   it("G1 every suggestion gives its reason in one line, and its type and rough size once a plan or idea names them", () => {
-    const set = allContent();
+    const set = builtContent();
     const r = fresh();
     topicState(r, "wastewater").asked.push({ on: DAY, lessonId: "sewers-slope-pumps", question: QUESTION, covered: false });
     topicState(r, "wastewater").placement = "active";
@@ -70,12 +70,12 @@ describe("suggestions", () => {
     const r = fresh();
     const ts = topicState(r, "wastewater");
     for (const q of [QUESTION, "Why do some sewers smell?"]) ts.asked.push({ on: DAY, lessonId: "sewers-slope-pumps", question: q, covered: false });
-    const picks = pickSuggestions(allContent(), r, DAY);
+    const picks = pickSuggestions(builtContent(), r, DAY);
     expect(picks.map((s) => s.kind)).toEqual(["asked", "deep-dive", "source-mention"]);
     // the gap is filled from the same order
-    expect(pickSuggestions(allContent(), r, DAY, 4).map((s) => s.kind)).toEqual(["asked", "deep-dive", "source-mention", "asked"]);
+    expect(pickSuggestions(builtContent(), r, DAY, 4).map((s) => s.kind)).toEqual(["asked", "deep-dive", "source-mention", "asked"]);
 
-    const s = server(allContent(), (rec) => {
+    const s = server(builtContent(), (rec) => {
       Object.assign(rec.topics, r.topics);
       for (const [i, w] of ["Bread baking", "The Raven, read closely", "How tides work", "Latin, a little"].entries())
         rec.inbox.push({ id: `in-${i}`, on: DAY, words: w, from: "today", status: "waiting" });
@@ -118,7 +118,7 @@ describe("suggestions", () => {
   });
 
   it("G5 a suggestion claims sources only once they are found, and says which stage it is at", () => {
-    const set = allContent();
+    const set = builtContent();
     const r = fresh();
     const stage = (kind: string) => allSuggestions(set, r).find((s) => s.kind === kind)!.stage;
     expect(stage("source-mention")).toBe("idea"); // one source mentions it; nobody has looked for more
@@ -142,7 +142,7 @@ describe("suggestions", () => {
   });
 
   it("G6 the end of a lesson offers one, the next on its path; the end of a topic offers up to three", async () => {
-    const set = allContent();
+    const set = builtContent();
     const s = server(set, (r) => approve(r, set.find((t) => t.topic.id === "wastewater")!));
     const act = (action: unknown) => s.post("/api/lessons/wastewater/sewers-slope-pumps/progress", { action });
     await act({ kind: "guess", predictId: "p-mover", choice: 1 });
@@ -165,7 +165,7 @@ describe("suggestions", () => {
   });
 
   it("G7 the same shape on a new subject comes only after she said that shape worked, and says so", () => {
-    const set = allContent();
+    const set = builtContent();
     const r = fresh();
     const raven = () => allSuggestions(set, r).find((s) => s.kind === "same-shape");
     expect(raven()).toBeUndefined();
@@ -184,7 +184,7 @@ describe("suggestions", () => {
 });
 
 describe("the review calendar", () => {
-  function scheduled(set = allContent()) {
+  function scheduled(set = builtContent()) {
     const r = fresh();
     const t = set.find((x) => x.topic.id === "wastewater")!;
     const lesson = t.lessons.find((l) => l.id === "sewers-slope-pumps")!;
@@ -212,7 +212,7 @@ describe("the review calendar", () => {
   });
 
   it("R10 an item missed three times in a row is flagged, with the spot to reopen", async () => {
-    const set = allContent();
+    const set = builtContent();
     const t = set.find((x) => x.topic.id === "wastewater")!;
     const { r, ids, titles } = scheduled(set);
     const id = ids[0]!;

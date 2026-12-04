@@ -1,5 +1,6 @@
+import { problemOf, work, type Problem } from "./drills.ts";
 import type { Availability, SourceStatus } from "./gate.ts";
-import type { LessonProgress, Step, TopicState } from "./record.ts";
+import type { LessonProgress, ReviewEntry, Step, TopicState } from "./record.ts";
 import type { Block, Lesson, Passage, PathEntry, Predict, ReviewItem, Source, Topic } from "./schemas.ts";
 import type { TopicStage } from "./stage.ts";
 
@@ -8,7 +9,8 @@ import type { TopicStage } from "./stage.ts";
  * page cannot give them away and correctness is decided in one place.
  */
 export type PredictView = Omit<Predict, "answer">;
-export type ItemView = Omit<ReviewItem, "answer">;
+/** An exercise item (L4) arrives with the problem its drill made; the answer stays here. */
+export type ItemView = Omit<ReviewItem, "answer"> & { problem?: Problem };
 export type PassageView = Omit<Passage, "relation">;
 type DeskBlock = Extract<Block, { block: "ReadingDesk" }>;
 export type DeskView = Omit<DeskBlock, "props"> & { props: Omit<DeskBlock["props"], "passages"> & { passages: PassageView[] } };
@@ -140,7 +142,25 @@ export function pickKeys(l: Lesson): Map<string, number | null> {
   }
   return m;
 }
-const stripItem = ({ answer: _a, ...it }: ReviewItem): ItemView => it;
+
+/**
+ * Seeds for exercise items. In a lesson the problem stays put, so a reload shows the same one.
+ * In review it changes after every answer, so each return asks fresh numbers of the same kind.
+ */
+export const lessonSeed = (lessonId: string, itemId: string) => `${lessonId}/${itemId}`;
+export const warmupSeed = (lessonId: string, itemId: string) => `warm/${lessonId}/${itemId}`;
+export const reviewSeed = (itemId: string, e: Pick<ReviewEntry, "createdOn" | "history">) => `review/${itemId}/${e.createdOn}/${e.history.length}`;
+
+/** The right answer of an item: written in the lesson, or worked out by its drill from the seed. */
+export function answerFor(it: ReviewItem, seed: string): number | number[] | null {
+  return it.form === "exercise" && it.drill ? work(problemOf(it.drill, seed)).answer : it.answer;
+}
+
+/** An item as the page receives it: no answer, and the problem when it is an exercise. */
+export function itemView(it: ReviewItem, seed: string): ItemView {
+  const { answer: _a, ...rest } = it;
+  return it.form === "exercise" && it.drill ? { ...rest, problem: problemOf(it.drill, seed) } : rest;
+}
 
 export function lessonView(l: Lesson): LessonView {
   const { predict, learn, explore, rebuild, quiz, review, borrowed, watch: _w, ...rest } = l;
@@ -149,8 +169,8 @@ export function lessonView(l: Lesson): LessonView {
     predict: predict.map(({ answer: _a, ...p }) => p),
     learn: learn.map(stripDesk),
     explore: explore.map(stripDesk),
-    rebuild: rebuild.map(stripItem),
-    quiz: quiz.map(stripItem),
+    rebuild: rebuild.map((it) => itemView(it, lessonSeed(l.id, it.id))),
+    quiz: quiz.map((it) => itemView(it, lessonSeed(l.id, it.id))),
     ...(borrowed ? { borrowed: borrowed.map(stripDesk) } : {}),
     ...(l.watch ? { watch: l.watch } : {}),
     reviewCount: review.use.length + review.extra.length,
@@ -163,7 +183,7 @@ export function revealed(l: Lesson, p: LessonProgress | null): Revealed {
   if (!p) return out;
   for (const [key, answer] of pickKeys(l)) if (answer !== null && key in p.work) out.picks[key] = answer;
   for (const pr of l.predict) if (pr.id in p.guesses && pr.answer !== undefined) out.predict[pr.id] = pr.answer;
-  for (const it of [...l.rebuild, ...l.quiz]) if (it.id in p.answers) out.items[it.id] = it.answer;
+  for (const it of [...l.rebuild, ...l.quiz]) if (it.id in p.answers) out.items[it.id] = answerFor(it, lessonSeed(l.id, it.id));
   for (const b of [...l.learn, ...l.explore])
     if (b.block === "ReadingDesk") for (const ps of b.props.passages) if (`rel-${ps.id}` in p.work) out.relations[ps.id] = ps.relation;
   return out;

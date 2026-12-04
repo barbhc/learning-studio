@@ -12,6 +12,7 @@ export const PHASES: Record<number, string[]> = {
   3: ["L3", "L5", "S9", "T4", "T5"],
   4: ["L2", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "S10"],
   5: ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "R9", "R10"],
+  6: ["L4"], // Skill lessons, with mental math as the first Skill prototype (Barb, 3 December)
 };
 
 const files = ["tests/unit", "tests/e2e"].flatMap((d) => {
