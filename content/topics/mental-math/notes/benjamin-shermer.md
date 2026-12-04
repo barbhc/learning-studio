@@ -961,3 +961,168 @@ the problem is written down; if not, make a mnemonic for each number (27,639 "ne
 
 ## ch8-five-by-five-exercises
 Exercise, 5-by-5: 65,154 × 19,423; 34,545 × 27,834; 69,216 × 78,653; 95,393 × 81,822.
+
+## ch9-intro
+Chapter 9 is "Presto-digit-ation: The Art of Mathematical Magic". Arithmetic can be as entertaining
+as magic, and understanding the secrets requires algebra; what first got Benjamin interested in
+algebra was wanting to understand some mathematical magic tricks.
+
+## ch9-psychic-math
+Psychic math: a volunteer thinks of a one- or two-digit number, doubles it, adds 12, divides by 2,
+and subtracts the original number; the result is always 6. With x the number: 2x, 2x + 12, x + 6,
+then 6. Have them add a different number at step 2 (say 18) and the answer is half of it (9).
+
+## ch9-1089
+The magic 1089: write a three-digit number with decreasing digits (like 851 or 973), subtract its
+reverse, then add the result to its own reverse: 851 − 158 = 693, 693 + 396 = 1089, always. abc is
+100a + 10b + c; subtracting cba leaves 100(a − c) + (c − a) = 99(a − c), one of 198, 297, 396, 495,
+594, 693, 792, 891, each of which gives 1089 when added to its reverse.
+
+## ch9-missing-digit
+Missing-digit tricks: have the volunteer multiply 1089 by any secret three-digit number on a
+calculator (1,089 × 256 = 278,784), then call out five of the six digits; the missing one makes the
+digit sum a multiple of 9 (2 + 4 + 7 + 8 + 8 = 29, next multiple 36, so 7), since 1089 is a
+multiple of 9 (1 + 0 + 8 + 9 = 18). Other ways to force a multiple of 9: scramble a six-digit
+number's digits and subtract the smaller from the larger; reverse a four-digit number, subtract, then
+multiply by any three-digit number; or multiply one-digit numbers until the product has seven digits
+(not guaranteed, but at least 90% of the time). If the called digits sum to a multiple of 9, the
+missing digit is 0 or 9: ask "You didn't leave out a zero, did you?" and then steer toward nine.
+
+## ch9-leapfrog
+Leapfrog addition: the spectator writes two numbers between 1 and 20 on lines 1 and 2, then each
+line is the sum of the two above, to line 10 (9, 2, 11, 13, 24, 37, 61, 98, 159, 257). The sum of
+all ten is 11 times line 7 (61 × 11 = 671): with x and y on lines 1 and 2, the total is 55x + 88y =
+11(5x + 8y). Prediction: line 10 ÷ line 9 starts 1.61 (257/159 = 1.616…), because "adding fractions
+badly" puts (a + c)/(b + d) between a/b and c/d.
+Line 10 ÷ line 9 is (21x + 34y)/(13x + 21y), between 21/13 = 1.615… and 34/21 = 1.619…, so it begins
+1.61. Continued forever, the ratio of consecutive terms approaches (1 + √5)/2 ≈ 1.6180339887…, the
+golden ratio.
+
+## ch9-magic-squares
+Magic squares (written about as far back as ancient China). His routine: a business card shows the
+4-by-4 square of 1 to 16 whose rows and columns each sum to 34 (rows 8 11 14 1 / 13 2 7 12 /
+3 16 9 6 / 10 5 4 15). Ask for any number larger than 34 (say 67), and fill a blank grid square by
+square in whatever order she points; every row, column and diagonal sums to 67, as do the four
+2-by-2 corner blocks, the middle four and the four corners. Construction: subtract 34 (67 − 34 = 33)
+and divide by 4 (8 remainder 1); the quotient is the first magic number (8), quotient plus remainder
+the second (9). For each square, look at the 34-square: if it holds 13, 14, 15 or 16, add the
+second number; otherwise add the first. If the number is even but not a multiple of 4, the two magic
+numbers are the same. It works because every group of four that summed to 34 gains 4 × the
+quotient, and each group contains exactly one of 13, 14, 15, 16, which carries the remainder: for
+82, add 12 everywhere (34 + 48); for 85, magic numbers 12 and 15.
+
+## ch9-three-by-three-square
+Trivia: the 3-by-3 magic square (4 9 2 / 3 5 7 / 8 1 6) sums to 15, and its rows read as three-digit
+numbers satisfy 492² + 357² + 816² = 294² + 753² + 618²; also 438² + 951² + 276² = 834² + 159² +
+672². Explained in his paper "Magic 'Squares' Indeed!".
+
+## ch9-cube-roots
+Quick cube roots: a volunteer cubes a secret two-digit number (68³ = 314,432). Learn the cubes 1 to
+10: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000. Step 1: look at the thousands number, the part left
+of the comma (314). Step 2: it lies between 6³ = 216 and 7³ = 343, so the root is in the 60s.
+Step 3: only 8 has a cube ending in 2 (512), so the last digit is 8: 68. Every digit 0 to 9 appears
+once among the last digits of the cubes. 19,683: 19 is between 8 and 27, so 20-something; ends in 3,
+and 7³ = 343, so 27. Works only for perfect cubes (the cube root of 19,684 is 27.0004572…).
+
+## ch9-square-roots
+Simplified square roots of perfect squares: 7569: the hundreds number 75 lies between 8² = 64 and
+9² = 81, so the 80s; squares ending in 9 come from 3 or 7, so 83 or 87; compare with 85² = 80 × 90
++ 25 = 7225; 7569 is larger, so 87. 4761: 47 is between 36 and 49, so the 60s; ends in 1, so 1 or
+9; 4761 > 65² = 4225, so 69. Only for perfect squares.
+
+## ch9-amazing-sum
+An "amazing" sum, first shown to him by James "the Amazing" Randi: the magician predicts the total
+of four randomly chosen numbers. Preparation: three sets of nine cards, and 2247 sealed in an
+envelope. Set A: 4286, 5771, 9083, 6518, 2396, 6860, 2909, 5546, 8174.
+Set B: 5792, 6881, 7547, 3299, 7187, 6557, 7097, 5288, 6548. Set C: 2708, 5435, 6812, 7343, 1286,
+5237, 6470, 8234, 5129. Three volunteers each pick a card, then call out one digit at a time (A, B,
+C) four times, building four three-digit numbers (e.g. 895, 453, 224, 675); their total is 2247.
+Why: every Set A card's digits sum to 20, Set B to 23, Set C to 17; C's column gives 7 carry 1, B's
+23 + 1 gives 4 carry 2, A's 20 + 2 gives 22: 2247.
+
+## ch9-day-intro
+A day for any date: the classic feat of finding the day of the week of any date, a practical skill.
+Day codes: 1 Monday, 2 Tuesday, 3 Wednesday, 4 Thursday, 5 Friday, 6 Saturday, 7 or 0 Sunday.
+Mnemonics: 2's day is Tuesday; 1 day is Monday; 4's day Thursday; 5 day Friday; three fingers make a
+w for Wednesday; 6-urday; 7 day (soft v); or Sunday as none-day.
+
+## ch9-month-codes
+Month codes, the same every year except in a leap year (2000, 2004, 2008…), when January is 5 and
+February is 1: January 6 (W-I-N-T-E-R has 6 letters), February 2 (the 2nd month), March 2 ("March 2
+the beat of the drum"), April 5 (A-P-R-I-L and F-O-O-L-S), May 0 ("Hold the May-0"), June 3 (B-U-G),
+July 5 (FIVER-works and FIVER-crackers), August 1 (A, the 1st letter), September 4 (F-A-L-L),
+October 6 (T-R-I-C-K-S and T-R-E-A-T-S), November 2 (2 servings of TUrkey), December 4 (L-A-S-T,
+X-M-A-S).
+
+## ch9-day-of-week
+Day = month code + date + year code, minus the biggest multiple of 7. Year code for 2006 is 0:
+December 3, 2006 = 4 + 3 + 0 = 7, Sunday; November 18, 2006 = 2 + 18 + 0 = 20, 20 − 14 = 6,
+Saturday. 364 = 7 × 52, so a birthday's weekday shifts forward one day a year, two across a leap
+day: 2007 code 1, 2008 (leap) code 3, 2009 code 4. May 2, 2007 = 0 + 2 + 1 = 3, Wednesday.
+September 9, 2008 = 4 + 9 + 3 = 16, minus 14 = 2, Tuesday. January 16, 2008 (leap January, 5) =
+5 + 16 + 3 = 24, minus 21 = 3, Wednesday. Leap years of this century: 2000, 2004, …, 2096. The book
+tables the year codes 2000–2099 (2000 0, 2001 1, 2002 2, 2003 3, 2004 5, 2005 6, 2006 0, …), but no
+memorizing is needed: for year 2000 + x the code is x + x/4 (ignoring the remainder), less any
+multiple of 7. 2061: 61/4 = 15, 61 + 15 = 76, minus 70 = 6; March 19, 2061 = 2 + 19 + 6 = 27,
+minus 21 = 6, Saturday. 1900s: compute the same way and add 1 to the year code: March 19, 1961 is a
+Sunday. December 3, 1998: 98/4 = 24, 98 + 24 + 1 = 123, minus 119 = 4; 4 + 3 + 4 = 11, minus 7 = 4,
+Thursday. Multiples of 7 to know: 7, 14, 21, …, 126. 1800s: add 3 to the year code: 2009 has code
+4, so 1809 has 4 + 3 = 7, reduced to 0 (Darwin and Lincoln were both born February 12, 1809).
+February 12, 1809 = 2 + 12 + 0 = 14, minus 14 = 0: both born on a Sunday. 2100s: add 5 to the year
+code (or subtract 2): 2109 has 4 + 5 = 9, which is 2. The 1700s are treated like the 2100s, but
+carefully: the Gregorian calendar (established 1582) was adopted by England and the American
+colonies only in 1752, when Wednesday, September 2 was followed by Thursday, September 14. 2052 has
+code 2 (52 + 13 − 63), so 1752 has 0: September 14, 1752 = 4 + 14 + 0 = 18, minus 14 = 4, Thursday.
+The formula does not work for earlier dates (Julian calendar). Gregorian leap years: every four
+years, except years divisible by 100, unless divisible by 400 (1600, 2000, 2400, 2800 are leap;
+1700, 1800, 1900, 2100, 2200, 2300, 2500 are not). The calendar repeats every 400 years, so March 19,
+2361 and March 19, 2761 fall on the same day as March 19, 1961, a Sunday.
+
+## ch9-day-exercises
+Exercise, a day for any date: January 19, 2007; February 14, 2012; June 20, 1993; September 1, 1983;
+September 8, 1954; November 19, 1863; July 4, 1776; February 22, 2222; June 31, 2468; January 1,
+2358.
+
+## epilogue-intro
+Chapter ∞, "Epilogue: How Math Helps Us Think About Weird Things", by Michael Shermer (publisher of
+Skeptic magazine, executive director of the Skeptics Society, Scientific American "Skeptic"
+columnist). People send him stories of improbable events, such as dreaming of a death that then
+happens. The Law of Large Numbers: an event with low probability in a small number of trials has a
+high probability in a large number; "million-to-one odds happen 295 times a day in America".
+
+## epilogue-premonitions
+Back-of-the-envelope: about five dreams a day, 1,825 a year; remembering one in ten gives 182.5 a
+year; 295 million Americans gives 53.8 billion remembered dreams a year. Each person knows about
+150 people fairly well, a network of 44.3 billion relationships. The annual U.S. death rate is
+.008, 2.6 million a year. Some remembered dreams will inevitably be about some of those deaths; it
+would be a miracle if some "death premonition" dreams did not come true.
+
+## epilogue-confirmation-bias
+The confirmation bias: noticing hits and ignoring misses that support favored beliefs; it helps
+explain conspiracy theories and why astrologers, tarot readers and psychics seem to succeed (when
+hits and misses were counted for an ABC special on psychics, it was guessing and chance).
+
+## epilogue-miracles
+Miracles: call a miracle an event with million-to-one odds. Data reach our senses about once a
+second; eight hours a day is thirty thousand bits a day, about a million events a month, so
+million-to-one events should happen at least once a month, and with the confirmation bias someone
+will report a miracle every month. Science must separate chance from cause; the brain evolved to
+notice the unusual and ignore the flow of data, so statistical and probabilistic thinking does not
+come naturally and takes training and practice.
+
+## epilogue-biases
+Other biases: the self-serving bias (a College Board survey of 829,000 high school seniors: 0 percent
+rated themselves below average at getting along with others, 60 percent in the top 10 percent; a
+1997 U.S. News & World Report survey on who is likely to go to heaven, with the survey taker highest
+at 87 percent). Emily Pronin (Princeton) on the bias blind spot: people see eight cognitive biases in
+others but not themselves; after being warned of the better-than-average bias, 63 percent still
+claimed their self-ratings were objective; the introspection illusion. Shermer and Frank Sulloway
+(Berkeley) found an attribution bias: people credit their own belief in God to intellectual reasons
+and others' to emotional ones; political attitudes show the same.
+
+## epilogue-baloney
+The Baloney Detection Kit (Skeptics Society, inspired by Carl Sagan's The Demon-Haunted World): ten
+questions for deciding whether we are too open- or closed-minded about a claim. 1. How reliable is
+the source? (Daniel Kevles, The Baltimore Affair, 1999: mistakes are normal noise in science; David
+Baltimore was exonerated.) 2. Does this source often make similar claims? (Pseudoscientists go well
+beyond the facts; Thomas Gold of Cornell had radical ideas but was right often enough to be heard.)
