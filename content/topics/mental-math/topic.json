@@ -26,11 +26,10 @@
       "url": "https://www.penguinrandomhouse.com/books/11339/secrets-of-mental-math-by-arthur-benjamin-and-michael-shermer-with-a-foreword-by-bill-nye/9780307347466/",
       "kind": "primary",
       "usedFor": "The methods themselves, in the course teacher's own words, with worked examples and exercises",
-      "readInFull": false,
-      "limits": "Read so far: the contents and all of Chapter 1. Later chapters are read as each lesson needs them.",
+      "readInFull": true,
       "retrievedOn": "2026-12-03",
       "notesFile": "notes/benjamin-shermer.md",
-      "notesHash": "ad21c39cdccb60fb"
+      "notesHash": "ce3f5b5d3e45ea61"
     },
     {
       "id": "cornell-mec",
@@ -40,11 +39,11 @@
       "url": "https://pi.math.cornell.edu/%7Emec/Winter2009/Blanco/index.html",
       "kind": "reference",
       "usedFor": "A second written account of the methods, with why each one works",
-      "readInFull": false,
-      "limits": "Lessons 5 and 6 not read. The pages have some arithmetic slips, so every number is checked by hand.",
+      "readInFull": true,
+      "limits": "The pages have some arithmetic slips, so every number is checked by hand.",
       "retrievedOn": "2026-12-03",
       "notesFile": "notes/cornell-mec.md",
-      "notesHash": "41de291aea101fa3"
+      "notesHash": "af63decd7e5852e4"
     },
     {
       "id": "cut-the-knot",
@@ -110,7 +109,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, try fresh sums, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "subtract-and-complements",
@@ -119,7 +118,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, try fresh problems, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "multiply-by-one-digit",

@@ -3,9 +3,9 @@
 Math Explorer's Club, Department of Mathematics, Cornell University, Winter 2009 (pages by
 Blanco). Six lessons and an introduction.
 https://pi.math.cornell.edu/%7Emec/Winter2009/Blanco/index.html
-Read on 3 December 2026: the introduction and Lessons 1 to 4 (addition, subtraction,
-multiplication, division) in full. Lessons 5 (calendar) and 6 (guessing a number) not read.
-The pages contain some arithmetic slips (for example in the division page), so every number used
+Read in full: the introduction and Lessons 1 to 4 on 3 December 2026, Lessons 5 (calendar) and 6
+(guessing a number and other tricks) on 4 December 2026.
+The pages contain some arithmetic slips (for example in the division, calendar and guessing pages), so every number used
 in a lesson is checked by hand. Paraphrased; short phrases in quotation marks are the page's words.
 
 ## intro
@@ -63,3 +63,34 @@ To square a, choose c so that a + c or a − c is easy, then a² = (a + c)(a −
 Dividing by 25 is multiplying by 4 and dividing by 100, since 25 = 100 ÷ 4; dividing by 5 is
 multiplying by 2 and dividing by 10.
 https://pi.math.cornell.edu/%7Emec/Winter2009/Blanco/division.html
+
+## calendar
+Lesson 5, Calendar computations (read 4 December 2026).
+https://pi.math.cornell.edu/%7Emec/Winter2009/Blanco/calendar.html
+A procedure for the day of the week of any date in the 21st century, using arithmetic modulo 7.
+Day codes: Monday 1, Tuesday 2, Wednesday 3, Thursday 4, Friday 5, Saturday 6, Sunday 0. Month
+codes: January 6 (5 in a leap year), February 2 (1 in a leap year), March 2, April 5, May 0, June 3,
+July 5, August 1, September 4, October 6, November 2, December 4, with memory hooks (Winter has 6
+letters; May as "May-0"; August starts with A; Fall, 4 letters, starts in September; elections on
+Tuesday in November). Year codes 2000 to 2010: 0, 1, 2, 3, 5, 6, 0, 1, 3, 4, 5; each is the one
+before plus 1, or plus 2 after a leap day, modulo 7. The day is month code + date + year code,
+modulo 7: March 3, 2010 is 2 + 3 + 5 = 10, which is 3, a Wednesday. Why it works: 364 is a multiple
+of 7, so a date moves one weekday in a 365-day year and two in a 366-day year.
+January 1 shortcut for a year 20ab: add ab and the whole part of ab ÷ 4, modulo 7. January 1, 2050:
+50 + 12 = 62, which is 6, a Saturday. The page says to add 1 for a leap year; checked by hand, that
+is a slip: it must be subtract 1 (January 1, 2032: 32 + 8 = 40, which is 5, but the day is a
+Thursday, 4), which matches the book's "remove $1 from your tip".
+
+## guessing
+Lesson 6, Guessing a number and other tricks (read 4 December 2026).
+https://pi.math.cornell.edu/%7Emec/Winter2009/Blanco/guessing.html
+Guessing a number x: triple it; if even halve it, if odd add 1 and halve; triple again; divide by 9
+ignoring the remainder (the page's step leaves out "by 9", its example uses 9). If the answer is y,
+x = 2y when the first product was even, 2y + 1 when odd. Example 5: 15, 8, 24, 2, so 2 × 2 + 1 = 5.
+Algebra for x = 2a: 6a, 3a, 9a, a. Other tricks: double, add 4, halve, subtract the original number
+always gives 2; a three-digit number with decreasing digits minus its reverse, plus the reverse of
+that, gives 1089. Magic squares: a 4 × 4 square A of 1 to 16 whose rows, columns and diagonals sum
+to 34. For a magic constant c > 34, take d = c − 34, divide by 4 for quotient q and remainder r, add
+q to every cell except those holding 13, 14, 15, 16 in A, and add q + r to those. For c = 55,
+d = 21 = 4 × 5 + 1. The corners, the middle four and other groups of four also sum to c. The page
+says each row gains 4 × q + r = c; checked by hand, the gain is 4q + r = d = c − 34.

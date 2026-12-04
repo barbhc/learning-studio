@@ -105,9 +105,12 @@ describe("Skill lessons (L4)", () => {
     expect(errors).toContain("names drill nope, which is not registered");
   });
 
-  it("L4 the real topic stays closed while the book is only partly read", () => {
+  it("L4 the real topic passes the content check, with its cited sources read in full and lessons 1 and 2 ready", () => {
     const real = allContent().filter((x) => x.topic.id === "mental-math");
-    expect(checkContent(real).some((e) => e.includes("benjamin-shermer, which was not read in full"))).toBe(true);
+    expect(checkContent(real)).toEqual([]);
+    const t = real[0]!.topic;
+    for (const id of ["benjamin-shermer", "cornell-mec"]) expect(t.sources.find((s) => s.id === id)?.readInFull).toBe(true);
+    for (const id of ["add-left-to-right", "subtract-and-complements"]) expect(t.path.find((p) => p.lessonId === id)?.stage).toBe("ready");
   });
 
   it("L4 the page gets the problem and never the answer; the server grades what she types", async () => {
