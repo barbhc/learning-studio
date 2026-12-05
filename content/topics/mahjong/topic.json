@@ -56,7 +56,7 @@
       "type": "skill",
       "typeReason": "The aim is to name any tile on sight, so you practise reading fresh tiles until it is quick.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "winning-hand",

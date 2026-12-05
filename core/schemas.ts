@@ -333,6 +333,19 @@ export const PracticeBlock = z.object({
   props: z.object({ heading: label().optional(), levels: z.array(z.object({ drill: id(), name: label(), note: label() })).min(1) }),
 });
 
+/**
+ * Skill anchor for tile games (S3): the tiles laid out by group, one cited sentence per row. It
+ * stays in view while she learns and practises, and is hidden when she rebuilds from memory.
+ */
+export const TileTrayBlock = z.object({
+  ...blockBase,
+  block: z.literal("TileTray"),
+  props: z.object({
+    heading: label().optional(),
+    rows: z.array(z.object({ name: label(), tiles: z.array(z.number().int().min(0).max(33)).min(1), claim: Claim })).min(1),
+  }),
+});
+
 /** Every registered block. A lesson can name no other. */
 export const Block = z.discriminatedUnion("block", [
   ClaimsBlock,
@@ -353,6 +366,7 @@ export const Block = z.discriminatedUnion("block", [
   FactsBlock,
   WorkedExampleBlock,
   PracticeBlock,
+  TileTrayBlock,
 ]);
 export type Block = z.infer<typeof Block>;
 export type BlockName = Block["block"];
@@ -374,7 +388,7 @@ export const ANCHOR_BLOCKS: Record<LessonType, BlockName[]> = {
   literature: ["ReadingDesk"],
   story: ["PathStrip"],
   mechanism: ["SystemPicture"],
-  skill: ["WorkedExample"],
+  skill: ["WorkedExample", "TileTray"],
 };
 
 /* ----------------------------------------------------------------- lessons */

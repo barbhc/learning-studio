@@ -2,7 +2,9 @@ import { useRef, useState } from "react";
 import { problemOf, readNumber, work, type Problem, type Worked } from "../../core/drills.ts";
 import type { Block } from "../../core/schemas.ts";
 import { ClaimView } from "./Claim.tsx";
+import { Options } from "./Options.tsx";
 import type { Live } from "./StoryBlocks.tsx";
+import { Tile, TileRow } from "./Tile.tsx";
 
 type Of<N extends Block["block"]> = Extract<Block, { block: N }>;
 
@@ -45,8 +47,42 @@ export function WorkedExample({ block }: { block: Of<"WorkedExample"> }) {
   const worked = work({ drill, a, b });
   return (
     <section className="card stack-s worked" id={block.id} data-anchor="worked">
-      <Tape worked={worked} label={heading ?? "Worked example: each line is a smaller problem"} />
+      {worked.tiles ? (
+        <div className="stack-s">
+          <p className="micro">{heading ?? "Worked example"}</p>
+          <p className="problem words">{worked.head}</p>
+          <TileRow tiles={worked.tiles} named />
+        </div>
+      ) : (
+        <Tape worked={worked} label={heading ?? "Worked example: each line is a smaller problem"} />
+      )}
       <ClaimView claim={say} className="say" />
+    </section>
+  );
+}
+
+/**
+ * Tile anchor (S3): every tile laid out by group, with one cited sentence per row. It stays in
+ * view while she learns and practises.
+ */
+export function TileTray({ block }: { block: Of<"TileTray"> }) {
+  const { heading, rows } = block.props;
+  return (
+    <section className="card stack-s tray" id={block.id} data-anchor="tray" aria-label={heading ?? "The tiles"}>
+      <p className="micro">{heading ?? "The tiles"}</p>
+      {rows.map((r) => (
+        <div key={r.claim.id} className="tray-row">
+          <h4 className="tray-name">{r.name}</h4>
+          <ul className="tray-tiles" aria-label={r.name}>
+            {r.tiles.map((t) => (
+              <li key={t}>
+                <Tile t={t} size="s" />
+              </li>
+            ))}
+          </ul>
+          <ClaimView claim={r.claim} className="small" />
+        </div>
+      ))}
     </section>
   );
 }
@@ -126,10 +162,10 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
   };
   const marks = worked.steps.map((s, i) => (checked ? (readNumber(vals[i] ?? "") === s.ans ? "ok" : "no") : undefined));
   const allRight = marks.every((m) => m === "ok");
-  const check = () => {
+  const check = (v = vals) => {
     if (checked) return;
     setChecked(true);
-    const ok = worked.steps.every((s, i) => readNumber(vals[i] ?? "") === s.ans);
+    const ok = worked.steps.every((s, i) => readNumber(v[i] ?? "") === s.ans);
     const t = { right: tally.right + (ok ? 1 : 0), tried: tally.tried + 1 };
     setTally(t);
     void live?.act({ kind: "work", key, value: `${t.right}/${t.tried}` });
@@ -148,10 +184,27 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
       <p className="small muted">{level.note}</p>
       <div className="practice">
         <div className="stack-s">
-          <p className="problem" aria-live="polite">
+          <p className={`problem${worked.tiles ? " words" : ""}`} aria-live="polite">
             {worked.head}
           </p>
-          {worked.steps.map((s, i) => (
+          {worked.tiles && <TileRow tiles={worked.tiles} named={checked} size={worked.tiles.length > 1 ? "m" : "l"} />}
+          {worked.steps.map((s, i) =>
+            s.options ? (
+              // a pick: choosing an option is her answer, and the last pick checks at once
+              <Options
+                key={`${problem.a}-${problem.b}-${i}`}
+                label={s.q}
+                options={s.options}
+                picked={vals[i] === undefined ? undefined : Number(vals[i])}
+                answer={checked ? s.ans : undefined}
+                two={false}
+                onPick={(o) => {
+                  const v = Object.assign([...vals], { [i]: String(o) });
+                  setVals(v);
+                  if (i + 1 === worked.steps.length) check(v);
+                }}
+              />
+            ) : (
             <NumberBox
               key={`${problem.a}-${problem.b}-${i}`}
               id={`${block.id}-st${i}`}
@@ -163,12 +216,15 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
               onChange={(v) => setVals((old) => Object.assign([...old], { [i]: v }))}
               onEnter={() => (i + 1 < worked.steps.length ? boxes.current[i + 1]?.focus() : check())}
             />
-          ))}
+            ),
+          )}
           <div className="row">
             {!checked ? (
-              <button type="button" className="btn" onClick={check}>
-                Check
-              </button>
+              !worked.steps.every((s) => s.options) && (
+                <button type="button" className="btn" onClick={() => check()}>
+                  Check
+                </button>
+              )
             ) : (
               <button type="button" className="btn" onClick={() => next()}>
                 Another one
@@ -180,11 +236,17 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
           </div>
           {checked && (
             <p className={`verdict ${allRight ? "right" : "wrong"}`} aria-live="polite">
-              {allRight ? "Every step right. Say the running totals aloud and try another." : `Compare each line with the model. The answer is ${worked.answer}.`}
+              {worked.tiles
+                ? allRight
+                  ? `Right: ${worked.answerText}. Try another.`
+                  : `It is ${worked.answerText}. Each tile is named above; try another.`
+                : allRight
+                  ? "Every step right. Say the running totals aloud and try another."
+                  : `Compare each line with the model. The answer is ${worked.answer}.`}
             </p>
           )}
         </div>
-        <Tape worked={worked} label={checked ? "The model, beside your answers" : "The model appears here after you check"} upTo={checked ? undefined : 1} />
+        {!worked.tiles && <Tape worked={worked} label={checked ? "The model, beside your answers" : "The model appears here after you check"} upTo={checked ? undefined : 1} />}
       </div>
     </section>
   );
@@ -214,6 +276,23 @@ export function ExerciseAnswer({
   const worked = work(problem);
   const done = picked !== undefined;
   const mark = done && answer !== undefined ? (picked === answer ? "ok" : "no") : undefined;
+  const pick = worked.steps.length === 1 ? worked.steps[0]!.options : undefined;
+  if (worked.tiles) {
+    // a tile question: the tiles, then a pick or a typed number; once marked, every tile is named
+    const named = done && answer !== undefined;
+    return (
+      <div className="stack-s">
+        <p className="problem words">{worked.head}</p>
+        <TileRow tiles={worked.tiles} named={named} />
+        {pick ? (
+          <Options label={worked.head} options={pick} picked={picked} answer={answer} two={false} onPick={(i) => (done || disabled ? undefined : onCheck(i))} />
+        ) : (
+          <TypedAnswer id={id} label={worked.steps[0]?.q ?? worked.head} picked={picked} mark={mark} disabled={disabled} onCheck={onCheck} />
+        )}
+        {named && picked !== answer && <p className="small">It is {worked.answerText}.</p>}
+      </div>
+    );
+  }
   const send = () => {
     const n = readNumber(val);
     if (n === null || n < 0) return setBad(true);
@@ -261,5 +340,45 @@ export function ExerciseAnswer({
         </details>
       )}
     </div>
+  );
+}
+
+/** A typed whole number with a Check button, for a tile question that asks for a count. */
+function TypedAnswer({
+  id,
+  label,
+  picked,
+  mark,
+  disabled,
+  onCheck,
+}: {
+  id: string;
+  label: string;
+  picked: number | undefined;
+  mark: "ok" | "no" | undefined;
+  disabled?: boolean | undefined;
+  onCheck: (n: number) => void;
+}) {
+  const [val, setVal] = useState(picked === undefined ? "" : String(picked));
+  const [bad, setBad] = useState(false);
+  const done = picked !== undefined;
+  const send = () => {
+    const n = readNumber(val);
+    if (n === null || n < 0) return setBad(true);
+    setBad(false);
+    onCheck(n);
+  };
+  return (
+    <>
+      <NumberBox id={`ex-${id}`} label={label} value={val} mark={mark} disabled={done || disabled} onChange={setVal} onEnter={() => (done ? undefined : send())} />
+      {!done && (
+        <div className="row">
+          <button type="button" className="btn" disabled={disabled || !val.trim()} onClick={send}>
+            Check
+          </button>
+          {bad && <span className="small verdict wrong">Type a whole number.</span>}
+        </div>
+      )}
+    </>
   );
 }
