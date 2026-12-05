@@ -28,6 +28,11 @@ const PAIRS: [string, string[]][] = [
   ["good", ["surface", "panel"]],
   ["bad", ["surface", "panel"]],
   ["on-fill", ["accent-fill"]],
+  // the marks and numbers drawn on a mahjong tile
+  ["tile-blue", ["tile-face"]],
+  ["tile-green", ["tile-face"]],
+  ["tile-red", ["tile-face"]],
+  ["tile-index", ["tile-face"]],
 ];
 
 describe("design tokens", () => {

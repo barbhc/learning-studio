@@ -261,7 +261,7 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
   };
   const blocks = (list: typeof lesson.learn) =>
     list
-      .filter((b) => b.block !== "PathStrip" && !((b.block === "SystemPicture" || b.block === "WorkedExample") && b.id === lesson.anchor)) // pinned instead
+      .filter((b) => b.block !== "PathStrip" && !((b.block === "SystemPicture" || b.block === "WorkedExample" || b.block === "TileTray") && b.id === lesson.anchor)) // pinned instead
       .map((b) => (
         <BlockView
           key={b.id}
@@ -589,10 +589,10 @@ function TagLegend({ kinds, type }: { kinds: Set<string>; type: string }) {
   );
 }
 
-/** S3: a Mechanism lesson's system picture, or a Skill lesson's worked example, stays above both the teaching and the trying. */
+/** S3: a Mechanism lesson's system picture, or a Skill lesson's worked example or tile tray, stays above both the teaching and the trying. */
 function PinnedSystem({ data, act, focus }: { data: LessonPayload; act: Act; focus?: string | null }) {
   const b = data.lesson.learn.find((x) => x.id === data.lesson.anchor);
-  if (!b || (b.block !== "SystemPicture" && b.block !== "WorkedExample")) return null;
+  if (!b || (b.block !== "SystemPicture" && b.block !== "WorkedExample" && b.block !== "TileTray")) return null;
   const live: Live = { work: data.progress?.work ?? {}, picks: data.revealed.picks, act, focus: focus ?? null };
   return <BlockView block={b} sources={data.sources} live={live} />;
 }
