@@ -8,7 +8,14 @@
     "askedOn": "2026-12-04"
   },
   "planRev": 1,
-  "decisions": [],
+  "decisions": [
+    {
+      "id": "scoring",
+      "question": "Which scoring should the Mahjong lessons teach?",
+      "choice": "Old Style Chinese first, then Hong Kong faan as the final on-path lesson",
+      "decidedOn": "2026-12-05"
+    }
+  ],
   "sources": [
     {
       "id": "wong",
@@ -133,20 +140,20 @@
       "stage": "outlined"
     },
     {
-      "lessonId": "special-hands",
-      "title": "Special and Limit Hands",
-      "minutes": 15,
-      "type": "skill",
-      "typeReason": "The aim is to recognise rare hands when the tiles allow, so you name fresh examples.",
-      "onPath": false,
-      "stage": "outlined"
-    },
-    {
       "lessonId": "hong-kong-scoring",
       "title": "Hong Kong Scoring with Faan",
       "minutes": 20,
       "type": "skill",
       "typeReason": "The aim is to score the way most tables in Hong Kong style do, so you count faan on fresh hands.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "special-hands",
+      "title": "Special and Limit Hands",
+      "minutes": 15,
+      "type": "skill",
+      "typeReason": "The aim is to recognise rare hands when the tiles allow, so you name fresh examples.",
       "onPath": false,
       "stage": "outlined"
     },
