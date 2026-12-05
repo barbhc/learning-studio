@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 1,
+  "id": "know-the-tiles",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Know the Tiles",
+  "summary": "Learn the five groups of tiles in a Chinese mahjong set and name any tile on sight.",
+  "minutes": 15,
+  "goals": [
+    "Tell the three suits and the two kinds of honor apart at a glance",
+    "Name any tile exactly, including the look-alikes",
+    "Know what is in a set and why learners leave the flowers out"
+  ],
+  "sources": [
+    "wong",
+    "harr-pung-chow"
+  ],
+  "predict": [
+    {
+      "id": "p-count",
+      "prompt": "A full Chinese set comes with flower tiles, but most learners play without them. How many tiles is that?",
+      "options": [
+        "108",
+        "136",
+        "144"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "noflowers",
+          "kind": "context",
+          "text": "Wong's family plays without the flower tiles, and she suggests beginners leave them out too. That leaves 136 tiles.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "tiles"
+            }
+          ]
+        },
+        {
+          "id": "harr136",
+          "kind": "context",
+          "text": "Harr's 1923 rule book also plays with 136 tiles: four of every tile, 34 different tiles in all.",
+          "cite": [
+            {
+              "src": "harr-pung-chow",
+              "at": "p11-tiles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-suit",
+      "prompt": "Which of these is not one of the three suits?",
+      "options": [
+        "Circles",
+        "Bamboo",
+        "Characters",
+        "Dragons"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "suits",
+          "kind": "context",
+          "text": "The three suits are circles, bamboo and characters, each numbered 1 to 9.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "suits"
+            }
+          ]
+        },
+        {
+          "id": "nosuit",
+          "kind": "context",
+          "text": "In traditional mahjong the dragons belong to no suit.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "dragons"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "tray",
+      "block": "TileTray",
+      "props": {
+        "heading": "The tray: one of every tile",
+        "rows": [
+          {
+            "name": "Circles",
+            "tiles": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "claim": {
+              "id": "circles",
+              "kind": "context",
+              "text": "A circles tile shows its number of circles. The 1 is a single large circle.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "circles"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Bamboo",
+            "tiles": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "claim": {
+              "id": "bamboo",
+              "kind": "context",
+              "text": "Bamboo tiles show sticks, but the 1 of bamboo shows a bird. New players often mistake it for a flower or dragon tile.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "bamboo"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Characters",
+            "tiles": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "claim": {
+              "id": "chars",
+              "kind": "context",
+              "text": "A characters tile shows a blue Chinese number from 1 to 9 and the red character wan, meaning 10,000.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "characters"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Winds",
+            "tiles": [
+              27,
+              28,
+              29,
+              30
+            ],
+            "claim": {
+              "id": "winds",
+              "kind": "context",
+              "text": "There are four winds: East, South, West and North.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "winds"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Dragons",
+            "tiles": [
+              31,
+              32,
+              33
+            ],
+            "claim": {
+              "id": "dragons",
+              "kind": "context",
+              "text": "There are three dragons. The red dragon shows zhong, “middle”; the green dragon shows fa, “prosperity”; the white dragon has no character and is often a blue rectangle.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "dragons"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-suits",
+      "block": "Claims",
+      "props": {
+        "heading": "The suits",
+        "claims": [
+          {
+            "id": "money",
+            "kind": "context",
+            "text": "All three suits are said to stand for money: circles are coins, bamboo are strings of coins, and the characters suit carries wan, the character for 10,000.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "suits"
+              }
+            ]
+          },
+          {
+            "id": "equal",
+            "kind": "context",
+            "text": "Today the three suits are equal in value.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "suits"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p11-tiles"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-honors",
+      "block": "Claims",
+      "props": {
+        "heading": "The honors",
+        "claims": [
+          {
+            "id": "honors",
+            "kind": "context",
+            "text": "The winds and dragons are the honor tiles, also called value tiles.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "winds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-box",
+      "block": "Claims",
+      "props": {
+        "heading": "What is in the box",
+        "claims": [
+          {
+            "id": "set",
+            "kind": "context",
+            "text": "A full set has 144 tiles: four of each circles, bamboo and characters tile from 1 to 9, four of each of the four winds, four of each of the three dragons, and eight flower tiles.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "tiles"
+              }
+            ]
+          },
+          {
+            "id": "flowerwhy",
+            "kind": "context",
+            "text": "Flowers can earn extra points, but they do not help you complete a hand.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "flowers"
+              }
+            ]
+          },
+          {
+            "id": "harrflowers",
+            "kind": "context",
+            "text": "Harr says flowers are usually left out because they add a large element of chance.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p29-mandarins"
+              }
+            ]
+          },
+          {
+            "id": "nojoker",
+            "kind": "context",
+            "text": "Joker tiles belong to American mah-jongg, a distinct version of the game that grew out of Chinese mahjong in the 1930s.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "tiles"
+              }
+            ]
+          },
+          {
+            "id": "sort",
+            "kind": "context",
+            "text": "Sort your tiles by suit, then by number, with the winds and dragons grouped, so you can see at a glance what each new tile does for your hand.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "first-time"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p17-playing"
+              }
+            ]
+          },
+          {
+            "id": "groups",
+            "kind": "reasoning",
+            "text": "So every tile is in one of five groups, three suits and two kinds of honor, and each group has a look of its own: circles, sticks, a red character, a wind, or a dragon.",
+            "cite": [],
+            "basedOn": [
+              "suits",
+              "circles",
+              "bamboo",
+              "chars",
+              "winds",
+              "dragons"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Name the tile",
+        "levels": [
+          {
+            "drill": "tile-group",
+            "name": "Which group?",
+            "note": "One tile: is it circles, bamboo, characters, a wind or a dragon?"
+          },
+          {
+            "drill": "tile-name",
+            "name": "Name it",
+            "note": "One tile from any group: name it exactly."
+          },
+          {
+            "drill": "tile-lookalike",
+            "name": "Look-alikes",
+            "note": "The tiles learners mix up: the 1 of bamboo, the 1 of circles, and the dragons."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "tray",
+  "rebuild": [
+    {
+      "id": "kt-rb-1",
+      "form": "exercise",
+      "drill": "hand-honors",
+      "prompt": "Count them from memory.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "honors"
+        },
+        {
+          "see": "winds"
+        },
+        {
+          "see": "dragons"
+        }
+      ],
+      "spot": {
+        "block": "the-honors"
+      }
+    },
+    {
+      "id": "kt-rb-2",
+      "form": "exercise",
+      "drill": "hand-odd-suit",
+      "prompt": "Find the tile that is alone in its suit.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "suits"
+        },
+        {
+          "see": "nosuit"
+        }
+      ],
+      "spot": {
+        "block": "tray"
+      }
+    },
+    {
+      "id": "kt-rb-3",
+      "form": "exercise",
+      "drill": "tile-find",
+      "prompt": "Pick it out from its look-alikes.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "bamboo"
+        },
+        {
+          "see": "circles"
+        },
+        {
+          "see": "dragons"
+        }
+      ],
+      "spot": {
+        "block": "tray"
+      }
+    },
+    {
+      "id": "kt-rb-4",
+      "form": "exercise",
+      "drill": "tile-name",
+      "prompt": "Name the tile exactly.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "groups"
+        }
+      ],
+      "spot": {
+        "block": "tray"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "kt-q-1",
+      "form": "choice",
+      "prompt": "Why do new players mistake the 1 of bamboo for a flower or a dragon?",
+      "options": [
+        "It shows a bird instead of sticks",
+        "It is red",
+        "It has no number"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "bamboo"
+        }
+      ],
+      "spot": {
+        "block": "tray"
+      }
+    },
+    {
+      "id": "kt-q-2",
+      "form": "choice",
+      "prompt": "Why can a learner leave the flowers out without losing anything needed to win?",
+      "options": [
+        "Flowers are only used in American mah-jongg",
+        "Flowers score points but do not help complete a hand",
+        "There are too few of them to matter"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "flowerwhy"
+        },
+        {
+          "see": "noflowers"
+        }
+      ],
+      "spot": {
+        "block": "the-box"
+      }
+    },
+    {
+      "id": "kt-q-3",
+      "form": "choice",
+      "prompt": "Why sort your tiles by suit and number?",
+      "options": [
+        "The rules require it",
+        "You see at a glance what each new tile does for your hand",
+        "It hides your hand from the other players"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sort"
+        }
+      ],
+      "spot": {
+        "block": "the-box"
+      }
+    },
+    {
+      "id": "kt-q-4",
+      "form": "choice",
+      "prompt": "Which suit does a red dragon belong to?",
+      "options": [
+        "Characters, because it is red",
+        "Any suit",
+        "None: dragons belong to no suit"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "nosuit"
+        }
+      ],
+      "spot": {
+        "block": "the-honors"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what is in a Chinese mahjong set, and how to tell the five groups apart at a glance.",
+    "checklist": [
+      "Did I name the three suits and the two kinds of honor?",
+      "Did I say what each group looks like: circles, sticks, a blue number over wan, a wind, a dragon?",
+      "Did I mention the bird on the 1 of bamboo and the blank white dragon?",
+      "Did I say why learners play with 136 tiles?"
+    ],
+    "keyPoints": [
+      "suits",
+      "honors",
+      "bamboo",
+      "dragons",
+      "noflowers"
+    ]
+  },
+  "review": {
+    "use": [
+      "kt-rb-1",
+      "kt-rb-2",
+      "kt-rb-3",
+      "kt-q-2",
+      "kt-q-4"
+    ],
+    "extra": [
+      {
+        "id": "kt-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what are the five groups of tiles, and how do you tell them apart?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "groups"
+          }
+        ],
+        "spot": {
+          "block": "tray"
+        }
+      }
+    ]
+  }
+}
