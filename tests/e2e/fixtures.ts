@@ -24,8 +24,20 @@ function proverbsOnly(): string {
   return (proverbsDir = dir);
 }
 
+/**
+ * The phase 3 to 5 tests were written against the Bible and wastewater topics alone. Topics added
+ * since (mental math, geometry, Jesus in history) have their own tests, so they do not move these.
+ */
+let builtDir: string | undefined;
+function builtOnly(): string {
+  if (builtDir) return builtDir;
+  const dir = mkdtempSync(join(tmpdir(), "ls-content-"));
+  for (const t of ["bible", "wastewater"]) cpSync(join("content/topics", t), join(dir, t), { recursive: true });
+  return (builtDir = dir);
+}
+
 /** Each test gets its own server on its own port, with an empty record folder. Run after npm run build. */
-export const test = base.extend<{ content: "proverbs" | "all"; server: { url: string; dir: string; restart: (env?: Record<string, string>) => Promise<void> } }>({
+export const test = base.extend<{ content: "proverbs" | "built" | "all"; server: { url: string; dir: string; restart: (env?: Record<string, string>) => Promise<void> } }>({
   content: ["proverbs", { option: true }],
   server: async ({ content }, use, info) => {
     const dir = mkdtempSync(join(tmpdir(), "ls-e2e-"));
@@ -41,6 +53,7 @@ export const test = base.extend<{ content: "proverbs" | "all"; server: { url: st
           LEARNING_STUDIO_ASK: "off",
           NODE_ENV: "production",
           ...(content === "proverbs" ? { LEARNING_STUDIO_CONTENT: proverbsOnly() } : {}),
+          ...(content === "built" ? { LEARNING_STUDIO_CONTENT: builtOnly() } : {}),
           ...extra,
         },
         stdio: ["ignore", "pipe", "inherit"],

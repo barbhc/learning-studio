@@ -9,6 +9,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { AddTopic } from "./pages/AddTopic.tsx";
+import { ApprovalsPage } from "./pages/Approvals.tsx";
 import { Home } from "./pages/Home.tsx";
 import { LessonPage } from "./pages/Lesson.tsx";
 import { Review } from "./pages/Review.tsx";
@@ -39,6 +40,7 @@ createRoot(document.getElementById("root")!).render(
         <Route path="/review" element={<Review />} />
         <Route path="/review/calendar" element={<CalendarPage />} />
         <Route path="/next" element={<WhatNext />} />
+        <Route path="/approvals" element={<ApprovalsPage />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="/topics/:topicId" element={<TopicPage />} />
         <Route path="/lessons/:topicId/:lessonId" element={<LessonPage />} />

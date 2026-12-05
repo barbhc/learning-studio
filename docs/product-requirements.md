@@ -158,6 +158,7 @@ A topic goes from an idea to her queue in five steps, and two of them are hers.
 - **A6 (Must).** Adding a third topic while two are active either parks it in Up next or pauses one active topic. She chooses.
 - **A7 (Should).** Lessons are written one or two ahead, not all at once, so the path can change as she gives verdicts.
 - **A8 (Should).** After each lesson she gives a one-tap verdict: worked, mixed, or did not work, with an optional note. This is what steers shapes and suggestions.
+- **A10 (Must).** Everything waiting on her approval, plans and sources from every topic, is in one place she reaches from Today, which shows how many wait. She can accept a plan or approve or reject a source there, and each source says which written lessons it would open. Added 4 December 2026 at her request.
 - **A9 (Later).** A finished topic can be exported as notes to the Learning folder of her Obsidian vault. Thinking OS is never changed.
 
 ## Mockups

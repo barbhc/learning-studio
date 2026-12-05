@@ -84,7 +84,7 @@ function Item({ item, onLesson }: { item: QueueItem; onLesson?: (a: "skip" | "sw
 
 /** Today (T1, T2): an ordered queue with minutes for each item and for the day. */
 export function Today() {
-  const [data, setData] = useState<{ seq: number; notes: string[]; trying?: string; plan: TodayPlan } | null>(null);
+  const [data, setData] = useState<{ seq: number; notes: string[]; trying?: string; plan: TodayPlan; approvals: number } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [capture, setCapture] = useState("");
   const [captured, setCaptured] = useState<string | null>(null);
@@ -136,6 +136,7 @@ export function Today() {
         <p className="micro">Learning Studio</p>
         <div className="row">
           <Link to="/topics">Topics</Link>
+          <Link to="/approvals">{data.approvals ? `Approvals (${data.approvals})` : "Approvals"}</Link>
           <Link to="/next">What next</Link>
           <Link to="/add">Add a topic</Link>
           <Link to="/settings">Settings</Link>
@@ -154,6 +155,16 @@ export function Today() {
           {plan.overBudget ? " That is over your budget; do what fits and the rest waits." : ""}
         </p>
       </header>
+      {data.approvals > 0 && (
+        <div className="card notice row spread" data-approvals>
+          <p>
+            {data.approvals} {data.approvals === 1 ? "plan or source waits" : "plans and sources wait"} on your approval, across your topics.
+          </p>
+          <Link className="btn" to="/approvals">
+            Review them
+          </Link>
+        </div>
+      )}
       {data.notes.length > 0 && (
         <div className="card notice stack-s" role="status">
           {data.notes.map((n) => (

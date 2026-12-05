@@ -1,6 +1,6 @@
 import { approveEverything, expect, test } from "./fixtures.ts";
 
-test.use({ content: "all" });
+test.use({ content: "built" }); // the Bible and wastewater topics these tests were written for
 
 test("L3 S3 L5 a Mechanism lesson: the system stays pinned, the model answers, a borrowed block waits folded at the end", async ({ page, server }) => {
   await approveEverything(page, server.url);

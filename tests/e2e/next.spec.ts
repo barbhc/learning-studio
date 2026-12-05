@@ -1,7 +1,7 @@
 import type { Page } from "@playwright/test";
 import { approveEverything, expect, test } from "./fixtures.ts";
 
-test.use({ content: "all" });
+test.use({ content: "built" }); // the Bible and wastewater topics these tests were written for
 
 /** Walk Sewers, Slope and Pumps to the end through the API. */
 async function finishSewers(page: Page, url: string) {
