@@ -84,6 +84,8 @@ export function blockClaims(b: Block): Claim[] {
       return [...b.props.facts.map((f) => f.claim), ...(b.props.note ? [b.props.note] : [])];
     case "WorkedExample":
       return [b.props.say];
+    case "TileTray":
+      return b.props.rows.map((r) => r.claim);
     default:
       return [];
   }
@@ -325,10 +327,16 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
         if (!isDrill(b.props.drill)) errors.push(`${L}: ${B} names drill ${b.props.drill}, which is not registered`);
         else {
           // the example's final answer must be in the words she is told to say
-          const ans = String(work({ drill: b.props.drill, a: b.props.a, b: b.props.b }).answer);
-          if (!new RegExp(`\\b${ans}\\b`).test(b.props.say.text)) errors.push(`${L}: ${B}: the answer ${ans} is not in the words of claim ${b.props.say.id}`);
+          const w = work({ drill: b.props.drill, a: b.props.a, b: b.props.b });
+          const ans = w.answerText ?? String(w.answer);
+          if (!new RegExp(`\\b${ans.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(b.props.say.text)) errors.push(`${L}: ${B}: the answer ${ans} is not in the words of claim ${b.props.say.id}`);
         }
         break;
+      case "TileTray": {
+        const all = b.props.rows.flatMap((r) => r.tiles);
+        if (new Set(all).size !== all.length) errors.push(`${L}: ${B} shows a tile in more than one place`);
+        break;
+      }
       case "Practice":
         for (const lv of b.props.levels) if (!isDrill(lv.drill)) errors.push(`${L}: ${B} names drill ${lv.drill}, which is not registered`);
         break;

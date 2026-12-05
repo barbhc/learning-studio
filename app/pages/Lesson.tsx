@@ -42,6 +42,12 @@ const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
     rebuild: "No steps shown this time. Do each one in your head, saying the running totals, and type only the answer.",
   },
 };
+/** A Skill lesson anchored on a tile tray is about reading tiles, not working sums. */
+const TRAY_INTROS: Partial<Record<Shown, string>> = {
+  learn: "The tiles, from the sources, with the tray kept in view.",
+  explore: "The tray stays above while you practise. Pick an answer; the app marks it and names the tile.",
+  rebuild: "The tray is hidden now. Answer each one from memory.",
+};
 const INTROS: Record<Shown, string> = {
   guess: "Commit to a guess on each before any teaching. Being wrong now makes the answer stick later.",
   learn: "First, how this lesson works and what to look for.",
@@ -199,7 +205,10 @@ export function LessonPage() {
 
         <section aria-labelledby="h-step" className="stack">
           <h2 id="h-step">{name(current)}</h2>
-          <p className="muted">{(current === "explore" && EXPLORE_INTROS[lesson.type]) || TYPE_INTROS[lesson.type]?.[current] || INTROS[current]}</p>
+          <p className="muted">{(data.lesson.learn.some((b) => b.block === "TileTray" && b.id === lesson.anchor) && TRAY_INTROS[current]) ||
+            (current === "explore" && EXPLORE_INTROS[lesson.type]) ||
+            TYPE_INTROS[lesson.type]?.[current] ||
+            INTROS[current]}</p>
           {(current === "learn" || current === "explore") && <PinnedSystem data={data} act={act} focus={spot.item} />}
           <StepBody step={current} data={data} act={act} finished={finished} focus={spot.item} />
         </section>
@@ -261,7 +270,7 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
   };
   const blocks = (list: typeof lesson.learn) =>
     list
-      .filter((b) => b.block !== "PathStrip" && !((b.block === "SystemPicture" || b.block === "WorkedExample") && b.id === lesson.anchor)) // pinned instead
+      .filter((b) => b.block !== "PathStrip" && !((b.block === "SystemPicture" || b.block === "WorkedExample" || b.block === "TileTray") && b.id === lesson.anchor)) // pinned instead
       .map((b) => (
         <BlockView
           key={b.id}
@@ -589,10 +598,10 @@ function TagLegend({ kinds, type }: { kinds: Set<string>; type: string }) {
   );
 }
 
-/** S3: a Mechanism lesson's system picture, or a Skill lesson's worked example, stays above both the teaching and the trying. */
+/** S3: a Mechanism lesson's system picture, or a Skill lesson's worked example or tile tray, stays above both the teaching and the trying. */
 function PinnedSystem({ data, act, focus }: { data: LessonPayload; act: Act; focus?: string | null }) {
   const b = data.lesson.learn.find((x) => x.id === data.lesson.anchor);
-  if (!b || (b.block !== "SystemPicture" && b.block !== "WorkedExample")) return null;
+  if (!b || (b.block !== "SystemPicture" && b.block !== "WorkedExample" && b.block !== "TileTray")) return null;
   const live: Live = { work: data.progress?.work ?? {}, picks: data.revealed.picks, act, focus: focus ?? null };
   return <BlockView block={b} sources={data.sources} live={live} />;
 }

@@ -2,7 +2,7 @@ import type { BlockView, DeskView, NumberedSource, PathView, SorterView, WhatIfV
 import { Claims } from "./Claim.tsx";
 import { Facts, SystemPicture, WhatIf, WorkingModel } from "./MechanismBlocks.tsx";
 import { ReadingDesk, type DeskProps } from "./ReadingDesk.tsx";
-import { Practice, WorkedExample } from "./SkillBlocks.tsx";
+import { Practice, TileTray, WorkedExample } from "./SkillBlocks.tsx";
 import { BeatReader, Cast, Compare, Debate, PathStrip, Sequence, Sorter, Timeline, type Live } from "./StoryBlocks.tsx";
 
 /** The block registry: a lesson can name no block that is not here. */
@@ -86,6 +86,8 @@ export function BlockView({
       return <WhatIf block={block as WhatIfView} live={live} />;
     case "Facts":
       return <Facts block={block} />;
+    case "TileTray":
+      return <TileTray block={block} />;
     case "WorkedExample":
       return <WorkedExample block={block} />;
     case "Practice":

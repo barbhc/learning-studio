@@ -237,3 +237,19 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .mark { font-weight: 700; text-align: center; }
 .mark.ok { color: var(--good); }
 .mark.no { color: var(--bad); }
+
+/* mahjong tiles (Skill, tile games) */
+.problem.words { font-family: var(--font-serif); font-size: var(--t-lead); font-weight: 600; }
+.tile { display: block; height: auto; filter: drop-shadow(0 1px 0 var(--tile-edge)); }
+.tile-s { width: 44px; }
+.tile-m { width: 56px; }
+.tile-l { width: 88px; }
+.tile-row { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.tile-row li { display: flex; flex-direction: column; align-items: center; gap: 4px; max-width: 96px; }
+.tile-cap { font-size: var(--t-micro); color: var(--muted); text-align: center; }
+.tray { gap: 10px; }
+.tray-row { display: grid; grid-template-columns: minmax(0, 7.5em) minmax(0, auto) minmax(0, 1fr); gap: 4px 14px; align-items: center; }
+.tray-name { margin: 0; font-size: var(--t-small); }
+.tray-tiles { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.tray-row .claim, .tray-row p { margin: 0; }
+@media (max-width: 900px) { .tray-row { grid-template-columns: minmax(0, 1fr); } }

@@ -1,16 +1,26 @@
 import { fnv1a } from "./fingerprint.ts";
+import { GROUPS, groupOf, isHonor, TILE_COUNT, tileName } from "./tiles.ts";
 
 /**
  * The registry of drills (Skill lessons, L4). A drill makes arithmetic problems of one kind and
  * works each one through in the steps a lesson teaches. It holds no facts about the method: every
  * sentence a lesson shows about it is a claim in the lesson. The numbers come from a seed, so the
  * server can make the same problem the page shows and grade the answer itself.
+ *
+ * Tile drills (Mahjong) work the same way: a and b are a tile code and a seed, so the server can
+ * remake the tiles the page shows. Their steps are picks: she chooses one of the step's options
+ * and the answer is the option's place in the list.
  */
 
 export type Problem = { drill: string; a: number; b: number };
 export type TapeRow = { line: string; note?: string; held?: number; final?: boolean };
-/** A problem worked through: what is asked, the steps she types, and the model tape. */
-export type Worked = { head: string; steps: { q: string; ans: number }[]; tape: TapeRow[]; answer: number };
+/** One step: she types a number, or, when the step has options, picks one (ans is its place). */
+export type Step = { q: string; ans: number; options?: string[] };
+/**
+ * A problem worked through: what is asked, the steps she types, and the model tape. A tile drill
+ * also carries the tiles to show, and the answer in words.
+ */
+export type Worked = { head: string; steps: Step[]; tape: TapeRow[]; answer: number; tiles?: number[]; answerText?: string };
 
 type Rng = () => number;
 type Drill = { make: (r: Rng) => [number, number]; work: (a: number, b: number) => Worked };
@@ -133,6 +143,81 @@ const noBorrow = (a: number, b: number) => {
   return [...sb].every((d, i) => +d <= +sa[i]!);
 };
 
+/* ------------------------------------------------------------- tile drills */
+
+function shuffled<T>(r: Rng, xs: T[]): T[] {
+  const a = [...xs];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(r() * (i + 1));
+    [a[i], a[j]] = [a[j]!, a[i]!];
+  }
+  return a;
+}
+const SEED_MAX = 999_999;
+/** The tiles learners mix up: the 1 of bamboo, the 1 of circles, and the three dragons. */
+const LOOK_ALIKES = [9, 0, 31, 32, 33];
+const tileNo = (i: number) => `Tile ${i + 1}`;
+
+/** One tile: which of the five groups is it in? b is unused. */
+function tileGroup(t: number): Worked {
+  const g = groupOf(t);
+  return { head: "Which group is this tile in?", tiles: [t], steps: [{ q: "Group", options: [...GROUPS], ans: g }], tape: [], answer: g, answerText: GROUPS[g] };
+}
+
+/** One tile: pick its exact name from four. The others are near misses from the same family. */
+function tileNameOf(t: number, seed: number): Worked {
+  const r = rngOf(`tile-name/${t}/${seed}`);
+  const g = groupOf(t);
+  const near =
+    g < 3
+      ? [g * 9 + ((t % 9) + 1 + ri(r, 0, 6)) % 9, ((g + 1) % 3) * 9 + (t % 9), ((g + 2) % 3) * 9 + (t % 9)]
+      : shuffled(r, [27, 28, 29, 30, 31, 32, 33].filter((x) => x !== t)).slice(0, 3);
+  const pool = [...new Set([t, ...near])];
+  while (pool.length < 4) {
+    const x = ri(r, 0, TILE_COUNT - 1);
+    if (!pool.includes(x)) pool.push(x);
+  }
+  const opts = shuffled(r, pool);
+  const ans = opts.indexOf(t);
+  return { head: "What is this tile?", tiles: [t], steps: [{ q: "Name", options: opts.map(tileName), ans }], tape: [], answer: ans, answerText: tileName(t) };
+}
+
+/** A row of five tiles, the asked-for one among its look-alikes: which is it? */
+function tileFind(t: number, seed: number): Worked {
+  const r = rngOf(`tile-find/${t}/${seed}`);
+  const others = shuffled(r, LOOK_ALIKES.filter((x) => x !== t)).slice(0, 3);
+  let extra = ri(r, 0, TILE_COUNT - 1);
+  while (extra === t || others.includes(extra)) extra = (extra + 1) % TILE_COUNT;
+  const row = shuffled(r, [t, ...others, extra]);
+  const ans = row.indexOf(t);
+  return { head: `Which tile is the ${tileName(t)}?`, tiles: row, steps: [{ q: "Tile", options: row.map((_, i) => tileNo(i)), ans }], tape: [], answer: ans, answerText: tileName(t) };
+}
+
+/** Five tiles from a seed: how many are honor tiles? She types the number. b is unused. */
+function handHonors(seed: number): Worked {
+  const r = rngOf(`hand-honors/${seed}`);
+  const row = Array.from({ length: 5 }, () => ri(r, 0, TILE_COUNT - 1));
+  const n = row.filter(isHonor).length;
+  return { head: "How many of these are honor tiles?", tiles: row, steps: [{ q: "Honor tiles", ans: n }], tape: [], answer: n, answerText: String(n) };
+}
+
+/** Five tiles: two from one suit, two honors, one from another suit. Which is alone in its suit? */
+function handOddSuit(seed: number): Worked {
+  const r = rngOf(`hand-odd-suit/${seed}`);
+  const s = ri(r, 0, 2);
+  const lone = ((s + 1) % 3) * 9 + ri(r, 0, 8);
+  const row = shuffled(r, [s * 9 + ri(r, 0, 8), s * 9 + ri(r, 0, 8), ri(r, 27, 30), ri(r, 31, 33), lone]);
+  const ans = row.indexOf(lone);
+  return {
+    head: "Which tile is the only one from its suit? Honor tiles have no suit.",
+    tiles: row,
+    steps: [{ q: "Tile", options: row.map((_, i) => tileNo(i)), ans }],
+    tape: [],
+    answer: ans,
+    answerText: `Tile ${ans + 1}, the ${tileName(lone)}`,
+  };
+}
+
 export const DRILLS: Record<string, Drill> = {
   // lesson 1, adding left to right
   "add-two": { make: (r) => [ri(r, 21, 89), ri(r, 12, 89)], work: addPlaces },
@@ -151,6 +236,13 @@ export const DRILLS: Record<string, Drill> = {
     make: (r) => until(r, (r) => [ri(r, 1100, 2999), ri(r, 211, 989)], (a, b) => b % 10 !== 0 && b % 100 > a % 100 && Math.ceil(b / 100) * 100 <= a),
     work: subOvershoot(100),
   },
+  // Mahjong lesson 1, know the tiles
+  "tile-group": { make: (r) => [ri(r, 0, TILE_COUNT - 1), 0], work: tileGroup },
+  "tile-name": { make: (r) => [ri(r, 0, TILE_COUNT - 1), ri(r, 0, SEED_MAX)], work: tileNameOf },
+  "tile-lookalike": { make: (r) => [LOOK_ALIKES[ri(r, 0, LOOK_ALIKES.length - 1)]!, ri(r, 0, SEED_MAX)], work: tileNameOf },
+  "tile-find": { make: (r) => [LOOK_ALIKES[ri(r, 0, LOOK_ALIKES.length - 1)]!, ri(r, 0, SEED_MAX)], work: tileFind },
+  "hand-honors": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handHonors(a) },
+  "hand-odd-suit": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handOddSuit(a) },
 };
 
 export const isDrill = (name: string) => Object.hasOwn(DRILLS, name);
