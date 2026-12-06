@@ -17,10 +17,20 @@ export class ApiError extends Error {
   }
 }
 
+/**
+ * How a call reaches the routes. On the Mac it is fetch, to the local server. The phone app has
+ * no server: app/phone/boot.ts swaps in a transport that runs the same routes inside the page.
+ */
+type Transport = (path: string, init: RequestInit) => Promise<Response>;
+let transport: Transport = (path, init) => fetch(path, init);
+export function setTransport(t: Transport) {
+  transport = t;
+}
+
 async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
   let res: Response;
   try {
-    res = await fetch(path, { ...init, headers: { ...HEADERS, ...(init.body ? { "content-type": "application/json" } : {}) } });
+    res = await transport(path, { ...init, headers: { ...HEADERS, ...(init.body ? { "content-type": "application/json" } : {}) } });
   } catch {
     throw new ApiError(0, "The app's server is not running. Start it with npm start, then reload.");
   }
