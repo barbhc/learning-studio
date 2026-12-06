@@ -77,3 +77,24 @@ from a template.
 3. If a step fails, set `lastAttempt` on the topic (`on`, `step`, `ok: false`, `error`) so the app
    tells her what was attempted and what went wrong, then open the pull request anyway.
 4. Open a pull request. Nothing reaches her queue until it is merged.
+
+## 7. A Book topic (B1 to B6)
+
+A book becomes a topic; each chapter (or two short ones) is one `chapter` lesson. The shape is
+Barb's Sapiens reading companion: Primer, Notes, My highlights, Fact check, then rebuild, quiz,
+explain and review.
+
+- **Read the whole book first.** The book is a source with `readInFull: true` before any chapter is
+  written. Its notes use one `## Chapter N, ...` heading per passage (front matter as
+  `## Introduction ...`), so the check can tell which chapter a citation is in (B5: no spoilers).
+- **Her highlights** are a second source of kind `highlights`: her Readwise export (Notion's
+  Readwise Library page for the book), copied word for word into `notes/highlights.md` under the
+  chapter each one falls in. Her own notes on a highlight go under `## note ...` headings.
+- **Fact check sources** are dated (`published` set): research found with PubMed or the publisher's
+  page, read before it is cited. Holds up and Updated need one such source; Disputed needs two named
+  views; Interpretation may reason from the book alone. Every row records `checkedOn`.
+- Set `book.keepCurrent` when Barb marks the book "keep me current" (B6). The re-check itself is a
+  later step.
+- Lesson layout: `primer` (Primer block) and `predict` are read before the chapter; `learn` holds a
+  Claims block and the ArgumentMap anchor (the Notes); `explore` holds Highlights and FactCheck;
+  `rebuild` orders the moves of the argument.
