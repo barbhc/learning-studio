@@ -5,7 +5,7 @@ import type { SuggestionsPayload } from "../../core/view.ts";
 import { api } from "../api.ts";
 import { SuggestionCard } from "../components/Suggestions.tsx";
 
-const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
+const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill", chapter: "Book chapter" };
 const VERDICT: Record<string, string> = { worked: "worked", mixed: "was mixed", "did-not-work": "did not work" };
 
 /**

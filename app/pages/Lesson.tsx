@@ -6,6 +6,7 @@ import type { ItemView, LessonPayload } from "../../core/view.ts";
 import { api, ApiError, type Action } from "../api.ts";
 import { Ask } from "../components/Ask.tsx";
 import { BlockView } from "../components/Blocks.tsx";
+import { ArgumentMap, MovesContext, Primer } from "../components/BookBlocks.tsx";
 import { ClaimContext, collectClaims, Claims } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
@@ -31,15 +32,24 @@ const EXPLORE_INTROS: Record<string, string> = {
   mechanism: "The system stays pinned above while you try it: change one thing at a time and see what follows.",
   story: "The path stays pinned above. Line up the passages, weigh the readings, and pick your own before you see the views.",
   skill: "Work each problem step by step. The app marks every step, then shows the model beside your answers.",
+  chapter: "The argument stays pinned above. Your highlights sit under the move they belong to; then each checked claim, labelled.",
 };
 /** What each step is called, where a lesson type calls it something else. */
-const TYPE_NAMES: Partial<Record<string, Partial<Record<Shown, string>>>> = { skill: { explore: "Practice" } };
+const TYPE_NAMES: Partial<Record<string, Partial<Record<Shown, string>>>> = {
+  skill: { explore: "Practice" },
+  chapter: { guess: "Primer", learn: "Notes", explore: "Highlights and fact check" },
+};
 /** What each step asks, where a lesson type asks something else. */
 const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
   skill: {
     guess: "Try it cold, before any teaching. Being wrong now makes the method stick later.",
     learn: "The method, from the sources, with the worked example kept in view.",
     rebuild: "No steps shown this time. Do each one in your head, saying the running totals, and type only the answer.",
+  },
+  chapter: {
+    guess: "Read this before the chapter. Answer each question with your best guess, then go and read.",
+    learn: "The chapter's argument, move by move, with where in the book each point is.",
+    rebuild: "Without looking back, rebuild the chapter's argument from memory.",
   },
 };
 /** A Skill lesson anchored on a tile tray is about reading tiles, not working sums. */
@@ -161,13 +171,17 @@ export function LessonPage() {
     window.scrollTo({ top: 0 });
   };
 
+  const map = [...lesson.learn, ...lesson.explore].find((b) => b.id === lesson.anchor && b.block === "ArgumentMap");
+  const moves = new Map(map?.block === "ArgumentMap" ? map.props.steps.map((st, i) => [st.id, { n: i + 1, name: st.name }]) : []);
+
   return (
     <ClaimContext.Provider value={ctx}>
+      <MovesContext.Provider value={moves}>
       <main className="wrap">
         <nav className="topbar" aria-label="Lesson">
           <Link to={`/topics/${topicId}`}>Back to {data.topicTitle}</Link>
           <p className="micro">
-            {data.topicTitle} · {lesson.type} lesson · about {lesson.minutes} minutes
+            {data.topicTitle} · {lesson.chapter ? `chapter ${lesson.chapter.n}` : `${lesson.type} lesson`} · about {lesson.minutes} minutes
           </p>
         </nav>
         <header className="stack-s">
@@ -209,7 +223,7 @@ export function LessonPage() {
             (current === "explore" && EXPLORE_INTROS[lesson.type]) ||
             TYPE_INTROS[lesson.type]?.[current] ||
             INTROS[current]}</p>
-          {(current === "learn" || current === "explore") && <PinnedSystem data={data} act={act} focus={spot.item} />}
+          {(current === "learn" || current === "explore") && <PinnedSystem data={data} act={act} focus={spot.item} step={current} />}
           <StepBody step={current} data={data} act={act} finished={finished} focus={spot.item} />
         </section>
 
@@ -237,6 +251,7 @@ export function LessonPage() {
         <Sources sources={data.sources} />
       </main>
       <Ask topicId={topicId} lessonId={lessonId} onSeq={(n) => (seq.current = Math.max(seq.current, n))} />
+      </MovesContext.Provider>
     </ClaimContext.Provider>
   );
 }
@@ -291,6 +306,8 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
       return (
         <div className="stack">
           {data.warmup && <Warmups warmup={data.warmup} work={progress?.work ?? {}} revealed={revealed.warmups} act={act} />}
+          {lesson.primer && <Primer block={lesson.primer} chapter={lesson.chapter} />}
+          {lesson.primer && <h3>Questions to answer before you read</h3>}
           {lesson.predict.map((p) => {
             const picked = progress?.guesses[p.id];
             const answer = revealed.predict[p.id];
@@ -317,6 +334,11 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
               </div>
             );
           })}
+          {lesson.chapter && (
+            <p className="stage-line">
+              Now read chapter {lesson.chapter.n}, {lesson.chapter.title}, in your Kindle. Highlight as you go. Come back for the Notes when you finish it.
+            </p>
+          )}
         </div>
       );
     case "learn":
@@ -575,7 +597,7 @@ function Record({ data, act }: { data: LessonPayload; act: Act }) {
 
 const TAG_NOTES: Record<string, (type: string) => string> = {
   text: () => "words you can check in the text itself",
-  context: (type) => (type === "mechanism" || type === "skill" ? "what the sources say" : "scholarship"),
+  context: (type) => (type === "mechanism" || type === "skill" || type === "chapter" ? "what the sources say" : "scholarship"),
   debated: () => "where sources disagree, named",
   reasoning: () => "a step of logic from those, not a new fact",
 };
@@ -599,8 +621,10 @@ function TagLegend({ kinds, type }: { kinds: Set<string>; type: string }) {
 }
 
 /** S3: a Mechanism lesson's system picture, or a Skill lesson's worked example or tile tray, stays above both the teaching and the trying. */
-function PinnedSystem({ data, act, focus }: { data: LessonPayload; act: Act; focus?: string | null }) {
+function PinnedSystem({ data, act, focus, step }: { data: LessonPayload; act: Act; focus?: string | null; step: Shown }) {
   const b = data.lesson.learn.find((x) => x.id === data.lesson.anchor);
+  // a chapter's argument is the Notes themselves in learn, and pinned above the highlights and fact check
+  if (b?.block === "ArgumentMap") return step === "explore" ? <ArgumentMap block={b} pinned /> : null;
   if (!b || (b.block !== "SystemPicture" && b.block !== "WorkedExample" && b.block !== "TileTray")) return null;
   const live: Live = { work: data.progress?.work ?? {}, picks: data.revealed.picks, act, focus: focus ?? null };
   return <BlockView block={b} sources={data.sources} live={live} />;

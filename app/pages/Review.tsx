@@ -10,7 +10,7 @@ import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
 import { ExerciseAnswer } from "../components/SkillBlocks.tsx";
 
-const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
+const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill", chapter: "Book chapter" };
 const spotLink = (c: ReviewCard) =>
   `/lessons/${c.topicId}/${c.lessonId}?block=${encodeURIComponent(c.item.spot.block)}${c.item.spot.item ? `&item=${encodeURIComponent(c.item.spot.item)}` : ""}`;
 
