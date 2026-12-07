@@ -319,3 +319,5 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .reading .fact-note { background: var(--panel); border-left-width: 3px; border-radius: 0 6px 6px 0; padding: 2px 14px 10px; }
 .reading .hl-fold summary, .reading .fact-note summary { font-size: var(--t-body); }
 .reading .highlight blockquote { font-size: var(--t-body); font-style: italic; }
+.reading .cite, .reading .step-btn .n { font-family: var(--font-serif); font-size: var(--t-small); }
+.reading h3, .reading .lead { font-size: var(--t-body); }
