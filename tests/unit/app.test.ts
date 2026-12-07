@@ -3,7 +3,7 @@ import { addDays } from "../../core/dates.ts";
 import type { HomePayload, LessonPayload, TopicPayload } from "../../core/view.ts";
 import { createApp } from "../../server/app.ts";
 import { openStore } from "../../server/store.ts";
-import { bible, realContent, tempDir } from "./helpers.ts";
+import { allContent, bible, realContent, tempDir } from "./helpers.ts";
 
 const PORT = 4321;
 const ORIGIN = `http://127.0.0.1:${PORT}`;
@@ -159,5 +159,32 @@ describe("local server: a lesson", () => {
     await approveAll();
     const r = await post("/api/lessons/bible/six-proverbs/progress", { seq: 0, action: { kind: "step", step: "learn" } });
     expect(r.status).toBe(409);
+  });
+});
+
+describe("local server: a book chapter's recall", () => {
+  it("S4 R6 a recall item is marked by her, got, partly or missed, and only got counts as right", async () => {
+    const dir = tempDir();
+    const content = allContent().filter((x) => x.topic.id === "outlive");
+    const store = openStore({ dir, timeZone: "America/Los_Angeles", now: () => new Date("2026-12-07T18:00:00Z") });
+    const app = createApp({ store, content: () => content, port: PORT });
+    const h = { host: `127.0.0.1:${PORT}`, "x-learning-studio": "1" };
+    const get = (path: string) => app.request(path, { headers: h });
+    const post = (path: string, body: unknown) =>
+      app.request(path, { method: "POST", headers: { ...h, origin: ORIGIN, "content-type": "application/json" }, body: JSON.stringify(body) });
+    let seq = 0;
+    const t = (await (await get("/api/topics/outlive")).json()) as TopicPayload;
+    for (const s of t.sources) seq = ((await (await post(`/api/topics/outlive/sources/${s.id}`, { seq, status: "approved" })).json()) as { seq: number }).seq;
+    seq = ((await (await post("/api/topics/outlive/plan", { seq, planRev: 1 })).json()) as { seq: number }).seq;
+    const act = async (action: unknown) => {
+      const r = await post("/api/lessons/outlive/ch01-the-long-game/progress", { seq, action });
+      const j = (await r.json()) as LessonPayload & { result: Record<string, unknown> };
+      if (r.status === 200) seq = j.seq;
+      return { status: r.status, ...j };
+    };
+    for (const step of ["learn", "explore", "rebuild"]) expect((await act({ kind: "step", step })).status).toBe(200);
+    expect((await act({ kind: "answer", itemId: "rc1", choice: 5 })).status).toBe(400);
+    expect((await act({ kind: "answer", itemId: "rc1", choice: 1 })).result).toEqual({ correct: false, answer: null });
+    expect((await act({ kind: "answer", itemId: "rc2", choice: 0 })).result).toEqual({ correct: true, answer: null });
   });
 });

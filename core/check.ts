@@ -395,8 +395,9 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
       else problemOf(it.drill, "check"); // a drill that cannot make a problem throws here, not in front of her
       if (it.answer !== null) errors.push(`${I}: an exercise item's answer is worked out by its drill, so it is null`);
       if (it.options) errors.push(`${I}: an exercise item has no options; she types the answer`);
-    } else if (it.form === "explain") {
-      if (it.answer !== null) errors.push(`${I}: an explain item has no marked answer`);
+    } else if (it.form === "explain" || it.form === "recall") {
+      if (it.answer !== null) errors.push(`${I}: an ${it.form} item has no marked answer; she marks herself`);
+      if (it.options) errors.push(`${I}: an ${it.form} item has no options`);
     } else if (it.form === "order") {
       const a = Array.isArray(it.answer) ? it.answer : [];
       if (a.length !== n || new Set(a).size !== n || a.some((x) => x >= n)) errors.push(`${I}: an order answer must list every option once`);

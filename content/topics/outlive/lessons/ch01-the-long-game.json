@@ -5,7 +5,7 @@
   "rev": 1,
   "type": "chapter",
   "title": "Chapter 1: The Long Game",
-  "summary": "Follow Attia's opening argument, see your highlights beside it, and check how its numbers hold up today.",
+  "summary": "Attia's opening argument, with your highlights and what newer sources say about his numbers.",
   "minutes": 30,
   "goals": [
     "Say what the Four Horsemen are and why Attia calls them slow death.",
@@ -660,30 +660,63 @@
   "anchor": "map",
   "rebuild": [
     {
-      "id": "r1",
-      "form": "order",
-      "prompt": "Put the moves of the chapter's argument in order.",
-      "options": [
-        "Death comes at two speeds",
-        "Lifespan is not enough: healthspan",
-        "Medicine arrives too late",
-        "His own wake-up call",
-        "From preventive to proactive"
-      ],
-      "answer": [
-        0,
-        1,
-        2,
-        3,
-        4
-      ],
+      "id": "rc1",
+      "form": "recall",
+      "prompt": "Name Attia's Four Horsemen.",
+      "answer": null,
       "reason": [
         {
-          "see": "thesis"
+          "see": "s2b"
         }
       ],
       "spot": {
-        "block": "map"
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "rc2",
+      "form": "recall",
+      "prompt": "What is the difference between lifespan and healthspan, and what does he want healthspan to mean?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "rc3",
+      "form": "recall",
+      "prompt": "Why does he use the 6.5 percent HbA1c line as his example of medicine arriving too late?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "rc4",
+      "form": "recall",
+      "prompt": "What does he call by far the most potent longevity drug, and what other tools does he preview?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
       }
     }
   ],
@@ -787,9 +820,10 @@
   },
   "review": {
     "use": [
-      "r1",
-      "q1",
-      "q2",
+      "rc1",
+      "rc2",
+      "rc3",
+      "rc4",
       "q3",
       "q4"
     ],

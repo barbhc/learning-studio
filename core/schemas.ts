@@ -124,7 +124,7 @@ export type Idea = z.infer<typeof Idea>;
 
 /* ------------------------------------------------------------ review items */
 
-export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain", "exercise"] as const;
+export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain", "exercise", "recall"] as const;
 export type ReviewForm = (typeof REVIEW_FORMS)[number];
 
 export const ReviewItem = z.object({
@@ -133,7 +133,7 @@ export const ReviewItem = z.object({
   prompt: question(),
   cue: Quote.optional(), // finish-line: the line she is given
   options: z.array(label()).optional(),
-  answer: z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative()), z.null()]), // null for "explain" and "exercise"
+  answer: z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative()), z.null()]), // null for "explain", "exercise" and "recall"
   // "exercise" (Skill, L4): a registered drill makes a fresh problem from a seed, and its answer is worked out, not written
   drill: id().optional(),
   reason: z.array(ClaimOrRef).min(1), // the sourced statement of the right answer (R5)
@@ -459,7 +459,7 @@ export const FORMS_BY_TYPE: Record<LessonType, ReviewForm[]> = {
   story: ["order", "choice", "explain"],
   literature: ["finish-line", "choice", "explain"],
   skill: ["exercise", "choice", "explain"],
-  chapter: ["order", "choice", "explain"],
+  chapter: ["order", "choice", "explain", "recall"], // recall: the ideas worth keeping, for books where the order is not the point
 };
 
 /** Which blocks may be a lesson's anchor, by lesson type (S3). */

@@ -268,6 +268,7 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .move-n { width: 2.2em; height: 2.2em; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: var(--t-small); background: var(--surface); }
 .move-node h4 { margin: 0; font-size: var(--t-lead); }
 .move-node h4 .micro { margin-left: 8px; font-weight: 400; }
+.recall-box { min-height: 3.2em; }
 .hl-fold summary { cursor: pointer; min-height: 44px; padding: 10px 0; color: var(--accent); }
 .hl-fold .highlight blockquote { font-size: var(--t-body); }
 .prose { margin: 0; }
@@ -293,3 +294,28 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .fc.updated { border-color: var(--water); color: var(--water); }
 .fc.disputed { border-color: var(--bad); color: var(--bad); }
 .fc.interpretation { border-color: var(--gold); color: var(--gold); border-style: dashed; }
+
+/*
+ * Reading layout for book chapters (Barb, 7 Dec 2026: too many sizes, fonts and styles; make the
+ * Notes easy to read). One typeface, three sizes (title, heading, body) plus one small size, a
+ * line of about 70 characters, and no boxes or rules around running text.
+ */
+.wrap.reading { max-width: calc(42rem + 10vw); }
+.reading { line-height: 1.65; }
+.reading .micro { font-family: var(--font-serif); font-size: var(--t-small); letter-spacing: 0; text-transform: none; font-weight: 600; }
+.reading h3 { font-size: var(--t-lead); }
+.reading .lead { font-size: var(--t-lead); }
+.reading .tag { font-family: var(--font-serif); font-size: inherit; letter-spacing: 0; text-transform: none; border: 0; padding: 0; margin-right: 4px; font-style: italic; }
+.reading .tag:not(.sr-only)::after { content: ":"; }
+.reading .claim.reasoning { border-left: 0; padding-left: 0; }
+.reading .watch { grid-template-columns: minmax(0, 1fr); }
+.reading .card:has(.watch) { border: 0; padding: 0; background: none; }
+.reading .steps .step-btn { font-size: var(--t-small); }
+.notes-moves { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
+.notes .where { font-weight: 400; color: var(--muted); }
+.fc-word.holds-up { color: var(--good); }
+.fc-word.updated { color: var(--water); }
+.fc-word.disputed { color: var(--bad); }
+.reading .fact-note { background: var(--panel); border-left-width: 3px; border-radius: 0 6px 6px 0; padding: 2px 14px 10px; }
+.reading .hl-fold summary, .reading .fact-note summary { font-size: var(--t-body); }
+.reading .highlight blockquote { font-size: var(--t-body); font-style: italic; }

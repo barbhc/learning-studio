@@ -222,37 +222,21 @@ export function ChapterNotes({
   // Barb, 7 Dec 2026: only what changed or is contested speaks up; Interpretation is not shown
   const loose = rows.filter((r) => (!r.beside || !placed.has(r.beside)) && r.verdict !== "interpretation");
   return (
-    <section className="stack" id={map.id} aria-labelledby={`${map.id}-h`}>
-      {book && (
-        <p className="small muted">
-          From <cite>{book.title}</cite>
-          {" "}
-          <a href={`#src-${book.id}`} aria-label={`Source ${book.n}: ${book.publisher}, ${book.title}`}>
-            [{book.n}]
-          </a>
-          {rows.some((r) => r.verdict === "updated" || r.verdict === "disputed" || r.verdict === "holds-up") && (
-            <>. Checked against newer sources: a note flags what is <span className="fc updated">Updated</span> or <span className="fc disputed">Disputed</span>, and what still holds up is folded under each part.</>
-          )}
-        </p>
-      )}
-      <h3 id={`${map.id}-h`}>{heading ?? "The argument"}</h3>
-      <div className="thesis">
-        <p className="micro">In one line</p>
-        <ClaimView claim={thesis} quiet={src} />
-      </div>
-      <ol className="moves-map">
+    <section className="stack notes" id={map.id} aria-label={heading ?? "The argument"}>
+      <p className="lead thesis-plain">
+        <ClaimView claim={thesis} inline quiet={src} />
+      </p>
+      <ol className="notes-moves">
         {steps.map((s, i) => {
           const mine = hl(s.id);
           const checks = rows.filter((r) => r.beside === s.id);
           return (
-            <li key={s.id} id={s.id} className="move-node">
-              <span className="move-n" aria-hidden="true">
-                {i + 1}
-              </span>
+            <li key={s.id} id={s.id} className="stack-s">
               <div className="stack-s">
-                <h4>
-                  {s.name} {src && <span className="micro">{partsOf(s.claims, src)}</span>}
-                </h4>
+                <h3>
+                  {i + 1}. {s.name}
+                  {src && <span className="where"> · {partsOf(s.claims, src)}</span>}
+                </h3>
                 <p className="prose">
                   {s.claims.map((c, k) => (
                     <ClaimView key={"kind" in c ? c.id : k} claim={c} inline quiet={src} />
@@ -286,7 +270,7 @@ export function ChapterNotes({
       </ol>
       {loose.length > 0 && (
         <div className="stack-s">
-          <h4>More fact checks</h4>
+          <h3>More fact checks</h3>
           {loose
             .filter((r) => r.verdict !== "holds-up")
             .map((r) => (
@@ -294,6 +278,15 @@ export function ChapterNotes({
             ))}
           <HoldsUp rows={loose.filter((r) => r.verdict === "holds-up")} focus={focus} />
         </div>
+      )}
+      {book && (
+        <p className="small muted">
+          From <cite>{book.title}</cite>{" "}
+          <a href={`#src-${book.id}`} aria-label={`Source ${book.n}: ${book.publisher}, ${book.title}`}>
+            [{book.n}]
+          </a>
+          . Points were checked against newer sources: a note says what has been updated or is disputed, and what still holds up is folded under each part.
+        </p>
       )}
     </section>
   );
@@ -310,7 +303,7 @@ function FactNote({ row, open }: { row: Row; open: boolean }) {
   return (
     <details className={`fact-note ${row.verdict}`} id={row.id} open={open}>
       <summary>
-        <span className={`fc ${row.verdict}`}>{VERDICT_NAMES[row.verdict].name}</span> {first && <ClaimView claim={first} inline bare />}
+        <strong className={`fc-word ${row.verdict}`}>{VERDICT_NAMES[row.verdict].name}:</strong> {first && <ClaimView claim={first} inline bare />}
       </summary>
       <div className="stack-s">
         {rest.length > 0 && (
@@ -338,8 +331,8 @@ function HoldsUp({ rows, focus }: { rows: Row[]; focus?: string | null | undefin
       </summary>
       <ul className="plain stack-s">
         {rows.map((r) => (
-          <li key={r.id} id={r.id} className="small">
-            <span className="fc holds-up">Holds up</span> {r.now.map((c, k) => <ClaimView key={"kind" in c ? c.id : k} claim={c} inline bare />)}
+          <li key={r.id} id={r.id}>
+            {r.now.map((c, k) => <ClaimView key={"kind" in c ? c.id : k} claim={c} inline bare />)}
           </li>
         ))}
       </ul>

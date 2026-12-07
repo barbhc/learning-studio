@@ -7,7 +7,8 @@ import { api, ApiError, type Action } from "../api.ts";
 import { Ask } from "../components/Ask.tsx";
 import { BlockView } from "../components/Blocks.tsx";
 import { ArgumentMap, ChapterNotes, MovesContext, Primer } from "../components/BookBlocks.tsx";
-import { ClaimContext, collectClaims, Claims, TAGS_SHOWN } from "../components/Claim.tsx";
+import { MARKS, RecallItem } from "../components/RecallItem.tsx";
+import { ClaimContext, ClaimView, collectClaims, Claims, TAGS_SHOWN } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
@@ -154,7 +155,8 @@ export function LessonPage() {
     );
 
   const { lesson, progress } = data;
-  const name = (s: Shown) => TYPE_NAMES[lesson.type]?.[s] ?? NAMES[s];
+  const recallOnly = lesson.rebuild.every((i) => i.form === "recall");
+  const name = (s: Shown) => (s === "rebuild" && recallOnly ? "Recall" : TYPE_NAMES[lesson.type]?.[s] ?? NAMES[s]);
   const steps = shownSteps(lesson.type);
   const finished = !!progress?.finishedOn;
   const reached = progress ? (progress.reached === "done" ? "record" : progress.reached) : "guess";
@@ -181,7 +183,7 @@ export function LessonPage() {
   return (
     <ClaimContext.Provider value={ctx}>
       <MovesContext.Provider value={moves}>
-      <main className="wrap">
+      <main className={`wrap${lesson.type === "chapter" ? " reading" : ""}`}>
         <nav className="topbar" aria-label="Lesson">
           <Link to={`/topics/${topicId}`}>Back to {data.topicTitle}</Link>
           <p className="micro">
@@ -191,7 +193,7 @@ export function LessonPage() {
         <header className="stack-s">
           <h1>{lesson.title}</h1>
           <p className="lead">{lesson.summary}</p>
-          <TagLegend kinds={new Set([...ctx.claims.values()].map((c) => c.kind))} type={lesson.type} />
+          {lesson.type !== "chapter" && <TagLegend kinds={new Set([...ctx.claims.values()].map((c) => c.kind))} type={lesson.type} />}
         </header>
 
         {data.lesson.learn.some((b) => b.block === "PathStrip" && b.id === lesson.anchor) && (
@@ -225,6 +227,7 @@ export function LessonPage() {
           <h2 id="h-step">{name(current)}</h2>
           <p className="muted">{(data.lesson.learn.some((b) => b.block === "TileTray" && b.id === lesson.anchor) && TRAY_INTROS[current]) ||
             (current === "explore" && EXPLORE_INTROS[lesson.type]) ||
+            (current === "rebuild" && recallOnly && "Without looking back, recall the ideas worth keeping. Answer, open the answer, and mark yourself; what you miss comes back in review.") ||
             TYPE_INTROS[lesson.type]?.[current] ||
             INTROS[current]}</p>
           {(current === "learn" || current === "explore") && <PinnedSystem data={data} act={act} focus={spot.item} step={current} />}
@@ -364,7 +367,22 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
           const bookId = map.props.thesis.kind === "text" ? map.props.thesis.cite[0]?.src : undefined;
           return (
             <div className="stack">
-              {blocks(lesson.learn.filter((b) => b.id !== map.id))}
+              {lesson.learn
+                .filter((b) => b.id !== map.id)
+                .map((b) =>
+                  b.block === "Claims" ? (
+                    <section key={b.id} id={b.id} className="stack-s">
+                      {b.props.heading && <h3>{b.props.heading}</h3>}
+                      <p className="prose">
+                        {b.props.claims.map((c, k) => (
+                          <ClaimView key={"kind" in c ? c.id : k} claim={c} inline quiet={bookId} />
+                        ))}
+                      </p>
+                    </section>
+                  ) : (
+                    blocks([b])
+                  ),
+                )}
               <ChapterNotes
                 map={map}
                 highlights={hl?.block === "Highlights" ? hl : undefined}
@@ -426,7 +444,15 @@ function Items({ items, data, act, serif = false, finished }: { items: ItemView[
             ) : (
               <p className="verdict">{it.prompt}</p>
             )}
-            {it.form === "exercise" && it.problem ? (
+            {it.form === "recall" ? (
+              <RecallItem
+                id={it.id}
+                answer={it.reason}
+                marked={a && typeof a.choice === "number" ? MARKS[a.choice]?.mark : undefined}
+                disabled={finished}
+                onMark={(m) => void act({ kind: "answer", itemId: it.id, choice: MARKS.findIndex((x) => x.mark === m) })}
+              />
+            ) : it.form === "exercise" && it.problem ? (
               <ExerciseAnswer
                 id={it.id}
                 problem={it.problem}
@@ -457,7 +483,9 @@ function Items({ items, data, act, serif = false, finished }: { items: ItemView[
             )}
             {a && (
               <div className="stack-s" aria-live="polite">
-                <p className={`verdict ${a.correct ? "right" : "wrong"}`}>{a.correct ? "Yes." : "Not quite."}</p>
+                <p className={`verdict ${a.correct ? "right" : "wrong"}`}>
+                  {it.form === "recall" ? `You marked: ${MARKS[a.choice as number]?.label ?? ""}.` : a.correct ? "Yes." : "Not quite."}
+                </p>
                 <div className="feedback">
                   <Claims claims={it.reason} />
                 </div>
