@@ -6,7 +6,7 @@ import type { ItemView, LessonPayload } from "../../core/view.ts";
 import { api, ApiError, type Action } from "../api.ts";
 import { Ask } from "../components/Ask.tsx";
 import { BlockView } from "../components/Blocks.tsx";
-import { ArgumentMap, MovesContext, Primer } from "../components/BookBlocks.tsx";
+import { ArgumentMap, ChapterNotes, MovesContext, Primer } from "../components/BookBlocks.tsx";
 import { ClaimContext, collectClaims, Claims, TAGS_SHOWN } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
@@ -37,7 +37,7 @@ const EXPLORE_INTROS: Record<string, string> = {
 /** What each step is called, where a lesson type calls it something else. */
 const TYPE_NAMES: Partial<Record<string, Partial<Record<Shown, string>>>> = {
   skill: { explore: "Practice" },
-  chapter: { guess: "Primer", learn: "Notes", explore: "Highlights and fact check" },
+  chapter: { guess: "Primer", learn: "Notes", explore: "Notes" },
 };
 /** What each step asks, where a lesson type asks something else. */
 const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
@@ -48,7 +48,7 @@ const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
   },
   chapter: {
     guess: "Read this before the chapter. Answer each question with your best guess, then go and read.",
-    learn: "The chapter's argument, move by move, with where in the book each point is.",
+    learn: "The chapter's argument, move by move. Your highlights sit beside the part they come from, and a fact check sits under any point that was checked.",
     rebuild: "Without looking back, rebuild the chapter's argument from memory.",
   },
 };
@@ -155,17 +155,21 @@ export function LessonPage() {
 
   const { lesson, progress } = data;
   const name = (s: Shown) => TYPE_NAMES[lesson.type]?.[s] ?? NAMES[s];
+  const steps = shownSteps(lesson.type);
   const finished = !!progress?.finishedOn;
   const reached = progress ? (progress.reached === "done" ? "record" : progress.reached) : "guess";
   const spotStep = spotStepOf(data, spot.block, reached as Shown);
-  const current: Shown = view ?? spotStep ?? (progress && progress.step !== "done" ? progress.step : finished ? "record" : "guess");
-  const ci = SHOWN.indexOf(current);
-  const next = SHOWN[ci + 1];
+  const saved: Shown = progress && progress.step !== "done" ? progress.step : finished ? "record" : "guess";
+  const current: Shown = onPage(steps, view ?? spotStep ?? saved);
+  const ci = steps.indexOf(current);
+  const next = steps[ci + 1];
   const guessesDone = lesson.predict.every((p) => progress?.guesses[p.id] !== undefined);
   const canNext = next && (current !== "guess" || guessesDone);
 
   const go = async (s: Shown) => {
     setNotice(null);
+    // a chapter folds the explore step into its Notes, but the record still passes through it
+    if (!finished && !steps.includes("explore") && s === "rebuild" && SHOWN.indexOf(reached as Shown) < SHOWN.indexOf("explore")) await act({ kind: "step", step: "explore" });
     if (!finished) await act({ kind: "step", step: s });
     setView(s);
     window.scrollTo({ top: 0 });
@@ -195,13 +199,13 @@ export function LessonPage() {
         )}
 
         <ol className="steps" aria-label="Steps">
-          {SHOWN.map((s, i) => (
+          {steps.map((s, i) => (
             <li key={s}>
               <button
                 type="button"
                 className="step-btn"
                 aria-current={s === current ? "step" : undefined}
-                disabled={i > SHOWN.indexOf(reached as Shown)}
+                disabled={SHOWN.indexOf(s) > SHOWN.indexOf(reached as Shown)}
                 onClick={() => go(s)}
               >
                 <span className="n">{i + 1}</span>
@@ -259,6 +263,16 @@ export function LessonPage() {
 type Act = (a: Action) => Promise<Record<string, unknown> | undefined>;
 
 /** The step that holds a review item's spot (R7), if she has reached it. */
+/** A chapter's highlights and fact check are read inside its Notes, so it has no separate explore step. */
+function shownSteps(type: string): Shown[] {
+  return type === "chapter" ? SHOWN.filter((s) => s !== "explore") : SHOWN;
+}
+
+/** The step on the page that holds a step folded into another one. */
+function onPage(steps: Shown[], s: Shown): Shown {
+  return steps.includes(s) ? s : s === "explore" ? "learn" : s;
+}
+
 function spotStepOf(data: LessonPayload, block: string | null, reached: Shown): Shown | null {
   if (!block) return null;
   const { lesson } = data;
@@ -341,8 +355,29 @@ function StepBody({ step, data, act, finished, focus }: { step: Shown; data: Les
           )}
         </div>
       );
-    case "learn":
+    case "learn": {
+      if (lesson.type === "chapter") {
+        const map = lesson.learn.find((b) => b.block === "ArgumentMap");
+        if (map?.block === "ArgumentMap") {
+          const hl = lesson.explore.find((b) => b.block === "Highlights");
+          const fc = lesson.explore.find((b) => b.block === "FactCheck");
+          const bookId = map.props.thesis.kind === "text" ? map.props.thesis.cite[0]?.src : undefined;
+          return (
+            <div className="stack">
+              {blocks(lesson.learn.filter((b) => b.id !== map.id))}
+              <ChapterNotes
+                map={map}
+                highlights={hl?.block === "Highlights" ? hl : undefined}
+                facts={fc?.block === "FactCheck" ? fc : undefined}
+                book={data.sources.find((s) => s.id === bookId)}
+                focus={focus}
+              />
+            </div>
+          );
+        }
+      }
       return <div className="stack">{blocks(lesson.learn)}</div>;
+    }
     case "explore":
       // L5: a block borrowed from another lesson type comes after the main work, folded shut
       return (

@@ -1,4 +1,6 @@
 import { createContext, useContext, useState } from "react";
+import type { Claim } from "../../core/schemas.ts";
+import type { NumberedSource } from "../../core/view.ts";
 import { shortDay } from "../../core/dates.ts";
 import type { Block, FactVerdict } from "../../core/schemas.ts";
 import { ClaimView, Claims } from "./Claim.tsx";
@@ -174,5 +176,153 @@ export function FactCheck({ block }: { block: Of<"FactCheck"> }) {
         ))}
       </ol>
     </section>
+  );
+}
+
+/** "Chapter 1, part 2; Chapter 1, part 3" -> "Parts 2 and 3": where in the chapter a move's points are. */
+function partsOf(claims: Claim[], book: string): string {
+  const parts: string[] = [];
+  for (const c of claims)
+    if (c.kind === "text")
+      for (const ct of c.cite)
+        if (ct.src === book) {
+          const p = ct.at.replace(/^Chapter \d+,\s*/i, "").replace(/^part\s*/i, "");
+          if (!parts.includes(p)) parts.push(p);
+        }
+  if (!parts.length) return "";
+  if (parts.every((p) => /^\d+$/.test(p))) return parts.length === 1 ? `Part ${parts[0]}` : `Parts ${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
+  return parts.join("; ");
+}
+
+/**
+ * B3, B4 in one reading pass (Barb, 7 Dec 2026: Notes, highlights and fact check read the same
+ * thing three times). Each move of the argument shows once: the book's points as prose, her
+ * highlights from that part beside it, and a fact check note under any move with a checked claim.
+ * The book is named once at the top; only other sources carry a number on the line.
+ */
+export function ChapterNotes({
+  map,
+  highlights,
+  facts,
+  book,
+  focus,
+}: {
+  map: Of<"ArgumentMap">;
+  highlights?: Of<"Highlights"> | undefined;
+  facts?: Of<"FactCheck"> | undefined;
+  book: NumberedSource | undefined;
+  focus?: string | null | undefined;
+}) {
+  const { thesis, steps, heading } = map.props;
+  const src = book?.id;
+  const hl = (id: string) => highlights?.props.items.filter((h) => h.beside === id) ?? [];
+  const rows = facts?.props.rows ?? [];
+  const placed = new Set(steps.map((s) => s.id));
+  const loose = rows.filter((r) => !r.beside || !placed.has(r.beside));
+  const used = (Object.keys(VERDICT_NAMES) as FactVerdict[]).filter((v) => rows.some((r) => r.verdict === v));
+  return (
+    <section className="stack" id={map.id} aria-labelledby={`${map.id}-h`}>
+      {book && (
+        <p className="small muted">
+          From <cite>{book.title}</cite>
+          {" "}
+          <a href={`#src-${book.id}`} aria-label={`Source ${book.n}: ${book.publisher}, ${book.title}`}>
+            [{book.n}]
+          </a>
+          {used.length > 0 && (
+            <>
+              . Fact checks:{" "}
+              {used.map((v, i) => (
+                <span key={v}>
+                  <span className={`fc ${v}`}>{VERDICT_NAMES[v].name}</span> {VERDICT_NAMES[v].means}
+                  {i < used.length - 1 ? "; " : "."}
+                </span>
+              ))}
+            </>
+          )}
+        </p>
+      )}
+      <h3 id={`${map.id}-h`}>{heading ?? "The argument"}</h3>
+      <div className="thesis">
+        <p className="micro">In one line</p>
+        <ClaimView claim={thesis} quiet={src} />
+      </div>
+      <ol className="moves-map">
+        {steps.map((s, i) => {
+          const mine = hl(s.id);
+          const checks = rows.filter((r) => r.beside === s.id);
+          return (
+            <li key={s.id} id={s.id} className="move-node">
+              <span className="move-n" aria-hidden="true">
+                {i + 1}
+              </span>
+              <div className={`move-read ${mine.length ? "has-side" : ""}`}>
+                <div className="stack-s">
+                  <h4>
+                    {s.name} {src && <span className="micro">{partsOf(s.claims, src)}</span>}
+                  </h4>
+                  <p className="prose">
+                    {s.claims.map((c, k) => (
+                      <ClaimView key={"kind" in c ? c.id : k} claim={c} inline quiet={src} />
+                    ))}
+                  </p>
+                  {checks.map((r) => (
+                    <FactNote key={r.id} row={r} open={focus === r.id} />
+                  ))}
+                </div>
+                {mine.length > 0 && (
+                  <aside className="side-hl stack-s" aria-label="Your highlights">
+                    <p className="micro">Your highlights</p>
+                    {mine.map((h) => (
+                      <figure key={h.id} id={h.id} className="highlight">
+                        <blockquote>{h.quote.text}</blockquote>
+                        {h.note && <p className="small">{h.note.text}</p>}
+                      </figure>
+                    ))}
+                  </aside>
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      {loose.length > 0 && (
+        <div className="stack-s">
+          <h4>More fact checks</h4>
+          {loose.map((r) => (
+            <FactNote key={r.id} row={r} open={focus === r.id} />
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
+type Row = Of<"FactCheck">["props"]["rows"][number];
+
+/**
+ * B4 inside the Notes. The book's words are already in the prose above, so the note leads with
+ * what the evidence says now; opening it shows the claim checked, the rest of the evidence, and the day.
+ */
+function FactNote({ row, open }: { row: Row; open: boolean }) {
+  const [first, ...rest] = row.now;
+  return (
+    <details className={`fact-note ${row.verdict}`} id={row.id} open={open}>
+      <summary>
+        <span className={`fc ${row.verdict}`}>{VERDICT_NAMES[row.verdict].name}</span> {first && <ClaimView claim={first} inline />}
+      </summary>
+      <div className="stack-s">
+        {rest.length > 0 && (
+          <p className="prose">
+            {rest.map((c, k) => (
+              <ClaimView key={"kind" in c ? c.id : k} claim={c} inline />
+            ))}
+          </p>
+        )}
+        <p className="small muted">
+          Checked {shortDay(row.checkedOn)} against the book's line: “{row.claim.text}”
+        </p>
+      </div>
+    </details>
   );
 }

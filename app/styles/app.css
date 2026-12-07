@@ -267,6 +267,19 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .move-node:not(:last-child)::before { content: ""; position: absolute; left: 1.05em; top: 2.2em; bottom: 0; border-left: 2px solid var(--line); }
 .move-n { width: 2.2em; height: 2.2em; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: var(--t-small); background: var(--surface); }
 .move-node h4 { margin: 0; font-size: var(--t-lead); }
+.move-read { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+@media (min-width: 960px) { .move-read.has-side { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+.move-read h4 .micro { margin-left: 8px; font-weight: 400; }
+.prose { margin: 0; }
+.claim.inline { display: inline; }
+.side-hl .highlight blockquote { font-size: var(--t-body); }
+.fact-note { border-left: 4px solid var(--line); padding: 4px 0 4px 12px; }
+.fact-note.holds-up { border-left-color: var(--good); }
+.fact-note.updated { border-left-color: var(--water); }
+.fact-note.disputed { border-left-color: var(--bad); }
+.fact-note.interpretation { border-left-color: var(--gold); border-left-style: dashed; }
+.fact-note summary { cursor: pointer; min-height: 44px; padding: 10px 0; }
+.fact-note[open] summary { padding-bottom: 6px; }
 .highlight { margin: 0; border-left: 3px solid var(--gold); padding-left: 12px; display: flex; flex-direction: column; gap: 4px; }
 .highlight blockquote { margin: 0; font-size: var(--t-lead); }
 .verdict-key { display: flex; flex-direction: column; gap: 6px; }

@@ -190,6 +190,13 @@ describe("Book topics", () => {
     expect(errorsOf(v).join("\n")).toMatch(/must be the book's own/);
   });
 
+  it("B4 a fact check row placed in the Notes sits beside a move of the argument", () => {
+    type FC = { props: { rows: { beside?: string }[] } };
+    const t = fixture();
+    block<FC>(t, "fc").props.rows[0]!.beside = "m9";
+    expect(errorsOf(t).join("\n")).toMatch(/row .* is placed beside m9, which is not a move of the argument/);
+  });
+
   it("B4 S6 a disputed claim shows at least two named views", () => {
     type FC = { props: { rows: { verdict: string; now: Claim[] }[] } };
     const t = fixture();

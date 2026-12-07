@@ -474,6 +474,7 @@ function checkChapter(lesson: Lesson, topic: Topic, claims: Claim[], checkQuote:
     if (b.block === "FactCheck") {
       for (const r of b.props.rows) {
         const R = `${L}: ${B} row ${r.id}`;
+        if (r.beside !== undefined && !steps.has(r.beside)) errors.push(`${R} is placed beside ${r.beside}, which is not a move of the argument`);
         if (r.claim.kind !== "text" || !r.claim.cite.some((c) => c.src === book)) errors.push(`${R}: the claim checked must be the book's own (a text claim citing ${book})`);
         const outside: Claim[] = r.now.filter((c) => c.kind !== "reasoning" && c.cite.some((ct) => ct.src !== book));
         if (r.verdict !== "interpretation" && !outside.length) errors.push(`${R}: a ${r.verdict} verdict needs evidence from a source other than the book`);

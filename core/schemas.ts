@@ -406,7 +406,16 @@ export const FactCheckBlock = z.object({
     heading: label().optional(),
     summary: Claim.optional(),
     rows: z
-      .array(z.object({ id: id(), claim: Claim, verdict: z.enum(VERDICTS), now: z.array(Claim).min(1), checkedOn: day() }))
+      .array(
+        z.object({
+          id: id(),
+          claim: Claim,
+          verdict: z.enum(VERDICTS),
+          now: z.array(Claim).min(1),
+          checkedOn: day(),
+          beside: id().optional(), // the move of the argument it sits under, in the Notes
+        }),
+      )
       .min(1),
   }),
 });
