@@ -309,7 +309,7 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .reading .tag:not(.sr-only)::after { content: ":"; }
 .reading .claim.reasoning { border-left: 0; padding-left: 0; }
 .reading .watch { grid-template-columns: minmax(0, 1fr); }
-.reading .card:has(.watch) { border: 0; padding: 0; background: none; }
+.reading .card:has(.bullets) { border: 0; padding: 0; background: none; }
 .reading .steps .step-btn { font-size: var(--t-small); }
 .notes-moves { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
 .notes .where { font-weight: 400; color: var(--muted); }
@@ -321,3 +321,10 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .reading .highlight blockquote { font-size: var(--t-body); font-style: italic; }
 .reading .cite, .reading .step-btn .n { font-family: var(--font-serif); font-size: var(--t-small); }
 .reading h3, .reading .lead { font-size: var(--t-body); }
+
+/* Barb, 7 Dec 2026: a main point in bold, its support as bullets beneath, for fast reading */
+.point { margin: 0; }
+.bullets { margin: 0; padding-left: 1.25em; display: flex; flex-direction: column; gap: 6px; }
+.bullets li { padding-left: 2px; }
+.bullets li::marker { color: var(--muted); }
+.quick-score { margin: 0; }

@@ -8,21 +8,44 @@ import { ClaimView, Claims } from "./Claim.tsx";
 type Of<N extends Block["block"]> = Extract<Block, { block: N }>;
 
 /** The moves of the chapter's argument, by id, so highlights can be placed beside them (B3). */
-export const MovesContext = createContext<Map<string, { n: number; name: string }>>(new Map());
+export const MovesContext = createContext<
+  Map<string, { n: number; name: string }>
+>(new Map());
 
 /** B2: what to watch for, the key terms, and a question to carry, read before the chapter. */
-export function Primer({ block, chapter }: { block: Of<"Primer">; chapter?: { n: number; title: string } | undefined }) {
+export function Primer({
+  block,
+  chapter,
+}: {
+  block: Of<"Primer">;
+  chapter?: { n: number; title: string } | undefined;
+}) {
   const { watchFor, terms, carry } = block.props;
+  // lines that rest on the book alone show no reference: the book is named in the Sources (Barb, 7 Dec 2026)
+  const srcs = new Set(
+    [...watchFor, ...(terms ?? [])].flatMap((x) =>
+      x.claim.kind === "text" ? x.claim.cite.map((c) => c.src) : [],
+    ),
+  );
+  const quiet = srcs.size === 1 ? [...srcs][0] : undefined;
   return (
-    <section className="card stack" id={block.id} aria-labelledby={`${block.id}-h`}>
-      <h3 id={`${block.id}-h`}>{chapter ? `Before you read chapter ${chapter.n}: ${chapter.title}` : "Before you read"}</h3>
+    <section
+      className="card stack"
+      id={block.id}
+      aria-labelledby={`${block.id}-h`}
+    >
+      <h3 id={`${block.id}-h`}>
+        {chapter
+          ? `Before you read chapter ${chapter.n}: ${chapter.title}`
+          : "Before you read"}
+      </h3>
       <div className="stack-s">
         <p className="micro">What to watch for</p>
-        <ul className="plain watch">
+        <ul className="bullets">
           {watchFor.map((w) => (
-            <li key={w.claim.id} className="stack-s">
-              <p className="verdict">{w.name}</p>
-              <ClaimView claim={w.claim} />
+            <li key={w.claim.id}>
+              <strong>{w.name}.</strong>{" "}
+              <ClaimView claim={w.claim} inline quiet={quiet} />
             </li>
           ))}
         </ul>
@@ -30,16 +53,14 @@ export function Primer({ block, chapter }: { block: Of<"Primer">; chapter?: { n:
       {terms && terms.length > 0 && (
         <div className="stack-s">
           <p className="micro">Key terms</p>
-          <dl className="terms">
+          <ul className="bullets">
             {terms.map((t) => (
-              <div key={t.claim.id}>
-                <dt>{t.term}</dt>
-                <dd>
-                  <ClaimView claim={t.claim} />
-                </dd>
-              </div>
+              <li key={t.claim.id}>
+                <strong>{t.term}:</strong>{" "}
+                <ClaimView claim={t.claim} inline quiet={quiet} />
+              </li>
             ))}
-          </dl>
+          </ul>
         </div>
       )}
       <p className="carry">
@@ -54,18 +75,33 @@ export function Primer({ block, chapter }: { block: Of<"Primer">; chapter?: { n:
  * Chapter anchor (S3). In full, the chapter's argument as numbered moves (the Notes). Pinned, the
  * same moves as a chain above the highlights and the fact check: pick one to see what it says.
  */
-export function ArgumentMap({ block, pinned = false }: { block: Of<"ArgumentMap">; pinned?: boolean }) {
+export function ArgumentMap({
+  block,
+  pinned = false,
+}: {
+  block: Of<"ArgumentMap">;
+  pinned?: boolean;
+}) {
   const { thesis, steps, heading } = block.props;
   const [cur, setCur] = useState(0);
   if (pinned) {
     const step = steps[cur]!;
     return (
-      <section className="system stack-s" data-anchor="argument" aria-label={heading ?? "The argument"}>
+      <section
+        className="system stack-s"
+        data-anchor="argument"
+        aria-label={heading ?? "The argument"}
+      >
         <p className="micro">{heading ?? "The argument"}</p>
         <ol className="chain" aria-label="Moves of the argument, in order">
           {steps.map((s, i) => (
             <li key={s.id}>
-              <button type="button" className="stop" aria-pressed={i === cur} onClick={() => setCur(i)}>
+              <button
+                type="button"
+                className="stop"
+                aria-pressed={i === cur}
+                onClick={() => setCur(i)}
+              >
                 <span className="n">{i + 1}</span>
                 {s.name}
               </button>
@@ -106,10 +142,17 @@ export function ArgumentMap({ block, pinned = false }: { block: Of<"ArgumentMap"
 export function Highlights({ block }: { block: Of<"Highlights"> }) {
   const moves = useContext(MovesContext);
   const groups = new Map<string, typeof block.props.items>();
-  for (const h of block.props.items) groups.set(h.beside, [...(groups.get(h.beside) ?? []), h]);
-  const order = [...groups.keys()].sort((a, b) => (moves.get(a)?.n ?? 99) - (moves.get(b)?.n ?? 99));
+  for (const h of block.props.items)
+    groups.set(h.beside, [...(groups.get(h.beside) ?? []), h]);
+  const order = [...groups.keys()].sort(
+    (a, b) => (moves.get(a)?.n ?? 99) - (moves.get(b)?.n ?? 99),
+  );
   return (
-    <section className="card stack" id={block.id} aria-labelledby={`${block.id}-h`}>
+    <section
+      className="card stack"
+      id={block.id}
+      aria-labelledby={`${block.id}-h`}
+    >
       <h3 id={`${block.id}-h`}>{block.props.heading ?? "My highlights"}</h3>
       {order.map((k) => {
         const m = moves.get(k);
@@ -135,25 +178,44 @@ export function Highlights({ block }: { block: Of<"Highlights"> }) {
   );
 }
 
-export const VERDICT_NAMES: Record<FactVerdict, { name: string; means: string }> = {
+export const VERDICT_NAMES: Record<
+  FactVerdict,
+  { name: string; means: string }
+> = {
   "holds-up": { name: "Holds up", means: "still matches the evidence" },
-  updated: { name: "Updated", means: "newer work has changed a number or a detail" },
-  disputed: { name: "Disputed", means: "experts disagree, or one side is stated as settled" },
-  interpretation: { name: "Interpretation", means: "the author's framing or judgement, worth arguing with" },
+  updated: {
+    name: "Updated",
+    means: "newer work has changed a number or a detail",
+  },
+  disputed: {
+    name: "Disputed",
+    means: "experts disagree, or one side is stated as settled",
+  },
+  interpretation: {
+    name: "Interpretation",
+    means: "the author's framing or judgement, worth arguing with",
+  },
 };
 
 /** B4: each checked claim, its label, what the evidence says now, and when it was checked. */
 export function FactCheck({ block }: { block: Of<"FactCheck"> }) {
   const { rows, summary, heading } = block.props;
-  const used = (Object.keys(VERDICT_NAMES) as FactVerdict[]).filter((v) => rows.some((r) => r.verdict === v));
+  const used = (Object.keys(VERDICT_NAMES) as FactVerdict[]).filter((v) =>
+    rows.some((r) => r.verdict === v),
+  );
   return (
-    <section className="card stack" id={block.id} aria-labelledby={`${block.id}-h`}>
+    <section
+      className="card stack"
+      id={block.id}
+      aria-labelledby={`${block.id}-h`}
+    >
       <h3 id={`${block.id}-h`}>{heading ?? "Fact check"}</h3>
       {summary && <ClaimView claim={summary} />}
       <ul className="plain verdict-key small">
         {used.map((v) => (
           <li key={v}>
-            <span className={`fc ${v}`}>{VERDICT_NAMES[v].name}</span> {VERDICT_NAMES[v].means}
+            <span className={`fc ${v}`}>{VERDICT_NAMES[v].name}</span>{" "}
+            {VERDICT_NAMES[v].means}
           </li>
         ))}
       </ul>
@@ -161,7 +223,9 @@ export function FactCheck({ block }: { block: Of<"FactCheck"> }) {
         {rows.map((r) => (
           <li key={r.id} id={r.id} className={`fact-row ${r.verdict}`}>
             <p>
-              <span className={`fc ${r.verdict}`}>{VERDICT_NAMES[r.verdict].name}</span>
+              <span className={`fc ${r.verdict}`}>
+                {VERDICT_NAMES[r.verdict].name}
+              </span>
               <span className="micro"> Checked {shortDay(r.checkedOn)}</span>
             </p>
             <div className="stack-s">
@@ -186,11 +250,16 @@ function partsOf(claims: Claim[], book: string): string {
     if (c.kind === "text")
       for (const ct of c.cite)
         if (ct.src === book) {
-          const p = ct.at.replace(/^Chapter \d+,\s*/i, "").replace(/^part\s*/i, "");
+          const p = ct.at
+            .replace(/^Chapter \d+,\s*/i, "")
+            .replace(/^part\s*/i, "");
           if (!parts.includes(p)) parts.push(p);
         }
   if (!parts.length) return "";
-  if (parts.every((p) => /^\d+$/.test(p))) return parts.length === 1 ? `Part ${parts[0]}` : `Parts ${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
+  if (parts.every((p) => /^\d+$/.test(p)))
+    return parts.length === 1
+      ? `Part ${parts[0]}`
+      : `Parts ${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
   return parts.join("; ");
 }
 
@@ -216,13 +285,21 @@ export function ChapterNotes({
 }) {
   const { thesis, steps, heading } = map.props;
   const src = book?.id;
-  const hl = (id: string) => highlights?.props.items.filter((h) => h.beside === id) ?? [];
+  const hl = (id: string) =>
+    highlights?.props.items.filter((h) => h.beside === id) ?? [];
   const rows = facts?.props.rows ?? [];
   const placed = new Set(steps.map((s) => s.id));
   // Barb, 7 Dec 2026: only what changed or is contested speaks up; Interpretation is not shown
-  const loose = rows.filter((r) => (!r.beside || !placed.has(r.beside)) && r.verdict !== "interpretation");
+  const loose = rows.filter(
+    (r) =>
+      (!r.beside || !placed.has(r.beside)) && r.verdict !== "interpretation",
+  );
   return (
-    <section className="stack notes" id={map.id} aria-label={heading ?? "The argument"}>
+    <section
+      className="stack notes"
+      id={map.id}
+      aria-label={heading ?? "The argument"}
+    >
       <p className="lead thesis-plain">
         <ClaimView claim={thesis} inline quiet={src} />
       </p>
@@ -235,17 +312,35 @@ export function ChapterNotes({
               <div className="stack-s">
                 <h3>
                   {i + 1}. {s.name}
-                  {src && <span className="where"> · {partsOf(s.claims, src)}</span>}
+                  {src && (
+                    <span className="where"> · {partsOf(s.claims, src)}</span>
+                  )}
                 </h3>
-                <p className="prose">
-                  {s.claims.map((c, k) => (
-                    <ClaimView key={"kind" in c ? c.id : k} claim={c} inline quiet={src} />
-                  ))}
-                </p>
+                {/* Barb, 7 Dec 2026: the move's main point in bold, its support as bullets beneath */}
+                {s.claims[0] && (
+                  <p className="point">
+                    <strong>
+                      <ClaimView claim={s.claims[0]} inline quiet={src} />
+                    </strong>
+                  </p>
+                )}
+                {s.claims.length > 1 && (
+                  <ul className="bullets">
+                    {s.claims.slice(1).map((c, k) => (
+                      <li key={"kind" in c ? c.id : k}>
+                        <ClaimView claim={c} inline quiet={src} />
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {mine.length > 0 && (
-                  <details className="hl-fold" open={mine.some((h) => h.id === focus)}>
+                  <details
+                    className="hl-fold"
+                    open={mine.some((h) => h.id === focus)}
+                  >
                     <summary>
-                      Your highlights from this part <span className="micro">{mine.length}</span>
+                      Your highlights from this part{" "}
+                      <span className="micro">{mine.length}</span>
                     </summary>
                     <div className="stack-s">
                       {mine.map((h) => (
@@ -258,11 +353,16 @@ export function ChapterNotes({
                   </details>
                 )}
                 {checks
-                  .filter((r) => r.verdict === "updated" || r.verdict === "disputed")
+                  .filter(
+                    (r) => r.verdict === "updated" || r.verdict === "disputed",
+                  )
                   .map((r) => (
                     <FactNote key={r.id} row={r} open={focus === r.id} />
                   ))}
-                <HoldsUp rows={checks.filter((r) => r.verdict === "holds-up")} focus={focus} />
+                <HoldsUp
+                  rows={checks.filter((r) => r.verdict === "holds-up")}
+                  focus={focus}
+                />
               </div>
             </li>
           );
@@ -276,16 +376,24 @@ export function ChapterNotes({
             .map((r) => (
               <FactNote key={r.id} row={r} open={focus === r.id} />
             ))}
-          <HoldsUp rows={loose.filter((r) => r.verdict === "holds-up")} focus={focus} />
+          <HoldsUp
+            rows={loose.filter((r) => r.verdict === "holds-up")}
+            focus={focus}
+          />
         </div>
       )}
       {book && (
         <p className="small muted">
           From <cite>{book.title}</cite>{" "}
-          <a href={`#src-${book.id}`} aria-label={`Source ${book.n}: ${book.publisher}, ${book.title}`}>
+          <a
+            href={`#src-${book.id}`}
+            aria-label={`Source ${book.n}: ${book.publisher}, ${book.title}`}
+          >
             [{book.n}]
           </a>
-          . Points were checked against newer sources: a note says what has been updated or is disputed, and what still holds up is folded under each part.
+          . Points were checked against newer sources: a note says what has been
+          updated or is disputed, and what still holds up is folded under each
+          part.
         </p>
       )}
     </section>
@@ -303,7 +411,10 @@ function FactNote({ row, open }: { row: Row; open: boolean }) {
   return (
     <details className={`fact-note ${row.verdict}`} id={row.id} open={open}>
       <summary>
-        <strong className={`fc-word ${row.verdict}`}>{VERDICT_NAMES[row.verdict].name}:</strong> {first && <ClaimView claim={first} inline bare />}
+        <strong className={`fc-word ${row.verdict}`}>
+          {VERDICT_NAMES[row.verdict].name}:
+        </strong>{" "}
+        {first && <ClaimView claim={first} inline bare />}
       </summary>
       <div className="stack-s">
         {rest.length > 0 && (
@@ -314,7 +425,8 @@ function FactNote({ row, open }: { row: Row; open: boolean }) {
           </p>
         )}
         <p className="small muted">
-          Checked {shortDay(row.checkedOn)} against the book's line: “{row.claim.text}”
+          Checked {shortDay(row.checkedOn)} against the book's line: “
+          {row.claim.text}”
         </p>
       </div>
     </details>
@@ -322,17 +434,27 @@ function FactNote({ row, open }: { row: Row; open: boolean }) {
 }
 
 /** Holds up, folded: one quiet line per move that opens to what each check found and its source. */
-function HoldsUp({ rows, focus }: { rows: Row[]; focus?: string | null | undefined }) {
+function HoldsUp({
+  rows,
+  focus,
+}: {
+  rows: Row[];
+  focus?: string | null | undefined;
+}) {
   if (!rows.length) return null;
   return (
     <details className="hl-fold holds" open={rows.some((r) => r.id === focus)}>
       <summary>
-        {rows.length === 1 ? "1 point checked, still holds up" : `${rows.length} points checked, still hold up`}
+        {rows.length === 1
+          ? "1 point checked, still holds up"
+          : `${rows.length} points checked, still hold up`}
       </summary>
       <ul className="plain stack-s">
         {rows.map((r) => (
           <li key={r.id} id={r.id}>
-            {r.now.map((c, k) => <ClaimView key={"kind" in c ? c.id : k} claim={c} inline bare />)}
+            {r.now.map((c, k) => (
+              <ClaimView key={"kind" in c ? c.id : k} claim={c} inline bare />
+            ))}
           </li>
         ))}
       </ul>

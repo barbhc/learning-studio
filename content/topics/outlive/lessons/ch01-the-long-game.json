@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "ch01-the-long-game",
   "topicId": "outlive",
-  "rev": 1,
+  "rev": 2,
   "type": "chapter",
   "title": "Chapter 1: The Long Game",
   "summary": "Attia's opening argument, with your highlights and what newer sources say about his numbers.",
@@ -219,9 +219,31 @@
             "name": "Death comes at two speeds",
             "claims": [
               {
+                "id": "s1p",
+                "kind": "text",
+                "text": "Death comes at two speeds, and the slow kind is what this book is about.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 1"
+                  }
+                ]
+              },
+              {
                 "id": "s1a",
                 "kind": "text",
-                "text": "In training, Attia learned that death comes at two speeds: fast death from guns, knives and cars, and slow death from diseases that go undetected for years.",
+                "text": "Fast death: guns, knives and cars, which he saw in training.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Slow death: diseases that go undetected for years.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -247,9 +269,31 @@
             "name": "Lifespan is not enough: healthspan",
             "claims": [
               {
+                "id": "s2p",
+                "kind": "text",
+                "text": "Longevity has two parts: lifespan, how long you live, and healthspan, how well you live.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 2"
+                  }
+                ]
+              },
+              {
                 "id": "s2a",
                 "kind": "text",
-                "text": "In 1900 life expectancy was below fifty and most people died fast. Now most of us will die slowly, in our seventies or eighties.",
+                "text": "In 1900 life expectancy was below fifty and most people died fast.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2e",
+                "kind": "text",
+                "text": "Now most of us will die slowly, in our seventies or eighties.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -271,7 +315,7 @@
               {
                 "id": "s2c",
                 "kind": "text",
-                "text": "Longevity has two parts: lifespan, how long you live, and healthspan, how well you live. He wants healthspan to mean keeping physical and mental function, not just being free of disease.",
+                "text": "Healthspan, for him, means keeping physical and mental function, not just being free of disease.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -282,7 +326,18 @@
               {
                 "id": "s2d",
                 "kind": "text",
-                "text": "Living longer while declining is the myth of Tithonus, granted eternal life without eternal youth. He says your longevity is more malleable than you think.",
+                "text": "Living longer while declining is the myth of Tithonus, granted eternal life without eternal youth.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2f",
+                "kind": "text",
+                "text": "Your longevity is more malleable than you think, he says.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -297,9 +352,9 @@
             "name": "Medicine arrives too late",
             "claims": [
               {
-                "id": "s3a",
+                "id": "s3b",
                 "kind": "text",
-                "text": "Medicine got very good at fast death but much less good at the chronic diseases. Heart disease deaths have fallen by about two-thirds in sixty years, but he says cancer death rates have hardly budged.",
+                "text": "Medicine steps in after the disease has taken hold.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -308,9 +363,31 @@
                 ]
               },
               {
-                "id": "s3b",
+                "id": "s3e",
                 "kind": "text",
-                "text": "In every case medicine steps in after the disease has taken hold: a cancer or a blocked artery has usually been growing for years or decades before anyone looks.",
+                "text": "A cancer or a blocked artery has usually been growing for years or decades before anyone looks.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Medicine got very good at fast death but much less good at the chronic diseases.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3f",
+                "kind": "text",
+                "text": "Heart disease deaths have fallen by about two-thirds in sixty years, but he says cancer death rates have hardly budged.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -321,7 +398,18 @@
               {
                 "id": "s3c",
                 "kind": "text",
-                "text": "Type 2 diabetes is his example. Guidelines diagnose it at an HbA1c of 6.5 percent; at 6.4 a patient is told they have prediabetes and gets mild advice. He calls the disease a spectrum, not binary, with diagnosis the last stop on the line.",
+                "text": "His example is type 2 diabetes: guidelines diagnose it at an HbA1c of 6.5 percent, while at 6.4 a patient is told they have prediabetes and gets mild advice.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3g",
+                "kind": "text",
+                "text": "He calls the disease a spectrum, not binary, with diagnosis the last stop on the line.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -347,9 +435,9 @@
             "name": "His own wake-up call",
             "claims": [
               {
-                "id": "s4a",
+                "id": "s4b",
                 "kind": "text",
-                "text": "In 2009, after a long swim to Catalina Island, his wife told him to work on being a little less not thin. He weighed 210 pounds and tests showed insulin resistance despite heavy exercise.",
+                "text": "His main lesson: medicine treats the chronic diseases at the wrong end of the timescale.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -358,9 +446,31 @@
                 ]
               },
               {
-                "id": "s4b",
+                "id": "s4a",
                 "kind": "text",
-                "text": "His main lesson from what followed: medicine's biggest failing is treating the chronic diseases at the wrong end of the timescale. Each Horseman builds up over decades, and they share drivers, so the same tactics work on several.",
+                "text": "It began in 2009, after a long swim to Catalina Island, when his wife told him to work on being a little less not thin.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "He weighed 210 pounds, and tests showed insulin resistance despite heavy exercise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4e",
+                "kind": "text",
+                "text": "Each Horseman builds up over decades, and they share drivers, so the same tactics work on several.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -371,7 +481,18 @@
               {
                 "id": "s4c",
                 "kind": "text",
-                "text": "He previews the book's tools: better lipid tests, catching metabolic trouble early, nutrition as biochemistry, protein with age, emotional health, and above all exercise, which he calls by far the most potent longevity drug.",
+                "text": "The tools he previews: better lipid tests, catching metabolic trouble early, nutrition as biochemistry, protein with age, and emotional health.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4f",
+                "kind": "text",
+                "text": "Above all exercise, which he calls by far the most potent longevity drug.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -385,6 +506,17 @@
             "id": "m5",
             "name": "From preventive to proactive",
             "claims": [
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "What it takes is proactive medicine, which will come only if patients and doctors demand it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 1, part 5"
+                  }
+                ]
+              },
               {
                 "id": "s5a",
                 "kind": "text",
@@ -400,17 +532,6 @@
                 "id": "s5b",
                 "kind": "text",
                 "text": "With enough time and effort, he says, it may be possible to add about a decade of lifespan and possibly two decades of healthspan.",
-                "cite": [
-                  {
-                    "src": "attia-outlive",
-                    "at": "Chapter 1, part 5"
-                  }
-                ]
-              },
-              {
-                "id": "s5c",
-                "kind": "text",
-                "text": "What it takes is proactive medicine, which will come only if patients and doctors demand it.",
                 "cite": [
                   {
                     "src": "attia-outlive",
@@ -660,6 +781,93 @@
   "anchor": "map",
   "rebuild": [
     {
+      "id": "c1",
+      "form": "choice",
+      "prompt": "Which four diseases are Attia's Four Horsemen?",
+      "options": [
+        "Heart disease, cancer, stroke, pneumonia",
+        "Heart disease, cancer, neurodegenerative disease, type 2 diabetes",
+        "Cancer, dementia, obesity, kidney disease"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "c2",
+      "form": "choice",
+      "prompt": "Where on the timescale does he say medicine treats chronic disease?",
+      "options": [
+        "Too early, before there is any sign of disease",
+        "At the right time, but with the wrong drugs",
+        "At the wrong end, after the disease has taken hold"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4b"
+        },
+        {
+          "see": "s3b"
+        },
+        {
+          "see": "s3e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "c3",
+      "form": "choice",
+      "prompt": "What does he call by far the most potent longevity drug?",
+      "options": [
+        "Exercise",
+        "Metformin",
+        "Sleep",
+        "A low-carbohydrate diet"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4f"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "c4",
+      "form": "choice",
+      "prompt": "What does he say may be possible with enough time and effort?",
+      "options": [
+        "Living past 120",
+        "About a decade more lifespan and possibly two decades more healthspan",
+        "Avoiding all four Horsemen for good"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
       "id": "rc1",
       "form": "recall",
       "prompt": "Name Attia's Four Horsemen.",
@@ -681,6 +889,9 @@
       "answer": null,
       "reason": [
         {
+          "see": "s2p"
+        },
+        {
           "see": "s2c"
         }
       ],
@@ -697,6 +908,9 @@
       "reason": [
         {
           "see": "s3c"
+        },
+        {
+          "see": "s3g"
         }
       ],
       "spot": {
@@ -712,6 +926,9 @@
       "reason": [
         {
           "see": "s4c"
+        },
+        {
+          "see": "s4f"
         }
       ],
       "spot": {
@@ -726,14 +943,17 @@
       "form": "choice",
       "prompt": "Why does Attia say the 6.5 percent HbA1c line is the wrong place to start?",
       "options": [
-        "Diabetes is the last stop of a slide that starts years earlier",
         "The test is not accurate",
-        "The line is set too low"
+        "The line is set too low",
+        "Diabetes is the last stop of a slide that starts years earlier"
       ],
-      "answer": 0,
+      "answer": 2,
       "reason": [
         {
           "see": "s3c"
+        },
+        {
+          "see": "s3g"
         }
       ],
       "spot": {
@@ -746,12 +966,15 @@
       "form": "choice",
       "prompt": "What does healthspan add to lifespan, in Attia's sense?",
       "options": [
-        "How well you live: your physical and mental function",
         "How many birthdays you reach",
+        "How well you live: your physical and mental function",
         "Only being free of diagnosed disease"
       ],
-      "answer": 0,
+      "answer": 1,
       "reason": [
+        {
+          "see": "s2p"
+        },
         {
           "see": "s2c"
         }
@@ -786,11 +1009,11 @@
       "form": "choice",
       "prompt": "Which example does Attia give of prevention beating late-stage rescue?",
       "options": [
-        "The fall in smoking saved more lives than late-stage lung cancer treatment",
         "Statins replaced heart surgery",
-        "Vaccines ended most cancers"
+        "Vaccines ended most cancers",
+        "The fall in smoking saved more lives than late-stage lung cancer treatment"
       ],
-      "answer": 0,
+      "answer": 2,
       "reason": [
         {
           "see": "s3d"
@@ -820,10 +1043,12 @@
   },
   "review": {
     "use": [
-      "rc1",
-      "rc2",
-      "rc3",
-      "rc4",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "q1",
+      "q2",
       "q3",
       "q4"
     ],

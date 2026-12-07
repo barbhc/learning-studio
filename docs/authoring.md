@@ -100,9 +100,12 @@ explain and review.
   later step.
 - Lesson layout: `primer` (Primer block) and `predict` are read before the chapter; `learn` holds a
   Claims block and the ArgumentMap anchor (the Notes); `explore` holds Highlights and FactCheck;
-  `rebuild` holds `recall` items for a book where the ideas matter more than the order (Barb, 7 Dec
-  2026, on Outlive): a short prompt answered from memory, the answer (a claim from the Notes) opened
-  after, and her own mark (got it, partly, missed it). A history book can still order the moves. The page reads all three in one pass (Barb, 7 Dec
-  2026): each move's points as prose, her highlights for it folded under it, and a fact check note
+  `rebuild` holds quick `choice` items on the key ideas for a book where the ideas matter more than
+  the order (Barb, 7 Dec 2026, on Outlive), then optional `recall` items: a prompt answered in her
+  own words, the answer (claims from the Notes) opened after, and her own mark (got it, partly,
+  missed it). Recall items fold under the choices, never count toward the score and never hold up
+  Next. A history book can still order the moves. The page reads all three in one pass (Barb, 7 Dec
+  2026): each move's first claim is its main point, shown in bold, and the rest are short bullets
+  under it, one fact per claim (like her podcast summaries); her highlights for it folded under it, and a fact check note
   under it, so give every FactCheck row a `beside` move id. The book is named once at the top, so
   lines resting on the book alone show no number; other sources keep theirs.
