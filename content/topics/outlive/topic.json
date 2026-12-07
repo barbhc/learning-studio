@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "outlive",
+  "title": "Outlive, by Peter Attia",
+  "summary": "Peter Attia's book on living longer and better, chapter by chapter, with your highlights and a fact check.",
+  "origin": {
+    "words": "If you want to test this out on a non-fiction book I've already read, I'd pick Outlive by Peter Attia.",
+    "askedOn": "2026-12-06"
+  },
+  "planRev": 1,
+  "decisions": [],
+  "book": {
+    "source": "attia-outlive",
+    "author": "Peter Attia, MD, with Bill Gifford",
+    "published": "28 March 2023",
+    "keepCurrent": false
+  },
+  "sources": [
+    {
+      "id": "attia-outlive",
+      "publisher": "Harmony (Penguin Random House)",
+      "title": "Outlive: The Science and Art of Longevity",
+      "author": "Peter Attia, MD, with Bill Gifford",
+      "published": "28 March 2023",
+      "url": "https://www.penguinrandomhouse.com/books/705161/outlive-by-peter-attia-md-with-bill-gifford/",
+      "kind": "primary",
+      "usedFor": "The book itself: each chapter's argument, read in full before any chapter lesson",
+      "readInFull": true,
+      "limits": "Barb's own ebook copy, quoted briefly. The ebook has no page numbers, so notes name the chapter and its part.",
+      "retrievedOn": "2026-12-07",
+      "notesFile": "notes/attia-outlive.md",
+      "notesHash": "29fb21bc83f2b29b"
+    },
+    {
+      "id": "highlights",
+      "publisher": "Readwise, synced to Barb's Notion",
+      "title": "Outlive: Barb's Kindle highlights",
+      "author": "Barb",
+      "url": "https://app.notion.com/p/efc9034144744acfa86aa1b85ad058a6",
+      "kind": "highlights",
+      "usedFor": "Your own highlights, shown beside the step of the argument they belong to",
+      "readInFull": true,
+      "limits": "Readwise keeps no Kindle locations, so chapters were found by matching the words in the ebook.",
+      "retrievedOn": "2026-12-07",
+      "notesFile": "notes/highlights.md",
+      "notesHash": "9c999b7d89a712b1"
+    },
+    {
+      "id": "mensah-2017",
+      "publisher": "Circulation Research (American Heart Association)",
+      "title": "Decline in Cardiovascular Mortality: Possible Causes and Implications",
+      "author": "George A. Mensah and others",
+      "published": "20 January 2017",
+      "url": "https://doi.org/10.1161/CIRCRESAHA.116.309115",
+      "kind": "scholar",
+      "usedFor": "Fact check: how far heart disease deaths have fallen since the 1960s",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. It is the paper the book itself cites.",
+      "retrievedOn": "2026-12-07",
+      "notesFile": "notes/mensah-2017.md",
+      "notesHash": "b96cb763b5eb5872"
+    },
+    {
+      "id": "siegel-2025",
+      "publisher": "CA: A Cancer Journal for Clinicians (American Cancer Society)",
+      "title": "Cancer statistics, 2025",
+      "author": "Rebecca L. Siegel and others",
+      "published": "16 January 2025",
+      "url": "https://doi.org/10.3322/caac.21871",
+      "kind": "scholar",
+      "usedFor": "Fact check: whether cancer death rates have really hardly moved",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central; the tables of counts by cancer site and state were skimmed.",
+      "retrievedOn": "2026-12-07",
+      "notesFile": "notes/siegel-2025.md",
+      "notesHash": "0667e5183e0d9cae"
+    },
+    {
+      "id": "ada-2026",
+      "publisher": "Diabetes Care (American Diabetes Association)",
+      "title": "Diagnosis and Classification of Diabetes: Standards of Care in Diabetes 2026",
+      "author": "ADA Professional Practice Committee",
+      "published": "8 December 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183",
+      "kind": "agency",
+      "usedFor": "Fact check: today's HbA1c cut-offs for diabetes and prediabetes",
+      "readInFull": true,
+      "limits": "Read in full at PubMed Central. Most of it is about other types of diabetes; notes keep the parts on A1C and type 2.",
+      "retrievedOn": "2026-12-07",
+      "notesFile": "notes/ada-2026.md",
+      "notesHash": "afeb1528aec0e069"
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "ch01-the-long-game",
+      "title": "Chapter 1: The Long Game",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    }
+  ]
+}
