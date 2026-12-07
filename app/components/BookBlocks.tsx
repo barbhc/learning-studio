@@ -197,7 +197,8 @@ function partsOf(claims: Claim[], book: string): string {
 /**
  * B3, B4 in one reading pass (Barb, 7 Dec 2026: Notes, highlights and fact check read the same
  * thing three times). Each move of the argument shows once: the book's points as prose, her
- * highlights from that part beside it, and a fact check note under any move with a checked claim.
+ * highlights from that part folded under it (the prose already covers them), and a fact check
+ * note under any move with a checked claim.
  * The book is named once at the top; only other sources carry a number on the line.
  */
 export function ChapterNotes({
@@ -256,31 +257,33 @@ export function ChapterNotes({
               <span className="move-n" aria-hidden="true">
                 {i + 1}
               </span>
-              <div className={`move-read ${mine.length ? "has-side" : ""}`}>
-                <div className="stack-s">
-                  <h4>
-                    {s.name} {src && <span className="micro">{partsOf(s.claims, src)}</span>}
-                  </h4>
-                  <p className="prose">
-                    {s.claims.map((c, k) => (
-                      <ClaimView key={"kind" in c ? c.id : k} claim={c} inline quiet={src} />
-                    ))}
-                  </p>
-                  {checks.map((r) => (
-                    <FactNote key={r.id} row={r} open={focus === r.id} />
+              <div className="stack-s">
+                <h4>
+                  {s.name} {src && <span className="micro">{partsOf(s.claims, src)}</span>}
+                </h4>
+                <p className="prose">
+                  {s.claims.map((c, k) => (
+                    <ClaimView key={"kind" in c ? c.id : k} claim={c} inline quiet={src} />
                   ))}
-                </div>
+                </p>
                 {mine.length > 0 && (
-                  <aside className="side-hl stack-s" aria-label="Your highlights">
-                    <p className="micro">Your highlights</p>
-                    {mine.map((h) => (
-                      <figure key={h.id} id={h.id} className="highlight">
-                        <blockquote>{h.quote.text}</blockquote>
-                        {h.note && <p className="small">{h.note.text}</p>}
-                      </figure>
-                    ))}
-                  </aside>
+                  <details className="hl-fold" open={mine.some((h) => h.id === focus)}>
+                    <summary>
+                      Your highlights from this part <span className="micro">{mine.length}</span>
+                    </summary>
+                    <div className="stack-s">
+                      {mine.map((h) => (
+                        <figure key={h.id} id={h.id} className="highlight">
+                          <blockquote>{h.quote.text}</blockquote>
+                          {h.note && <p className="small">{h.note.text}</p>}
+                        </figure>
+                      ))}
+                    </div>
+                  </details>
                 )}
+                {checks.map((r) => (
+                  <FactNote key={r.id} row={r} open={focus === r.id} />
+                ))}
               </div>
             </li>
           );
@@ -309,7 +312,7 @@ function FactNote({ row, open }: { row: Row; open: boolean }) {
   return (
     <details className={`fact-note ${row.verdict}`} id={row.id} open={open}>
       <summary>
-        <span className={`fc ${row.verdict}`}>{VERDICT_NAMES[row.verdict].name}</span> {first && <ClaimView claim={first} inline />}
+        <span className={`fc ${row.verdict}`}>{VERDICT_NAMES[row.verdict].name}</span> {first && <ClaimView claim={first} inline bare />}
       </summary>
       <div className="stack-s">
         {rest.length > 0 && (

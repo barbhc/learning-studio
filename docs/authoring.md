@@ -98,6 +98,6 @@ explain and review.
 - Lesson layout: `primer` (Primer block) and `predict` are read before the chapter; `learn` holds a
   Claims block and the ArgumentMap anchor (the Notes); `explore` holds Highlights and FactCheck;
   `rebuild` orders the moves of the argument. The page reads all three in one pass (Barb, 7 Dec
-  2026): each move's points as prose, her highlights for it in the margin, and a fact check note
+  2026): each move's points as prose, her highlights for it folded under it, and a fact check note
   under it, so give every FactCheck row a `beside` move id. The book is named once at the top, so
   lines resting on the book alone show no number; other sources keep theirs.

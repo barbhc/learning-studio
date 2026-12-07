@@ -38,7 +38,7 @@ function sourcesOf(c: Claim, claims: Map<string, Claim>, seen = new Set<string>(
  * kept for screen readers but not drawn on every line (Barb, Dec 3 and Dec 7: a pill on every line
  * is clutter). S6: a debated one names whose view it is.
  */
-export function ClaimView({ claim, className = "", inline = false, quiet }: { claim: ClaimOrRef; className?: string; inline?: boolean; quiet?: string | undefined }) {
+export function ClaimView({ claim, className = "", inline = false, quiet, bare = false }: { claim: ClaimOrRef; className?: string; inline?: boolean; quiet?: string | undefined; bare?: boolean }) {
   const ctx = useContext(ClaimContext);
   const c = "kind" in claim ? claim : ctx.claims.get(claim.see);
   if (!c) return null;
@@ -52,8 +52,8 @@ export function ClaimView({ claim, className = "", inline = false, quiet }: { cl
   const where = c.kind === "text" && !hush ? c.cite.map((x) => x.at).join("; ") : "";
   const Tag = inline ? "span" : "p";
   return (
-    <Tag className={`claim ${inline ? "inline" : ""} ${c.kind === "reasoning" ? "reasoning" : ""} ${className}`} data-claim={c.id}>
-      <span className={`tag ${c.kind}${TAGS_SHOWN.has(c.kind) ? "" : " sr-only"}`}>{TAGS[c.kind]}</span>
+    <Tag className={`claim ${inline ? "inline" : ""} ${c.kind === "reasoning" && !bare ? "reasoning" : ""} ${className}`} data-claim={c.id}>
+      <span className={`tag ${c.kind}${TAGS_SHOWN.has(c.kind) && !bare ? "" : " sr-only"}`}>{TAGS[c.kind]}</span>
       {c.text}
       {where && <span className="muted small"> ({where})</span>}
       {!hush && (
