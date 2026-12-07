@@ -48,7 +48,7 @@ const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
   },
   chapter: {
     guess: "Read this before the chapter. Answer each question with your best guess, then go and read.",
-    learn: "The chapter's argument, move by move. Your highlights sit beside the part they come from, and a fact check sits under any point that was checked.",
+    learn: "The chapter's argument, move by move. Your highlights fold under the part they come from, and a note flags any point newer sources have changed.",
     rebuild: "Without looking back, rebuild the chapter's argument from memory.",
   },
 };

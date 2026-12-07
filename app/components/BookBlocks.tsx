@@ -219,8 +219,8 @@ export function ChapterNotes({
   const hl = (id: string) => highlights?.props.items.filter((h) => h.beside === id) ?? [];
   const rows = facts?.props.rows ?? [];
   const placed = new Set(steps.map((s) => s.id));
-  const loose = rows.filter((r) => !r.beside || !placed.has(r.beside));
-  const used = (Object.keys(VERDICT_NAMES) as FactVerdict[]).filter((v) => rows.some((r) => r.verdict === v));
+  // Barb, 7 Dec 2026: only what changed or is contested speaks up; Interpretation is not shown
+  const loose = rows.filter((r) => (!r.beside || !placed.has(r.beside)) && r.verdict !== "interpretation");
   return (
     <section className="stack" id={map.id} aria-labelledby={`${map.id}-h`}>
       {book && (
@@ -230,16 +230,8 @@ export function ChapterNotes({
           <a href={`#src-${book.id}`} aria-label={`Source ${book.n}: ${book.publisher}, ${book.title}`}>
             [{book.n}]
           </a>
-          {used.length > 0 && (
-            <>
-              . Fact checks:{" "}
-              {used.map((v, i) => (
-                <span key={v}>
-                  <span className={`fc ${v}`}>{VERDICT_NAMES[v].name}</span> {VERDICT_NAMES[v].means}
-                  {i < used.length - 1 ? "; " : "."}
-                </span>
-              ))}
-            </>
+          {rows.some((r) => r.verdict === "updated" || r.verdict === "disputed" || r.verdict === "holds-up") && (
+            <>. Checked against newer sources: a note flags what is <span className="fc updated">Updated</span> or <span className="fc disputed">Disputed</span>, and what still holds up is folded under each part.</>
           )}
         </p>
       )}
@@ -281,9 +273,12 @@ export function ChapterNotes({
                     </div>
                   </details>
                 )}
-                {checks.map((r) => (
-                  <FactNote key={r.id} row={r} open={focus === r.id} />
-                ))}
+                {checks
+                  .filter((r) => r.verdict === "updated" || r.verdict === "disputed")
+                  .map((r) => (
+                    <FactNote key={r.id} row={r} open={focus === r.id} />
+                  ))}
+                <HoldsUp rows={checks.filter((r) => r.verdict === "holds-up")} focus={focus} />
               </div>
             </li>
           );
@@ -292,9 +287,12 @@ export function ChapterNotes({
       {loose.length > 0 && (
         <div className="stack-s">
           <h4>More fact checks</h4>
-          {loose.map((r) => (
-            <FactNote key={r.id} row={r} open={focus === r.id} />
-          ))}
+          {loose
+            .filter((r) => r.verdict !== "holds-up")
+            .map((r) => (
+              <FactNote key={r.id} row={r} open={focus === r.id} />
+            ))}
+          <HoldsUp rows={loose.filter((r) => r.verdict === "holds-up")} focus={focus} />
         </div>
       )}
     </section>
@@ -326,6 +324,25 @@ function FactNote({ row, open }: { row: Row; open: boolean }) {
           Checked {shortDay(row.checkedOn)} against the book's line: “{row.claim.text}”
         </p>
       </div>
+    </details>
+  );
+}
+
+/** Holds up, folded: one quiet line per move that opens to what each check found and its source. */
+function HoldsUp({ rows, focus }: { rows: Row[]; focus?: string | null | undefined }) {
+  if (!rows.length) return null;
+  return (
+    <details className="hl-fold holds" open={rows.some((r) => r.id === focus)}>
+      <summary>
+        {rows.length === 1 ? "1 point checked, still holds up" : `${rows.length} points checked, still hold up`}
+      </summary>
+      <ul className="plain stack-s">
+        {rows.map((r) => (
+          <li key={r.id} id={r.id} className="small">
+            <span className="fc holds-up">Holds up</span> {r.now.map((c, k) => <ClaimView key={"kind" in c ? c.id : k} claim={c} inline bare />)}
+          </li>
+        ))}
+      </ul>
     </details>
   );
 }

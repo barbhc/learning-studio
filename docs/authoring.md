@@ -92,7 +92,10 @@ explain and review.
   chapter each one falls in. Her own notes on a highlight go under `## note ...` headings.
 - **Fact check sources** are dated (`published` set): research found with PubMed or the publisher's
   page, read before it is cited. Holds up and Updated need one such source; Disputed needs two named
-  views; Interpretation may reason from the book alone. Every row records `checkedOn`.
+  views. Every row records `checkedOn`. Don't add Interpretation rows (Barb, 7 Dec 2026: most of a
+  book is the author's judgement, so the label tells her nothing); an author's judgement that experts
+  contest is Disputed, with both views. The page gives Updated and Disputed a full note and folds
+  Holds up into one quiet line per move.
 - Set `book.keepCurrent` when Barb marks the book "keep me current" (B6). The re-check itself is a
   later step.
 - Lesson layout: `primer` (Primer block) and `predict` are read before the chapter; `learn` holds a

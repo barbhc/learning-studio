@@ -652,34 +652,6 @@
             ],
             "checkedOn": "2026-12-07",
             "beside": "m3"
-          },
-          {
-            "id": "f5",
-            "claim": {
-              "id": "fb5",
-              "kind": "text",
-              "text": "Exercise is by far the most potent longevity drug.",
-              "cite": [
-                {
-                  "src": "attia-outlive",
-                  "at": "Chapter 1, part 4"
-                }
-              ]
-            },
-            "verdict": "interpretation",
-            "now": [
-              {
-                "id": "fn5",
-                "kind": "reasoning",
-                "text": "This is Attia's judgement. Chapter 1 only states it; the book makes its case later, so for now treat it as his view to test.",
-                "cite": [],
-                "basedOn": [
-                  "fb5"
-                ]
-              }
-            ],
-            "checkedOn": "2026-12-07",
-            "beside": "m4"
           }
         ]
       }
