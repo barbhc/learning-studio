@@ -7,6 +7,8 @@ export type ClaimCtx = { sources: Map<string, NumberedSource>; claims: Map<strin
 export const ClaimContext = createContext<ClaimCtx>({ sources: new Map(), claims: new Map() });
 
 const TAGS: Record<Claim["kind"], string> = { text: "The text", context: "Context", debated: "Debated", reasoning: "My reasoning" };
+/** The tags drawn on the page. The others are the ordinary case and are read out but not shown. */
+export const TAGS_SHOWN = new Set<Claim["kind"]>(["debated", "reasoning"]);
 
 /** Every claim in a lesson payload, found by shape. */
 export function collectClaims(node: unknown, out = new Map<string, Claim>()): Map<string, Claim> {
@@ -30,7 +32,12 @@ function sourcesOf(c: Claim, claims: Map<string, Claim>, seen = new Set<string>(
   });
 }
 
-/** S5: a statement always shows its tag and its numbered sources. S6: a debated one names whose view it is. */
+/**
+ * S5: a statement always carries its tag and its numbered sources. Only the exceptions show the tag
+ * on the page (Debated, My reasoning); The text and Context are the ordinary case, so their tag is
+ * kept for screen readers but not drawn on every line (Barb, Dec 3 and Dec 7: a pill on every line
+ * is clutter). S6: a debated one names whose view it is.
+ */
 export function ClaimView({ claim, className = "" }: { claim: ClaimOrRef; className?: string }) {
   const ctx = useContext(ClaimContext);
   const c = "kind" in claim ? claim : ctx.claims.get(claim.see);
@@ -42,7 +49,7 @@ export function ClaimView({ claim, className = "" }: { claim: ClaimOrRef; classN
   const where = c.kind === "text" ? c.cite.map((x) => x.at).join("; ") : "";
   return (
     <p className={`claim ${c.kind === "reasoning" ? "reasoning" : ""} ${className}`} data-claim={c.id}>
-      <span className={`tag ${c.kind}`}>{TAGS[c.kind]}</span>
+      <span className={`tag ${c.kind}${TAGS_SHOWN.has(c.kind) ? "" : " sr-only"}`}>{TAGS[c.kind]}</span>
       {c.text}
       {where && <span className="muted small"> ({where})</span>}
       <span className="cite">

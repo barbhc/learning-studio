@@ -46,7 +46,7 @@ test("R3 R5 R7 R8 a review session, two days after finishing the lesson", async 
   }
   // R5: verdict, the date it returns, and the reason with its sources
   await expect(card.locator(".verdict")).toContainText("It comes back on");
-  await expect(card.locator(".feedback .tag").first()).toBeVisible();
+  await expect(card.locator(".feedback .claim .cite a").first()).toBeVisible();
 
   // R7: the item opens its spot in the lesson
   const [lessonTab] = await Promise.all([context.waitForEvent("page"), card.getByRole("link", { name: "Open this in the lesson" }).click()]);

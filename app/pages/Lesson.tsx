@@ -7,7 +7,7 @@ import { api, ApiError, type Action } from "../api.ts";
 import { Ask } from "../components/Ask.tsx";
 import { BlockView } from "../components/Blocks.tsx";
 import { ArgumentMap, MovesContext, Primer } from "../components/BookBlocks.tsx";
-import { ClaimContext, collectClaims, Claims } from "../components/Claim.tsx";
+import { ClaimContext, collectClaims, Claims, TAGS_SHOWN } from "../components/Claim.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
@@ -603,12 +603,14 @@ const TAG_NOTES: Record<string, (type: string) => string> = {
 };
 const TAG_NAMES: Record<string, string> = { text: "The text", context: "Context", debated: "Debated", reasoning: "My reasoning" };
 
-/** S5: what each tag means, for the tags this lesson uses. */
+/** S5: how sourcing shows, and what each tag this lesson draws means. */
 function TagLegend({ kinds, type }: { kinds: Set<string>; type: string }) {
-  const used = Object.keys(TAG_NAMES).filter((k) => kinds.has(k));
+  const used = Object.keys(TAG_NAMES).filter((k) => kinds.has(k) && TAGS_SHOWN.has(k as "debated"));
+  const plain = type === "chapter" ? "comes from the chapter" : kinds.has("text") && !kinds.has("context") ? "comes from the text" : "comes from the sources";
   return (
     <p className="small muted">
-      Every statement shows a tag and numbered sources:{" "}
+      Each statement {plain}, with its numbered sources after it.
+      {used.length > 0 && " Only the exceptions are tagged: "}
       {used.map((k, i) => (
         <span key={k}>
           <span className={`tag ${k}`}>{TAG_NAMES[k]}</span>
