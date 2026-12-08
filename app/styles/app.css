@@ -300,8 +300,10 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
  * Notes easy to read). One typeface, three sizes (title, heading, body) plus one small size, a
  * line of about 70 characters, and no boxes or rules around running text.
  */
-.wrap.reading { max-width: calc(42rem + 10vw); }
-.reading { line-height: 1.65; }
+.wrap.reading { max-width: calc(42.5rem + 2 * max(5vw, 16px)); }
+.reading { line-height: 1.5; }
+.reading h1 { font-size: var(--t-h2); }
+.reading h2 { font-size: var(--t-lead); }
 .reading .micro { font-family: var(--font-sans); font-size: var(--t-small); letter-spacing: 0; text-transform: none; font-weight: 600; }
 .reading h3 { font-size: var(--t-lead); }
 .reading .lead { font-size: var(--t-lead); }
@@ -311,7 +313,6 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .reading .watch { grid-template-columns: minmax(0, 1fr); }
 .reading .card:has(.bullets) { border: 0; padding: 0; background: none; }
 .reading .steps .step-btn { font-size: var(--t-small); }
-.notes-moves { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
 .notes .where { font-weight: 400; color: var(--muted); }
 .fc-word.holds-up { color: var(--good); }
 .fc-word.updated { color: var(--water); }
@@ -324,8 +325,51 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 
 /* Barb, 7 Dec 2026: a main point in bold, its support as bullets beneath, for fast reading */
 .point { margin: 0; }
-.bullets { margin: 0; padding-left: 1.25em; display: flex; flex-direction: column; gap: 6px; }
+.bullets { margin: 0; padding-left: 1.25em; display: flex; flex-direction: column; gap: 8px; }
 .bullets li { padding-left: 2px; }
 .bullets li::marker { color: var(--muted); }
 .quick-score { margin: 0; }
-.notes-moves h3 { text-wrap: pretty; }
+
+/* Notes, redesigned with Apple's HIG (Barb, 7 Dec 2026): Body 17 for reading, one semibold level,
+   a fixed rhythm (8 between bullets, 12 inside a part, 32 between parts), parts joined by one line */
+.reading h3 { font-weight: 600; }
+.opening .where { font-weight: 600; color: var(--ink); }
+.notes { display: flex; flex-direction: column; gap: 24px; }
+.thesis-plain { margin: 0; font-weight: 600; }
+.notes-moves { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0; }
+.notes-moves .part { position: relative; padding: 0 0 32px 44px; display: flex; flex-direction: column; gap: 12px; }
+.notes-moves .part::before { content: ""; position: absolute; left: 13px; top: 28px; bottom: 0; width: 2px; background: var(--line); }
+.notes-moves .part:last-child { padding-bottom: 0; }
+.notes-moves .part:last-child::before { display: none; }
+.move-dot { position: absolute; left: 0; top: -2px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-fill); color: var(--on-fill); display: flex; align-items: center; justify-content: center; font-size: var(--t-small); font-weight: 600; }
+.notes-moves h3 { text-wrap: pretty; line-height: 1.4; }
+.notes .where { font-weight: 400; color: var(--muted); }
+.notes details > summary { display: list-item; }
+.reading .hl-fold summary { padding: 10px 0; }
+
+.notes-outline { font-size: var(--t-small); }
+.notes-outline .outline-title { margin: 0 0 4px; color: var(--muted); font-weight: 600; }
+.notes-outline ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.notes-outline a { display: flex; align-items: center; gap: 10px; min-height: var(--target); padding: 0 10px; border-radius: var(--radius); color: var(--ink); text-decoration: none; }
+.notes-outline a:hover { background: var(--tint); }
+.notes-outline a[aria-current] { background: var(--tint); font-weight: 600; }
+.notes-outline .dot { flex: none; width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--accent); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: var(--t-micro); font-weight: 600; }
+.notes-outline a[aria-current] .dot { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
+@media (min-width: 1240px) {
+  .notes { display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: 40px; row-gap: 24px; margin-left: -260px; }
+  .notes > :not(.notes-outline) { grid-column: 2; }
+  .notes-outline { grid-column: 1; grid-row: 1 / span 20; align-self: start; position: sticky; top: 24px; }
+}
+
+.scale-fig { margin: 4px 0 0; padding: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); display: flex; flex-direction: column; gap: 10px; }
+.scale-fig figcaption { margin: 0; }
+.scale { position: relative; height: 44px; border-radius: 8px; overflow: hidden; }
+.scale .band { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center; font-size: var(--t-small); font-weight: 600; color: var(--ink); }
+.scale .band.calm { background: color-mix(in srgb, var(--good) 22%, var(--panel)); }
+.scale .band.watch { background: color-mix(in srgb, var(--gold) 28%, var(--panel)); }
+.scale .band.alert { background: color-mix(in srgb, var(--bad) 24%, var(--panel)); }
+.scale .mark { position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; background: var(--ink); }
+.scale-ticks { position: relative; height: 18px; font-size: var(--t-micro); color: var(--muted); }
+.scale-ticks span { position: absolute; transform: translateX(-50%); }
+.mark-label { margin: 0; display: flex; align-items: center; gap: 8px; }
+.mark-key { display: inline-block; width: 3px; height: 16px; background: var(--ink); }

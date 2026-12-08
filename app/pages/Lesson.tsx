@@ -373,7 +373,7 @@ export function LessonPage() {
             </div>
           )}
 
-          <Sources sources={data.sources} />
+          <Sources sources={data.sources} folded={lesson.type === "chapter"} />
         </main>
         <Ask
           topicId={topicId}
@@ -548,9 +548,11 @@ function StepBody({
                 .filter((b) => b.id !== map.id)
                 .map((b) =>
                   b.block === "Claims" ? (
-                    <section key={b.id} id={b.id} className="stack-s">
-                      {b.props.heading && <h3>{b.props.heading}</h3>}
+                    <section key={b.id} id={b.id} className="opening">
                       <p className="prose">
+                        {b.props.heading && (
+                          <span className="where">{b.props.heading}. </span>
+                        )}
                         {b.props.claims.map((c, k) => (
                           <ClaimView
                             key={"kind" in c ? c.id : k}

@@ -89,7 +89,7 @@ export function blockClaims(b: Block): Claim[] {
     case "Primer":
       return [...b.props.watchFor.map((w) => w.claim), ...(b.props.terms ?? []).map((t) => t.claim)];
     case "ArgumentMap":
-      return [b.props.thesis, ...b.props.steps.flatMap((x) => x.claims)];
+      return [b.props.thesis, ...b.props.steps.flatMap((x) => [...x.claims, ...(x.figure?.claims ?? [])])];
     case "FactCheck":
       return [...(b.props.summary ? [b.props.summary] : []), ...b.props.rows.flatMap((r) => [r.claim, ...r.now])];
     default:
@@ -462,6 +462,15 @@ function checkChapter(lesson: Lesson, topic: Topic, claims: Claim[], checkQuote:
   const sources = new Map(topic.sources.map((s) => [s.id, s]));
   for (const b of blocks) {
     const B = `block ${b.id}`;
+    if (b.block === "ArgumentMap")
+      for (const st of b.props.steps) {
+        const f = st.figure;
+        if (!f) continue;
+        const F = `${L}: ${B} move ${st.id} figure`;
+        if (f.min >= f.max) errors.push(`${F}: min must be below max`);
+        for (const x of f.bands) if (x.from >= x.to || x.from < f.min || x.to > f.max) errors.push(`${F}: band ${x.label} must run from low to high inside the scale`);
+        for (const m of f.marks) if (m.at < f.min || m.at > f.max) errors.push(`${F}: mark ${m.label} is off the scale`);
+      }
     if (b.block === "Highlights") {
       for (const h of b.props.items) {
         const src = sources.get(h.quote.src);

@@ -428,7 +428,65 @@
                   }
                 ]
               }
-            ]
+            ],
+            "figure": {
+              "kind": "scale",
+              "title": "Where the HbA1c line falls",
+              "unit": "HbA1c, percent",
+              "min": 5,
+              "max": 7.5,
+              "bands": [
+                {
+                  "from": 5,
+                  "to": 5.7,
+                  "label": "Normal",
+                  "tone": "calm"
+                },
+                {
+                  "from": 5.7,
+                  "to": 6.5,
+                  "label": "Prediabetes",
+                  "tone": "watch"
+                },
+                {
+                  "from": 6.5,
+                  "to": 7.5,
+                  "label": "Diabetes",
+                  "tone": "alert"
+                }
+              ],
+              "marks": [
+                {
+                  "at": 6.5,
+                  "label": "Diagnosis, where medicine starts treating"
+                }
+              ],
+              "notice": "Notice how much of the slide comes before the line.",
+              "claims": [
+                {
+                  "id": "fg1",
+                  "kind": "context",
+                  "text": "Today's guidelines call an HbA1c of 5.7 to 6.4 percent prediabetes and 6.5 percent or more diabetes.",
+                  "cite": [
+                    {
+                      "src": "ada-2026",
+                      "at": "Table 2.2"
+                    }
+                  ]
+                },
+                {
+                  "id": "fg2",
+                  "kind": "context",
+                  "text": "Risk rises steadily across the whole range, not only at the line: people at 6.0 to 6.5 percent have a 25 to 50 percent chance of diabetes within five years.",
+                  "cite": [
+                    {
+                      "src": "ada-2026",
+                      "at": "A1C and risk"
+                    }
+                  ]
+                }
+              ]
+            }
           },
           {
             "id": "m4",
@@ -882,12 +940,9 @@
     {
       "id": "rc2",
       "form": "recall",
-      "prompt": "What is the difference between lifespan and healthspan, and what does he want healthspan to mean?",
+      "prompt": "What does Attia mean by healthspan?",
       "answer": null,
       "reason": [
-        {
-          "see": "s2p"
-        },
         {
           "see": "s2c"
         }
@@ -900,7 +955,7 @@
     {
       "id": "rc3",
       "form": "recall",
-      "prompt": "Why does he use the 6.5 percent HbA1c line as his example of medicine arriving too late?",
+      "prompt": "Why is the 6.5 percent HbA1c line his example of medicine arriving too late?",
       "answer": null,
       "reason": [
         {
@@ -918,19 +973,19 @@
     {
       "id": "rc4",
       "form": "recall",
-      "prompt": "What does he call by far the most potent longevity drug, and what other tools does he preview?",
+      "prompt": "What does he want medicine to do instead of stepping in late?",
       "answer": null,
       "reason": [
         {
-          "see": "s4c"
+          "see": "s5c"
         },
         {
-          "see": "s4f"
+          "see": "thesis"
         }
       ],
       "spot": {
         "block": "map",
-        "item": "m4"
+        "item": "m5"
       }
     }
   ],
@@ -1003,19 +1058,16 @@
     }
   ],
   "explain": {
-    "prompt": "In your own words, explain why Attia thinks medicine fights chronic disease at the wrong end of the timescale, and what he wants instead.",
+    "prompt": "In your own words: why does Attia say medicine acts too late on chronic disease, and what does he want instead?",
     "checklist": [
-      "Fast and slow death",
-      "The Four Horsemen",
-      "Lifespan and healthspan",
-      "Diabetes as a spectrum",
-      "Proactive medicine"
+      "The diseases build up for years or decades first",
+      "Medicine steps in only after a disease has taken hold",
+      "He wants proactive medicine that acts decades earlier"
     ],
     "keyPoints": [
-      "thesis",
-      "s2b",
-      "s3c",
-      "s5c"
+      "s3e",
+      "s3b",
+      "thesis"
     ]
   },
   "review": {
