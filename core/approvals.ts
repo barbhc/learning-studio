@@ -47,3 +47,34 @@ export function pendingApprovals(content: TopicContent[], record: LearnerRecord)
   topics.sort((a, b) => Number(b.sources.some((s) => s.holds.length > 0)) - Number(a.sources.some((s) => s.holds.length > 0)));
   return { count: topics.reduce((n, t) => n + (t.plan ? 1 : 0) + t.sources.length, 0), topics };
 }
+
+/** Sources from one site or book, decided together (A11). */
+export type SourceGroup<S extends Pick<Source, "id" | "url" | "publisher">> = { key: string; name: string; sources: S[] };
+
+/** Address resolvers that front many publishers: their sources are grouped by publisher instead. */
+const RESOLVERS = new Set(["doi.org", "dx.doi.org"]);
+
+/**
+ * A11 (Barb, 7 December: "I don't want to approve tens of hundreds of individual sources"):
+ * sources from the same site (eight Britannica articles) are shown as one group she can approve
+ * with one tap. The key is the web address's site, without "www."; a DOI link is grouped by its
+ * publisher. Groups keep the order their first source had. Each source is still saved one by one
+ * in her record, so a later change to one address brings back only that one.
+ */
+export function groupSources<S extends Pick<Source, "id" | "url" | "publisher">>(sources: S[]): SourceGroup<S>[] {
+  const groups = new Map<string, SourceGroup<S>>();
+  for (const s of sources) {
+    let host = "";
+    try {
+      host = new URL(s.url).hostname.replace(/^www\./, "");
+    } catch {
+      host = s.url;
+    }
+    const key = RESOLVERS.has(host) ? `${host}/${s.publisher}` : host;
+    const g = groups.get(key);
+    if (g) g.sources.push(s);
+    else groups.set(key, { key, name: s.publisher, sources: [s] });
+  }
+  for (const g of groups.values()) if (new Set(g.sources.map((s) => s.publisher)).size > 1) g.name = g.key;
+  return [...groups.values()];
+}

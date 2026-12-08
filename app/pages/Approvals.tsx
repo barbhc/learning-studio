@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import type { Approvals, PendingTopic } from "../../core/approvals.ts";
-import { SourceCard } from "../components/SourceCard.tsx";
+import { SourceList } from "../components/SourceGroup.tsx";
 import { api, ApiError } from "../api.ts";
 import { LeftPage, RightPage, PageIndex } from "../duo/Pages.tsx";
 import { useDuoPose } from "../duo/useDuoPose.ts";
@@ -118,13 +118,13 @@ export function ApprovalsPage() {
             {t.sources.length > 0 && (
               <>
                 <p className="small muted">
-                  {t.sources.length} {t.sources.length === 1 ? "source" : "sources"} to decide. Open each link before you approve it.
+                  {t.sources.length} {t.sources.length === 1 ? "source" : "sources"} to decide. Sources from the same site are grouped, so one tap approves them all. Open the links before you approve.
                 </p>
-                <ol className="stack plain">
-                  {t.sources.map((s) => (
-                    <SourceCard key={s.id} s={s} onDecide={(status, reason) => run((seq) => api.decide(t.id, s.id, seq, status, reason))} />
-                  ))}
-                </ol>
+                <SourceList
+                  sources={t.sources}
+                  onDecide={(id, status, reason) => run((seq) => api.decide(t.id, id, seq, status, reason))}
+                  onDecideMany={(ids, status) => run((seq) => api.decideMany(t.id, ids, seq, status))}
+                />
               </>
             )}
           </section>

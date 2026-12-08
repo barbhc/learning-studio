@@ -390,3 +390,4 @@ html[data-native="ios"] :is(.btn, .opt, .step-btn, .stop):active:not(:disabled) 
 .duo-index .opt { width: 100%; }
 .review-list li { display: flex; flex-direction: column; gap: 2px; border-left: 3px solid var(--line); padding-left: 10px; }
 .review-list li[aria-current="step"] { border-left-color: var(--accent); }
+.group-titles { margin: 0; padding-left: 1.25em; }

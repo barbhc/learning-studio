@@ -71,6 +71,8 @@ export const api = {
   topic: (id: string) => call<TopicPayload>(`/api/topics/${id}`),
   decide: (topicId: string, sourceId: string, seq: number, status: "approved" | "rejected", reason?: string) =>
     post<{ seq: number; status: string }>(`/api/topics/${topicId}/sources/${sourceId}`, { seq, status, ...(reason ? { reason } : {}) }),
+  decideMany: (topicId: string, ids: string[], seq: number, status: "approved" | "rejected") =>
+    post<{ seq: number; statuses: Record<string, string> }>(`/api/topics/${topicId}/sources`, { seq, status, ids }),
   lesson: (topicId: string, lessonId: string) => call<LessonPayload>(`/api/lessons/${topicId}/${lessonId}`),
   act: (topicId: string, lessonId: string, seq: number, action: Action) => post<ActResult>(`/api/lessons/${topicId}/${lessonId}/progress`, { seq, action }),
   ask: (topicId: string, lessonId: string, question: string) => post<AskResult>("/api/ask", { topicId, lessonId, question }),

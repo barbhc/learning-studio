@@ -72,6 +72,7 @@ type Action = z.infer<typeof Action>;
 const Write = z.object({ seq: z.number().int().nonnegative(), action: Action });
 const Approval = z.object({ seq: z.number().int().nonnegative(), status: z.enum(["approved", "rejected"]), reason: z.string().max(2_000).optional() });
 const Seq = z.object({ seq: z.number().int().nonnegative() });
+const ManyApprovals = z.object({ seq: z.number().int().nonnegative(), status: z.enum(["approved", "rejected"]), ids: z.array(z.string()).min(1).max(200) });
 
 class HttpError extends Error {
   constructor(
@@ -335,6 +336,25 @@ export function createApp(o: AppOptions) {
       };
     }, b.seq);
     return c.json({ seq: r.seq, status: sourceStatus(r, t.topic.id, s) });
+  });
+
+  /** A11: several sources of one topic decided in one tap, saved one by one in a single write. */
+  app.post("/api/topics/:topicId/sources", async (c) => {
+    const { t } = find(c.req.param("topicId"));
+    const b = await body(c, ManyApprovals);
+    const chosen = b.ids.map((id) => {
+      const s = t.topic.sources.find((x) => x.id === id);
+      if (!s) throw new HttpError(404, `no such source: ${id}`);
+      return s;
+    });
+    const r = o.store.update((rec, today) => {
+      const ap = approvalsFor(rec, t.topic.id);
+      for (const s of chosen) {
+        const prev = ap.sources[s.id];
+        ap.sources[s.id] = { status: b.status, on: today, url: s.url, history: [...(prev?.history ?? []), { status: b.status, on: today }] };
+      }
+    }, b.seq);
+    return c.json({ seq: r.seq, statuses: Object.fromEntries(chosen.map((s) => [s.id, sourceStatus(r, t.topic.id, s)])) });
   });
 
   app.get("/api/lessons/:topicId/:lessonId", (c) => {

@@ -85,14 +85,17 @@ export { expect };
 
 export async function approveAll(page: Page, url: string) {
   await page.goto(`${url}/topics/bible`);
-  await expect(page.locator("[data-source]")).toHaveCount(8);
+  // A11: sources from one site come as a group with "Approve all N"; the rest one by one.
+  await expect(page.locator("[data-source], [data-source-group]").first()).toBeVisible();
   const approve = page.getByRole("button", { name: /^Approve / });
   while ((await approve.count()) > 0) {
     const n = await approve.count();
     await approve.first().click();
     await expect(approve).toHaveCount(n - 1);
   }
-  await expect(page.locator("[data-source] .status.approved")).toHaveCount(8);
+  const headers = { "x-learning-studio": "1" };
+  const statuses = async () => ((await (await page.request.get(`${url}/api/topics/bible`, { headers })).json()) as { sources: { status: string }[] }).sources.map((s) => s.status);
+  await expect.poll(statuses).toEqual(Array(8).fill("approved"));
 }
 
 /** Walk the lesson to the end through the API, so a test can start from a finished lesson. */

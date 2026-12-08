@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import type { TopicPayload } from "../../core/view.ts";
-import { SourceCard } from "../components/SourceCard.tsx";
+import { SourceList } from "../components/SourceGroup.tsx";
 import { SuggestionCard } from "../components/Suggestions.tsx";
 import { Placement, Plan, StageLine } from "../components/TopicPlan.tsx";
 import { api, ApiError } from "../api.ts";
@@ -21,6 +21,16 @@ export function TopicPage() {
     if (!data) return;
     try {
       await api.decide(topicId, sourceId, data.seq, status, reason);
+    } catch (e) {
+      if (!(e instanceof ApiError && e.status === 409)) setError((e as Error).message);
+    }
+    await load();
+  };
+
+  const decideMany = async (ids: string[], status: "approved") => {
+    if (!data) return;
+    try {
+      await api.decideMany(topicId, ids, data.seq, status);
     } catch (e) {
       if (!(e instanceof ApiError && e.status === 409)) setError((e as Error).message);
     }
@@ -76,11 +86,7 @@ export function TopicPage() {
       <section className="stack" aria-labelledby="h-sources">
         <h2 id="h-sources">Approve the sources</h2>
         <p>A lesson opens only after you approve every source it uses. Open each link and decide. If a source's address changes later, it comes back here for you to decide again.</p>
-      <ol className="stack plain">
-        {data.sources.map((s) => (
-          <SourceCard key={s.id} s={s} onDecide={(status, reason) => decide(s.id, status, reason)} />
-        ))}
-      </ol>
+      <SourceList sources={data.sources} onDecide={decide} onDecideMany={decideMany} />
       </section>
       </RightPage>
     </main>
