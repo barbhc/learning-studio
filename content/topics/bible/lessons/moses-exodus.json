@@ -23,12 +23,12 @@
       "id": "p-sea",
       "prompt": "In the Hebrew text, what is the name of the sea the Israelites cross?",
       "options": [
-        "The Red Sea",
         "The Reed Sea (Yam Suph)",
+        "The Red Sea",
         "The Dead Sea",
         "The Great Sea"
       ],
-      "answer": 1,
+      "answer": 0,
       "reveal": [
         {
           "id": "p-sea-r",
@@ -49,10 +49,10 @@
       "options": [
         "Yes, in Pharaoh's palace annals",
         "Yes, on the Merneptah stele",
-        "No, there is none",
-        "Only of the plagues"
+        "Only of the plagues",
+        "No, there is none"
       ],
-      "answer": 2,
+      "answer": 3,
       "reveal": [
         {
           "id": "p-evidence-r",
@@ -1134,11 +1134,11 @@
       "prompt": "What name does God give from the bush?",
       "options": [
         "The Most High",
-        "I AM WHO I AM",
         "The God of Egypt",
+        "I AM WHO I AM",
         "The Lord of Hosts"
       ],
-      "answer": 1,
+      "answer": 2,
       "reason": [
         {
           "id": "rb-name-r",
@@ -1163,11 +1163,11 @@
       "prompt": "Why does the last plague pass over the Israelites' houses?",
       "options": [
         "They leave Egypt first",
-        "The houses are marked with blood",
         "Moses prays all night",
+        "The houses are marked with blood",
         "They live in Goshen"
       ],
-      "answer": 1,
+      "answer": 2,
       "reason": [
         {
           "id": "rb-blood-r",
@@ -1192,11 +1192,11 @@
       "prompt": "In Exodus 14, what drives the sea back?",
       "options": [
         "An earthquake",
-        "A strong east wind all night",
         "A low tide",
+        "A strong east wind all night",
         "Moses' staff alone"
       ],
-      "answer": 1,
+      "answer": 2,
       "reason": [
         {
           "id": "rb-wind-r",
@@ -1223,11 +1223,11 @@
       "prompt": "What is missing from the oldest telling of the sea, the Song in Exodus 15?",
       "options": [
         "Pharaoh's army",
-        "Any mention of crossing on dry land",
         "Wind",
-        "The sea"
+        "The sea",
+        "Any mention of crossing on dry land"
       ],
-      "answer": 1,
+      "answer": 3,
       "reason": [
         {
           "see": "sea-1"

@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": 1,
+  "id": "ruth",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Ruth",
+  "summary": "Follow Ruth the Moabite from her vow to Naomi to the birth of King David's grandfather, then see why a love story about a foreigner may have been a quiet argument about who belongs to Israel.",
+  "minutes": 25,
+  "goals": [
+    "Retell the seven beats of the story of Ruth in order",
+    "Explain what a kinsman-redeemer (goel) was expected to do",
+    "Say why Ruth being a Moabite matters, and how the book's ending makes the point"
+  ],
+  "sources": [
+    "web-ruth",
+    "yale-ot-23",
+    "yale-ot-24",
+    "bp-ruth"
+  ],
+  "predict": [
+    {
+      "id": "p-from",
+      "prompt": "Where is Ruth from?",
+      "options": [
+        "Bethlehem",
+        "Egypt",
+        "Babylon",
+        "Moab"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-from-r",
+          "kind": "text",
+          "text": "She is one of the \"women of Moab\", and the book keeps calling her \"Ruth the Moabitess\".",
+          "cite": [
+            {
+              "src": "web-ruth",
+              "at": "1:4; 1:22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-grandson",
+      "prompt": "Which famous person is Ruth's great-grandson?",
+      "options": [
+        "Moses",
+        "Solomon",
+        "Samuel",
+        "King David"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-grandson-r",
+          "kind": "text",
+          "text": "\"They named him Obed. He is the father of Jesse, the father of David.\"",
+          "cite": [
+            {
+              "src": "web-ruth",
+              "at": "4:17"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "text",
+            "text": "The story is set \"in the days when the judges judged\", between Joshua and the first kings.",
+            "cite": [
+              {
+                "src": "web-ruth",
+                "at": "1:1"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "It was written later than that setting; whether before or after the exile is not certain.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "ruth-date"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-ruth",
+        "textLabel": "World English Bible, Ruth 1 to 4, selected verses",
+        "beats": [
+          {
+            "id": "moab",
+            "name": "Famine and loss in Moab",
+            "range": "1:1 to 1:5",
+            "verses": [
+              {
+                "at": "1:1",
+                "text": "1:1 In the days when the judges judged, there was a famine in the land. A certain man of Bethlehem Judah went to live in the country of Moab, he, and his wife, and his two sons."
+              },
+              {
+                "at": "1:2",
+                "text": "1:2 The name of the man was Elimelech, and the name of his wife Naomi. The names of his two sons were Mahlon and Chilion, Ephrathites of Bethlehem Judah. They came into the country of Moab, and lived there."
+              },
+              {
+                "at": "1:3",
+                "text": "1:3 Elimelech, Naomi’s husband, died; and she was left with her two sons."
+              },
+              {
+                "at": "1:4",
+                "text": "1:4 They took for themselves wives of the women of Moab. The name of the one was Orpah, and the name of the other was Ruth. They lived there about ten years."
+              },
+              {
+                "at": "1:5",
+                "text": "1:5 Mahlon and Chilion both died, and the woman was bereaved of her two children and of her husband."
+              }
+            ],
+            "summary": {
+              "id": "beat-moab",
+              "kind": "text",
+              "text": "In the days of the judges, a Bethlehem family flees famine to Moab. The sons marry Moabite women, Orpah and Ruth; then the father and both sons die, leaving Naomi alone.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "1:1; 1:4; 1:5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "vow",
+            "name": "\"Where you go, I will go\"",
+            "range": "1:8 to 1:18",
+            "verses": [
+              {
+                "at": "1:8",
+                "text": "1:8 Naomi said to her two daughters-in-law, “Go, return each of you to her mother’s house. May Yahweh deal kindly with you, as you have dealt with the dead, and with me."
+              },
+              {
+                "at": "1:14",
+                "text": "1:14 They lifted up their voices, and wept again; then Orpah kissed her mother-in-law, but Ruth joined with her."
+              },
+              {
+                "at": "1:15",
+                "text": "1:15 She said, “Behold, your sister-in-law has gone back to her people, and to her god. Follow your sister-in-law.”"
+              },
+              {
+                "at": "1:16",
+                "text": "1:16 Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God."
+              },
+              {
+                "at": "1:17",
+                "text": "1:17 Where you die, I will die, and there I will be buried. May Yahweh do so to me, and more also, if anything but death parts you and me.”"
+              },
+              {
+                "at": "1:18",
+                "text": "1:18 When she saw that she was determined to go with her, she stopped urging her."
+              }
+            ],
+            "summary": {
+              "id": "beat-vow",
+              "kind": "text",
+              "text": "Naomi tells her daughters-in-law to go home. Orpah kisses her goodbye, but Ruth clings to her: \"Your people will be my people, and your God my God.\"",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "1:8; 1:14; 1:16; 1:17"
+                }
+              ]
+            }
+          },
+          {
+            "id": "empty",
+            "name": "\"Call me Mara\"",
+            "range": "1:19 to 1:22",
+            "verses": [
+              {
+                "at": "1:19",
+                "text": "1:19 So they both went until they came to Bethlehem. When they had come to Bethlehem, all the city was excited about them, and they asked, “Is this Naomi?”"
+              },
+              {
+                "at": "1:20",
+                "text": "1:20 She said to them, “Don’t call me Naomi. Call me Mara; for the Almighty has dealt very bitterly with me."
+              },
+              {
+                "at": "1:21",
+                "text": "1:21 I went out full, and Yahweh has brought me home again empty. Why do you call me Naomi, since Yahweh has testified against me, and the Almighty has afflicted me?”"
+              },
+              {
+                "at": "1:22",
+                "text": "1:22 So Naomi returned, and Ruth the Moabitess, her daughter-in-law, with her, who returned out of the country of Moab. They came to Bethlehem in the beginning of barley harvest."
+              }
+            ],
+            "summary": {
+              "id": "beat-empty",
+              "kind": "text",
+              "text": "Back in Bethlehem at the start of the barley harvest, Naomi says, \"I went out full, and Yahweh has brought me home again empty.\"",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "1:20; 1:21; 1:22"
+                }
+              ]
+            }
+          },
+          {
+            "id": "field",
+            "name": "In Boaz's field",
+            "range": "2:1 to 2:20",
+            "verses": [
+              {
+                "at": "2:1",
+                "text": "2:1 Naomi had a relative of her husband’s, a mighty man of wealth, of the family of Elimelech, and his name was Boaz."
+              },
+              {
+                "at": "2:2",
+                "text": "2:2 Ruth the Moabitess said to Naomi, “Let me now go to the field, and glean among the ears of grain after him in whose sight I find favor.” She said to her, “Go, my daughter.”"
+              },
+              {
+                "at": "2:3",
+                "text": "2:3 She went, and came and gleaned in the field after the reapers; and she happened to come to the portion of the field belonging to Boaz, who was of the family of Elimelech."
+              },
+              {
+                "at": "2:8",
+                "text": "2:8 Then Boaz said to Ruth, “Listen, my daughter. Don’t go to glean in another field, and don’t go from here, but stay here close to my maidens."
+              },
+              {
+                "at": "2:9",
+                "text": "2:9 Let your eyes be on the field that they reap, and go after them. Haven’t I commanded the young men not to touch you? When you are thirsty, go to the vessels, and drink from that which the young men have drawn.”"
+              },
+              {
+                "at": "2:10",
+                "text": "2:10 Then she fell on her face, and bowed herself to the ground, and said to him, “Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?”"
+              },
+              {
+                "at": "2:11",
+                "text": "2:11 Boaz answered her, “I have been told all about what you have done for your mother-in-law since the death of your husband, and how you have left your father and your mother, and the land of your birth, and have come to a people that you didn’t know before."
+              },
+              {
+                "at": "2:12",
+                "text": "2:12 May Yahweh repay your work, and a full reward be given to you from Yahweh, the God of Israel, under whose wings you have come to take refuge.”"
+              },
+              {
+                "at": "2:19",
+                "text": "2:19 Her mother-in-law said to her, “Where have you gleaned today? Where have you worked? Blessed be he who noticed you.” She told her mother-in-law with whom she had worked, “The man’s name with whom I worked today is Boaz.”"
+              },
+              {
+                "at": "2:20",
+                "text": "2:20 Naomi said to her daughter-in-law, “May he be blessed by Yahweh, who has not abandoned his kindness to the living and to the dead.” Naomi said to her, “The man is a close relative to us, one of our near kinsmen.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-field",
+              "kind": "text",
+              "text": "Ruth gleans behind the reapers and happens on the field of Boaz, a wealthy relative. He protects her and blesses her for what she has done for Naomi. Naomi realizes he is one of their near kinsmen.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "2:1; 2:3; 2:9; 2:12; 2:20"
+                }
+              ]
+            }
+          },
+          {
+            "id": "floor",
+            "name": "At the threshing floor",
+            "range": "3:1 to 3:13",
+            "verses": [
+              {
+                "at": "3:1",
+                "text": "3:1 Naomi her mother-in-law said to her, “My daughter, shall I not seek rest for you, that it may be well with you?"
+              },
+              {
+                "at": "3:2",
+                "text": "3:2 Now isn’t Boaz our kinsman, with whose maidens you were? Behold, he will be winnowing barley tonight on the threshing floor."
+              },
+              {
+                "at": "3:3",
+                "text": "3:3 Therefore wash yourself, anoint yourself, get dressed, and go down to the threshing floor, but don’t make yourself known to the man until he has finished eating and drinking."
+              },
+              {
+                "at": "3:4",
+                "text": "3:4 It shall be, when he lies down, that you shall note the place where he is lying. Then you shall go in, uncover his feet, and lay down. Then he will tell you what to do.”"
+              },
+              {
+                "at": "3:7",
+                "text": "3:7 When Boaz had eaten and drunk, and his heart was merry, he went to lie down at the end of the heap of grain. She came softly, uncovered his feet, and laid down."
+              },
+              {
+                "at": "3:8",
+                "text": "3:8 At midnight, the man was startled and turned himself; and behold, a woman lay at his feet."
+              },
+              {
+                "at": "3:9",
+                "text": "3:9 He said, “Who are you?” She answered, “I am Ruth your servant. Therefore spread the corner of your garment over your servant; for you are a near kinsman.”"
+              },
+              {
+                "at": "3:10",
+                "text": "3:10 He said, “You are blessed by Yahweh, my daughter. You have shown more kindness in the latter end than at the beginning, because you didn’t follow young men, whether poor or rich."
+              },
+              {
+                "at": "3:11",
+                "text": "3:11 Now, my daughter, don’t be afraid. I will do to you all that you say; for all the city of my people knows that you are a worthy woman."
+              },
+              {
+                "at": "3:12",
+                "text": "3:12 Now it is true that I am a near kinsman. However, there is a kinsman nearer than I."
+              },
+              {
+                "at": "3:13",
+                "text": "3:13 Stay this night, and in the morning, if he will perform for you the part of a kinsman, good. Let him do the kinsman’s duty. But if he will not do the duty of a kinsman for you, then I will do the duty of a kinsman for you, as Yahweh lives. Lie down until the morning.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-floor",
+              "kind": "text",
+              "text": "Following Naomi's plan, Ruth lies at Boaz's feet at night and asks him to spread his garment over her, \"for you are a near kinsman\". He agrees, but a nearer kinsman has the first right.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "3:3; 3:4; 3:9; 3:11; 3:12"
+                }
+              ]
+            }
+          },
+          {
+            "id": "gate",
+            "name": "At the town gate",
+            "range": "4:1 to 4:10",
+            "verses": [
+              {
+                "at": "4:1",
+                "text": "4:1 Now Boaz went up to the gate, and sat down there. Behold, the near kinsman of whom Boaz spoke came by. He said to him, “Come over here, friend, and sit down!” He came over, and sat down."
+              },
+              {
+                "at": "4:5",
+                "text": "4:5 Then Boaz said, “On the day you buy the field from the hand of Naomi, you must buy it also from Ruth the Moabitess, the wife of the dead, to raise up the name of the dead on his inheritance.”"
+              },
+              {
+                "at": "4:6",
+                "text": "4:6 The near kinsman said, “I can’t redeem it for myself, lest I endanger my own inheritance. Take my right of redemption for yourself; for I can’t redeem it.”"
+              },
+              {
+                "at": "4:9",
+                "text": "4:9 Boaz said to the elders, and to all the people, “You are witnesses today, that I have bought all that was Elimelech’s, and all that was Chilion’s and Mahlon’s, from the hand of Naomi."
+              },
+              {
+                "at": "4:10",
+                "text": "4:10 Moreover Ruth the Moabitess, the wife of Mahlon, I have purchased to be my wife, to raise up the name of the dead on his inheritance, that the name of the dead may not be cut off from among his brothers, and from the gate of his place. You are witnesses today.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-gate",
+              "kind": "text",
+              "text": "Before the elders, the nearer kinsman gives up his right. Boaz buys Elimelech's land and takes Ruth as his wife, to keep the dead man's name alive.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "4:1; 4:6; 4:9; 4:10"
+                }
+              ]
+            }
+          },
+          {
+            "id": "obed",
+            "name": "A son for Naomi",
+            "range": "4:13 to 4:17",
+            "verses": [
+              {
+                "at": "4:13",
+                "text": "4:13 So Boaz took Ruth, and she became his wife; and he went in to her, and Yahweh enabled her to conceive, and she bore a son."
+              },
+              {
+                "at": "4:14",
+                "text": "4:14 The women said to Naomi, “Blessed be Yahweh, who has not left you today without a near kinsman. Let his name be famous in Israel."
+              },
+              {
+                "at": "4:15",
+                "text": "4:15 He shall be to you a restorer of life, and sustain you in your old age, for your daughter-in-law, who loves you, who is better to you than seven sons, has given birth to him.”"
+              },
+              {
+                "at": "4:16",
+                "text": "4:16 Naomi took the child, and laid him in her bosom, and became nurse to it."
+              },
+              {
+                "at": "4:17",
+                "text": "4:17 The women, her neighbors, gave him a name, saying, “A son is born to Naomi”. They named him Obed. He is the father of Jesse, the father of David."
+              }
+            ],
+            "summary": {
+              "id": "beat-obed",
+              "kind": "text",
+              "text": "Ruth bears a son, Obed. The women say she is better to Naomi than seven sons. Obed is the father of Jesse, the father of David.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "4:13; 4:15; 4:17"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Ruth",
+            "role": "The Moabite daughter-in-law",
+            "claim": {
+              "id": "cast-ruth",
+              "kind": "text",
+              "text": "Chooses Naomi's people and God, and is called \"a worthy woman\" by all the town.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "1:16; 3:11"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Naomi",
+            "role": "The widow who comes home",
+            "claim": {
+              "id": "cast-naomi",
+              "kind": "text",
+              "text": "Loses husband and sons in Moab and asks to be called Mara, \"bitter\"; she plans Ruth's visit to Boaz.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "1:20; 3:3"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Boaz",
+            "role": "The kinsman",
+            "claim": {
+              "id": "cast-boaz",
+              "kind": "text",
+              "text": "\"A mighty man of wealth\" of Elimelech's family, who protects Ruth in his field and marries her.",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "2:1; 4:10"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Orpah",
+            "role": "The one who turns back",
+            "claim": {
+              "id": "cast-orpah",
+              "kind": "text",
+              "text": "Kisses Naomi goodbye and goes back \"to her people, and to her god\".",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "1:14; 1:15"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The nearer kinsman",
+            "role": "The one who declines",
+            "claim": {
+              "id": "cast-kinsman",
+              "kind": "text",
+              "text": "\"I can't redeem it for myself, lest I endanger my own inheritance.\"",
+              "cite": [
+                {
+                  "src": "web-ruth",
+                  "at": "4:6"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "goel",
+      "block": "Claims",
+      "props": {
+        "heading": "What a kinsman-redeemer does",
+        "claims": [
+          {
+            "id": "goel-1",
+            "kind": "context",
+            "text": "Boaz is a goel, a \"redeemer\": a close relative with legal duties toward his kin.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "goel"
+              }
+            ]
+          },
+          {
+            "id": "goel-2",
+            "kind": "context",
+            "text": "A goel buys back a relative, or a relative's land, sold through poverty; marries a childless widow to raise a son in the dead man's name; and avenges a kinsman's blood.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "goel"
+              }
+            ]
+          },
+          {
+            "id": "goel-3",
+            "kind": "text",
+            "text": "Boaz does both of the first two at the gate: he buys Elimelech's land and marries Ruth \"to raise up the name of the dead on his inheritance\".",
+            "cite": [
+              {
+                "src": "web-ruth",
+                "at": "4:9; 4:10"
+              }
+            ]
+          },
+          {
+            "id": "goel-4",
+            "kind": "context",
+            "text": "Ruth's request that he spread his garment over her is a formal act of protection and of marriage.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "threshing-floor"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "names",
+      "block": "Compare",
+      "props": {
+        "heading": "Full and empty",
+        "a": {
+          "label": "Ruth 1:21",
+          "quote": {
+            "text": "I went out full, and Yahweh has brought me home again empty. Why do you call me Naomi, since Yahweh has testified against me, and the Almighty has afflicted me?”",
+            "src": "web-ruth",
+            "at": "1:21"
+          }
+        },
+        "b": {
+          "label": "Ruth 4:15",
+          "quote": {
+            "text": "He shall be to you a restorer of life, and sustain you in your old age, for your daughter-in-law, who loves you, who is better to you than seven sons, has given birth to him.”",
+            "src": "web-ruth",
+            "at": "4:15"
+          }
+        },
+        "claims": [
+          {
+            "id": "nm-1",
+            "kind": "text",
+            "text": "Naomi comes home \"empty\" and asks to be called Mara. At the end, the women call the baby a \"restorer of life\" for her.",
+            "cite": [
+              {
+                "src": "web-ruth",
+                "at": "1:20; 1:21; 4:15"
+              }
+            ]
+          },
+          {
+            "id": "nm-2",
+            "kind": "context",
+            "text": "Hayes notes that the names are symbolic: Naomi's sons are named, in effect, Sickness and Death, and Orpah's name means the back of the neck, because she turns back.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "names"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "belong",
+      "block": "Sorter",
+      "props": {
+        "heading": "Who can belong to Israel?",
+        "prompt": "Hayes reads Ruth against older laws and a later ban. Sort each statement by where it comes from.",
+        "columns": [
+          "The Torah",
+          "Ezra and Nehemiah",
+          "The book of Ruth"
+        ],
+        "items": [
+          {
+            "id": "moab-law",
+            "text": "Moabites are barred from the congregation (Deuteronomy 23)",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "bl-moab",
+                "kind": "context",
+                "text": "Deuteronomy 23 bars Moabites and Ammonites from the congregation, after their ill-treatment of the Israelites on the way to the land.",
+                "cite": [
+                  {
+                    "src": "yale-ot-23",
+                    "at": "moab"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "seed",
+            "text": "A ban on intermarriage, and Israelite identity by birth alone",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "bl-seed",
+                "kind": "context",
+                "text": "After the exile, Ezra and Nehemiah promoted a ban on intermarriage and a purely genealogical definition of who is an Israelite.",
+                "cite": [
+                  {
+                    "src": "yale-ot-23",
+                    "at": "ruth-foreigner"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "choice",
+            "text": "A foreign woman joins Israel by choice: \"your God my God\"",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "bl-choice",
+                "kind": "text",
+                "text": "\"Your people will be my people, and your God my God.\"",
+                "cite": [
+                  {
+                    "src": "web-ruth",
+                    "at": "1:16"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "king",
+            "text": "Israel's greatest king descends from a Moabite",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "bl-king",
+                "kind": "text",
+                "text": "Obed \"is the father of Jesse, the father of David\".",
+                "cite": [
+                  {
+                    "src": "web-ruth",
+                    "at": "4:17"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "bl-note",
+          "kind": "context",
+          "text": "Hayes reads the book as standing against Ezra's ban and his purely genealogical idea of who is an Israelite.",
+          "cite": [
+            {
+              "src": "yale-ot-23",
+              "at": "ruth-foreigner"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "why",
+      "block": "Claims",
+      "props": {
+        "heading": "Why a Moabite?",
+        "claims": [
+          {
+            "id": "why-1",
+            "kind": "context",
+            "text": "To an Israelite hearer, Moab was a hostile neighbour, barred from the congregation in Deuteronomy 23 and mocked in a degrading story of its origin in Genesis.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "moab"
+              }
+            ]
+          },
+          {
+            "id": "why-2",
+            "kind": "text",
+            "text": "Ruth herself asks Boaz why he notices her, \"since I am a foreigner\".",
+            "cite": [
+              {
+                "src": "web-ruth",
+                "at": "2:10"
+              }
+            ]
+          },
+          {
+            "id": "why-3",
+            "kind": "context",
+            "text": "The punchline is David's family tree: the great-grandson of \"a Moabitess no less\".",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "david-ancestor"
+              }
+            ]
+          },
+          {
+            "id": "why-4",
+            "kind": "context",
+            "text": "Ruth is praised as a model of hesed, steadfast love and loyalty, for standing by a widow she owed nothing.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "hesed"
+              }
+            ]
+          },
+          {
+            "id": "why-5",
+            "kind": "context",
+            "text": "Hayes groups Ruth with Jonah as books that remind Jews of \"the universal providence of their God\".",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "ruth-jonah-universal"
+              }
+            ]
+          },
+          {
+            "id": "why-6",
+            "kind": "context",
+            "text": "Later Judaism allowed converts, and Ruth \"features prominently in the Jewish conversion ceremony to this day\".",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "conversion"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-ruth",
+        "title": "BibleProject: Ruth",
+        "length": "7:12",
+        "what": "An overview of the book of Ruth."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rut-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven beats in order.",
+      "options": [
+        "At the threshing floor",
+        "A son for Naomi",
+        "\"Where you go, I will go\"",
+        "At the town gate",
+        "Famine and loss in Moab",
+        "In Boaz's field",
+        "\"Call me Mara\""
+      ],
+      "answer": [
+        4,
+        2,
+        6,
+        5,
+        0,
+        3,
+        1
+      ],
+      "reason": [
+        {
+          "see": "beat-moab"
+        },
+        {
+          "see": "beat-vow"
+        },
+        {
+          "see": "beat-empty"
+        },
+        {
+          "see": "beat-field"
+        },
+        {
+          "see": "beat-floor"
+        },
+        {
+          "see": "beat-gate"
+        },
+        {
+          "see": "beat-obed"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "rut-rb-orpah",
+      "form": "choice",
+      "prompt": "What does Orpah do when Naomi urges them to go home?",
+      "options": [
+        "Stays with Naomi",
+        "Marries Boaz",
+        "Goes to Egypt",
+        "Kisses Naomi and goes back to her people"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "cast-orpah"
+        }
+      ],
+      "spot": {
+        "block": "cast"
+      }
+    },
+    {
+      "id": "rut-rb-glean",
+      "form": "choice",
+      "prompt": "How does Ruth find food in Bethlehem?",
+      "options": [
+        "Gleans grain behind the reapers",
+        "Buys it at the gate",
+        "Boaz's servants bring it",
+        "Naomi's land feeds them"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "id": "rb-glean-r",
+          "kind": "text",
+          "text": "She gleaned in the field after the reapers.",
+          "cite": [
+            {
+              "src": "web-ruth",
+              "at": "2:3"
+            }
+          ]
+        },
+        {
+          "id": "rb-glean-x",
+          "kind": "context",
+          "text": "The Torah says fallen sheaves must be left for the poor to collect.",
+          "cite": [
+            {
+              "src": "yale-ot-23",
+              "at": "gleaning"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "field"
+      }
+    },
+    {
+      "id": "rut-rb-nearer",
+      "form": "choice",
+      "prompt": "Why can't Boaz marry Ruth at once?",
+      "options": [
+        "She is a foreigner",
+        "Naomi objects",
+        "A nearer kinsman has the first right",
+        "He is already married"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "cast-kinsman"
+        },
+        {
+          "id": "rb-nearer-r",
+          "kind": "text",
+          "text": "\"There is a kinsman nearer than I.\"",
+          "cite": [
+            {
+              "src": "web-ruth",
+              "at": "3:12"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "floor"
+      }
+    },
+    {
+      "id": "rut-rb-obed",
+      "form": "choice",
+      "prompt": "What is the name of Ruth's son?",
+      "options": [
+        "Obed",
+        "Jesse",
+        "Mahlon",
+        "David"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "beat-obed"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "obed"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "rut-q-goel",
+      "form": "choice",
+      "prompt": "Which is one duty of a kinsman-redeemer (goel)?",
+      "options": [
+        "To marry a childless widow and raise a son in the dead man's name",
+        "To serve as a priest",
+        "To lead the army",
+        "To collect taxes"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "goel-2"
+        }
+      ],
+      "spot": {
+        "block": "goel"
+      }
+    },
+    {
+      "id": "rut-q-moab",
+      "form": "choice",
+      "prompt": "Why would an Israelite hearer be startled that the sons marry Moabite women?",
+      "options": [
+        "Moab was far away",
+        "Moabites spoke another language",
+        "Moab had no famine",
+        "Moab was a hostile neighbour, barred from the congregation by the Torah"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "why-1"
+        }
+      ],
+      "spot": {
+        "block": "why"
+      }
+    },
+    {
+      "id": "rut-q-ezra",
+      "form": "choice",
+      "prompt": "Hayes reads Ruth as a quiet argument against what?",
+      "options": [
+        "The building of the Temple",
+        "Kingship",
+        "The law of gleaning",
+        "Ezra's ban on intermarriage and a purely genealogical idea of who belongs"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "bl-note"
+        },
+        {
+          "see": "bl-seed"
+        }
+      ],
+      "spot": {
+        "block": "belong"
+      }
+    },
+    {
+      "id": "rut-q-hesed",
+      "form": "choice",
+      "prompt": "What quality is Ruth praised for?",
+      "options": [
+        "Wisdom",
+        "Beauty",
+        "Hesed: steadfast love and loyalty",
+        "Courage in battle"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "why-4"
+        }
+      ],
+      "spot": {
+        "block": "why"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Ruth, and say why it matters that she is a Moabite.",
+    "checklist": [
+      "I told Ruth's vow, the gleaning, the threshing floor, the gate and the birth of Obed",
+      "I said Ruth is a Moabite, and that the book ends by making her David's great-grandmother"
+    ],
+    "keyPoints": [
+      "beat-vow",
+      "beat-field",
+      "beat-floor",
+      "beat-gate",
+      "beat-obed",
+      "why-3"
+    ]
+  },
+  "review": {
+    "use": [
+      "rut-rb-beats",
+      "rut-rb-orpah",
+      "rut-rb-glean",
+      "rut-rb-nearer",
+      "rut-rb-obed",
+      "rut-q-goel",
+      "rut-q-moab",
+      "rut-q-ezra",
+      "rut-q-hesed"
+    ],
+    "extra": [
+      {
+        "id": "rut-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Ruth from memory, from Moab to the birth of Obed.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-moab"
+          },
+          {
+            "see": "beat-vow"
+          },
+          {
+            "see": "beat-empty"
+          },
+          {
+            "see": "beat-field"
+          },
+          {
+            "see": "beat-floor"
+          },
+          {
+            "see": "beat-gate"
+          },
+          {
+            "see": "beat-obed"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

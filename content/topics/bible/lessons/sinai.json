@@ -24,11 +24,11 @@
       "prompt": "How does God begin, before the first commandment?",
       "options": [
         "\"Hear, O Israel\"",
-        "\"I am Yahweh your God, who brought you out of the land of Egypt\"",
         "\"In the beginning\"",
-        "\"Thou shalt\""
+        "\"Thou shalt\"",
+        "\"I am Yahweh your God, who brought you out of the land of Egypt\""
       ],
-      "answer": 1,
+      "answer": 3,
       "reveal": [
         {
           "id": "p-first-r",
@@ -48,11 +48,11 @@
       "prompt": "Who makes the golden calf?",
       "options": [
         "Moses",
-        "Aaron",
         "Pharaoh's magicians",
-        "Miriam"
+        "Miriam",
+        "Aaron"
       ],
-      "answer": 1,
+      "answer": 3,
       "reveal": [
         {
           "id": "p-calf-r",
@@ -952,11 +952,11 @@
       "prompt": "When does Israel reach Sinai?",
       "options": [
         "Forty days after leaving Egypt",
-        "In the third month after leaving Egypt",
         "After forty years",
-        "On the night of Passover"
+        "On the night of Passover",
+        "In the third month after leaving Egypt"
       ],
-      "answer": 1,
+      "answer": 3,
       "reason": [
         {
           "id": "rb-month-r",
@@ -1089,11 +1089,11 @@
       "prompt": "What kind of ancient document does Levenson compare the covenant to?",
       "options": [
         "A marriage contract",
-        "A treaty between a great king and a vassal",
         "A royal birth record",
-        "A trade agreement between equals"
+        "A trade agreement between equals",
+        "A treaty between a great king and a vassal"
       ],
-      "answer": 1,
+      "answer": 3,
       "reason": [
         {
           "see": "tr-1"
@@ -1109,11 +1109,11 @@
       "prompt": "Read as a treaty term, what does \"no other gods before me\" ask of Israel?",
       "options": [
         "To believe no other god exists",
-        "To serve Yahweh alone, as a vassal serves one lord",
         "To destroy other temples",
-        "To stop all sacrifices"
+        "To stop all sacrifices",
+        "To serve Yahweh alone, as a vassal serves one lord"
       ],
-      "answer": 1,
+      "answer": 3,
       "reason": [
         {
           "see": "pa-nogods"
@@ -1130,11 +1130,11 @@
       "prompt": "What do the people say over the golden calf?",
       "options": [
         "\"This is Baal\"",
-        "\"These are your gods, Israel, which brought you up out of the land of Egypt\"",
         "\"Let us return to Egypt\"",
+        "\"These are your gods, Israel, which brought you up out of the land of Egypt\"",
         "\"Moses is dead\""
       ],
-      "answer": 1,
+      "answer": 2,
       "reason": [
         {
           "see": "cf-2"

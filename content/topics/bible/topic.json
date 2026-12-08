@@ -698,6 +698,97 @@
       "limits": "A link only. The video was not watched, and no lesson statement rests on it.",
       "notesFile": "notes/bp-acts1.md",
       "notesHash": "4216ff3d4b9c5359"
+    },
+    {
+      "id": "web-ruth",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Ruth 1 to 4, selected verses",
+      "url": "https://bible-api.com/ruth+1?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the story of Ruth",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-ruth.md",
+      "notesHash": "2edad4990726b9b8"
+    },
+    {
+      "id": "yale-ot-13",
+      "publisher": "Open Yale Courses (Yale University)",
+      "title": "The Deuteronomistic History: Prophets and Kings (1 and 2 Samuel) (lecture 13 transcript)",
+      "author": "Christine Hayes",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-13",
+      "kind": "scholar",
+      "usedFor": "David's introductions, the doubled Goliath story, and whether David was real",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/yale-ot-13.md",
+      "notesHash": "d9d9871c5da26759"
+    },
+    {
+      "id": "yale-ot-15",
+      "publisher": "Open Yale Courses (Yale University)",
+      "title": "Hebrew Prophecy: The Non-Literary Prophets (lecture 15 transcript)",
+      "author": "Christine Hayes",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-15",
+      "kind": "scholar",
+      "usedFor": "Elijah, Mount Carmel and Horeb",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/yale-ot-15.md",
+      "notesHash": "90a62478c15cb611"
+    },
+    {
+      "id": "yale-ot-23",
+      "publisher": "Open Yale Courses (Yale University)",
+      "title": "Visions of the End: Daniel and Apocalyptic Literature (lecture 23 transcript)",
+      "author": "Christine Hayes",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-23",
+      "kind": "scholar",
+      "usedFor": "Ruth, and Daniel's court stories and date",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/yale-ot-23.md",
+      "notesHash": "a17634316290895a"
+    },
+    {
+      "id": "yale-ot-24",
+      "publisher": "Open Yale Courses (Yale University)",
+      "title": "Alternative Visions: Esther, Ruth, and Jonah (lecture 24 transcript)",
+      "author": "Christine Hayes",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-24",
+      "kind": "scholar",
+      "usedFor": "Esther and Jonah",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/yale-ot-24.md",
+      "notesHash": "04b7381c95b401de"
+    },
+    {
+      "id": "web-goliath",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "1 Samuel 16 and 17, selected verses",
+      "url": "https://bible-api.com/1+samuel+17?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the David and Goliath story",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-goliath.md",
+      "notesHash": "a691dc66022c511b"
+    },
+    {
+      "id": "web-2sam21",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "2 Samuel 21:19",
+      "url": "https://bible-api.com/2+samuel+21?translation=web",
+      "kind": "primary",
+      "usedFor": "The second account of Goliath's death",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only verse 19 is used.",
+      "notesFile": "notes/web-2sam21.md",
+      "notesHash": "2f851bd0032de292"
     }
   ],
   "path": [
@@ -771,7 +862,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "david-goliath",
@@ -780,7 +871,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "six-proverbs",
