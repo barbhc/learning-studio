@@ -438,6 +438,45 @@
       "readInFull": true,
       "notesFile": "notes/brit-jacob.md",
       "notesHash": "f1a42d841a627685"
+    },
+    {
+      "id": "web-joseph",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Genesis 37 to 45, selected verses",
+      "url": "https://bible-api.com/genesis+37?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the Joseph story, in selected verses",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used; chapters 38, 40 and 43 are left out.",
+      "notesFile": "notes/web-joseph.md",
+      "notesHash": "905f65595b5cad11"
+    },
+    {
+      "id": "brit-joseph",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Joseph",
+      "author": "Britannica Editors",
+      "url": "https://www.britannica.com/biography/Joseph-biblical-figure",
+      "kind": "reference",
+      "usedFor": "Joseph's place in Genesis, the Egyptian tale behind it, and how readers sum it up",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/brit-joseph.md",
+      "notesHash": "6eeed4dfb9225df4"
+    },
+    {
+      "id": "yale-ot-7",
+      "publisher": "Open Yale Courses (Yale University)",
+      "title": "Israel in Egypt: Moses and the Beginning of Yahwism (Genesis 37 - Exodus 4) (lecture 7 transcript)",
+      "author": "Christine Hayes",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-7",
+      "kind": "scholar",
+      "usedFor": "The Joseph story, the evidence for an exodus, Moses' birth and the burning bush",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/yale-ot-7.md",
+      "notesHash": "30c8f3a2feb6c931"
     }
   ],
   "path": [
@@ -466,7 +505,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "ready"
+      "stage": "drafted"
     },
     {
       "lessonId": "jacob-and-esau",
@@ -475,7 +514,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "ready"
+      "stage": "drafted"
     },
     {
       "lessonId": "joseph",
@@ -484,7 +523,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "moses-exodus",

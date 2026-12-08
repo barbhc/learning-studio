@@ -1,4 +1,4 @@
-import { useContext, useState } from "react";
+import { useContext, useEffect, useRef, useState } from "react";
 import type { Block, Quote } from "../../core/schemas.ts";
 import type { PathView, SorterView } from "../../core/view.ts";
 import type { Action } from "../api.ts";
@@ -40,13 +40,21 @@ function QuoteView({ label, quote }: { label: string; quote: Quote }) {
 export function PathStrip({ path, heading }: { path: PathView; heading?: string | undefined }) {
   const onPath = path.filter((p) => p.onPath);
   const here = onPath.findIndex((p) => p.here);
+  // A long path scrolls sideways; start with the current story in view, not the first.
+  const stops = useRef<HTMLOListElement>(null);
+  useEffect(() => {
+    const ol = stops.current;
+    const cur = ol?.querySelector<HTMLElement>(".here");
+    if (ol && cur && ol.scrollWidth > ol.clientWidth)
+      ol.scrollLeft += cur.getBoundingClientRect().left - ol.getBoundingClientRect().left - (ol.clientWidth - cur.offsetWidth) / 2;
+  }, [here]);
   return (
     <nav className="path-strip" data-anchor="path" aria-label={heading ?? "Your place on the path"}>
       <p className="micro">
         {heading ?? "The path"}
         {here >= 0 ? ` · story ${here + 1} of ${onPath.length} written so far` : ""}
       </p>
-      <ol className="path-stops">
+      <ol className="path-stops" ref={stops}>
         {onPath.map((p, i) => (
           <li key={p.lessonId} className={`path-stop ${p.here ? "here" : ""} ${p.finished ? "done" : ""}`} aria-current={p.here ? "step" : undefined}>
             <span className="n">{i + 1}</span>
