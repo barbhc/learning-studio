@@ -3,7 +3,7 @@
   "id": "bible",
   "title": "Bible story path",
   "summary": "The best-known stories of both Testaments, with deep dives into single books along the way.",
-  "planRev": 1,
+  "planRev": 2,
   "decisions": [
     {
       "id": "translation",
@@ -362,6 +362,82 @@
       "readInFull": true,
       "notesFile": "notes/ross.md",
       "notesHash": "7567e28f2d8eb503"
+    },
+    {
+      "id": "web-abraham",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Genesis 11:27 to 12:20 and 22:1 to 19",
+      "url": "https://bible-api.com/genesis+12?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of Abram's call and journey, and of the binding of Isaac",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-abraham.md",
+      "notesHash": "338895a086b765c1"
+    },
+    {
+      "id": "brit-abraham",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Abraham",
+      "author": "Britannica Editors",
+      "url": "https://www.britannica.com/biography/Abraham",
+      "kind": "reference",
+      "usedFor": "Ur and Harran, Abraham in the three faiths, and the Mari tablets",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/brit-abraham.md",
+      "notesHash": "7b57e6d7e072ff8c"
+    },
+    {
+      "id": "yale-ot-6",
+      "publisher": "Open Yale Courses (Yale University)",
+      "title": "Biblical Narrative: The Stories of the Patriarchs (Genesis 12-36) (lecture 6 transcript)",
+      "author": "Christine Hayes",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-6",
+      "kind": "scholar",
+      "usedFor": "Whether the patriarchal stories are history, the promise and the covenant, Genesis 22, and Jacob the trickster",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/yale-ot-6.md",
+      "notesHash": "2db308390c6563de"
+    },
+    {
+      "id": "bp-gen2",
+      "publisher": "BibleProject",
+      "title": "Genesis 12-50 (overview video)",
+      "url": "https://bibleproject.com/videos/genesis-12-50/",
+      "kind": "video",
+      "usedFor": "A video to watch after the lesson",
+      "retrievedOn": "2026-12-08",
+      "readInFull": false,
+      "limits": "A link only. The video was not watched, and no lesson statement rests on it.",
+      "notesFile": "notes/bp-gen2.md",
+      "notesHash": "8675fae338c1931d"
+    },
+    {
+      "id": "web-jacob",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Genesis 25:19 to 34 and 27:1 to 45",
+      "url": "https://bible-api.com/genesis+25?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the twins' story, verse by verse",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-jacob.md",
+      "notesHash": "8023307baf355cc1"
+    },
+    {
+      "id": "brit-jacob",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Jacob",
+      "author": "Britannica Editors",
+      "url": "https://www.britannica.com/biography/Jacob-Hebrew-patriarch",
+      "kind": "reference",
+      "usedFor": "Jacob's names, Edom, and how Jews, Christians and Muslims have read him",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/brit-jacob.md",
+      "notesHash": "f1a42d841a627685"
     }
   ],
   "path": [
@@ -384,6 +460,69 @@
       "stage": "ready"
     },
     {
+      "lessonId": "abraham",
+      "title": "Abraham: the Call and the Test",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "jacob-and-esau",
+      "title": "Jacob and Esau",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "joseph",
+      "title": "Joseph and His Brothers",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "moses-exodus",
+      "title": "Moses and the Exodus",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "sinai",
+      "title": "Sinai and the Ten Commandments",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "ruth",
+      "title": "Ruth",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "david-goliath",
+      "title": "David and Goliath",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
       "lessonId": "six-proverbs",
       "title": "Six Proverbs, Read Slowly",
       "minutes": 25,
@@ -391,6 +530,132 @@
       "typeReason": "The subject is a text, so the sayings stay in front of you while you work on their words.",
       "onPath": false,
       "stage": "ready"
+    },
+    {
+      "lessonId": "elijah-carmel",
+      "title": "Elijah on Mount Carmel",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "jonah",
+      "title": "Jonah",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "daniel-lions",
+      "title": "Daniel in the Lions' Den",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "esther",
+      "title": "Esther",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "birth-of-jesus",
+      "title": "The Birth of Jesus",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "baptism-of-jesus",
+      "title": "The Baptism of Jesus",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "sermon-on-the-mount",
+      "title": "The Sermon on the Mount",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "good-samaritan",
+      "title": "The Good Samaritan",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "prodigal-son",
+      "title": "The Prodigal Son",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "feeding-5000",
+      "title": "Feeding the Five Thousand",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "last-supper",
+      "title": "The Last Supper",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "crucifixion-empty-tomb",
+      "title": "The Crucifixion and the Empty Tomb",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "pentecost",
+      "title": "Pentecost",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "damascus-road",
+      "title": "Paul on the Damascus Road",
+      "minutes": 30,
+      "type": "story",
+      "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
+      "onPath": true,
+      "stage": "outlined"
     }
   ]
 }
