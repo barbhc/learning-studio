@@ -25,6 +25,7 @@ const PAIRS: [string, string[]][] = [
   ["muted", ["surface", "panel", "tint"]],
   ["accent", ["surface", "panel", "tint"]],
   ["gold", ["surface", "panel"]],
+  ["water", ["surface", "panel"]], // the Updated label of a fact check (B4)
   ["good", ["surface", "panel"]],
   ["bad", ["surface", "panel"]],
   ["on-fill", ["accent-fill"]],

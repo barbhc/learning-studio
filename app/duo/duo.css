@@ -15,6 +15,7 @@ html[data-duo="open"] body:has(.lesson) { overflow: hidden; }
 html[data-duo="open"] .wrap.lesson {
   display: grid;
   grid-template-columns: 50% 50%;
+  max-width: none; /* a book chapter's narrower reading column would pull the fold off the middle */
   height: 100dvh;
   padding: 0;
   gap: 0;

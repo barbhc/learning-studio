@@ -3,11 +3,12 @@
 - Spec: `docs/technical-spec.md`; requirements: `docs/product-requirements.md`. Build one phase at a time and stop for Barb's review.
 - **No made-up content.** Every lesson statement is a Claim with a tag and a citation to a passage in `content/topics/<topic>/notes/<source>.md`. Quotes must be found in the notes. `npm run check:content` enforces this. Never invent a URL. Show Barb the source list before drafting a lesson; lessons open only after she approves every source in the app.
 - The app never writes to the repository. Her record is written only by `server/store.ts` on the Mac and `app/phone/store.ts` on the iPhone.
+- Book topics (B1 to B6): read the book in full before any chapter; chapter lessons never cite the book past their own chapter; see `docs/authoring.md` section 7.
 - Test names start with the requirement id they cover (`it("S8 ...")`); `scripts/check-coverage.ts` lists each phase's ids.
 
 ## Design
 - **Tokens:** `app/styles/tokens.css` is the only source of colours, fonts, sizes and radii. Docs and mockups point here and never copy values.
-- **Rules:** Barb's design-rules skill (contrast 4.5:1 in both themes, 12px floor, 44px targets, no literal white surfaces), full width, Source Serif 4 and IBM Plex Mono, self-hosted.
+- **Rules:** Barb's design-rules skill (contrast 4.5:1 in both themes, 12px floor, 44px targets, no literal white surfaces), full width; text in the system sans (San Francisco on Apple devices, Barb 7 Dec 2026), IBM Plex Mono for labels, Source Serif 4 only for mahjong tile faces.
 - **Check:** `npm run check` runs `python3 scripts/check_design.py --root . --baseline .design-rules-baseline.json` and the token checks; contrast pairs are pinned in `tests/unit/tokens.test.ts`.
 
 ## iPhone app

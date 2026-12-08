@@ -538,6 +538,7 @@ export function createApp(o: AppOptions) {
       const lesson = home.lesson;
       const item = itemView(home.item, reviewSeed(p.itemId, p.entry));
       const explain = item.form === "explain";
+      const recall = item.form === "recall";
       return {
         topicId: p.topicId,
         topicTitle: t.topic.title,
@@ -553,7 +554,7 @@ export function createApp(o: AppOptions) {
         ...(explain
           ? { keyPoints: lesson.explain.keyPoints, firstExplanation: r.topics[p.topicId]?.lessons[lesson.id]?.explanation ?? "" }
           : {}),
-        claims: explain ? withAncestors(lesson.explain.keyPoints, lessonClaims(lesson)) : [],
+        claims: explain ? withAncestors(lesson.explain.keyPoints, lessonClaims(lesson)) : recall ? withAncestors(refIds(item.reason), lessonClaims(lesson)) : [],
       };
     });
     const payload: ReviewSessionPayload = { seq: r.seq, today, cards, moreWaiting: session.moreWaiting, ...(o.trying ? { trying: o.trying } : {}) };
@@ -575,7 +576,8 @@ export function createApp(o: AppOptions) {
     if (!home) throw new HttpError(404, "no such review item");
     const it = home.item;
     let result: "got" | "partly" | "missed" = "missed";
-    if (it.form === "explain") {
+    const marked = it.form === "explain" || it.form === "recall";
+    if (marked) {
       // R6: she marks herself; nothing reads or grades her writing
       if (!b.mark) throw new HttpError(400, "mark it got, partly or missed");
       result = b.mark;
@@ -587,7 +589,7 @@ export function createApp(o: AppOptions) {
       const e = rec.topics[b.topicId]?.review[b.itemId];
       if (!e || e.retired) throw new HttpError(404, "this item is not in review");
       if (e.due > today) throw new HttpError(409, "this item is not due yet");
-      if (it.form !== "explain") {
+      if (!marked) {
         // an exercise is graded against the problem she was shown, which comes from the entry before this answer
         answer = answerFor(it, reviewSeed(b.itemId, e));
         result = isCorrect(answer, b.choice!) ? "got" : "missed";
@@ -604,7 +606,7 @@ export function createApp(o: AppOptions) {
     const payload: ReviewAnswerPayload = {
       seq: r.seq,
       result,
-      ...(it.form === "explain" ? {} : { answer }),
+      ...(marked ? {} : { answer }),
       reason: it.reason,
       claims: withAncestors(refIds(it.reason), lessonClaims(home.lesson)),
       nextDue: saved,
@@ -691,7 +693,9 @@ export function apply(rec: LearnerRecord, today: string, topic: Topic, l: Lesson
       if (!it) throw new HttpError(400, "no such question");
       const answer = answerFor(it, lessonSeed(l.id, it.id));
       if (it.form === "exercise" && typeof a.choice !== "number") throw new HttpError(400, "an exercise takes one number");
-      const correct = isCorrect(answer, a.choice);
+      // a recall item is marked by her: 0 got it, 1 partly, 2 missed it
+      if (it.form === "recall" && (typeof a.choice !== "number" || a.choice > 2)) throw new HttpError(400, "mark it got, partly or missed");
+      const correct = it.form === "recall" ? a.choice === 0 : isCorrect(answer, a.choice);
       if (!(it.id in p.answers)) p.answers[it.id] = { choice: a.choice, correct };
       return { correct: p.answers[it.id]!.correct, answer };
     }

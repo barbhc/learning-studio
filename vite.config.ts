@@ -21,7 +21,7 @@ function phoneContent(): Plugin {
 }
 
 // npm start: the page is served by the local server on the Mac.
-// npm run dev: Vite serves the page and forwards /api to the server.
+// npm run dev: Vite serves the page and forwards /api/ to the server (not "/api", which would also catch the page's own api.ts).
 // npm run build:phone: the iPhone app's page, with the routes and content inside (app/phone/).
 export default defineConfig(({ mode }) => ({
   root: "app",
@@ -32,6 +32,6 @@ export default defineConfig(({ mode }) => ({
     port: 5173,
     strictPort: true,
     host: "127.0.0.1",
-    proxy: { "/api": { target: "http://127.0.0.1:4321", changeOrigin: false } },
+    proxy: { "/api/": { target: "http://127.0.0.1:4321", changeOrigin: false } },
   },
 }));

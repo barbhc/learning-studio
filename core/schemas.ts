@@ -53,7 +53,7 @@ export const Source = z.object({
   url: url(), // the final address, after any redirect
   author: label().optional(),
   published: label().optional(),
-  kind: z.enum(["primary", "reference", "scholar", "agency", "video", "other"]),
+  kind: z.enum(["primary", "reference", "scholar", "agency", "video", "highlights", "other"]), // highlights: her own, exported from Readwise
   usedFor: label(), // shown to Barb when she approves
   retrievedOn: day(), // the day it was opened in a real browser and read
   readInFull: z.boolean(),
@@ -65,7 +65,7 @@ export type Source = z.infer<typeof Source>;
 
 /* ------------------------------------------------------------------ topics */
 
-export const LESSON_TYPES = ["mechanism", "story", "literature", "skill"] as const; // L1
+export const LESSON_TYPES = ["mechanism", "story", "literature", "skill", "chapter"] as const; // L1; chapter: one chapter of a Book topic (B1)
 export type LessonType = (typeof LESSON_TYPES)[number];
 
 export const PathEntry = z.object({
@@ -90,6 +90,15 @@ export const Topic = z.object({
   decisions: z.array(z.object({ id: id(), question: question(), choice: label(), decidedOn: day() })), // A5
   sources: z.array(Source),
   path: z.array(PathEntry),
+  // B1: a Book topic. The book is one of the topic's sources, read in full; its chapters are lessons.
+  book: z
+    .object({
+      source: id(),
+      author: label(),
+      published: label(),
+      keepCurrent: z.boolean(), // B6: re-check the fact checks every few months
+    })
+    .optional(),
   lastAttempt: z.object({ on: day(), step: label(), ok: z.boolean(), error: label().optional() }).optional(),
 });
 export type Topic = z.infer<typeof Topic>;
@@ -115,7 +124,7 @@ export type Idea = z.infer<typeof Idea>;
 
 /* ------------------------------------------------------------ review items */
 
-export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain", "exercise"] as const;
+export const REVIEW_FORMS = ["order", "choice", "finish-line", "what-if", "explain", "exercise", "recall"] as const;
 export type ReviewForm = (typeof REVIEW_FORMS)[number];
 
 export const ReviewItem = z.object({
@@ -124,7 +133,7 @@ export const ReviewItem = z.object({
   prompt: question(),
   cue: Quote.optional(), // finish-line: the line she is given
   options: z.array(label()).optional(),
-  answer: z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative()), z.null()]), // null for "explain" and "exercise"
+  answer: z.union([z.number().int().nonnegative(), z.array(z.number().int().nonnegative()), z.null()]), // null for "explain", "exercise" and "recall"
   // "exercise" (Skill, L4): a registered drill makes a fresh problem from a seed, and its answer is worked out, not written
   drill: id().optional(),
   reason: z.array(ClaimOrRef).min(1), // the sourced statement of the right answer (R5)
@@ -346,6 +355,71 @@ export const TileTrayBlock = z.object({
   }),
 });
 
+/* Book blocks (B2 to B6): the chapter shape of Barb's Sapiens reading companion */
+
+/**
+ * B2: read before the chapter. What to watch for and the key terms, each a claim, and one question
+ * to carry. Nothing in it may cite the book past the chapter she is on (B5).
+ */
+export const PrimerBlock = z.object({
+  ...blockBase,
+  block: z.literal("Primer"),
+  props: z.object({
+    watchFor: z.array(z.object({ name: label(), claim: Claim })).min(1),
+    terms: z.array(z.object({ term: label(), claim: Claim })).optional(),
+    carry: question(), // a question to carry while reading
+  }),
+});
+
+/** Chapter anchor (S3): the chapter's argument as one line and the moves that build it. */
+export const ArgumentMapBlock = z.object({
+  ...blockBase,
+  block: z.literal("ArgumentMap"),
+  props: z.object({
+    heading: label().optional(),
+    thesis: Claim,
+    steps: z.array(z.object({ id: id(), name: label(), claims: z.array(Claim).min(1) })).min(2),
+  }),
+});
+
+/** B3: her own highlights, word for word from her export, each placed beside a move of the argument. */
+export const HighlightsBlock = z.object({
+  ...blockBase,
+  block: z.literal("Highlights"),
+  props: z.object({
+    heading: label().optional(),
+    items: z.array(z.object({ id: id(), quote: Quote, beside: id(), note: Quote.optional() })).min(1),
+  }),
+});
+
+export const VERDICTS = ["holds-up", "updated", "disputed", "interpretation"] as const;
+export type FactVerdict = (typeof VERDICTS)[number];
+
+/**
+ * B4: the book's checkable claims, each labelled Holds up, Updated, Disputed or Interpretation,
+ * with what the evidence says now, citing dated sources, and the day it was checked.
+ */
+export const FactCheckBlock = z.object({
+  ...blockBase,
+  block: z.literal("FactCheck"),
+  props: z.object({
+    heading: label().optional(),
+    summary: Claim.optional(),
+    rows: z
+      .array(
+        z.object({
+          id: id(),
+          claim: Claim,
+          verdict: z.enum(VERDICTS),
+          now: z.array(Claim).min(1),
+          checkedOn: day(),
+          beside: id().optional(), // the move of the argument it sits under, in the Notes
+        }),
+      )
+      .min(1),
+  }),
+});
+
 /** Every registered block. A lesson can name no other. */
 export const Block = z.discriminatedUnion("block", [
   ClaimsBlock,
@@ -367,6 +441,10 @@ export const Block = z.discriminatedUnion("block", [
   WorkedExampleBlock,
   PracticeBlock,
   TileTrayBlock,
+  PrimerBlock,
+  ArgumentMapBlock,
+  HighlightsBlock,
+  FactCheckBlock,
 ]);
 export type Block = z.infer<typeof Block>;
 export type BlockName = Block["block"];
@@ -381,6 +459,7 @@ export const FORMS_BY_TYPE: Record<LessonType, ReviewForm[]> = {
   story: ["order", "choice", "explain"],
   literature: ["finish-line", "choice", "explain"],
   skill: ["exercise", "choice", "explain"],
+  chapter: ["order", "choice", "explain", "recall"], // recall: the ideas worth keeping, for books where the order is not the point
 };
 
 /** Which blocks may be a lesson's anchor, by lesson type (S3). */
@@ -389,6 +468,7 @@ export const ANCHOR_BLOCKS: Record<LessonType, BlockName[]> = {
   story: ["PathStrip"],
   mechanism: ["SystemPicture"],
   skill: ["WorkedExample", "TileTray"],
+  chapter: ["ArgumentMap"],
 };
 
 /* ----------------------------------------------------------------- lessons */
@@ -423,6 +503,9 @@ export const Lesson = z.object({
   review: z.object({ use: z.array(id()), extra: z.array(ReviewItem) }), // R1: what comes back later
   borrowed: z.array(Block).max(1).optional(), // L5: one folded block from another type
   watch: z.array(VideoBlock).optional(),
+  // B1: a chapter lesson names its chapter. Its primer is read before the chapter (B2).
+  chapter: z.object({ n: z.number().int().nonnegative(), title: label() }).optional(),
+  primer: PrimerBlock.optional(),
 });
 export type Lesson = z.infer<typeof Lesson>;
 
@@ -442,5 +525,5 @@ export function reviewItemsOf(lesson: Lesson): ReviewItem[] {
 
 /** Every block of a lesson. */
 export function allBlocks(lesson: Lesson): Block[] {
-  return [...lesson.learn, ...lesson.explore, ...(lesson.borrowed ?? []), ...(lesson.watch ?? [])];
+  return [...(lesson.primer ? [lesson.primer] : []), ...lesson.learn, ...lesson.explore, ...(lesson.borrowed ?? []), ...(lesson.watch ?? [])];
 }

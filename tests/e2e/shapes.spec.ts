@@ -26,7 +26,7 @@ test("L3 S3 L5 a Mechanism lesson: the system stays pinned, the model answers, a
   const wi = page.locator("#wi-slope");
   await wi.getByRole("button", { name: /speeds up/ }).click();
   await expect(wi).toContainText("Yes.");
-  await expect(wi.locator(".tag").first()).toBeVisible();
+  await expect(wi.locator(".claim .cite a").first()).toBeVisible();
 
   // L5: the borrowed Story block comes last, folded shut
   const fold = page.locator("details.fold").last();

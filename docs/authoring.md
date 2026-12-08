@@ -77,3 +77,37 @@ from a template.
 3. If a step fails, set `lastAttempt` on the topic (`on`, `step`, `ok: false`, `error`) so the app
    tells her what was attempted and what went wrong, then open the pull request anyway.
 4. Open a pull request. Nothing reaches her queue until it is merged.
+
+## 7. A Book topic (B1 to B6)
+
+A book becomes a topic; each chapter (or two short ones) is one `chapter` lesson. The shape is
+Barb's Sapiens reading companion: Primer, Notes, My highlights, Fact check, then rebuild, quiz,
+explain and review.
+
+- **Read the whole book first.** The book is a source with `readInFull: true` before any chapter is
+  written. Its notes use one `## Chapter N, ...` heading per passage (front matter as
+  `## Introduction ...`), so the check can tell which chapter a citation is in (B5: no spoilers).
+- **Her highlights** are a second source of kind `highlights`: her Readwise export (Notion's
+  Readwise Library page for the book), copied word for word into `notes/highlights.md` under the
+  chapter each one falls in. Her own notes on a highlight go under `## note ...` headings.
+- **Fact check sources** are dated (`published` set): research found with PubMed or the publisher's
+  page, read before it is cited. Holds up and Updated need one such source; Disputed needs two named
+  views. Every row records `checkedOn`. Don't add Interpretation rows (Barb, 7 Dec 2026: most of a
+  book is the author's judgement, so the label tells her nothing); an author's judgement that experts
+  contest is Disputed, with both views. The page gives Updated and Disputed a full note and folds
+  Holds up into one quiet line per move.
+- Set `book.keepCurrent` when Barb marks the book "keep me current" (B6). The re-check itself is a
+  later step.
+- Lesson layout: `primer` (Primer block) and `predict` are read before the chapter; `learn` holds a
+  Claims block and the ArgumentMap anchor (the Notes); `explore` holds Highlights and FactCheck;
+  `rebuild` and `quiz` are asked on one page, Check (Barb, 7 Dec 2026, on Outlive): `rebuild` is
+  "Remember", quick `choice` items on what the author said; `quiz` is "Think it through", `choice`
+  items that apply an idea to a case or weigh it against what newer sources say. Don't ask the same
+  fact twice across the two. `rebuild` then holds optional `recall` items: a prompt answered in her
+  own words, the answer (claims from the Notes) opened after, and her own mark (got it, partly,
+  missed it). Recall items fold under the choices, never count toward the score and never hold up
+  Next. A history book can still order the moves. The page reads all three in one pass (Barb, 7 Dec
+  2026): each move's first claim is its main point, shown as the move's bold headline, and the rest
+  are plain short bullets under it, one fact per claim (like her podcast summaries); her highlights for it folded under it, and a fact check note
+  under it, so give every FactCheck row a `beside` move id. The book is named once at the top, so
+  lines resting on the book alone show no number; other sources keep theirs.

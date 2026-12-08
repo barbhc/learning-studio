@@ -5,12 +5,13 @@ import { shortDay } from "../../core/dates.ts";
 import type { ReviewAnswerPayload, ReviewCard, ReviewSessionPayload } from "../../core/view.ts";
 import { api, ApiError } from "../api.ts";
 import { ClaimContext, Claims } from "../components/Claim.tsx";
+import { RecallItem } from "../components/RecallItem.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
 import { ExerciseAnswer } from "../components/SkillBlocks.tsx";
 
-const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
+const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill", chapter: "Book chapter" };
 const spotLink = (c: ReviewCard) =>
   `/lessons/${c.topicId}/${c.lessonId}?block=${encodeURIComponent(c.item.spot.block)}${c.item.spot.item ? `&item=${encodeURIComponent(c.item.spot.item)}` : ""}`;
 
@@ -154,7 +155,9 @@ function CardView({
           <h2 className="lead">{it.prompt}</h2>
         )}
 
-        {it.form === "explain" ? (
+        {it.form === "recall" ? (
+          <RecallItem id={it.id} answer={it.reason} marked={result ? result.result : undefined} onMark={(m) => void send({ mark: m })} />
+        ) : it.form === "explain" ? (
           <div className="stack">
             <label htmlFor="recall" className="small muted">
               Write it from memory first.
