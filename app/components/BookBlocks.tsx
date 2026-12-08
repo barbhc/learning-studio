@@ -1,4 +1,4 @@
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import type { Claim } from "../../core/schemas.ts";
 import type { NumberedSource } from "../../core/view.ts";
 import { shortDay } from "../../core/dates.ts";
@@ -294,74 +294,112 @@ export function ChapterNotes({
     (r) =>
       (!r.beside || !placed.has(r.beside)) && r.verdict !== "interpretation",
   );
+  const [here, setHere] = useState<string>(steps[0]?.id ?? "");
+  useEffect(() => {
+    // the outline marks the part being read (Apple HIG: persistently highlight the current item in a sidebar)
+    if (typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(
+      (es) => {
+        const seen = es.filter((e) => e.isIntersecting).map((e) => e.target.id);
+        if (seen[0]) setHere(seen[0]);
+      },
+      { rootMargin: "-20% 0px -70% 0px" },
+    );
+    for (const st of steps) {
+      const el = document.getElementById(st.id);
+      if (el) io.observe(el);
+    }
+    return () => io.disconnect();
+  }, [steps]);
   return (
     <section
-      className="stack notes"
+      className="notes"
       id={map.id}
       aria-label={heading ?? "The argument"}
     >
-      <p className="lead thesis-plain">
+      {/* Barb, 7 Dec 2026, redesigned with Apple's HIG: an outline sidebar on a wide Mac window, a short list on a phone */}
+      <nav className="notes-outline" aria-label="Parts of this chapter">
+        <p className="outline-title">In this chapter</p>
+        <ol>
+          {steps.map((st, i) => (
+            <li key={st.id}>
+              <a
+                href={`#${st.id}`}
+                aria-current={here === st.id ? "location" : undefined}
+              >
+                <span className="dot" aria-hidden="true">
+                  {i + 1}
+                </span>
+                <span>{st.name}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+      <p className="thesis-plain">
         <ClaimView claim={thesis} inline quiet={src} />
       </p>
+      {/* numbered parts joined by one line, so the chapter reads as one argument */}
       <ol className="notes-moves">
         {steps.map((s, i) => {
           const mine = hl(s.id);
           const checks = rows.filter((r) => r.beside === s.id);
           return (
-            <li key={s.id} id={s.id} className="stack-s">
-              <div className="stack-s">
-                {/* Barb, 7 Dec 2026: one bold headline per part, its main point; the support plain, as bullets */}
-                <h3>
-                  {i + 1}.{" "}
-                  {s.claims[0] ? (
-                    <ClaimView claim={s.claims[0]} inline quiet={src} />
-                  ) : (
-                    s.name
-                  )}
-                  {src && (
-                    <span className="where"> · {partsOf(s.claims, src)}</span>
-                  )}
-                </h3>
-                {s.claims.length > 1 && (
-                  <ul className="bullets">
-                    {s.claims.slice(1).map((c, k) => (
-                      <li key={"kind" in c ? c.id : k}>
-                        <ClaimView claim={c} inline quiet={src} />
-                      </li>
-                    ))}
-                  </ul>
+            <li key={s.id} id={s.id} className="part">
+              <span className="move-dot" aria-hidden="true">
+                {i + 1}
+              </span>
+              {/* one bold headline per part, its main point; the support plain, as bullets */}
+              <h3>
+                <span className="sr-only">{i + 1}. </span>
+                {s.claims[0] ? (
+                  <ClaimView claim={s.claims[0]} inline quiet={src} />
+                ) : (
+                  s.name
                 )}
-                {mine.length > 0 && (
-                  <details
-                    className="hl-fold"
-                    open={mine.some((h) => h.id === focus)}
-                  >
-                    <summary>
-                      Your highlights from this part{" "}
-                      <span className="micro">{mine.length}</span>
-                    </summary>
-                    <div className="stack-s">
-                      {mine.map((h) => (
-                        <figure key={h.id} id={h.id} className="highlight">
-                          <blockquote>{h.quote.text}</blockquote>
-                          {h.note && <p className="small">{h.note.text}</p>}
-                        </figure>
-                      ))}
-                    </div>
-                  </details>
+                {src && (
+                  <span className="where"> · {partsOf(s.claims, src)}</span>
                 )}
-                {checks
-                  .filter(
-                    (r) => r.verdict === "updated" || r.verdict === "disputed",
-                  )
-                  .map((r) => (
-                    <FactNote key={r.id} row={r} open={focus === r.id} />
+              </h3>
+              {s.claims.length > 1 && (
+                <ul className="bullets">
+                  {s.claims.slice(1).map((c, k) => (
+                    <li key={"kind" in c ? c.id : k}>
+                      <ClaimView claim={c} inline quiet={src} />
+                    </li>
                   ))}
-                <HoldsUp
-                  rows={checks.filter((r) => r.verdict === "holds-up")}
-                  focus={focus}
-                />
-              </div>
+                </ul>
+              )}
+              {s.figure && <ScaleFig fig={s.figure} id={`${s.id}-fig`} />}
+              {checks
+                .filter(
+                  (r) => r.verdict === "updated" || r.verdict === "disputed",
+                )
+                .map((r) => (
+                  <FactNote key={r.id} row={r} open={focus === r.id} />
+                ))}
+              {mine.length > 0 && (
+                <details
+                  className="hl-fold"
+                  open={mine.some((h) => h.id === focus)}
+                >
+                  <summary>
+                    Your highlights from this part ({mine.length})
+                  </summary>
+                  <div className="stack-s">
+                    {mine.map((h) => (
+                      <figure key={h.id} id={h.id} className="highlight">
+                        <blockquote>{h.quote.text}</blockquote>
+                        {h.note && <p className="small">{h.note.text}</p>}
+                      </figure>
+                    ))}
+                  </div>
+                </details>
+              )}
+              <HoldsUp
+                rows={checks.filter((r) => r.verdict === "holds-up")}
+                focus={focus}
+              />
             </li>
           );
         })}
@@ -399,6 +437,66 @@ export function ChapterNotes({
 }
 
 type Row = Of<"FactCheck">["props"]["rows"][number];
+type Fig = NonNullable<Of<"ArgumentMap">["props"]["steps"][number]["figure"]>;
+
+/** A scale drawn from sourced numbers, with its bands, the line that matters, and its sources. */
+function ScaleFig({ fig, id }: { fig: Fig; id: string }) {
+  const at = (v: number) => `${((v - fig.min) / (fig.max - fig.min)) * 100}%`;
+  const ticks = [...new Set(fig.bands.flatMap((b) => [b.from, b.to]))].filter(
+    (v) => v > fig.min && v < fig.max,
+  );
+  const said = fig.bands
+    .map((b) => `${b.label} ${b.from} to ${b.to}`)
+    .join(", ");
+  return (
+    <figure className="scale-fig" id={id}>
+      <figcaption>
+        <strong>{fig.title}</strong>
+        {fig.notice && <span className="muted"> {fig.notice}</span>}
+      </figcaption>
+      <div
+        className="scale"
+        role="img"
+        aria-label={`${fig.title}, ${fig.unit}: ${said}. ${fig.marks.map((m) => `${m.label} at ${m.at}`).join(". ")}.`}
+      >
+        {fig.bands.map((b) => (
+          <div
+            key={b.label}
+            className={`band ${b.tone}`}
+            style={{
+              left: at(b.from),
+              width: `calc(${at(b.to)} - ${at(b.from)})`,
+            }}
+          >
+            <span>{b.label}</span>
+          </div>
+        ))}
+        {fig.marks.map((m) => (
+          <div key={m.label} className="mark" style={{ left: at(m.at) }} />
+        ))}
+      </div>
+      <div className="scale-ticks" aria-hidden="true">
+        {ticks.map((v) => (
+          <span key={v} style={{ left: at(v) }}>
+            {v}
+          </span>
+        ))}
+      </div>
+      {fig.marks.map((m) => (
+        <p key={m.label} className="small mark-label">
+          <span className="mark-key" aria-hidden="true" /> {m.label} ({m.at})
+        </p>
+      ))}
+      <ul className="bullets small">
+        {fig.claims.map((c) => (
+          <li key={c.id}>
+            <ClaimView claim={c} inline />
+          </li>
+        ))}
+      </ul>
+    </figure>
+  );
+}
 
 /**
  * B4 inside the Notes. The book's words are already in the prose above, so the note leads with

@@ -107,6 +107,12 @@ explain and review.
   own words, the answer (claims from the Notes) opened after, and her own mark (got it, partly,
   missed it). Recall items fold under the choices, never count toward the score and never hold up
   Next. A history book can still order the moves. The page reads all three in one pass (Barb, 7 Dec
+  2026; redesigned with Apple's HIG the same day): an outline of the parts sits in a sidebar on a
+  wide window, and numbered parts are joined by one line. A move can carry a `figure` (a `scale`
+  with bands and marks) when a picture carries the argument: use the book's own figures for that
+  chapter first, and draw one only from sourced numbers, with its claims listed under it. Explain
+  and recall items test one important idea each: an Explain checklist names only what its question
+  asks (two or three ideas), never the whole chapter. The page reads all three in one pass (Barb, 7 Dec
   2026): each move's first claim is its main point, shown as the move's bold headline, and the rest
   are plain short bullets under it, one fact per claim (like her podcast summaries); her highlights for it folded under it, and a fact check note
   under it, so give every FactCheck row a `beside` move id. The book is named once at the top, so

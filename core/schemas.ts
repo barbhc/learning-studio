@@ -371,6 +371,22 @@ export const PrimerBlock = z.object({
   }),
 });
 
+/**
+ * A figure beside a move of the argument: a labelled scale with bands and marks, drawn from
+ * sourced numbers. The book's own figures are placed the same way; nothing is drawn without claims.
+ */
+export const ScaleFigure = z.object({
+  kind: z.literal("scale"),
+  title: label(),
+  unit: label(),
+  min: z.number(),
+  max: z.number(),
+  bands: z.array(z.object({ from: z.number(), to: z.number(), label: label(), tone: z.enum(["calm", "watch", "alert"]) })).min(2),
+  marks: z.array(z.object({ at: z.number(), label: label() })),
+  notice: question().optional(), // one line on what to notice
+  claims: z.array(Claim).min(1), // what the figure shows, with its sources
+});
+
 /** Chapter anchor (S3): the chapter's argument as one line and the moves that build it. */
 export const ArgumentMapBlock = z.object({
   ...blockBase,
@@ -378,7 +394,7 @@ export const ArgumentMapBlock = z.object({
   props: z.object({
     heading: label().optional(),
     thesis: Claim,
-    steps: z.array(z.object({ id: id(), name: label(), claims: z.array(Claim).min(1) })).min(2),
+    steps: z.array(z.object({ id: id(), name: label(), claims: z.array(Claim).min(1), figure: ScaleFigure.optional() })).min(2),
   }),
 });
 
