@@ -243,24 +243,32 @@ export function FactCheck({ block }: { block: Of<"FactCheck"> }) {
   );
 }
 
-/** "Chapter 1, part 2; Chapter 1, part 3" -> "Parts 2 and 3": where in the chapter a move's points are. */
-function partsOf(claims: Claim[], book: string): string {
+/**
+ * Where in the chapter a move's points are: "Chapter 1, part 2; Chapter 1, part 3" -> "Parts 2 and 3",
+ * and for a book of numbered protocols "Chapter 1, Sleep Protocol 1; Chapter 1, Sleep Protocol 3"
+ * -> "Protocols 1 and 3". A claim may cite several places at once, joined by ";".
+ */
+export function partsOf(claims: Claim[], book: string): string {
   const parts: string[] = [];
   for (const c of claims)
     if (c.kind === "text")
       for (const ct of c.cite)
-        if (ct.src === book) {
-          const p = ct.at
-            .replace(/^Chapter \d+,\s*/i, "")
-            .replace(/^part\s*/i, "");
-          if (!parts.includes(p)) parts.push(p);
-        }
+        if (ct.src === book)
+          for (const at of ct.at.split(/\s*;\s*/)) {
+            const p = at
+              .replace(/^Chapter \d+,\s*/i, "")
+              .replace(/^part\s*/i, "")
+              .replace(/^[A-Za-z ]*?\bProtocol\s+(\d+)$/i, "P$1");
+            if (!parts.includes(p)) parts.push(p);
+          }
   if (!parts.length) return "";
-  if (parts.every((p) => /^\d+$/.test(p)))
-    return parts.length === 1
-      ? `Part ${parts[0]}`
-      : `Parts ${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
-  return parts.join("; ");
+  const list = (xs: string[]) => (xs.length === 1 ? xs[0] : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
+  if (parts.every((p) => /^\d+$/.test(p))) return `${parts.length === 1 ? "Part" : "Parts"} ${list(parts)}`;
+  if (parts.every((p) => /^P\d+$/.test(p))) {
+    const ns = parts.map((p) => p.slice(1)).sort((a, b) => Number(a) - Number(b));
+    return `${ns.length === 1 ? "Protocol" : "Protocols"} ${list(ns)}`;
+  }
+  return parts.map((p) => p.replace(/^P(\d+)$/, "Protocol $1").replace(/^opening/, "Opening")).join("; ");
 }
 
 /**

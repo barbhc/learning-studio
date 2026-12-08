@@ -233,3 +233,14 @@ describe("Book topics", () => {
     expect(errorsOf(t).join("\n")).toMatch(/belongs in a chapter lesson/);
   });
 });
+
+describe("B3 where a move's points are", () => {
+  it("B3 names parts, or numbered protocols, once each, splitting multi-place citations", async () => {
+    const { partsOf } = await import("../../app/components/BookBlocks.tsx");
+    const t = (at: string): Claim => ({ id: at, kind: "text", text: "x", cite: [{ src: "b", at }] });
+    expect(partsOf([t("Chapter 1, part 2"), t("Chapter 1, part 3; Chapter 1, part 2")], "b")).toBe("Parts 2 and 3");
+    expect(partsOf([t("Chapter 1, Sleep Protocol 3; Chapter 1, Sleep Protocol 1"), t("Chapter 1, Sleep Protocol 3")], "b")).toBe("Protocols 1 and 3");
+    expect(partsOf([t("Chapter 1, Sleep Protocol 4")], "b")).toBe("Protocol 4");
+    expect(partsOf([t("Chapter 1, opening"), t("Chapter 1, Sleep Protocol 2")], "b")).toBe("Opening; Protocol 2");
+  });
+});
