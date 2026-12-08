@@ -226,6 +226,28 @@ describe("Book topics", () => {
     expect(Lesson.safeParse(bad).success).toBe(false);
   });
 
+  it("B1 a redrawn book figure plots every point on its own axes, and its claims are checked like the rest", () => {
+    const curves = (points: number[][]) => ({
+      kind: "curves",
+      title: "Function with age",
+      x: { label: "Age", min: 0, max: 100, ticks: [0, 50, 100] },
+      y: { label: "Function", min: 0, max: 100 },
+      series: [{ label: "Typical", line: "dashed", points }],
+      notice: "A schematic, not data.",
+      claims: [text("fg1", "book", "Chapter 1, p. 3")],
+    });
+    const t = fixture();
+    const map = block<{ props: { steps: { figure?: unknown }[] } }>(t, "map");
+    map.props.steps[0]!.figure = curves([[0, 100], [80, 40], [100, 0]]);
+    expect(errorsOf(t)).toEqual([]);
+    map.props.steps[0]!.figure = curves([[0, 100], [120, 40]]);
+    expect(errorsOf(t).join("\n")).toMatch(/off the chart|outside|not on/);
+    const spoiler = curves([[0, 100], [100, 0]]);
+    spoiler.claims = [text("fg1", "book", "Chapter 2, p. 20")];
+    map.props.steps[0]!.figure = spoiler;
+    expect(errorsOf(t).join("\n")).toMatch(/Chapter 2|past|spoil/i);
+  });
+
   it("B1 the chapter blocks belong to chapter lessons only", () => {
     const t = fixture();
     t.lessons[0]!.type = "mechanism";

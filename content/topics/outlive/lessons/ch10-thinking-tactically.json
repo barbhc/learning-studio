@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "id": "ch10-thinking-tactically",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 10: Thinking Tactically",
+  "summary": "The bridge into Part III: the five tactical domains, what makes a tactic effective, and the three questions Attia asks every new patient.",
+  "minutes": 15,
+  "goals": [
+    "Name the five tactical domains.",
+    "Say what makes a tactic effective.",
+    "Ask yourself Attia's three questions."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 10,
+    "title": "Thinking Tactically"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Tactics",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch the car-crash example of a small, specific tactic.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 10, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Three questions",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch the questions he asks every new patient.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 10, part 2"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Tactics",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Specific actions that carry out the strategy of delaying the Horsemen.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 10, part 1"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, answer his three questions for yourself."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Which domain does Attia call the most potent?",
+      "options": [
+        "Nutrition",
+        "Exercise",
+        "Sleep"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Exercise.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 10, part 1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 10 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With a doctor in the 1800s who saw cancer rising with civilization.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 10, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Our modern environment outran our genes; the tactics to fix that are exercise, nutrition, sleep and emotional health, chosen with data, aimed at the specific person, and judged by whether each decade beats the last.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 10, part 1; Chapter 10, part 2"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Diseases of civilization",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Cancer, heart disease, type 2 diabetes and dementia became “diseases of civilization”.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Our food, movement, sleep and social lives changed within a century or two; our genes did not.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Five tactical domains",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Exercise is the most potent tactic for lifespan and healthspan.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "The others are nutrition, sleep and emotional health; drugs, supplements and hormones are mostly left aside.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Medical school taught next to nothing about the first four.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "What makes a good tactic",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Many fatal crashes happen at intersections, often a driver hit from the left by someone running a red light.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "So look left, right, then left again: a small effort with real risk reduction.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Good tactics go from vague to specific, use data and feedback, and let small changes compound.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Three questions for every patient",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Overnourished or undernourished? Undermuscled or adequately muscled? Metabolically healthy or not?",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Poor metabolic health almost always goes with too little muscle.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "The domains interact: sleep affects insulin sensitivity, exercise and mood.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Direction, not prescriptions",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "He uses data: blood markers, glucose tests, body composition, visceral fat and bone density.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "No ideology, not “keto” or “low-fat”; he changed his mind on long water-only fasts because of muscle loss.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "The goal is to make each decade better than the one before.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 10, part 2"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "In Medicine 3.0, we have five tactical domains that we can address in order to alter someone’s health. The first is exercise, which I consider to be by far the most potent domain in terms of its impact on both lifespan and healthspan. Of course, exercise is not just one thing, so I break it down into its components of aerobic efficiency, maximum aerobic output (VO2 max), strength, and stability, all of which we’ll discuss in more detail. Next is diet or nutrition—or as I prefer to call it, nutritional biochemistry. The third domain is sleep, which has gone underappreciated by Medicine 2.0 until relatively recently. The fourth domain encompasses a set of tools and techniques to manage and improve emotional health. Our fifth and final domain consists of the various drugs, supplements, and hormones that doctors learn about in medical school and beyond. I lump these into one bucket called exogenous molecules, meaning molecules we ingest that come from outside the body.",
+              "src": "highlights",
+              "at": "Chapter 10, highlight 1"
+            },
+            "beside": "m1"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch10c1",
+      "form": "choice",
+      "prompt": "Which is NOT one of the four domains the book focuses on?",
+      "options": [
+        "Exercise",
+        "Supplements",
+        "Sleep",
+        "Emotional health"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch10c2",
+      "form": "choice",
+      "prompt": "What does poor metabolic health almost always go with?",
+      "options": [
+        "Too little muscle",
+        "Too much sleep",
+        "High HDL"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch10c3",
+      "form": "choice",
+      "prompt": "Why did he change his mind on long water-only fasts?",
+      "options": [
+        "They cost too much",
+        "Muscle loss outweighs the benefit for most",
+        "They raise LDL"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch10rc1",
+      "form": "recall",
+      "prompt": "What are Attia's three questions for every new patient?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch10t1",
+      "form": "choice",
+      "prompt": "Which is the most effective tactic, by the chapter's standard?",
+      "options": [
+        "“Eat healthier”",
+        "Lift weights twice a week and track your strength",
+        "Read more about nutrition"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch10t2",
+      "form": "choice",
+      "prompt": "A friend is overnourished and undermuscled. What should she aim for?",
+      "options": [
+        "Weight loss at any cost",
+        "Fat loss with muscle gain, so enough protein",
+        "A long water-only fast"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4a"
+        },
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what makes a tactic effective?",
+    "checklist": [
+      "It is specific, not vague",
+      "It uses data and feedback"
+    ],
+    "keyPoints": [
+      "s3c"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch10c1",
+      "ch10c2",
+      "ch10c3",
+      "ch10t1",
+      "ch10t2"
+    ],
+    "extra": []
+  }
+}

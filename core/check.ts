@@ -467,9 +467,16 @@ function checkChapter(lesson: Lesson, topic: Topic, claims: Claim[], checkQuote:
         const f = st.figure;
         if (!f) continue;
         const F = `${L}: ${B} move ${st.id} figure`;
-        if (f.min >= f.max) errors.push(`${F}: min must be below max`);
-        for (const x of f.bands) if (x.from >= x.to || x.from < f.min || x.to > f.max) errors.push(`${F}: band ${x.label} must run from low to high inside the scale`);
-        for (const m of f.marks) if (m.at < f.min || m.at > f.max) errors.push(`${F}: mark ${m.label} is off the scale`);
+        if (f.kind === "scale") {
+          if (f.min >= f.max) errors.push(`${F}: min must be below max`);
+          for (const x of f.bands) if (x.from >= x.to || x.from < f.min || x.to > f.max) errors.push(`${F}: band ${x.label} must run from low to high inside the scale`);
+          for (const m of f.marks) if (m.at < f.min || m.at > f.max) errors.push(`${F}: mark ${m.label} is off the scale`);
+        } else {
+          if (f.x.min >= f.x.max || f.y.min >= f.y.max) errors.push(`${F}: each axis must run from low to high`);
+          for (const se of f.series)
+            for (const [px, py] of se.points)
+              if (px < f.x.min || px > f.x.max || py < f.y.min || py > f.y.max) errors.push(`${F}: a point of ${se.label} is off the chart`);
+        }
       }
     if (b.block === "Highlights") {
       for (const h of b.props.items) {
