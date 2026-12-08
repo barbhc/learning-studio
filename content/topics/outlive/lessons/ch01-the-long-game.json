@@ -801,29 +801,46 @@
       }
     },
     {
-      "id": "c2",
+      "id": "q2",
       "form": "choice",
-      "prompt": "Where on the timescale does he say medicine treats chronic disease?",
+      "prompt": "What does healthspan add to lifespan, in Attia's sense?",
       "options": [
-        "Too early, before there is any sign of disease",
-        "At the right time, but with the wrong drugs",
-        "At the wrong end, after the disease has taken hold"
+        "How many birthdays you reach",
+        "How well you live: your physical and mental function",
+        "Only being free of diagnosed disease"
       ],
-      "answer": 2,
+      "answer": 1,
       "reason": [
         {
-          "see": "s4b"
+          "see": "s2p"
         },
         {
-          "see": "s3b"
-        },
-        {
-          "see": "s3e"
+          "see": "s2c"
         }
       ],
       "spot": {
         "block": "map",
-        "item": "m4"
+        "item": "m2"
+      }
+    },
+    {
+      "id": "q4",
+      "form": "choice",
+      "prompt": "Which example does Attia give of prevention beating late-stage rescue?",
+      "options": [
+        "Statins replaced heart surgery",
+        "Vaccines ended most cancers",
+        "The fall in smoking saved more lives than late-stage lung cancer treatment"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s3d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
       }
     },
     {
@@ -845,26 +862,6 @@
       "spot": {
         "block": "map",
         "item": "m4"
-      }
-    },
-    {
-      "id": "c4",
-      "form": "choice",
-      "prompt": "What does he say may be possible with enough time and effort?",
-      "options": [
-        "Living past 120",
-        "About a decade more lifespan and possibly two decades more healthspan",
-        "Avoiding all four Horsemen for good"
-      ],
-      "answer": 1,
-      "reason": [
-        {
-          "see": "s5b"
-        }
-      ],
-      "spot": {
-        "block": "map",
-        "item": "m5"
       }
     },
     {
@@ -939,21 +936,24 @@
   ],
   "quiz": [
     {
-      "id": "q1",
+      "id": "t1",
       "form": "choice",
-      "prompt": "Why does Attia say the 6.5 percent HbA1c line is the wrong place to start?",
+      "prompt": "A friend's HbA1c is 6.2 percent and her doctor says to come back next year. What would Attia say is wrong with that?",
       "options": [
-        "The test is not accurate",
-        "The line is set too low",
-        "Diabetes is the last stop of a slide that starts years earlier"
+        "Nothing: below 6.5 she does not have diabetes",
+        "It treats diabetes as a line to cross, when she is already partway along the slide toward it",
+        "The test is too unreliable to act on"
       ],
-      "answer": 2,
+      "answer": 1,
       "reason": [
         {
           "see": "s3c"
         },
         {
           "see": "s3g"
+        },
+        {
+          "see": "s3b"
         }
       ],
       "spot": {
@@ -962,26 +962,23 @@
       }
     },
     {
-      "id": "q2",
+      "id": "t2",
       "form": "choice",
-      "prompt": "What does healthspan add to lifespan, in Attia's sense?",
+      "prompt": "Why does Attia think the same habits can hold off several of the Four Horsemen at once?",
       "options": [
-        "How many birthdays you reach",
-        "How well you live: your physical and mental function",
-        "Only being free of diagnosed disease"
+        "They are all caused by the same gene",
+        "They all respond to the same drug",
+        "They build up over decades and share the same drivers"
       ],
-      "answer": 1,
+      "answer": 2,
       "reason": [
         {
-          "see": "s2p"
-        },
-        {
-          "see": "s2c"
+          "see": "s4e"
         }
       ],
       "spot": {
         "block": "map",
-        "item": "m2"
+        "item": "m4"
       }
     },
     {
@@ -1002,26 +999,6 @@
       "spot": {
         "block": "fc",
         "item": "f2"
-      }
-    },
-    {
-      "id": "q4",
-      "form": "choice",
-      "prompt": "Which example does Attia give of prevention beating late-stage rescue?",
-      "options": [
-        "Statins replaced heart surgery",
-        "Vaccines ended most cancers",
-        "The fall in smoking saved more lives than late-stage lung cancer treatment"
-      ],
-      "answer": 2,
-      "reason": [
-        {
-          "see": "s3d"
-        }
-      ],
-      "spot": {
-        "block": "map",
-        "item": "m3"
       }
     }
   ],
@@ -1044,13 +1021,12 @@
   "review": {
     "use": [
       "c1",
-      "c2",
-      "c3",
-      "c4",
-      "q1",
       "q2",
-      "q3",
-      "q4"
+      "q4",
+      "c3",
+      "t1",
+      "t2",
+      "q3"
     ],
     "extra": []
   }

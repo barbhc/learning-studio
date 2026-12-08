@@ -310,20 +310,18 @@ export function ChapterNotes({
           return (
             <li key={s.id} id={s.id} className="stack-s">
               <div className="stack-s">
+                {/* Barb, 7 Dec 2026: one bold headline per part, its main point; the support plain, as bullets */}
                 <h3>
-                  {i + 1}. {s.name}
+                  {i + 1}.{" "}
+                  {s.claims[0] ? (
+                    <ClaimView claim={s.claims[0]} inline quiet={src} />
+                  ) : (
+                    s.name
+                  )}
                   {src && (
                     <span className="where"> · {partsOf(s.claims, src)}</span>
                   )}
                 </h3>
-                {/* Barb, 7 Dec 2026: the move's main point in bold, its support as bullets beneath */}
-                {s.claims[0] && (
-                  <p className="point">
-                    <strong>
-                      <ClaimView claim={s.claims[0]} inline quiet={src} />
-                    </strong>
-                  </p>
-                )}
                 {s.claims.length > 1 && (
                   <ul className="bullets">
                     {s.claims.slice(1).map((c, k) => (

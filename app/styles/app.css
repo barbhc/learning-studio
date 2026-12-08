@@ -2,9 +2,9 @@
 * { box-sizing: border-box; min-width: 0; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; font-size: 16px; scroll-padding-top: var(--anchor-pad, 16px); }
-body { margin: 0; background: var(--surface); color: var(--ink); font-family: var(--font-serif); font-size: var(--t-body); line-height: 1.55; overflow-x: clip; overflow-wrap: anywhere; }
+body { margin: 0; background: var(--surface); color: var(--ink); font-family: var(--font-sans); font-size: var(--t-body); line-height: 1.55; overflow-x: clip; overflow-wrap: anywhere; }
 .wrap { margin: 0 auto; padding-block: 24px 96px; padding-inline: max(5vw, 16px, env(safe-area-inset-left, 0px)) max(5vw, 16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 32px; }
-h1, h2, h3 { font-family: var(--font-serif); line-height: 1.15; margin: 0; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--font-sans); line-height: 1.15; margin: 0; text-wrap: balance; }
 h1 { font-size: var(--t-h1); font-weight: 700; letter-spacing: -0.01em; }
 h2 { font-size: var(--t-h2); font-weight: 600; }
 h3 { font-size: var(--t-lead); font-weight: 600; }
@@ -43,7 +43,7 @@ section { display: flex; flex-direction: column; gap: var(--gap); }
 .opt.right { border-color: var(--good); border-width: 2px; }
 .opt.wrong { border-color: var(--bad); border-width: 2px; }
 .opt.picked { border-color: var(--accent); border-width: 2px; }
-.opt.serif { font-family: var(--font-serif); }
+.opt.serif { font-family: var(--font-sans); }
 .verdict { font-weight: 600; }
 .verdict.right { color: var(--good); }
 .verdict.wrong { color: var(--bad); }
@@ -86,7 +86,7 @@ textarea.short { min-height: 76px; }
 .desk { display: grid; grid-template-columns: 1fr; gap: var(--gap); align-items: start; }
 .page { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 14px; position: sticky; top: 0; z-index: 2; }
 @media (min-width: 900px) { .desk { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } .page { top: 16px; padding: 36px; } }
-.saying { margin: 0; font-family: var(--font-serif); font-size: var(--t-h2); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.saying { margin: 0; font-family: var(--font-sans); font-size: var(--t-h2); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
 .saying.sm { font-size: var(--t-lead); }
 .mk { text-decoration: none; }
 .marked .mk { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
@@ -239,7 +239,7 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .mark.no { color: var(--bad); }
 
 /* mahjong tiles (Skill, tile games) */
-.problem.words { font-family: var(--font-serif); font-size: var(--t-lead); font-weight: 600; }
+.problem.words { font-family: var(--font-sans); font-size: var(--t-lead); font-weight: 600; }
 .tile { display: block; height: auto; filter: drop-shadow(0 1px 0 var(--tile-edge)); }
 .tile-s { width: 44px; }
 .tile-m { width: 56px; }
@@ -302,10 +302,10 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
  */
 .wrap.reading { max-width: calc(42rem + 10vw); }
 .reading { line-height: 1.65; }
-.reading .micro { font-family: var(--font-serif); font-size: var(--t-small); letter-spacing: 0; text-transform: none; font-weight: 600; }
+.reading .micro { font-family: var(--font-sans); font-size: var(--t-small); letter-spacing: 0; text-transform: none; font-weight: 600; }
 .reading h3 { font-size: var(--t-lead); }
 .reading .lead { font-size: var(--t-lead); }
-.reading .tag { font-family: var(--font-serif); font-size: inherit; letter-spacing: 0; text-transform: none; border: 0; padding: 0; margin-right: 4px; font-style: italic; }
+.reading .tag { font-family: var(--font-sans); font-size: inherit; letter-spacing: 0; text-transform: none; border: 0; padding: 0; margin-right: 4px; font-style: italic; }
 .reading .tag:not(.sr-only)::after { content: ":"; }
 .reading .claim.reasoning { border-left: 0; padding-left: 0; }
 .reading .watch { grid-template-columns: minmax(0, 1fr); }
@@ -319,7 +319,7 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .reading .fact-note { background: var(--panel); border-left-width: 3px; border-radius: 0 6px 6px 0; padding: 2px 14px 10px; }
 .reading .hl-fold summary, .reading .fact-note summary { font-size: var(--t-body); }
 .reading .highlight blockquote { font-size: var(--t-body); font-style: italic; }
-.reading .cite, .reading .step-btn .n { font-family: var(--font-serif); font-size: var(--t-small); }
+.reading .cite, .reading .step-btn .n { font-family: var(--font-sans); font-size: var(--t-small); }
 .reading h3, .reading .lead { font-size: var(--t-body); }
 
 /* Barb, 7 Dec 2026: a main point in bold, its support as bullets beneath, for fast reading */
@@ -328,3 +328,4 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .bullets li { padding-left: 2px; }
 .bullets li::marker { color: var(--muted); }
 .quick-score { margin: 0; }
+.notes-moves h3 { text-wrap: pretty; }

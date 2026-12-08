@@ -94,7 +94,7 @@ All four shapes run the same seven steps, in this order: guess, learn, explore, 
 - **S1 (Must).** A lesson opens with a guess before any teaching, and shows the guess again at the end.
 - **S2 (Must).** A clear explanation comes before anything interactive.
 - **S3 (Must).** Each lesson has one anchor that stays in view while she works. The type decides what it is.
-- **S4 (Must).** Each lesson ends with a rebuild from memory (for a book chapter, quick multiple choice on its key ideas, with optional answers in her own words that she marks herself and that never hold her up), a short quiz with reasons for each answer, and an explanation in her own words.
+- **S4 (Must).** Each lesson ends with a rebuild from memory (for a book chapter, one Check step: quick multiple choice on what the author said, then on thinking it through, with optional answers in her own words that she marks herself and that never hold her up), a short quiz with reasons for each answer, and an explanation in her own words.
 - **S5 (Must).** Every statement carries a tag and a numbered source. Tags are: The text, Context, Debated, My reasoning. Nothing is stated without one. On the page, every statement shows its numbered sources, but only Debated and My reasoning show their tag; The text and Context are the ordinary case, said once at the top of the lesson and kept for screen readers (Barb, 7 Dec 2026: a tag on every line is distracting).
 - **S6 (Must).** Where sources disagree, both sides are shown by name, and no side is marked correct.
 - **S7 (Must).** The Ask box is on every lesson. It answers only from that lesson's sources and says so when they do not cover the question.

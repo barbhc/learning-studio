@@ -53,7 +53,13 @@ const EXPLORE_INTROS: Record<string, string> = {
 /** What each step is called, where a lesson type calls it something else. */
 const TYPE_NAMES: Partial<Record<string, Partial<Record<Shown, string>>>> = {
   skill: { explore: "Practice" },
-  chapter: { guess: "Primer", learn: "Notes", explore: "Notes" },
+  chapter: {
+    guess: "Primer",
+    learn: "Notes",
+    explore: "Notes",
+    rebuild: "Check",
+    quiz: "Check",
+  },
 };
 /** What each step asks, where a lesson type asks something else. */
 const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
@@ -71,7 +77,7 @@ const TYPE_INTROS: Partial<Record<string, Partial<Record<Shown, string>>>> = {
     learn:
       "The chapter's argument, move by move. Your highlights fold under the part they come from, and a note flags any point newer sources have changed.",
     rebuild:
-      "Without looking back, rebuild the chapter's argument from memory.",
+      "Quick multiple choice, without looking back: first what he said, then a few that ask you to think it through. Pick an answer to see why. Answering in your own words is optional, at the bottom, and never holds you up.",
   },
 };
 /** A Skill lesson anchored on a tile tray is about reading tiles, not working sums. */
@@ -190,7 +196,7 @@ export function LessonPage() {
   const { lesson, progress } = data;
   const recallOnly = lesson.rebuild.some((i) => i.form === "recall");
   const name = (s: Shown) =>
-    s === "rebuild" && recallOnly
+    s === "rebuild" && recallOnly && lesson.type !== "chapter"
       ? "Recall"
       : (TYPE_NAMES[lesson.type]?.[s] ?? NAMES[s]);
   const steps = shownSteps(lesson.type);
@@ -217,14 +223,16 @@ export function LessonPage() {
 
   const go = async (s: Shown) => {
     setNotice(null);
-    // a chapter folds the explore step into its Notes, but the record still passes through it
-    if (
-      !finished &&
-      !steps.includes("explore") &&
-      s === "rebuild" &&
-      SHOWN.indexOf(reached as Shown) < SHOWN.indexOf("explore")
-    )
-      await act({ kind: "step", step: "explore" });
+    // a step folded into another one is still passed through, in order, so the record keeps every step
+    if (!finished)
+      for (
+        let k = SHOWN.indexOf(reached as Shown) + 1;
+        k < SHOWN.indexOf(s);
+        k++
+      ) {
+        const hidden = SHOWN[k]!;
+        if (!steps.includes(hidden)) await act({ kind: "step", step: hidden });
+      }
     if (!finished) await act({ kind: "step", step: s });
     setView(s);
     window.scrollTo({ top: 0 });
@@ -311,6 +319,7 @@ export function LessonPage() {
                 (current === "explore" && EXPLORE_INTROS[lesson.type]) ||
                 (current === "rebuild" &&
                   recallOnly &&
+                  lesson.type !== "chapter" &&
                   "Quick questions on the ideas worth keeping, without looking back. Pick an answer to see why. Writing answers in your own words is optional, below, and never holds you up.") ||
                 TYPE_INTROS[lesson.type]?.[current] ||
                 INTROS[current]}
@@ -381,12 +390,21 @@ type Act = (a: Action) => Promise<Record<string, unknown> | undefined>;
 /** The step that holds a review item's spot (R7), if she has reached it. */
 /** A chapter's highlights and fact check are read inside its Notes, so it has no separate explore step. */
 function shownSteps(type: string): Shown[] {
-  return type === "chapter" ? SHOWN.filter((s) => s !== "explore") : SHOWN;
+  // a chapter reads its highlights and fact check in the Notes, and asks its quiz in Check (Barb, 7 Dec 2026)
+  return type === "chapter"
+    ? SHOWN.filter((s) => s !== "explore" && s !== "quiz")
+    : SHOWN;
 }
 
 /** The step on the page that holds a step folded into another one. */
 function onPage(steps: Shown[], s: Shown): Shown {
-  return steps.includes(s) ? s : s === "explore" ? "learn" : s;
+  return steps.includes(s)
+    ? s
+    : s === "explore"
+      ? "learn"
+      : s === "quiz"
+        ? "rebuild"
+        : s;
 }
 
 function spotStepOf(
@@ -580,6 +598,19 @@ function StepBody({
         </div>
       );
     case "rebuild":
+      if (lesson.type === "chapter")
+        return (
+          <Items
+            items={[]}
+            sets={[
+              { label: "Remember", items: lesson.rebuild },
+              { label: "Think it through", items: lesson.quiz },
+            ]}
+            data={data}
+            act={act}
+            finished={finished}
+          />
+        );
       return (
         <Items
           items={lesson.rebuild}
@@ -601,19 +632,23 @@ function StepBody({
 }
 
 function Items({
-  items: all,
+  items: given,
+  sets,
   data,
   act,
   serif = false,
   finished,
 }: {
   items: ItemView[];
+  /** labelled sets asked on one page, such as a chapter's Remember and Think it through */
+  sets?: { label: string; items: ItemView[] }[];
   data: LessonPayload;
   act: Act;
   serif?: boolean;
   finished: boolean;
 }) {
   const answers = data.progress?.answers ?? {};
+  const all = sets ? sets.flatMap((x) => x.items) : given;
   // Barb, 7 Dec 2026: quick multiple choice first; typed recall is an optional extra, folded away
   const deep = all.some((i) => i.form !== "recall")
     ? all.filter((i) => i.form === "recall")
@@ -709,7 +744,19 @@ function Items({
   };
   return (
     <div className="stack">
-      {items.map(card)}
+      {sets
+        ? sets.map((x) => {
+            const quick = x.items.filter((i) => items.includes(i));
+            return (
+              quick.length > 0 && (
+                <section key={x.label} className="stack" aria-label={x.label}>
+                  <h3>{x.label}</h3>
+                  {quick.map(card)}
+                </section>
+              )
+            );
+          })
+        : items.map(card)}
       {done.length === items.length && (
         <p className="lead quick-score" aria-live="polite">
           {right.length} of {items.length} right.

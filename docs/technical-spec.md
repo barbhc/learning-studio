@@ -58,7 +58,7 @@ One TypeScript package, three folders of code, one of content. Versions are the 
 | Server | Hono on Node, current LTS | Small, typed, no framework lock-in |
 | Schemas | Zod, defined once in `core/` | The same schema validates content, record and API bodies |
 | Tests | Vitest for rules, Playwright for the page | Rules are pure, so most tests are fast unit tests |
-| Fonts | Source Serif 4 and IBM Plex Mono, bundled with the app | Works offline, no call to a font host |
+| Fonts | System sans for text (San Francisco on Apple devices; Barb, 7 Dec 2026); IBM Plex Mono and Source Serif 4 (tile faces) bundled | Works offline, no call to a font host |
 | Storage | One JSON record file, written atomically | See Learner record |
 
 ```
@@ -572,7 +572,7 @@ The model id is a setting; the default is `claude-opus-5-5`. Tests use a scripte
 The look comes from one tokens file and Barb's design rules, and a check enforces both (S11).
 
 - **Tokens.** `app/styles/tokens.css` holds every colour, font, size, radius and gap as a CSS variable, with light and dark values through `light-dark()`. The palette and type scale are the ones in the prototypes, whose text pairs all measured at least 4.5 to 1 in both themes on 1 December. Styles are plain CSS that reads these variables. Components contain no raw colour values and no font sizes outside the scale.
-- **Type.** Source Serif 4 for reading and headings, IBM Plex Mono for labels. Body text is 17 px and nothing is smaller than 12 px.
+- **Type.** The system sans (San Francisco on Mac and iPhone) for reading and headings, IBM Plex Mono for labels outside reading pages. Body text is 17 px and nothing is smaller than 12 px.
 - **Layout.** Pages use the full window. Quiz options sit in two columns from 900 px. Every page works at 375 px with no sideways scroll, and Review is the screen tuned for a phone.
 - **Themes and motion.** Dark mode follows the system, with a manual switch. Motion is small and is removed under `prefers-reduced-motion`.
 - **Controls.** Real buttons, links and inputs with labels, 44 px targets, visible focus, and full keyboard use.
