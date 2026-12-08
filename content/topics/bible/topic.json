@@ -789,6 +789,71 @@
       "limits": "Only verse 19 is used.",
       "notesFile": "notes/web-2sam21.md",
       "notesHash": "2f851bd0032de292"
+    },
+    {
+      "id": "web-carmel",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "1 Kings 18 and 19, selected verses",
+      "url": "https://bible-api.com/1+kings+18?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the Elijah story",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-carmel.md",
+      "notesHash": "3c159e6178889bd3"
+    },
+    {
+      "id": "web-jonah",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Jonah 1 to 4",
+      "url": "https://bible-api.com/jonah+1?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the book of Jonah",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "All of chapters 1, 3 and 4 are kept; of chapter 2 only verses 1, 2 and 10.",
+      "notesFile": "notes/web-jonah.md",
+      "notesHash": "df0f2cea1fdfa3c8"
+    },
+    {
+      "id": "web-daniel",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Daniel 6",
+      "url": "https://bible-api.com/daniel+6?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the lions' den story",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-daniel.md",
+      "notesHash": "d67b2a35e9b9c4f6"
+    },
+    {
+      "id": "finley-daniel",
+      "publisher": "Biola University, The Good Book Blog",
+      "title": "Who Wrote the Book of Daniel? Part 4: Five Positive Evidences for an Early Daniel",
+      "author": "Tom Finley",
+      "published": "20 May 2022",
+      "url": "https://www.biola.edu/blogs/good-book-blog/2022/who-wrote-the-book-of-daniel-part-4-five-positive-evidences-for-an-early-daniel1",
+      "kind": "other",
+      "usedFor": "One side of the debate: Daniel written in the sixth century",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/finley-daniel.md",
+      "notesHash": "bc74dcbbe68ba365"
+    },
+    {
+      "id": "web-esther",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Esther 2 to 9, selected verses",
+      "url": "https://bible-api.com/esther+2?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the story of Esther",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-esther.md",
+      "notesHash": "8b3bc084f106cb4c"
     }
   ],
   "path": [

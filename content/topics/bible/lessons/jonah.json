@@ -1,0 +1,1044 @@
+{
+  "schemaVersion": 1,
+  "id": "jonah",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Jonah",
+  "summary": "Follow the prophet who ran the other way, from the storm and the fish to the city that repented, then ask why Jonah was so angry that God forgave his enemies.",
+  "minutes": 25,
+  "goals": [
+    "Retell the seven beats of the book of Jonah in order",
+    "Explain why Nineveh was a shocking place to send a prophet",
+    "Say what the book suggests about God's justice and God's mercy"
+  ],
+  "sources": [
+    "web-jonah",
+    "yale-ot-24",
+    "bp-jonah"
+  ],
+  "predict": [
+    {
+      "id": "p-why",
+      "prompt": "Why does Jonah say he ran away?",
+      "options": [
+        "He was afraid of the Ninevites",
+        "He didn't believe God had spoken",
+        "He wanted to see Tarshish",
+        "He knew God would forgive them"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-why-r",
+          "kind": "text",
+          "text": "\"Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God, and merciful.\"",
+          "cite": [
+            {
+              "src": "web-jonah",
+              "at": "4:2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-animals",
+      "prompt": "In Nineveh, who wears sackcloth and fasts?",
+      "options": [
+        "Only the king",
+        "Only the priests",
+        "No one",
+        "The people, from greatest to least, and even the animals"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-animals-r",
+          "kind": "text",
+          "text": "\"Let them be covered with sackcloth, both man and animal.\"",
+          "cite": [
+            {
+              "src": "web-jonah",
+              "at": "3:5; 3:8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Jonah sits among the Prophets because 2 Kings 14:25 names a prophet Jonah son of Amittai. But it is not a collection of oracles; it is \"a somewhat comic story\" about a reluctant prophet.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-prophets"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Unusually, Jonah is sent not to Israel but to Nineveh, the capital of Assyria.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-prophets"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-jonah",
+        "textLabel": "World English Bible, Jonah 1 to 4",
+        "beats": [
+          {
+            "id": "flee",
+            "name": "The other way",
+            "range": "1:1 to 1:3",
+            "verses": [
+              {
+                "at": "1:1",
+                "text": "1:1 Now Yahweh’s word came to Jonah the son of Amittai, saying,"
+              },
+              {
+                "at": "1:2",
+                "text": "1:2 “Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me.”"
+              },
+              {
+                "at": "1:3",
+                "text": "1:3 But Jonah rose up to flee to Tarshish from the presence of Yahweh. He went down to Joppa, and found a ship going to Tarshish; so he paid its fare, and went down into it, to go with them to Tarshish from the presence of Yahweh."
+              }
+            ],
+            "summary": {
+              "id": "beat-flee",
+              "kind": "text",
+              "text": "Yahweh tells Jonah to go to Nineveh, that great city, and preach against it. Jonah boards a ship at Joppa for Tarshish, \"from the presence of Yahweh\".",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "1:2; 1:3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "storm",
+            "name": "The storm and the lot",
+            "range": "1:4 to 1:10",
+            "verses": [
+              {
+                "at": "1:4",
+                "text": "1:4 But Yahweh sent out a great wind on the sea, and there was a mighty storm on the sea, so that the ship was likely to break up."
+              },
+              {
+                "at": "1:5",
+                "text": "1:5 Then the mariners were afraid, and every man cried to his god. They threw the cargo that was in the ship into the sea to lighten the ship. But Jonah had gone down into the innermost parts of the ship, and he was laying down, and was fast asleep."
+              },
+              {
+                "at": "1:6",
+                "text": "1:6 So the ship master came to him, and said to him, “What do you mean, sleeper? Arise, call on your God! Maybe your God will notice us, so that we won’t perish.”"
+              },
+              {
+                "at": "1:7",
+                "text": "1:7 They all said to each other, “Come, let us cast lots, that we may know who is responsible for this evil that is on us.” So they cast lots, and the lot fell on Jonah."
+              },
+              {
+                "at": "1:8",
+                "text": "1:8 Then they asked him, “Tell us, please, for whose cause this evil is on us. What is your occupation? Where do you come from? What is your country? Of what people are you?”"
+              },
+              {
+                "at": "1:9",
+                "text": "1:9 He said to them, “I am a Hebrew, and I fear Yahweh, the God of heaven, who has made the sea and the dry land.”"
+              },
+              {
+                "at": "1:10",
+                "text": "1:10 Then the men were exceedingly afraid, and said to him, “What have you done?” For the men knew that he was fleeing from the presence of Yahweh, because he had told them."
+              }
+            ],
+            "summary": {
+              "id": "beat-storm",
+              "kind": "text",
+              "text": "A great storm threatens the ship. The sailors pray to their gods while Jonah sleeps below. The lot falls on Jonah: \"I am a Hebrew, and I fear Yahweh ... who has made the sea and the dry land.\"",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "1:4; 1:5; 1:7; 1:9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "overboard",
+            "name": "Overboard",
+            "range": "1:11 to 1:16",
+            "verses": [
+              {
+                "at": "1:11",
+                "text": "1:11 Then they said to him, “What shall we do to you, that the sea may be calm to us?” For the sea grew more and more stormy."
+              },
+              {
+                "at": "1:12",
+                "text": "1:12 He said to them, “Take me up, and throw me into the sea. Then the sea will be calm for you; for I know that because of me this great storm is on you.”"
+              },
+              {
+                "at": "1:13",
+                "text": "1:13 Nevertheless the men rowed hard to get them back to the land; but they could not, for the sea grew more and more stormy against them."
+              },
+              {
+                "at": "1:14",
+                "text": "1:14 Therefore they cried to Yahweh, and said, “We beg you, Yahweh, we beg you, don’t let us die for this man’s life, and don’t lay on us innocent blood; for you, Yahweh, have done as it pleased you.”"
+              },
+              {
+                "at": "1:15",
+                "text": "1:15 So they took up Jonah, and threw him into the sea; and the sea ceased its raging."
+              },
+              {
+                "at": "1:16",
+                "text": "1:16 Then the men feared Yahweh exceedingly; and they offered a sacrifice to Yahweh, and made vows."
+              }
+            ],
+            "summary": {
+              "id": "beat-overboard",
+              "kind": "text",
+              "text": "Jonah tells them to throw him into the sea. They row hard, pray not to be guilty of innocent blood, and throw him over; the sea goes calm, and they fear Yahweh and offer sacrifice.",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "1:12; 1:13; 1:14; 1:15; 1:16"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fish",
+            "name": "The great fish",
+            "range": "1:17 to 2:10",
+            "verses": [
+              {
+                "at": "1:17",
+                "text": "1:17 Yahweh prepared a great fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights."
+              },
+              {
+                "at": "2:1",
+                "text": "2:1 Then Jonah prayed to Yahweh, his God, out of the fish’s belly."
+              },
+              {
+                "at": "2:2",
+                "text": "2:2 He said, “I called because of my affliction to Yahweh. He answered me. Out of the belly of Sheol I cried. You heard my voice."
+              },
+              {
+                "at": "2:10",
+                "text": "2:10 Then Yahweh spoke to the fish, and it vomited out Jonah on the dry land."
+              }
+            ],
+            "summary": {
+              "id": "beat-fish",
+              "kind": "text",
+              "text": "Yahweh prepares a great fish to swallow Jonah. After three days and nights Jonah prays from its belly, and the fish spits him out on dry land.",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "1:17; 2:1; 2:10"
+                }
+              ]
+            }
+          },
+          {
+            "id": "nineveh",
+            "name": "Nineveh turns",
+            "range": "3:1 to 3:10",
+            "verses": [
+              {
+                "at": "3:1",
+                "text": "3:1 Yahweh’s word came to Jonah the second time, saying,"
+              },
+              {
+                "at": "3:2",
+                "text": "3:2 “Arise, go to Nineveh, that great city, and preach to it the message that I give you.”"
+              },
+              {
+                "at": "3:3",
+                "text": "3:3 So Jonah arose, and went to Nineveh, according to Yahweh’s word. Now Nineveh was an exceedingly great city, three days’ journey across."
+              },
+              {
+                "at": "3:4",
+                "text": "3:4 Jonah began to enter into the city a day’s journey, and he cried out, and said, “In forty days, Nineveh will be overthrown!”"
+              },
+              {
+                "at": "3:5",
+                "text": "3:5 The people of Nineveh believed God; and they proclaimed a fast, and put on sackcloth, from their greatest even to their least."
+              },
+              {
+                "at": "3:6",
+                "text": "3:6 The news reached the king of Nineveh, and he arose from his throne, and took off his royal robe, covered himself with sackcloth, and sat in ashes."
+              },
+              {
+                "at": "3:7",
+                "text": "3:7 He made a proclamation and published through Nineveh by the decree of the king and his nobles, saying, “Let neither man nor animal, herd nor flock, taste anything; let them not feed, nor drink water;"
+              },
+              {
+                "at": "3:8",
+                "text": "3:8 but let them be covered with sackcloth, both man and animal, and let them cry mightily to God. Yes, let them turn everyone from his evil way, and from the violence that is in his hands."
+              },
+              {
+                "at": "3:9",
+                "text": "3:9 Who knows whether God will not turn and relent, and turn away from his fierce anger, so that we might not perish?”"
+              },
+              {
+                "at": "3:10",
+                "text": "3:10 God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it."
+              }
+            ],
+            "summary": {
+              "id": "beat-nineveh",
+              "kind": "text",
+              "text": "Called a second time, Jonah goes and cries, \"In forty days, Nineveh will be overthrown!\" From the king down, the city fasts in sackcloth, even the animals. God relents.",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "3:3; 3:4; 3:5; 3:8; 3:10"
+                }
+              ]
+            }
+          },
+          {
+            "id": "angry",
+            "name": "Jonah is angry",
+            "range": "4:1 to 4:5",
+            "verses": [
+              {
+                "at": "4:1",
+                "text": "4:1 But it displeased Jonah exceedingly, and he was angry."
+              },
+              {
+                "at": "4:2",
+                "text": "4:2 He prayed to Yahweh, and said, “Please, Yahweh, wasn’t this what I said when I was still in my own country? Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm."
+              },
+              {
+                "at": "4:3",
+                "text": "4:3 Therefore now, Yahweh, take, I beg you, my life from me; for it is better for me to die than to live.”"
+              },
+              {
+                "at": "4:4",
+                "text": "4:4 Yahweh said, “Is it right for you to be angry?”"
+              },
+              {
+                "at": "4:5",
+                "text": "4:5 Then Jonah went out of the city, and sat on the east side of the city, and there made himself a booth, and sat under it in the shade, until he might see what would become of the city."
+              }
+            ],
+            "summary": {
+              "id": "beat-angry",
+              "kind": "text",
+              "text": "Jonah is furious: \"I knew that you are a gracious God, and merciful, slow to anger.\" He asks to die and sits outside the city to watch.",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "4:1; 4:2; 4:3; 4:5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "vine",
+            "name": "The vine and the question",
+            "range": "4:6 to 4:11",
+            "verses": [
+              {
+                "at": "4:6",
+                "text": "4:6 Yahweh God prepared a vine, and made it to come up over Jonah, that it might be a shade over his head, to deliver him from his discomfort. So Jonah was exceedingly glad because of the vine."
+              },
+              {
+                "at": "4:7",
+                "text": "4:7 But God prepared a worm at dawn the next day, and it chewed on the vine, so that it withered."
+              },
+              {
+                "at": "4:8",
+                "text": "4:8 When the sun arose, God prepared a sultry east wind; and the sun beat on Jonah’s head, so that he fainted, and requested for himself that he might die, and said, “It is better for me to die than to live.”"
+              },
+              {
+                "at": "4:9",
+                "text": "4:9 God said to Jonah, “Is it right for you to be angry about the vine?” He said, “I am right to be angry, even to death.”"
+              },
+              {
+                "at": "4:10",
+                "text": "4:10 Yahweh said, “You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night, and perished in a night."
+              },
+              {
+                "at": "4:11",
+                "text": "4:11 Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand; and also much livestock?”"
+              }
+            ],
+            "summary": {
+              "id": "beat-vine",
+              "kind": "text",
+              "text": "God grows a vine to shade Jonah, then sends a worm to kill it. Jonah grieves for the vine. God asks: shouldn't I be concerned for Nineveh, with its 120,000 people \"and also much livestock\"?",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "4:6; 4:7; 4:9; 4:10; 4:11"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Jonah",
+            "role": "The reluctant prophet",
+            "claim": {
+              "id": "cast-jonah",
+              "kind": "text",
+              "text": "Son of Amittai, a Hebrew who fears Yahweh, and who would rather die than see Nineveh spared.",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "1:1; 1:9; 4:3"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The sailors",
+            "role": "The foreigners at sea",
+            "claim": {
+              "id": "cast-sailors",
+              "kind": "text",
+              "text": "Each cries to his own god, but they end up praying to Yahweh, fearing him, and making vows.",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "1:5; 1:14; 1:16"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The king of Nineveh",
+            "role": "The penitent",
+            "claim": {
+              "id": "cast-king",
+              "kind": "text",
+              "text": "Leaves his throne for sackcloth and ashes: \"Who knows whether God will not turn and relent?\"",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "3:6; 3:9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The great fish",
+            "role": "God's rescue",
+            "claim": {
+              "id": "cast-fish",
+              "kind": "text",
+              "text": "Prepared by Yahweh to swallow Jonah, and told by Yahweh to spit him out.",
+              "cite": [
+                {
+                  "src": "web-jonah",
+                  "at": "1:17; 2:10"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "comic",
+      "block": "Claims",
+      "props": {
+        "heading": "A comic story",
+        "claims": [
+          {
+            "id": "cm-1",
+            "kind": "context",
+            "text": "Tarshish was the far end of the known Mediterranean world: told to go to Nineveh, Jonah heads \"the opposite direction as far as he could\".",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-flight"
+              }
+            ]
+          },
+          {
+            "id": "cm-2",
+            "kind": "context",
+            "text": "Hayes calls the animals in sackcloth \"another humorous touch\".",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "nineveh-repents"
+              }
+            ]
+          },
+          {
+            "id": "cm-3",
+            "kind": "context",
+            "text": "The foreign sailors behave better than the prophet: they try to save him and come to revere God.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-sailors"
+              }
+            ]
+          },
+          {
+            "id": "cm-4",
+            "kind": "context",
+            "text": "The prayer from inside the fish fits the story oddly, and Hayes thinks it was added later, perhaps suggested by its words about the \"belly\" of Sheol.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-psalm"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "anger",
+      "block": "Compare",
+      "props": {
+        "heading": "Jonah's complaint, God's answer",
+        "a": {
+          "label": "Jonah 4:2",
+          "quote": {
+            "text": "He prayed to Yahweh, and said, “Please, Yahweh, wasn’t this what I said when I was still in my own country? Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm.",
+            "src": "web-jonah",
+            "at": "4:2"
+          }
+        },
+        "b": {
+          "label": "Jonah 4:11",
+          "quote": {
+            "text": "Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand; and also much livestock?”",
+            "src": "web-jonah",
+            "at": "4:11"
+          }
+        },
+        "claims": [
+          {
+            "id": "an-1",
+            "kind": "context",
+            "text": "Jonah's main complaint is that the wicked go unpunished: in Hayes's paraphrase, \"Your mercy perverts your justice.\"",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-angry"
+              }
+            ]
+          },
+          {
+            "id": "an-2",
+            "kind": "context",
+            "text": "God's answer: even the most evil peoples are his creation, and if they turn to him he forgives. \"How could Yahweh not be compassionate?\"",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-lesson"
+              }
+            ]
+          },
+          {
+            "id": "an-3",
+            "kind": "context",
+            "text": "Jonah learns that \"a change of heart is enough to obtain mercy\", and that a prophet's role may be to move people to turn.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-lesson"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "assyria",
+      "block": "Claims",
+      "props": {
+        "heading": "Why Nineveh?",
+        "claims": [
+          {
+            "id": "as-1",
+            "kind": "context",
+            "text": "Nineveh was the capital of the empire that destroyed the northern kingdom of Israel in 722 BCE and scattered its ten tribes.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-assyria"
+              }
+            ]
+          },
+          {
+            "id": "as-2",
+            "kind": "context",
+            "text": "A prophet sent to save that city \"must have been startling\". The book stands against hopes for the destruction of Israel's enemies.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-assyria"
+              }
+            ]
+          },
+          {
+            "id": "as-3",
+            "kind": "context",
+            "text": "It encourages a sense of Israel as \"a light unto the nations\", carrying forgiveness, not only judgment.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-assyria"
+              }
+            ]
+          },
+          {
+            "id": "as-4",
+            "kind": "context",
+            "text": "Hayes pairs Jonah with Ruth: both remind Jews of \"the universal providence of their God\".",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "ruth-jonah-universal"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "date",
+      "block": "Debate",
+      "props": {
+        "heading": "When was Jonah written?",
+        "a": {
+          "label": "Jonah 1:1",
+          "quote": {
+            "text": "Now Yahweh’s word came to Jonah the son of Amittai, saying,",
+            "src": "web-jonah",
+            "at": "1:1"
+          }
+        },
+        "b": {
+          "label": "Jonah 3:3",
+          "quote": {
+            "text": "So Jonah arose, and went to Nineveh, according to Yahweh’s word. Now Nineveh was an exceedingly great city, three days’ journey across.",
+            "src": "web-jonah",
+            "at": "3:3"
+          }
+        },
+        "question": "Is Jonah a late book, or an old story?",
+        "options": [
+          "A late book",
+          "An old story at its core",
+          "It can't be known",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "dt-late",
+            "kind": "debated",
+            "text": "The book was written late.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-date"
+              }
+            ],
+            "side": "Many scholars, as Hayes reports"
+          },
+          {
+            "id": "dt-old",
+            "kind": "debated",
+            "text": "At base it is \"an old, old story\".",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-date"
+              }
+            ],
+            "side": "Other scholars, as Hayes reports"
+          },
+          {
+            "id": "dt-hayes",
+            "kind": "context",
+            "text": "Hayes's own view: \"The date of the book of Jonah really can't be ascertained.\"",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "jonah-date"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-jonah",
+        "title": "BibleProject: Jonah",
+        "length": "9:01",
+        "what": "An overview of the book of Jonah."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "jon-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven beats in order.",
+      "options": [
+        "Nineveh turns",
+        "The great fish",
+        "The vine and the question",
+        "The other way",
+        "Overboard",
+        "Jonah is angry",
+        "The storm and the lot"
+      ],
+      "answer": [
+        3,
+        6,
+        4,
+        1,
+        0,
+        5,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-flee"
+        },
+        {
+          "see": "beat-storm"
+        },
+        {
+          "see": "beat-overboard"
+        },
+        {
+          "see": "beat-fish"
+        },
+        {
+          "see": "beat-nineveh"
+        },
+        {
+          "see": "beat-angry"
+        },
+        {
+          "see": "beat-vine"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "jon-rb-lot",
+      "form": "choice",
+      "prompt": "How do the sailors find out who caused the storm?",
+      "options": [
+        "Jonah confesses at once",
+        "The captain has a dream",
+        "They cast lots, and the lot falls on Jonah",
+        "A voice from heaven tells them"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-lot-r",
+          "kind": "text",
+          "text": "\"They cast lots, and the lot fell on Jonah.\"",
+          "cite": [
+            {
+              "src": "web-jonah",
+              "at": "1:7"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "storm"
+      }
+    },
+    {
+      "id": "jon-rb-days",
+      "form": "choice",
+      "prompt": "How long is Jonah in the belly of the fish?",
+      "options": [
+        "One night",
+        "Seven days",
+        "Three days and three nights",
+        "Forty days"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-days-r",
+          "kind": "text",
+          "text": "\"Jonah was in the belly of the fish three days and three nights.\"",
+          "cite": [
+            {
+              "src": "web-jonah",
+              "at": "1:17"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "fish"
+      }
+    },
+    {
+      "id": "jon-rb-forty",
+      "form": "choice",
+      "prompt": "What is Jonah's message to Nineveh?",
+      "options": [
+        "In forty days, Nineveh will be overthrown",
+        "Repent and be baptized",
+        "Leave the city at once",
+        "Send tribute to Israel"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "id": "rb-forty-r",
+          "kind": "text",
+          "text": "\"In forty days, Nineveh will be overthrown!\"",
+          "cite": [
+            {
+              "src": "web-jonah",
+              "at": "3:4"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "nineveh"
+      }
+    },
+    {
+      "id": "jon-rb-worm",
+      "form": "choice",
+      "prompt": "What kills the vine that shaded Jonah?",
+      "options": [
+        "The east wind",
+        "A worm",
+        "Fire",
+        "The Ninevites"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-worm-r",
+          "kind": "text",
+          "text": "God prepared a worm at dawn the next day, and it chewed on the vine, so that it withered.",
+          "cite": [
+            {
+              "src": "web-jonah",
+              "at": "4:7"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "vine"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "jon-q-shock",
+      "form": "choice",
+      "prompt": "Why would sending a prophet to save Nineveh have startled Israelite readers?",
+      "options": [
+        "Nineveh was very far away",
+        "Nineveh had no king",
+        "Nineveh worshipped Yahweh already",
+        "Nineveh was the capital of Assyria, which destroyed the northern kingdom"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "as-1"
+        },
+        {
+          "see": "as-2"
+        }
+      ],
+      "spot": {
+        "block": "assyria"
+      }
+    },
+    {
+      "id": "jon-q-problem",
+      "form": "choice",
+      "prompt": "What problem is at the heart of the book, according to Hayes?",
+      "options": [
+        "Who wrote the Torah",
+        "God's justice versus God's mercy",
+        "How to build a ship",
+        "Whether fish can swallow people"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "an-1"
+        },
+        {
+          "see": "an-2"
+        }
+      ],
+      "spot": {
+        "block": "anger"
+      }
+    },
+    {
+      "id": "jon-q-type",
+      "form": "choice",
+      "prompt": "How is Jonah different from other books of the Prophets?",
+      "options": [
+        "It has more oracles",
+        "It is written in Greek",
+        "It has no prophet in it",
+        "It is a story about a prophet, not a collection of oracles"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "where-1"
+        }
+      ],
+      "spot": {
+        "block": "where"
+      }
+    },
+    {
+      "id": "jon-q-psalm",
+      "form": "choice",
+      "prompt": "What does Hayes think of the prayer from inside the fish?",
+      "options": [
+        "It is the oldest part",
+        "It was probably added later",
+        "It is a translation error",
+        "It is spoken by the sailors"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "cm-4"
+        }
+      ],
+      "spot": {
+        "block": "comic"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Jonah, and say why he was angry at the end.",
+    "checklist": [
+      "I told the flight, the storm, the fish, Nineveh's repentance and the vine",
+      "I said Jonah was angry because God forgave Nineveh, and gave God's answer"
+    ],
+    "keyPoints": [
+      "beat-flee",
+      "beat-storm",
+      "beat-fish",
+      "beat-nineveh",
+      "beat-angry",
+      "beat-vine",
+      "an-1",
+      "an-2"
+    ]
+  },
+  "review": {
+    "use": [
+      "jon-rb-beats",
+      "jon-rb-lot",
+      "jon-rb-days",
+      "jon-rb-forty",
+      "jon-rb-worm",
+      "jon-q-shock",
+      "jon-q-problem",
+      "jon-q-type",
+      "jon-q-psalm"
+    ],
+    "extra": [
+      {
+        "id": "jon-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Jonah from memory, from the call to the vine.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-flee"
+          },
+          {
+            "see": "beat-storm"
+          },
+          {
+            "see": "beat-overboard"
+          },
+          {
+            "see": "beat-fish"
+          },
+          {
+            "see": "beat-nineveh"
+          },
+          {
+            "see": "beat-angry"
+          },
+          {
+            "see": "beat-vine"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}
