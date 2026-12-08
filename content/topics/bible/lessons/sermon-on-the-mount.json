@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 1,
+  "id": "sermon-on-the-mount",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "The Sermon on the Mount",
+  "summary": "Walk through Jesus's best-known teaching, from the Beatitudes to the house on the rock, and see how Matthew presents him as the one who fulfils the law.",
+  "minutes": 25,
+  "goals": [
+    "Name the seven parts of the Sermon on the Mount in order",
+    "Explain \"not to destroy but to fulfill\" with one example",
+    "Say where some of the sermon's sayings turn up outside the gospels"
+  ],
+  "sources": [
+    "web-sermon",
+    "yale-nt-martin",
+    "bp-matt1"
+  ],
+  "predict": [
+    {
+      "id": "p-cheek",
+      "prompt": "Which famous saying comes from the Sermon on the Mount?",
+      "options": [
+        "\"Am I my brother's keeper?\"",
+        "\"Turn the other cheek\"",
+        "\"Let there be light\"",
+        "\"Here I am, send me\""
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cheek-r",
+          "kind": "text",
+          "text": "\"Whoever strikes you on your right cheek, turn to him the other also.\"",
+          "cite": [
+            {
+              "src": "web-sermon",
+              "at": "5:39"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-law",
+      "prompt": "What does Jesus say about the Jewish law here?",
+      "options": [
+        "He came to fulfill it, not destroy it",
+        "It is over",
+        "Only the Ten Commandments still count",
+        "He doesn't mention it"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-law-r",
+          "kind": "text",
+          "text": "\"I didn't come to destroy, but to fulfill.\"",
+          "cite": [
+            {
+              "src": "web-sermon",
+              "at": "5:17"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Matthew gathers Jesus's sayings into five long speeches; the Sermon on the Mount, chapters 5 to 7, is the first. Some scholars link the five to the five books of the Torah.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-new-moses"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Matthew holds the Beatitudes in their best-known form, and \"turn the other cheek\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-familiar"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-sermon",
+        "textLabel": "World English Bible, Matthew 5 to 7, selected verses",
+        "beats": [
+          {
+            "id": "blessed",
+            "name": "Blessed are",
+            "range": "5:1 to 5:12",
+            "verses": [
+              {
+                "at": "5:1",
+                "text": "5:1 Seeing the multitudes, he went up onto the mountain. When he had sat down, his disciples came to him."
+              },
+              {
+                "at": "5:2",
+                "text": "5:2 He opened his mouth and taught them, saying,"
+              },
+              {
+                "at": "5:3",
+                "text": "5:3 “Blessed are the poor in spirit, for theirs is the Kingdom of Heaven."
+              },
+              {
+                "at": "5:4",
+                "text": "5:4 Blessed are those who mourn, for they shall be comforted."
+              },
+              {
+                "at": "5:5",
+                "text": "5:5 Blessed are the gentle, for they shall inherit the earth."
+              },
+              {
+                "at": "5:6",
+                "text": "5:6 Blessed are those who hunger and thirst after righteousness, for they shall be filled."
+              },
+              {
+                "at": "5:7",
+                "text": "5:7 Blessed are the merciful, for they shall obtain mercy."
+              },
+              {
+                "at": "5:8",
+                "text": "5:8 Blessed are the pure in heart, for they shall see God."
+              },
+              {
+                "at": "5:9",
+                "text": "5:9 Blessed are the peacemakers, for they shall be called children of God."
+              },
+              {
+                "at": "5:10",
+                "text": "5:10 Blessed are those who have been persecuted for righteousness’ sake, for theirs is the Kingdom of Heaven."
+              },
+              {
+                "at": "5:11",
+                "text": "5:11 “Blessed are you when people reproach you, persecute you, and say all kinds of evil against you falsely, for my sake."
+              },
+              {
+                "at": "5:12",
+                "text": "5:12 Rejoice, and be exceedingly glad, for great is your reward in heaven. For that is how they persecuted the prophets who were before you."
+              }
+            ],
+            "summary": {
+              "id": "beat-blessed",
+              "kind": "text",
+              "text": "Jesus goes up the mountain, sits and teaches. He calls blessed the poor in spirit, the mourners, the gentle, the merciful, the peacemakers and the persecuted.",
+              "cite": [
+                {
+                  "src": "web-sermon",
+                  "at": "5:1; 5:2; 5:3; 5:4; 5:5; 5:7; 5:9; 5:10"
+                }
+              ]
+            }
+          },
+          {
+            "id": "salt",
+            "name": "Salt and light",
+            "range": "5:13 to 5:14",
+            "verses": [
+              {
+                "at": "5:13",
+                "text": "5:13 “You are the salt of the earth, but if the salt has lost its flavor, with what will it be salted? It is then good for nothing, but to be cast out and trodden under the feet of men."
+              },
+              {
+                "at": "5:14",
+                "text": "5:14 You are the light of the world. A city located on a hill can’t be hidden."
+              }
+            ],
+            "summary": {
+              "id": "beat-salt",
+              "kind": "text",
+              "text": "\"You are the salt of the earth ... You are the light of the world. A city located on a hill can't be hidden.\"",
+              "cite": [
+                {
+                  "src": "web-sermon",
+                  "at": "5:13; 5:14"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fulfill",
+            "name": "Not to destroy but to fulfill",
+            "range": "5:17 to 5:44",
+            "verses": [
+              {
+                "at": "5:17",
+                "text": "5:17 “Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill."
+              },
+              {
+                "at": "5:21",
+                "text": "5:21 “You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’"
+              },
+              {
+                "at": "5:22",
+                "text": "5:22 But I tell you, that everyone who is angry with his brother without a cause will be in danger of the judgment; and whoever says to his brother, ‘Raca!’ will be in danger of the council; and whoever says, ‘You fool!’ will be in danger of the fire of Gehenna."
+              },
+              {
+                "at": "5:38",
+                "text": "5:38 “You have heard that it was said, ‘An eye for an eye, and a tooth for a tooth.’"
+              },
+              {
+                "at": "5:39",
+                "text": "5:39 But I tell you, don’t resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also."
+              },
+              {
+                "at": "5:43",
+                "text": "5:43 “You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’"
+              },
+              {
+                "at": "5:44",
+                "text": "5:44 But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you,"
+              }
+            ],
+            "summary": {
+              "id": "beat-fulfill",
+              "kind": "text",
+              "text": "Jesus came not to destroy the law but to fulfill it. \"You have heard that it was said ... But I tell you\": not only no murder but no anger; turn the other cheek; love your enemies.",
+              "cite": [
+                {
+                  "src": "web-sermon",
+                  "at": "5:17; 5:21; 5:22; 5:39; 5:44"
+                }
+              ]
+            }
+          },
+          {
+            "id": "prayer",
+            "name": "How to pray",
+            "range": "6:1 to 6:13",
+            "verses": [
+              {
+                "at": "6:1",
+                "text": "6:1 “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven."
+              },
+              {
+                "at": "6:9",
+                "text": "6:9 Pray like this: ‘Our Father in heaven, may your name be kept holy."
+              },
+              {
+                "at": "6:10",
+                "text": "6:10 Let your Kingdom come. Let your will be done, as in heaven, so on earth."
+              },
+              {
+                "at": "6:11",
+                "text": "6:11 Give us today our daily bread."
+              },
+              {
+                "at": "6:12",
+                "text": "6:12 Forgive us our debts, as we also forgive our debtors."
+              },
+              {
+                "at": "6:13",
+                "text": "6:13 Bring us not into temptation, but deliver us from the evil one. For yours is the Kingdom, the power, and the glory forever. Amen.’"
+              }
+            ],
+            "summary": {
+              "id": "beat-prayer",
+              "kind": "text",
+              "text": "Do good in secret, not to be seen. \"Pray like this: 'Our Father in heaven, may your name be kept holy.'\"",
+              "cite": [
+                {
+                  "src": "web-sermon",
+                  "at": "6:1; 6:9; 6:10; 6:11; 6:12"
+                }
+              ]
+            }
+          },
+          {
+            "id": "treasure",
+            "name": "Treasure and worry",
+            "range": "6:19 to 6:34",
+            "verses": [
+              {
+                "at": "6:19",
+                "text": "6:19 “Don’t lay up treasures for yourselves on the earth, where moth and rust consume, and where thieves break through and steal;"
+              },
+              {
+                "at": "6:20",
+                "text": "6:20 but lay up for yourselves treasures in heaven, where neither moth nor rust consume, and where thieves don’t break through and steal;"
+              },
+              {
+                "at": "6:21",
+                "text": "6:21 for where your treasure is, there your heart will be also."
+              },
+              {
+                "at": "6:24",
+                "text": "6:24 “No one can serve two masters, for either he will hate the one and love the other; or else he will be devoted to one and despise the other. You can’t serve both God and Mammon."
+              },
+              {
+                "at": "6:25",
+                "text": "6:25 Therefore I tell you, don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear. Isn’t life more than food, and the body more than clothing?"
+              },
+              {
+                "at": "6:26",
+                "text": "6:26 See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they?"
+              },
+              {
+                "at": "6:33",
+                "text": "6:33 But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well."
+              },
+              {
+                "at": "6:34",
+                "text": "6:34 Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient."
+              }
+            ],
+            "summary": {
+              "id": "beat-treasure",
+              "kind": "text",
+              "text": "Store treasure in heaven, \"for where your treasure is, there your heart will be also.\" You can't serve God and Mammon. Don't be anxious; seek first God's Kingdom.",
+              "cite": [
+                {
+                  "src": "web-sermon",
+                  "at": "6:20; 6:21; 6:24; 6:25; 6:33"
+                }
+              ]
+            }
+          },
+          {
+            "id": "golden",
+            "name": "Judge not, and the golden rule",
+            "range": "7:1 to 7:12",
+            "verses": [
+              {
+                "at": "7:1",
+                "text": "7:1 “Don’t judge, so that you won’t be judged."
+              },
+              {
+                "at": "7:2",
+                "text": "7:2 For with whatever judgment you judge, you will be judged; and with whatever measure you measure, it will be measured to you."
+              },
+              {
+                "at": "7:3",
+                "text": "7:3 Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?"
+              },
+              {
+                "at": "7:7",
+                "text": "7:7 “Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you."
+              },
+              {
+                "at": "7:12",
+                "text": "7:12 Therefore whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets."
+              }
+            ],
+            "summary": {
+              "id": "beat-golden",
+              "kind": "text",
+              "text": "Don't judge; see the beam in your own eye. Ask, seek, knock. \"Whatever you desire for men to do to you, you shall also do to them.\"",
+              "cite": [
+                {
+                  "src": "web-sermon",
+                  "at": "7:1; 7:3; 7:7; 7:12"
+                }
+              ]
+            }
+          },
+          {
+            "id": "rock",
+            "name": "The house on the rock",
+            "range": "7:24 to 7:29",
+            "verses": [
+              {
+                "at": "7:24",
+                "text": "7:24 “Everyone therefore who hears these words of mine, and does them, I will liken him to a wise man, who built his house on a rock."
+              },
+              {
+                "at": "7:25",
+                "text": "7:25 The rain came down, the floods came, and the winds blew, and beat on that house; and it didn’t fall, for it was founded on the rock."
+              },
+              {
+                "at": "7:26",
+                "text": "7:26 Everyone who hears these words of mine, and doesn’t do them will be like a foolish man, who built his house on the sand."
+              },
+              {
+                "at": "7:27",
+                "text": "7:27 The rain came down, the floods came, and the winds blew, and beat on that house; and it fell—and great was its fall.”"
+              },
+              {
+                "at": "7:28",
+                "text": "7:28 When Jesus had finished saying these things, the multitudes were astonished at his teaching,"
+              },
+              {
+                "at": "7:29",
+                "text": "7:29 for he taught them with authority, and not like the scribes."
+              }
+            ],
+            "summary": {
+              "id": "beat-rock",
+              "kind": "text",
+              "text": "Whoever hears these words and does them is like a wise man who built his house on the rock; the crowds are astonished, for he taught with authority.",
+              "cite": [
+                {
+                  "src": "web-sermon",
+                  "at": "7:24; 7:25; 7:26; 7:28; 7:29"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "antitheses",
+      "block": "Compare",
+      "props": {
+        "heading": "\"You have heard ... but I tell you\"",
+        "a": {
+          "label": "Matthew 5:21",
+          "quote": {
+            "text": "“You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’",
+            "src": "web-sermon",
+            "at": "5:21"
+          }
+        },
+        "b": {
+          "label": "Matthew 5:22",
+          "quote": {
+            "text": "But I tell you, that everyone who is angry with his brother without a cause will be in danger of the judgment; and whoever says to his brother, ‘Raca!’ will be in danger of the council; and whoever says, ‘You fool!’ will be in danger of the fire of Gehenna.",
+            "src": "web-sermon",
+            "at": "5:22"
+          }
+        },
+        "claims": [
+          {
+            "id": "an-1",
+            "kind": "context",
+            "text": "These sayings are called the antitheses. They make the law stricter rather than abolish it: no anger as well as no murder.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-torah"
+              }
+            ]
+          },
+          {
+            "id": "an-2",
+            "kind": "text",
+            "text": "The same pattern runs through \"an eye for an eye\" and \"love your neighbor and hate your enemy\".",
+            "cite": [
+              {
+                "src": "web-sermon",
+                "at": "5:38; 5:39; 5:43; 5:44"
+              }
+            ]
+          },
+          {
+            "id": "an-3",
+            "kind": "context",
+            "text": "Martin reads Matthew's church as one that still kept the Torah; Matthew even drops Mark's remark that Jesus \"declared all foods clean\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-torah"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "echo",
+      "block": "Claims",
+      "props": {
+        "heading": "Sayings that travelled",
+        "claims": [
+          {
+            "id": "ec-1",
+            "kind": "context",
+            "text": "Sayings of Jesus passed around by word of mouth before any gospel was written. Paul, writing earlier than the gospels, echoes \"bless those who curse you\" (Romans 12:14, like Matthew 5:44).",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-oral-tradition"
+              }
+            ]
+          },
+          {
+            "id": "ec-2",
+            "kind": "context",
+            "text": "Mark, the earliest gospel, was probably written around the year 70, some forty years after Jesus died; Matthew and Luke used Mark.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-oral-tradition"
+              }
+            ]
+          },
+          {
+            "id": "ec-3",
+            "kind": "context",
+            "text": "The Didache, an early church manual from about the year 100 that draws on Matthew, gives the Lord's Prayer ending \"for yours is the power and the glory forever\"; Martin says it is closer to what churches pray today than Matthew's or Luke's version.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l25-didache"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-matt1",
+        "title": "BibleProject: Matthew 1-13",
+        "length": "8:15",
+        "what": "An overview of the first half of Matthew's gospel."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "ser-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven parts in order.",
+      "options": [
+        "How to pray",
+        "Blessed are",
+        "The house on the rock",
+        "Salt and light",
+        "Treasure and worry",
+        "Not to destroy but to fulfill",
+        "Judge not, and the golden rule"
+      ],
+      "answer": [
+        1,
+        3,
+        5,
+        0,
+        4,
+        6,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-blessed"
+        },
+        {
+          "see": "beat-salt"
+        },
+        {
+          "see": "beat-fulfill"
+        },
+        {
+          "see": "beat-prayer"
+        },
+        {
+          "see": "beat-treasure"
+        },
+        {
+          "see": "beat-golden"
+        },
+        {
+          "see": "beat-rock"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "ser-rb-golden",
+      "form": "choice",
+      "prompt": "Which is the golden rule as Matthew gives it?",
+      "options": [
+        "Love God with all your heart",
+        "An eye for an eye",
+        "Seek first God's Kingdom",
+        "Whatever you want people to do to you, do to them"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "beat-golden"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "golden"
+      }
+    },
+    {
+      "id": "ser-rb-rock",
+      "form": "choice",
+      "prompt": "Who is like the wise man who built on the rock?",
+      "options": [
+        "Whoever prays every day",
+        "Whoever gives to the poor",
+        "Whoever hears these words and does them",
+        "Whoever keeps the Sabbath"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-rock"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "rock"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ser-q-anger",
+      "form": "choice",
+      "prompt": "How does Jesus treat the commandment \"You shall not murder\"?",
+      "options": [
+        "He cancels it",
+        "He says it applies only to Jews",
+        "He leaves it as it is",
+        "He extends it to anger"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "an-1"
+        }
+      ],
+      "spot": {
+        "block": "antitheses"
+      }
+    },
+    {
+      "id": "ser-q-five",
+      "form": "choice",
+      "prompt": "How does Matthew arrange Jesus's teaching?",
+      "options": [
+        "As one long speech",
+        "In five long speeches",
+        "As a list of parables only",
+        "In letters"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "where-1"
+        }
+      ],
+      "spot": {
+        "block": "where"
+      }
+    },
+    {
+      "id": "ser-q-paul",
+      "form": "choice",
+      "prompt": "Where does a saying from the sermon turn up before the gospels were written?",
+      "options": [
+        "In the Dead Sea Scrolls",
+        "In Paul's letter to the Romans",
+        "In Josephus",
+        "In the book of Acts"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ec-1"
+        }
+      ],
+      "spot": {
+        "block": "echo"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend what the Sermon on the Mount teaches, in a few of its best-known lines.",
+    "checklist": [
+      "I named the Beatitudes, the Lord's Prayer and the house on the rock",
+      "I explained \"not to destroy but to fulfill\" with the anger example"
+    ],
+    "keyPoints": [
+      "beat-blessed",
+      "beat-prayer",
+      "beat-rock",
+      "an-1"
+    ]
+  },
+  "review": {
+    "use": [
+      "ser-rb-beats",
+      "ser-rb-golden",
+      "ser-rb-rock",
+      "ser-q-anger",
+      "ser-q-five",
+      "ser-q-paul"
+    ],
+    "extra": [
+      {
+        "id": "ser-x-explain",
+        "form": "explain",
+        "prompt": "Walk through the Sermon on the Mount from memory, from the Beatitudes to the house on the rock.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-blessed"
+          },
+          {
+            "see": "beat-salt"
+          },
+          {
+            "see": "beat-fulfill"
+          },
+          {
+            "see": "beat-prayer"
+          },
+          {
+            "see": "beat-treasure"
+          },
+          {
+            "see": "beat-golden"
+          },
+          {
+            "see": "beat-rock"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

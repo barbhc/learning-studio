@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "id": "baptism-of-jesus",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "The Baptism of Jesus",
+  "summary": "Meet John the Baptizer at the Jordan, watch Jesus come to be baptized, and see why historians count this as one of the surest events of his life.",
+  "minutes": 20,
+  "goals": [
+    "Retell the five beats of the baptism story in order",
+    "Say what John the Baptizer preached",
+    "Explain why historians think the baptism really happened"
+  ],
+  "sources": [
+    "web-matt3",
+    "yale-nt-martin",
+    "web-luke2",
+    "bp-matt1"
+  ],
+  "predict": [
+    {
+      "id": "p-object",
+      "prompt": "How does John react when Jesus asks to be baptized?",
+      "options": [
+        "He refuses outright",
+        "He does it without a word",
+        "He objects that Jesus should baptize him",
+        "He sends Jesus away to repent first"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-object-r",
+          "kind": "text",
+          "text": "\"I need to be baptized by you, and you come to me?\"",
+          "cite": [
+            {
+              "src": "web-matt3",
+              "at": "3:14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-food",
+      "prompt": "What did John eat?",
+      "options": [
+        "Locusts and wild honey",
+        "Bread and fish",
+        "Nothing; he fasted",
+        "Manna"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-food-r",
+          "kind": "text",
+          "text": "\"His food was locusts and wild honey.\"",
+          "cite": [
+            {
+              "src": "web-matt3",
+              "at": "3:4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "The baptism opens Jesus's public life. In Matthew, Mark and Luke he begins after John's arrest; in John's gospel the two baptize side by side for a time.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l11-narrative-differences"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Matthew, the gospel read here, was long the most popular gospel and stands first in the New Testament.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-familiar"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-matt3",
+        "textLabel": "World English Bible, Matthew 3, selected verses",
+        "beats": [
+          {
+            "id": "voice",
+            "name": "A voice in the wilderness",
+            "range": "3:1 to 3:3",
+            "verses": [
+              {
+                "at": "3:1",
+                "text": "3:1 In those days, John the Baptizer came, preaching in the wilderness of Judea, saying,"
+              },
+              {
+                "at": "3:2",
+                "text": "3:2 “Repent, for the Kingdom of Heaven is at hand!”"
+              },
+              {
+                "at": "3:3",
+                "text": "3:3 For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make ready the way of the Lord. Make his paths straight.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-voice",
+              "kind": "text",
+              "text": "John the Baptizer preaches in the wilderness of Judea: \"Repent, for the Kingdom of Heaven is at hand!\" Matthew calls him the voice Isaiah spoke of.",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:1; 3:2; 3:3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "crowds",
+            "name": "The crowds at the Jordan",
+            "range": "3:4 to 3:6",
+            "verses": [
+              {
+                "at": "3:4",
+                "text": "3:4 Now John himself wore clothing made of camel’s hair, with a leather belt around his waist. His food was locusts and wild honey."
+              },
+              {
+                "at": "3:5",
+                "text": "3:5 Then people from Jerusalem, all of Judea, and all the region around the Jordan went out to him."
+              },
+              {
+                "at": "3:6",
+                "text": "3:6 They were baptized by him in the Jordan, confessing their sins."
+              }
+            ],
+            "summary": {
+              "id": "beat-crowds",
+              "kind": "text",
+              "text": "John wears camel's hair and eats locusts and wild honey. People from Jerusalem and all Judea come to be baptized in the Jordan, confessing their sins.",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:4; 3:5; 3:6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mightier",
+            "name": "One mightier is coming",
+            "range": "3:11 to 3:12",
+            "verses": [
+              {
+                "at": "3:11",
+                "text": "3:11 I indeed baptize you in water for repentance, but he who comes after me is mightier than I, whose shoes I am not worthy to carry. He will baptize you in the Holy Spirit."
+              },
+              {
+                "at": "3:12",
+                "text": "3:12 His winnowing fork is in his hand, and he will thoroughly cleanse his threshing floor. He will gather his wheat into the barn, but the chaff he will burn up with unquenchable fire.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-mightier",
+              "kind": "text",
+              "text": "John says one mightier than he is coming, who will baptize in the Holy Spirit and with fire, gathering the wheat and burning the chaff.",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:11; 3:12"
+                }
+              ]
+            }
+          },
+          {
+            "id": "hesitate",
+            "name": "John hesitates",
+            "range": "3:13 to 3:15",
+            "verses": [
+              {
+                "at": "3:13",
+                "text": "3:13 Then Jesus came from Galilee to the Jordan to John, to be baptized by him."
+              },
+              {
+                "at": "3:14",
+                "text": "3:14 But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”"
+              },
+              {
+                "at": "3:15",
+                "text": "3:15 But Jesus, answering, said to him, “Allow it now, for this is the fitting way for us to fulfill all righteousness.” Then he allowed him."
+              }
+            ],
+            "summary": {
+              "id": "beat-hesitate",
+              "kind": "text",
+              "text": "Jesus comes from Galilee to be baptized. John objects, \"I need to be baptized by you\"; Jesus answers that it is fitting \"to fulfill all righteousness.\"",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:13; 3:14; 3:15"
+                }
+              ]
+            }
+          },
+          {
+            "id": "dove",
+            "name": "The dove and the voice",
+            "range": "3:16 to 3:17",
+            "verses": [
+              {
+                "at": "3:16",
+                "text": "3:16 Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him."
+              },
+              {
+                "at": "3:17",
+                "text": "3:17 Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-dove",
+              "kind": "text",
+              "text": "As Jesus comes up from the water the heavens open, the Spirit comes down like a dove, and a voice says, \"This is my beloved Son, with whom I am well pleased.\"",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:16; 3:17"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "John the Baptizer",
+            "role": "The prophet in the wilderness",
+            "claim": {
+              "id": "cast-john",
+              "kind": "text",
+              "text": "Calls for repentance and baptizes in the Jordan.",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:1; 3:2; 3:6"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Jesus",
+            "role": "The one who comes from Galilee",
+            "claim": {
+              "id": "cast-jesus",
+              "kind": "text",
+              "text": "Comes to the Jordan to be baptized by John.",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:13"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The voice from heaven",
+            "role": "God",
+            "claim": {
+              "id": "cast-voice",
+              "kind": "text",
+              "text": "Names Jesus \"my beloved Son\".",
+              "cite": [
+                {
+                  "src": "web-matt3",
+                  "at": "3:17"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "history",
+      "block": "Claims",
+      "props": {
+        "heading": "Why historians trust this story",
+        "claims": [
+          {
+            "id": "hi-1",
+            "kind": "context",
+            "text": "One test historians use is dissimilarity: something that cuts against what early Christians wanted to say is unlikely to have been invented.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-criteria"
+              }
+            ]
+          },
+          {
+            "id": "hi-2",
+            "kind": "context",
+            "text": "The baptism passes that test: it makes Jesus look like John's disciple, and the gospels play that down.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-examples"
+              }
+            ]
+          },
+          {
+            "id": "hi-3",
+            "kind": "text",
+            "text": "Matthew's own text shows the unease: John protests that he should be baptized by Jesus.",
+            "cite": [
+              {
+                "src": "web-matt3",
+                "at": "3:14"
+              }
+            ]
+          },
+          {
+            "id": "hi-4",
+            "kind": "context",
+            "text": "Martin concludes Jesus began as a follower of John, an apocalyptic prophet who expected God to act soon, and became one himself.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "message",
+      "block": "Sorter",
+      "props": {
+        "heading": "John's message",
+        "prompt": "Sort each line: is it something John says in Matthew 3, or not?",
+        "columns": [
+          "John says it",
+          "Not in Matthew 3"
+        ],
+        "items": [
+          {
+            "id": "repent",
+            "text": "Repent, the Kingdom of Heaven is near",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ms-repent",
+                "kind": "text",
+                "text": "\"Repent, for the Kingdom of Heaven is at hand!\"",
+                "cite": [
+                  {
+                    "src": "web-matt3",
+                    "at": "3:2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "chaff",
+            "text": "The chaff will be burned with unquenchable fire",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ms-chaff",
+                "kind": "text",
+                "text": "The coming one will gather his wheat and burn the chaff.",
+                "cite": [
+                  {
+                    "src": "web-matt3",
+                    "at": "3:12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "spirit",
+            "text": "One is coming who will baptize in the Holy Spirit",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ms-spirit",
+                "kind": "text",
+                "text": "\"He will baptize you in the Holy Spirit.\"",
+                "cite": [
+                  {
+                    "src": "web-matt3",
+                    "at": "3:11"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lamb",
+            "text": "Peace on earth, good will toward men",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "ms-lamb",
+                "kind": "text",
+                "text": "These are the angels' words to the shepherds in Luke's birth story.",
+                "cite": [
+                  {
+                    "src": "web-luke2",
+                    "at": "2:14"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "ms-note",
+          "kind": "context",
+          "text": "John's message is apocalyptic: God's judgement is about to arrive, so turn now.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l13-portrait"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-matt1",
+        "title": "BibleProject: Matthew 1-13",
+        "length": "8:15",
+        "what": "An overview of the first half of Matthew's gospel."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "bap-rb-beats",
+      "form": "order",
+      "prompt": "Put the five beats in order.",
+      "options": [
+        "John hesitates",
+        "The crowds at the Jordan",
+        "The dove and the voice",
+        "A voice in the wilderness",
+        "One mightier is coming"
+      ],
+      "answer": [
+        3,
+        1,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-voice"
+        },
+        {
+          "see": "beat-crowds"
+        },
+        {
+          "see": "beat-mightier"
+        },
+        {
+          "see": "beat-hesitate"
+        },
+        {
+          "see": "beat-dove"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "bap-rb-dove",
+      "form": "choice",
+      "prompt": "What comes down on Jesus as he leaves the water?",
+      "options": [
+        "Fire",
+        "An angel",
+        "The Spirit of God, like a dove",
+        "A cloud"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-dove"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "dove"
+      }
+    },
+    {
+      "id": "bap-rb-voice",
+      "form": "choice",
+      "prompt": "What does the voice from heaven say?",
+      "options": [
+        "\"Repent and be baptized\"",
+        "\"Go to Jerusalem\"",
+        "\"This is my beloved Son, with whom I am well pleased\"",
+        "\"Prepare the way of the Lord\""
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-dove"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "dove"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bap-q-test",
+      "form": "choice",
+      "prompt": "Why do historians think the baptism really happened?",
+      "options": [
+        "Many coins mention it",
+        "Josephus describes it in detail",
+        "It makes Jesus look like John's disciple, which Christians would not invent",
+        "All four gospels tell it the same way"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "hi-1"
+        },
+        {
+          "see": "hi-2"
+        }
+      ],
+      "spot": {
+        "block": "history"
+      }
+    },
+    {
+      "id": "bap-q-preach",
+      "form": "choice",
+      "prompt": "What did John preach?",
+      "options": [
+        "Love your enemies",
+        "Repent, for the Kingdom of Heaven is at hand",
+        "Keep the Sabbath",
+        "Give to the poor"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ms-repent"
+        }
+      ],
+      "spot": {
+        "block": "message"
+      }
+    },
+    {
+      "id": "bap-q-follower",
+      "form": "choice",
+      "prompt": "What does Martin conclude about Jesus and John?",
+      "options": [
+        "They never met",
+        "John was Jesus's student",
+        "John opposed Jesus",
+        "Jesus began as John's follower"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "hi-4"
+        }
+      ],
+      "spot": {
+        "block": "history"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend what happened at the Jordan, and why historians think it is real.",
+    "checklist": [
+      "I told John's preaching, his hesitation and the dove and voice",
+      "I said it is likely real because it makes Jesus look like John's disciple"
+    ],
+    "keyPoints": [
+      "beat-voice",
+      "beat-hesitate",
+      "beat-dove",
+      "hi-2"
+    ]
+  },
+  "review": {
+    "use": [
+      "bap-rb-beats",
+      "bap-rb-dove",
+      "bap-rb-voice",
+      "bap-q-test",
+      "bap-q-preach",
+      "bap-q-follower"
+    ],
+    "extra": [
+      {
+        "id": "bap-x-explain",
+        "form": "explain",
+        "prompt": "Tell the baptism story from memory, from John's preaching to the voice from heaven.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-voice"
+          },
+          {
+            "see": "beat-crowds"
+          },
+          {
+            "see": "beat-mightier"
+          },
+          {
+            "see": "beat-hesitate"
+          },
+          {
+            "see": "beat-dove"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

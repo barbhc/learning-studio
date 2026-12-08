@@ -854,6 +854,210 @@
       "limits": "Only the verses kept in the notes are used.",
       "notesFile": "notes/web-esther.md",
       "notesHash": "8b3bc084f106cb4c"
+    },
+    {
+      "id": "web-luke2",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Luke 2:1-20",
+      "url": "https://bible-api.com/luke+2:1-20?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the birth story in Luke",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-luke2.md",
+      "notesHash": "a9670bcd2b885a41"
+    },
+    {
+      "id": "web-matt2",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Matthew 2:1-12",
+      "url": "https://bible-api.com/matthew+2:1-12?translation=web",
+      "kind": "primary",
+      "usedFor": "The visit of the Magi in Matthew",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-matt2.md",
+      "notesHash": "76c2192af65c5f32"
+    },
+    {
+      "id": "web-matt3",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Matthew 3, selected verses",
+      "url": "https://bible-api.com/matthew+3?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the baptism story",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-matt3.md",
+      "notesHash": "f25bb1eaee93850e"
+    },
+    {
+      "id": "web-sermon",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Matthew 5 to 7, selected verses",
+      "url": "https://bible-api.com/matthew+5?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the Sermon on the Mount",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-sermon.md",
+      "notesHash": "748e51a4422ac7b1"
+    },
+    {
+      "id": "web-luke10",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Luke 10:25-37",
+      "url": "https://bible-api.com/luke+10:25-37?translation=web",
+      "kind": "primary",
+      "usedFor": "The parable of the Good Samaritan",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-luke10.md",
+      "notesHash": "fb73208b1a473642"
+    },
+    {
+      "id": "web-luke15",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Luke 15, selected verses",
+      "url": "https://bible-api.com/luke+15?translation=web",
+      "kind": "primary",
+      "usedFor": "The parable of the Prodigal Son",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-luke15.md",
+      "notesHash": "0b2ecb275f5bca72"
+    },
+    {
+      "id": "web-mark6",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Mark 6:30-44",
+      "url": "https://bible-api.com/mark+6:30-44?translation=web",
+      "kind": "primary",
+      "usedFor": "The feeding of the five thousand",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-mark6.md",
+      "notesHash": "31521e605cb01bd1"
+    },
+    {
+      "id": "web-mark14",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Mark 14:12-26",
+      "url": "https://bible-api.com/mark+14:12-26?translation=web",
+      "kind": "primary",
+      "usedFor": "The Last Supper in Mark",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-mark14.md",
+      "notesHash": "20b01d1413e897eb"
+    },
+    {
+      "id": "web-passion",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Mark 15 and 16, selected verses",
+      "url": "https://bible-api.com/mark+15?translation=web",
+      "kind": "primary",
+      "usedFor": "The crucifixion and the empty tomb in Mark",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-passion.md",
+      "notesHash": "712f3e9c529dd70b"
+    },
+    {
+      "id": "web-john20",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "John 20:1-18",
+      "url": "https://bible-api.com/john+20:1-18?translation=web",
+      "kind": "primary",
+      "usedFor": "Mary Magdalene at the tomb in John",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-john20.md",
+      "notesHash": "493450ed49f6cf8f"
+    },
+    {
+      "id": "web-acts2",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Acts 2, selected verses",
+      "url": "https://bible-api.com/acts+2?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the Pentecost story",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "limits": "Only the verses kept in the notes are used.",
+      "notesFile": "notes/web-acts2.md",
+      "notesHash": "dcc2c8a18868731e"
+    },
+    {
+      "id": "web-acts9",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Acts 9:1-19",
+      "url": "https://bible-api.com/acts+9:1-19?translation=web",
+      "kind": "primary",
+      "usedFor": "Saul on the road to Damascus",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-acts9.md",
+      "notesHash": "9f4c7c43c6cdefdd"
+    },
+    {
+      "id": "yale-nt-martin",
+      "publisher": "Open Yale Courses, Yale University",
+      "title": "RLST 152: Introduction to New Testament History and Literature (26 lectures, Spring 2009)",
+      "author": "Dale B. Martin",
+      "published": "2009",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-152",
+      "kind": "scholar",
+      "usedFor": "The historians' view of the gospel stories: birth, baptism, teaching, Last Supper, trial, resurrection, Acts and Paul",
+      "retrievedOn": "2026-12-04",
+      "readInFull": true,
+      "notesFile": "notes/yale-nt-martin.md",
+      "notesHash": "53353d7aaffa3a80",
+      "limits": "Transcripts of spoken lectures; a few slips of the tongue are marked in the notes and are not used."
+    },
+    {
+      "id": "delrosario-census",
+      "publisher": "Biola University, Biola Magazine",
+      "title": "Did Luke Mess Up on the Timing of the Christmas Story?",
+      "author": "Mikel Del Rosario (quoting Darrell Bock)",
+      "published": "7 December 2014",
+      "url": "https://www.biola.edu/blogs/biola-magazine/2014/did-luke-mess-up-on-the-timing-of-the-christmas-st",
+      "kind": "other",
+      "usedFor": "One side of the debate: Luke's census can be fitted to the birth of Jesus",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/delrosario-census.md",
+      "notesHash": "50b8e6c114e6c4e3"
+    },
+    {
+      "id": "shenvi-resurrection",
+      "publisher": "Crossway",
+      "title": "4 Points of Evidence for the Resurrection",
+      "author": "Neil Shenvi",
+      "published": "31 March 2023",
+      "url": "https://www.crossway.org/articles/4-points-of-evidence-for-the-resurrection/",
+      "kind": "other",
+      "usedFor": "One side of the debate: the historical case for the resurrection",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/shenvi-resurrection.md",
+      "notesHash": "09e814be8a2a1302"
+    },
+    {
+      "id": "web-luke9",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Luke 9:51-56",
+      "url": "https://bible-api.com/luke+9:51-56?translation=web",
+      "kind": "primary",
+      "usedFor": "A Samaritan village turns Jesus away",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-luke9.md",
+      "notesHash": "d6c8053ff0fcc5b8"
     }
   ],
   "path": [
@@ -954,7 +1158,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "jonah",
@@ -963,7 +1167,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "daniel-lions",
@@ -972,7 +1176,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "esther",
@@ -981,7 +1185,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "birth-of-jesus",
@@ -990,7 +1194,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "baptism-of-jesus",
@@ -999,7 +1203,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "sermon-on-the-mount",
@@ -1008,7 +1212,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "good-samaritan",
@@ -1017,7 +1221,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "prodigal-son",
@@ -1026,7 +1230,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "feeding-5000",
@@ -1035,7 +1239,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "last-supper",
@@ -1044,7 +1248,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "crucifixion-empty-tomb",
@@ -1053,7 +1257,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "pentecost",
@@ -1062,7 +1266,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     },
     {
       "lessonId": "damascus-road",
@@ -1071,7 +1275,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "drafted"
     }
   ]
 }
