@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { shortDay } from "../../core/dates.ts";
 import type { QueueItem, TodayPlan } from "../../core/queue.ts";
 import { api } from "../api.ts";
+import { LeftPage, RightPage } from "../duo/Pages.tsx";
 
 const STEP_NAMES: Record<string, string> = { guess: "Guess", learn: "Learn", explore: "Read closely", rebuild: "Rebuild", quiz: "Quiz", explain: "Explain", record: "Save" };
 const WEEKDAY = (d: string) => shortDay(d).slice(0, 3);
@@ -131,7 +132,8 @@ export function Today() {
   };
 
   return (
-    <main className="wrap">
+    <main className="wrap paged today">
+      <LeftPage>
       <nav className="topbar" aria-label="Main">
         <p className="micro">Learning Studio</p>
         <div className="row">
@@ -177,8 +179,7 @@ export function Today() {
           </div>
         </div>
       )}
-      <div className="grid-2">
-        <section aria-labelledby="h-queue" className="stack">
+        <section aria-labelledby="h-queue" className="stack queue-part">
           <h2 id="h-queue">In order</h2>
           {plan.items.length ? (
             <ol className="queue">
@@ -199,7 +200,9 @@ export function Today() {
             </div>
           )}
         </section>
-        <aside className="stack" aria-label="Your week">
+      </LeftPage>
+      <RightPage>
+        <aside className="stack week-part" aria-label="Your week">
           <section className="card stack-s" aria-labelledby="h-week">
             <h2 id="h-week" className="lead">
               This week
@@ -259,7 +262,7 @@ export function Today() {
             )}
           </form>
         </aside>
-      </div>
+      </RightPage>
     </main>
   );
 }

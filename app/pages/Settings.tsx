@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../api.ts";
+import { LeftPage, RightPage } from "../duo/Pages.tsx";
 
 /** T3: her daily time budget, and the review cap. */
 export function SettingsPage() {
@@ -27,11 +28,14 @@ export function SettingsPage() {
     }
   };
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar">
         <Link to="/">Back to today</Link>
       </nav>
       <h1>Settings</h1>
+      </LeftPage>
+      <RightPage>
       <form className="card stack" onSubmit={save}>
         <div className="field">
           <label htmlFor="budget">Minutes a day</label>
@@ -54,6 +58,7 @@ export function SettingsPage() {
           )}
         </div>
       </form>
+      </RightPage>
     </main>
   );
 }

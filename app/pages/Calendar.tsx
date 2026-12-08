@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import type { ReviewCalendar } from "../../core/calendar.ts";
 import { shortDay } from "../../core/dates.ts";
 import { api } from "../api.ts";
+import { LeftPage, RightPage } from "../duo/Pages.tsx";
 
 const spotLink = (f: ReviewCalendar["flagged"][number]) =>
   `/lessons/${f.topicId}/${f.lessonId}?block=${encodeURIComponent(f.spot.block)}${f.spot.item ? `&item=${encodeURIComponent(f.spot.item)}` : ""}`;
@@ -21,7 +22,8 @@ export function CalendarPage() {
   const shown = all ? (data?.days ?? []) : busy;
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar" aria-label="Review calendar">
         <Link to="/">Back to today</Link>
         <Link to="/review">Review</Link>
@@ -36,9 +38,8 @@ export function CalendarPage() {
         </p>
       )}
       {!data && !error && <p className="muted">Loading…</p>}
-      {data && (
+      {data && data.flagged.length > 0 && (
         <>
-          {data.flagged.length > 0 && (
             <section className="stack" aria-labelledby="h-flag">
               <h2 id="h-flag">Missed three times in a row</h2>
               <p className="small muted">These keep slipping. Going back over that part of the lesson usually helps more than another try.</p>
@@ -56,7 +57,12 @@ export function CalendarPage() {
                 ))}
               </ul>
             </section>
-          )}
+        </>
+      )}
+      </LeftPage>
+      <RightPage>
+      {data && (
+        <>
           <section className="stack" aria-labelledby="h-days">
             <h2 id="h-days">By day</h2>
             <p className="small">
@@ -92,6 +98,7 @@ export function CalendarPage() {
           </section>
         </>
       )}
+      </RightPage>
     </main>
   );
 }

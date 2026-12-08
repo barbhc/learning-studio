@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import type { Approvals, PendingTopic } from "../../core/approvals.ts";
 import { SourceCard } from "../components/SourceCard.tsx";
 import { api, ApiError } from "../api.ts";
+import { LeftPage, RightPage, PageIndex } from "../duo/Pages.tsx";
+import { useDuoPose } from "../duo/useDuoPose.ts";
 
 const TYPE_NAMES: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill", chapter: "Book chapter" };
 
@@ -54,6 +56,7 @@ function PlanCard({ t, onAccept }: { t: PendingTopic; onAccept: () => Promise<vo
  * same as on each topic page: the same record, the same checks.
  */
 export function ApprovalsPage() {
+  const pose = useDuoPose();
   const [data, setData] = useState<({ seq: number } & Approvals) | null>(null);
   const [error, setError] = useState<string | null>(null);
   const load = () => api.approvals().then(setData, (e: Error) => setError(e.message));
@@ -73,7 +76,8 @@ export function ApprovalsPage() {
   };
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar">
         <Link to="/">Today</Link>
       </nav>
@@ -89,6 +93,14 @@ export function ApprovalsPage() {
           {error}
         </p>
       )}
+      {pose === "open" && data && (
+        <PageIndex
+          label="Topics waiting"
+          items={data.topics.map((t) => ({ id: `ap-${t.id}`, title: t.title, note: [t.plan ? "plan" : "", t.sources.length ? `${t.sources.length} source${t.sources.length === 1 ? "" : "s"}` : ""].filter(Boolean).join(", ") }))}
+        />
+      )}
+      </LeftPage>
+      <RightPage>
       {!data ? (
         <p className="muted">Loading…</p>
       ) : data.count === 0 ? (
@@ -118,6 +130,7 @@ export function ApprovalsPage() {
           </section>
         ))
       )}
+      </RightPage>
     </main>
   );
 }

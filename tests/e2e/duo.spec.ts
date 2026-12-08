@@ -82,15 +82,26 @@ test("P5 the open Duo shows a lesson as two pages: the picture on the left, the 
   await expect(system).toHaveCount(0);
 });
 
-test("P4 P5 on the open Duo, other screens sit on the right page, clear of the fold and the cameras", async ({ page, server }) => {
+test("P4 P5 on the open Duo every screen is two pages, clear of the fold and the cameras", async ({ page, server }) => {
   await approveEverything(page, server.url);
   await duo(page, OPEN);
-  for (const path of ["/", "/topics", "/topics/wastewater", "/review", "/approvals", "/settings"]) {
+  for (const path of ["/", "/topics", "/topics/wastewater", "/review", "/review/calendar", "/approvals", "/next", "/add", "/settings"]) {
     await page.goto(`${server.url}${path}?duo=open`);
-    await expect(page.locator("h1").first()).toBeVisible();
+    const left = page.locator(".duo-left");
+    const right = page.locator(".duo-right");
+    await expect(left.locator("h1"), path).toBeVisible();
+    const lb = (await left.boundingBox())!;
+    const rb = (await right.boundingBox())!;
+    expect(lb.x + lb.width, path).toBeLessThanOrEqual(476);
+    expect(rb.x, path).toBeGreaterThanOrEqual(475);
+    expect(await right.evaluate((e) => e.children.length), path).toBeGreaterThan(0);
     expect(await controlsHitting(page, [FOLD, CAMERA_COLUMN_OPEN, INNER_CAMERA]), path).toEqual([]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(951);
   }
+  // A list on the left brings its part of the right page into view.
+  await page.goto(`${server.url}/topics?duo=open`);
+  await page.locator(".duo-index").getByRole("button", { name: /San Francisco wastewater/ }).click();
+  await expect(page.locator("#h-wastewater")).toBeInViewport();
 });
 
 test("P4 on the closed Duo nothing sits under the camera column", async ({ page, server }) => {

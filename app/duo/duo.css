@@ -10,9 +10,9 @@
  * right page starts 58 down, under the inner camera (677, 21, 58 x 37).
  */
 
-/* Each page scrolls by itself, so the picture stays beside the questions. */
-html[data-duo="open"] body:has(.lesson) { overflow: hidden; }
-html[data-duo="open"] .wrap.lesson {
+/* Lessons and every other screen: two pages, each scrolling by itself, so the picture stays beside the questions. */
+html[data-duo="open"] body:has(.paged) { overflow: hidden; }
+html[data-duo="open"] .wrap.paged {
   display: grid;
   grid-template-columns: 50% 50%;
   max-width: none; /* a book chapter's narrower reading column would pull the fold off the middle */
@@ -20,7 +20,7 @@ html[data-duo="open"] .wrap.lesson {
   padding: 0;
   gap: 0;
 }
-html[data-duo="open"] .lesson .duo-page {
+html[data-duo="open"] .paged .duo-page {
   display: flex;
   flex-direction: column;
   gap: 32px;
@@ -29,14 +29,14 @@ html[data-duo="open"] .lesson .duo-page {
   padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 28px);
 }
 /* Left page: 24 in from the screen's rounded corner, 16 short of the fold. */
-html[data-duo="open"] .lesson .duo-left { padding-top: 24px; padding-left: 24px; padding-right: 16px; }
+html[data-duo="open"] .paged .duo-left { padding-top: 24px; padding-left: 24px; padding-right: 16px; }
 /* Right page: 16 past the fold, clear of the camera column and below the inner camera. */
-html[data-duo="open"] .lesson .duo-right { padding-top: 70px; padding-left: 16px; padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+html[data-duo="open"] .paged .duo-right { padding-top: 70px; padding-left: 16px; padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 /* Pinned pictures stick to the top of their own page, not the window. */
-html[data-duo="open"] .lesson .duo-page :is(.system, .path-strip, .page) { top: 0; }
+html[data-duo="open"] .paged .duo-page :is(.system, .path-strip, .page) { top: 0; }
 
-/* Every other screen sits on the right page until it gets its own two-page layout. */
-html[data-duo="open"] .wrap:not(.lesson) { padding-left: calc(50% + 16px); padding-top: 70px; }
+/* Every screen has its two pages (Barb, 7 December). A page still loading, or showing an error, sits on the right page. */
+html[data-duo="open"] .wrap:not(.paged) { padding-left: calc(50% + 16px); padding-top: 70px; }
 
 /* A page is about as wide as a closed phone, so grids drop to one column (their rules go by the window's width). */
 html[data-duo="open"] :is(.desk, .moves, .facts, .grid-2, .grid-3, .pair, .drawing, .practice, .cast) { grid-template-columns: minmax(0, 1fr); }

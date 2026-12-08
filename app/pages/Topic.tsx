@@ -5,6 +5,7 @@ import { SourceCard } from "../components/SourceCard.tsx";
 import { SuggestionCard } from "../components/Suggestions.tsx";
 import { Placement, Plan, StageLine } from "../components/TopicPlan.tsx";
 import { api, ApiError } from "../api.ts";
+import { LeftPage, RightPage } from "../duo/Pages.tsx";
 
 /** A1: she approves or rejects each source. A lesson opens only when every source it uses is approved. */
 export function TopicPage() {
@@ -41,7 +42,8 @@ export function TopicPage() {
     );
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar">
         <Link to="/topics">All topics</Link>
       </nav>
@@ -69,6 +71,8 @@ export function TopicPage() {
       )}
       <Placement data={data} onDone={load} onError={setError} />
       <Plan data={data} onDone={load} onError={setError} />
+      </LeftPage>
+      <RightPage>
       <section className="stack" aria-labelledby="h-sources">
         <h2 id="h-sources">Approve the sources</h2>
         <p>A lesson opens only after you approve every source it uses. Open each link and decide. If a source's address changes later, it comes back here for you to decide again.</p>
@@ -78,6 +82,7 @@ export function TopicPage() {
         ))}
       </ol>
       </section>
+      </RightPage>
     </main>
   );
 }

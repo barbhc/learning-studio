@@ -262,7 +262,7 @@ export function LessonPage() {
   return (
     <ClaimContext.Provider value={ctx}>
       <MovesContext.Provider value={moves}>
-        <main className={`wrap lesson${lesson.type === "chapter" ? " reading" : ""}`}>
+        <main className={`wrap paged lesson${lesson.type === "chapter" ? " reading" : ""}`}>
           {/* Two pages on the open iPhone Duo (app/duo/duo.css). Everywhere else both wrappers are
               display: contents, so the page is laid out exactly as before. */}
           <div className="duo-page duo-left">
