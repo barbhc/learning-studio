@@ -373,3 +373,22 @@ select { font: inherit; min-height: var(--target); padding: 0 12px; border: 1px 
 .scale-ticks span { position: absolute; transform: translateX(-50%); }
 .mark-label { margin: 0; display: flex; align-items: center; gap: 8px; }
 .mark-key { display: inline-block; width: 3px; height: 16px; background: var(--ink); }
+
+.plot-wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: 8px; font-size: var(--t-micro); color: var(--muted); }
+.plot-wrap .y-label { grid-row: 1; grid-column: 1; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; }
+.plot { grid-row: 1; grid-column: 2; position: relative; aspect-ratio: 2 / 1; border-left: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted); }
+.plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.plot .guide { stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 3 4; }
+.plot .guide-label { position: absolute; left: 6px; max-width: 45%; transform: translateY(6px); }
+.x-ticks { grid-row: 2; grid-column: 2; position: relative; height: 18px; }
+.x-ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.x-ticks span:last-child { transform: translateX(-100%); }
+.x-label { grid-row: 3; grid-column: 2; text-align: center; }
+@media (max-width: 600px) { .plot { aspect-ratio: 4 / 3; } }
+.curve { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.curve.c0 { stroke: var(--muted); }
+.curve.c1 { stroke: var(--bad); }
+.curve.c2 { stroke: var(--good); }
+.curve.c3 { stroke: var(--water); }
+.curve-key { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: var(--t-small); }
+.curve-key li { display: flex; align-items: center; gap: 8px; }

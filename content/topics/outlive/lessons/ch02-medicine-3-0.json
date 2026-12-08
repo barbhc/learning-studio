@@ -1,0 +1,946 @@
+{
+  "schemaVersion": 1,
+  "id": "ch02-medicine-3-0",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 2: Medicine 3.0",
+  "summary": "Why Attia thinks medicine needs a new mindset for chronic disease, with your highlights and a check of his hormone therapy example.",
+  "minutes": 30,
+  "goals": [
+    "Say what Medicine 1.0, 2.0 and 3.0 are.",
+    "Name the four shifts of Medicine 3.0.",
+    "Explain why relative risk alone can mislead, using the hormone therapy example."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "chlebowski-2020"
+  ],
+  "chapter": {
+    "n": 2,
+    "title": "Medicine 3.0"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Three eras of medicine",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "He splits medical history into Medicine 1.0, 2.0 and a coming 3.0; watch what each one is good at.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 2, part 4"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Risk",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch how he treats risk: something to weigh, including the risk of doing nothing, not just to avoid.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 2, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "The hormone therapy scare",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "His main example of medicine misreading risk is the 2002 Women's Health Initiative result on hormone therapy.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 2, part 5"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Medicine 3.0",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "His name for medicine that prevents chronic disease, treats the patient as an individual, weighs risk honestly and aims at healthspan.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 2, part 5"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Relative and absolute risk",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "A 24 percent relative rise can mean going from about 4 to about 5 cases per 1,000 people: an absolute rise of 0.1 percentage point.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 2, part 5"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: where in your own health are you a passenger, waiting for a diagnosis?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Who wrote “First, do no harm”?",
+      "options": [
+        "Hippocrates",
+        "A nineteenth-century surgeon, rephrasing Hippocrates",
+        "The American Medical Association"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Hippocrates never wrote it; a nineteenth-century surgeon, Thomas Inman, rephrased his advice to help or at least do no harm.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 2, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "In 2002 a large trial reported that hormone therapy raised breast cancer risk by 24 percent. About how many extra cases per 1,000 women was that?",
+      "options": [
+        "About 1",
+        "About 24",
+        "About 240"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "About 5 cases per 1,000 women on hormones against about 4 per 1,000 without: roughly one extra case.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 2, part 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How long do the longest statin trials for preventing heart disease run?",
+      "options": [
+        "Five to seven years",
+        "About twenty years",
+        "About forty years"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Five to seven years, and risk calculators look ten years ahead, while heart disease takes decades to develop.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 2, part 6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 2 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "He opens with John F. Kennedy: “The time to repair the roof is when the sun is shining.”",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 2, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Medicine 2.0 conquered fast, infectious disease but not the slow chronic ones; Medicine 3.0 is a new mindset that prevents, treats the individual, weighs risk honestly and aims at healthspan.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 2, part 4; Chapter 2, part 5"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "A culture that resists change",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Medicine's culture resists change, even change that could help patients.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "As a resident he worked out exactly when a septic patient needed his next antibiotic dose, gave it on time, and was berated for not waiting for the next shift.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Frustrated, he left his surgical residency at Johns Hopkins in his fifth year for the consulting firm McKinsey.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "What finance taught him about risk",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "In finance he learned that medicine treats risk more emotionally than analytically.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "In 2007 his team found the big banks would lose more on mortgages in two years than they had made in the previous decade.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "“First, do no harm” was never Hippocrates's wording, and it nudges doctors toward the option with the least immediate downside, often doing nothing.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Doing nothing can be the riskiest choice: he opened a stabbed teenager's chest in the emergency room rather than wait for the operating room, and the boy lived.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Medicine 2.0 beat fast death",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Medicine 2.0 beat infectious disease but has made scant progress against the Four Horsemen.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Medicine 1.0, from Hippocrates on, ran on observation and guesswork; its big insight was that disease comes from nature, not the gods.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Medicine 2.0 arrived in the mid-1800s with germ theory and the scientific method: Semmelweis, Lister, and later antibiotics.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "It eradicated smallpox and polio, made HIV a manageable chronic disease, cured most hepatitis C and produced COVID-19 vaccines within a year.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3e",
+                "kind": "text",
+                "text": "The economist Robert Gordon found that once deaths from the eight top infectious diseases are taken out, death rates fell relatively little over the twentieth century (the book's figure 1).",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Medicine 3.0: four shifts",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Medicine 3.0 is a change of mindset more than of technology, in four shifts.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Prevention over treatment: Noah built the ark long before it began to rain.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "The patient as an individual: trials give average results, and “evidence-informed” medicine asks how this patient differs from the average.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "An honest assessment of risk, including the risk of doing nothing.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4e",
+                "kind": "text",
+                "text": "Healthspan over lifespan: thriving in later life, not just being free of disease or disability.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4f",
+                "kind": "text",
+                "text": "Technology helps: a continuous glucose monitor shows in real time how a patient's glucose responds to food, which a yearly test cannot.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4g",
+                "kind": "text",
+                "text": "Insurance pays for insulin after diabetes is diagnosed, or surgery after a fall, but little for preventing either.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Reading risk: the hormone therapy scare",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Relative risk can mislead: the 2002 hormone therapy scare rested on about one extra breast cancer per 1,000 women.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "The Women's Health Initiative reported a 24 percent relative rise in breast cancer with hormone replacement therapy, and it became almost taboo.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "In absolute terms it was about 5 cases per 1,000 women against 4 per 1,000, a rise of 0.1 percentage point.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Dropping the therapy left women with hot flashes, night sweats, and loss of bone and muscle.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5e",
+                "kind": "text",
+                "text": "The women studied had no symptoms and were mostly years past menopause, so the result may not fit a woman entering menopause.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5f",
+                "kind": "text",
+                "text": "He suggests the small rise was quite possibly due to the synthetic progestin in the pills, not the estrogen.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "You are the captain",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Medicine's radar is too short for diseases that take decades, so the patient has to become the captain.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "The Titanic ignored warnings and had its binoculars locked away; with radar it could have changed course days earlier.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "The longest statin trials for prevention last five to seven years and risk calculators look ten years ahead, but heart disease takes decades.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "A forty-year-old should think about her thirty- or forty-year heart risk, not just the next ten years.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6e",
+                "kind": "text",
+                "text": "Medicine 3.0 asks you to be informed, clear about your goals, and willing to change habits.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 2, part 6"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "The foundation was laid back in 1628, when Sir Francis Bacon first articulated what we now know as the scientific method. This represented a major philosophical shift, from observing and guessing to observing, and then forming a hypothesis, which as Richard Feynman pointed out is basically a fancy word for a guess. The next step is crucial: rigorously testing that hypothesis/guess to determine whether it is correct, also known as experimenting.",
+              "src": "highlights",
+              "at": "Chapter 2, highlight 1"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "But Medicine 3.0, in my opinion, is not really about technology; rather, it requires an evolution in our mindset, a shift in the way in which we approach medicine. I’ve broken it down into four main points. First, Medicine 3.0 places a far greater emphasis on prevention than treatment. Second, Medicine 3.0 considers the patient as a unique individual. The third philosophical shift has to do with our attitude toward risk. In Medicine 3.0, our starting point is the honest assessment, and acceptance, of risk—including the risk of doing nothing. The fourth and perhaps largest shift is that where Medicine 2.0 focuses largely on lifespan, and is almost entirely geared toward staving off death, Medicine 3.0 pays far more attention to maintaining healthspan, the quality of life.",
+              "src": "highlights",
+              "at": "Chapter 2, highlight 2"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "In Medicine 2.0, you are a passenger on the ship, being carried along somewhat passively. Medicine 3.0 demands much more from you, the patient: You must be well informed, medically literate to a reasonable degree, clear-eyed about your goals, and cognizant of the true nature of risk. You must be willing to change ingrained habits, accept new challenges, and venture outside of your comfort zone if necessary. You are always participating, never passive. You confront problems, even uncomfortable or scary ones, rather than ignoring them until it’s too late. You have skin in the game, in a very literal sense. And you make important decisions.",
+              "src": "highlights",
+              "at": "Chapter 2, highlight 3"
+            },
+            "beside": "m6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "The small rise in breast cancer with hormone therapy was quite possibly due to the synthetic progestin, not the estrogen.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 2, part 5"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "Twenty years of follow-up of the same trials found estrogen alone lowered breast cancer cases (hazard ratio 0.78) and breast cancer deaths (0.60), while estrogen plus the progestin raised cases (1.28).",
+                "cite": [
+                  {
+                    "src": "chlebowski-2020",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "The higher risk with estrogen plus progestin lasted more than a decade after women stopped, with no significant difference in breast cancer deaths.",
+                "cite": [
+                  {
+                    "src": "chlebowski-2020",
+                    "at": "results"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m5"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "The absolute rise in breast cancer with hormone therapy was about one extra case per 1,000 women.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 2, part 5"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "At twenty years, estrogen plus progestin gave about 0.45 percent a year against 0.36 percent on placebo: roughly one extra case per 1,000 women a year.",
+                "cite": [
+                  {
+                    "src": "chlebowski-2020",
+                    "at": "results"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m5"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch2c1",
+      "form": "choice",
+      "prompt": "Which of these is NOT one of Attia's four shifts of Medicine 3.0?",
+      "options": [
+        "Prevention over treatment",
+        "Treating the patient as an individual",
+        "More hospital specialists",
+        "Aiming at healthspan, not only lifespan"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4a"
+        },
+        {
+          "see": "s4b"
+        },
+        {
+          "see": "s4c"
+        },
+        {
+          "see": "s4d"
+        },
+        {
+          "see": "s4e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch2c2",
+      "form": "choice",
+      "prompt": "What has Medicine 2.0 conquered, and what has it barely touched?",
+      "options": [
+        "Chronic disease; infections",
+        "Infectious disease; the chronic Horsemen",
+        "Cancer; heart disease"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3d"
+        },
+        {
+          "see": "s3e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch2c3",
+      "form": "choice",
+      "prompt": "What does Attia think is wrong with “First, do no harm”?",
+      "options": [
+        "It pushes doctors to avoid risk, when doing nothing can be riskiest",
+        "It is too hard to follow in surgery",
+        "It ignores the cost of treatment"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2c"
+        },
+        {
+          "see": "s2d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch2c4",
+      "form": "choice",
+      "prompt": "In Medicine 3.0, who is the captain of the ship?",
+      "options": [
+        "The doctor",
+        "The insurer",
+        "You, the patient"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s6e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch2rc1",
+      "form": "recall",
+      "prompt": "Name the four shifts of Medicine 3.0.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4b"
+        },
+        {
+          "see": "s4c"
+        },
+        {
+          "see": "s4d"
+        },
+        {
+          "see": "s4e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch2rc2",
+      "form": "recall",
+      "prompt": "Why can a relative risk mislead on its own?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch2t1",
+      "form": "choice",
+      "prompt": "A headline says a drug raises a cancer risk by 50 percent. What would Attia ask first?",
+      "options": [
+        "Whether the study was large",
+        "What the absolute risk is: from how many cases to how many",
+        "Whether the drug is natural"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch2t2",
+      "form": "choice",
+      "prompt": "Why does Attia want a forty-year-old to think about her thirty- or forty-year heart risk?",
+      "options": [
+        "Heart disease builds for decades, beyond what trials and ten-year calculators see",
+        "Heart attacks are most common at forty",
+        "Statins only work if started at forty"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s6c"
+        },
+        {
+          "see": "s6d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch2t3",
+      "form": "choice",
+      "prompt": "What did twenty years of follow-up of the hormone trials find for estrogen alone?",
+      "options": [
+        "More breast cancers",
+        "No difference at all",
+        "Fewer breast cancers and fewer breast cancer deaths"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "fn1"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what is Medicine 3.0, and how is it different from Medicine 2.0?",
+    "checklist": [
+      "It prevents disease rather than waiting to treat it",
+      "It treats you as an individual and weighs risk honestly",
+      "It aims at healthspan, not only lifespan"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s4a",
+      "s4b",
+      "s4e"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch2c1",
+      "ch2c2",
+      "ch2c3",
+      "ch2c4",
+      "ch2t1",
+      "ch2t2",
+      "ch2t3"
+    ],
+    "extra": []
+  }
+}

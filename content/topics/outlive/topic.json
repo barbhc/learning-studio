@@ -29,7 +29,7 @@
       "limits": "Barb's own ebook copy, quoted briefly. The ebook has no page numbers, so notes name the chapter and its part.",
       "retrievedOn": "2026-12-07",
       "notesFile": "notes/attia-outlive.md",
-      "notesHash": "29fb21bc83f2b29b"
+      "notesHash": "7eb23a3952722344"
     },
     {
       "id": "highlights",
@@ -89,12 +89,60 @@
       "retrievedOn": "2026-12-07",
       "notesFile": "notes/ada-2026.md",
       "notesHash": "afeb1528aec0e069"
+    },
+    {
+      "id": "chlebowski-2020",
+      "publisher": "JAMA (American Medical Association)",
+      "title": "Menopausal Hormone Therapy and Breast Cancer: Long-term Follow-up of the WHI Randomized Trials",
+      "author": "Rowan T. Chlebowski and others",
+      "published": "28 July 2020",
+      "url": "https://doi.org/10.1001/jama.2020.9482",
+      "kind": "scholar",
+      "usedFor": "Fact check: what twenty years of the hormone therapy trials showed about breast cancer (chapter 2)",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. Tests one dose and formulation per trial; the women were 63 on average.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/chlebowski-2020.md",
+      "notesHash": "20f2376de10e8653"
+    },
+    {
+      "id": "ference-2017",
+      "publisher": "European Heart Journal (European Society of Cardiology)",
+      "title": "Low-density lipoproteins cause atherosclerotic cardiovascular disease: genetic, epidemiologic and clinical evidence",
+      "author": "Brian A. Ference and others, European Atherosclerosis Society Consensus Panel",
+      "published": "24 April 2017",
+      "url": "https://doi.org/10.1093/eurheartj/ehx144",
+      "kind": "scholar",
+      "usedFor": "Fact check: whether LDL causes heart disease, including the Mendelian randomization evidence (chapter 3)",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. A consensus statement by lipid specialists; it does not cover LDL and cancer.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/ference-2017.md",
+      "notesHash": "10281dec1598e1ea"
     }
   ],
   "path": [
     {
       "lessonId": "ch01-the-long-game",
       "title": "Chapter 1: The Long Game",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch02-medicine-3-0",
+      "title": "Chapter 2: Medicine 3.0",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch03-objective-strategy-tactics",
+      "title": "Chapter 3: Objective, Strategy, Tactics",
       "minutes": 30,
       "type": "chapter",
       "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",

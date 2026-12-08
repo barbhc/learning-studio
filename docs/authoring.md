@@ -109,7 +109,8 @@ explain and review.
   Next. A history book can still order the moves. The page reads all three in one pass (Barb, 7 Dec
   2026; redesigned with Apple's HIG the same day): an outline of the parts sits in a sidebar on a
   wide window, and numbered parts are joined by one line. A move can carry a `figure` (a `scale`
-  with bands and marks) when a picture carries the argument: use the book's own figures for that
+  with bands and marks, or `curves`: lines on two labelled axes, for a book chart redrawn as our own
+  schematic with a `notice` saying so; labels are HTML so they stay 12px or more on a phone) when a picture carries the argument: use the book's own figures for that
   chapter first, and draw one only from sourced numbers, with its claims listed under it. Explain
   and recall items test one important idea each: an Explain checklist names only what its question
   asks (two or three ideas), never the whole chapter. The page reads all three in one pass (Barb, 7 Dec

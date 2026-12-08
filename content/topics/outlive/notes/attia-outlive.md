@@ -109,47 +109,117 @@ come only if patients and physicians demand it.
 Sources the chapter gives: life expectancy in 1900, Kinsella (1992); cardiovascular mortality cut by
 two-thirds, Mensah et al. (2017); cancer death rates, Siegel et al. (2021).
 
-## Chapter 2
-Medicine 3.0. Gentamicin story: scolded as a resident for dosing a septic patient at the time his
-model predicted; a culture resistant to change. He left Hopkins residency in year five for McKinsey
-(2006), was moved to credit risk, and found the big banks were about to lose more on mortgages in two
-years than they had made in the previous decade; he delivered the news. Lesson: medicine approaches
-risk "more emotionally than analytically". "First, do no harm" was never Hippocrates's wording (a
-19th-century surgeon, Thomas Inman, rephrased it); doing nothing can be the riskiest choice (a
-stabbed teenager whose chest he opened in the ER). Medicine 1.0 (Hippocrates: observation and
-guesswork); Medicine 2.0 (germ theory, scientific method, antibiotics, vaccines; Semmelweis, Lister;
-eradicated smallpox, controlled HIV, cured hepatitis C, COVID vaccines). Medicine 2.0 has made scant
-progress against the Horsemen: Robert Gordon's analysis shows little fall in mortality since 1900 once
-the top eight infectious diseases are removed. Medicine 3.0 is a shift in mindset with four points:
-prevention over treatment (Noah built the ark before the rain); the patient as an individual
-("evidence-informed" medicine); honest assessment of risk, including the risk of doing nothing
-(example: the 2002 Women's Health Initiative reported a 24 percent relative rise in breast cancer
-with HRT, an absolute rise of about one case per thousand, about 5 versus 4 per 1,000); and healthspan
-over lifespan. Insurance pays for treatment, not prevention. Titanic metaphor: medicine's "radar" is
-short (statin trials five to seven years, risk calculators ten years), so a forty-year-old should
-think about thirty- or forty-year risk. In Medicine 3.0 the patient is the captain, not a passenger.
-Endnotes: Sokol (2013); S. Johnson (2021); Gordon (2016); Manson et al. (2013); New York Times (1985).
+## Chapter 2, part 1
+Opens with Kennedy: "The time to repair the roof is when the sun is shining." As a second-year
+resident he worked out a mathematical model of when a septic ICU patient would need his next dose of
+gentamicin (4:30 a.m.); he gave it on time against the ICU fellow's suggestion to wait for the 7 a.m.
+shift, and the attending tore into him at rounds. He found a culture of "resistance to change and
+innovation". In his fifth year at Hopkins, with two years to go, he left residency for McKinsey &
+Company.
 
-## Chapter 3
-Objective, strategy, tactics (Sun Tzu epigraph). Sophie, a friend's mother: active until her early
-seventies, then a fall, pain, depression and dementia before dying at eighty-three; the "Marginal
-Decade" of diminishment most people can expect. He asks patients to sketch what they want to be doing
-in later decades (against "hyperbolic discounting"). Figure 2: lifespan (x) against combined physical
-and cognitive function (y); Medicine 2.0 extends life after function has already fallen; the ideal
-is to keep function high into the seventies and eighties and decline briefly at the end, "squaring
-the longevity curve", a "Bonus Decade". Strategy before tactics: Ali's rope-a-dope against Foreman.
-Age is the common risk factor of the Horsemen; quotes the 2013 "hallmarks of aging" paper. Healthspan
-has three vectors of decline: cognitive, physical (frailty, loss of muscle, bone, VO2 max, balance;
-"activities of daily living") and emotional. Lifespan and healthspan are intertwined; tactics aim at
-healthspan first. Five tactical domains: exercise (strength, stability, aerobic efficiency, peak
-aerobic capacity; now his most potent "drug"), nutrition (how much you eat is the first-order term),
-sleep, emotional health (Esther Perel: why live longer if you are so unhappy?) and exogenous
-molecules (drugs, hormones, supplements, mostly not covered). Evidence-informed, not only
-evidence-based: RCTs cannot run for decades, so triangulate five sources: centenarian studies,
-animal models (take seriously what works across species from worms to monkeys), human studies of the
-Horsemen, molecular mechanisms of aging, and Mendelian randomization (which found low LDL does not
-cause cancer while higher LDL causes cardiovascular disease). Biology deals in probabilities, so seek
-"longevity alpha".
+## Chapter 2, part 2
+McKinsey moved him to credit risk in 2006. Modelling the banks' unexpected losses, his team concluded
+by late summer 2007 that the big banks would lose more money on mortgages in the next two years than
+they had made in the previous decade. His boss picked him to deliver the news ("Based on your previous
+career choice..."), and he watched the stages of grief cross the executives' faces.
+
+## Chapter 2, part 3
+The lesson he took back: medicine often approaches risk "more emotionally than analytically". "First,
+do no harm" was never Hippocrates's wording (a nineteenth-century surgeon, Thomas Inman, rephrased
+it; Hippocrates urged doctors to "either help or do not harm the patient"), and it implies the best
+option is the one with the least immediate downside, often doing nothing. His example: a
+seventeen-year-old with a stab wound below the sternum and fluid around the heart; he opened the chest
+in the ER, which was risky but survivable, while waiting would likely have killed him. Risk is
+something to understand, analyze and work with; "sometimes doing nothing is the riskiest choice of
+all".
+
+## Chapter 2, part 4
+Medical history has had two eras and may be entering a third. Medicine 1.0 (Hippocrates and almost
+two thousand years after him): observation and guesswork; his big insight was that disease comes from
+nature, not the gods. Medicine 2.0 (from the mid-nineteenth century): germ theory and the scientific
+method (Bacon, 1628), Semmelweis (ostracized; died in an asylum in 1865) and Lister (antiseptic
+surgery, 1865), then antibiotics. It eradicated smallpox and polio, made HIV a manageable chronic
+disease, cured most hepatitis C, and produced COVID-19 vaccines within a year. But it has done far less
+against chronic disease: the economist Robert Gordon found that once deaths from the eight top
+infectious diseases are subtracted, mortality fell relatively little over the twentieth century (the
+book's figure 1, from Gordon 2016). So Medicine 2.0 "has made scant progress against the Horsemen".
+
+## Chapter 2, part 5
+Toward Medicine 3.0. Chronic diseases, like the banks' risks, build over years and decades; a heart
+attack too often marks the point where treatment begins. Medicine 3.0 aims to prevent tumors, the first
+heart attack, the path to Alzheimer's. Technology helps (continuous glucose monitors, which show in real
+time how a patient's glucose responds to food, beat a yearly fasting glucose or HbA1c), but Medicine 3.0
+is "an evolution in our mindset", in four points. First, prevention over treatment: Noah built the ark
+"long before it began to rain". Second, the patient as an individual: trials give average results,
+"evidence-informed" medicine asks how this patient differs. Third, an honest assessment of risk,
+including the risk of doing nothing. His example: the 2002 Women's Health Initiative reported a 24
+percent relative rise in breast cancer with hormone replacement therapy (HRT), but the absolute rise was
+about 5 versus 4 cases per 1,000 women, about 0.1 percentage point; HRT became taboo, at a cost in hot
+flashes, bone and muscle loss. The trial's women were older than sixty-five on average in his telling,
+without symptoms and mostly years past menopause; a footnote says the small rise was quite possibly due
+to the synthetic progestin, not the estrogen. Fourth, healthspan over lifespan: medical school taught
+almost nothing on exercise, sleep or nutrition, and the standard definition of healthspan (free of
+disease or disability) is too low a bar. Insurance pays for insulin after diabetes is diagnosed, or hip
+surgery after a fall, but little for prevention.
+
+## Chapter 2, part 6
+The Titanic ignored warnings, ran too fast, and had its binoculars locked away; with radar it could have
+changed course days before. Medicine's "radar" is too short: the longest statin trials for primary
+prevention last five to seven years, and risk calculators look ten years ahead, but cardiovascular
+disease takes decades. A forty-year-old should think about her thirty- or forty-year risk. He wants to be
+the navigator; in Medicine 3.0 the patient must be informed, clear about goals and willing to change, "no
+longer a passenger on the ship; you are its captain".
+
+## Chapter 3, part 1
+Sophie, a friend's mother, was vibrant and athletic; in her early seventies a fall while gardening began
+a steep decline of shoulder, back and neck pain, depression, then dementia, before she died at
+eighty-three. Her last decade was lost to pain. This is typical; he calls it the Marginal Decade. He asks
+patients to sketch what they want to be doing in their later decades, against "hyperbolic discounting"
+(choosing immediate gratification over future gains). Figure 2 plots lifespan (x) against combined
+physical and cognitive function (y). In the Medicine 2.0 course, function declines through midlife and
+falls to about halfway (the point below which you can no longer do what you want with ease) around
+seventy or seventy-five; treatment then extends life only at that low level. The ideal course keeps
+function high into the seventies and eighties, with a steep but brief decline at the end: "squaring the
+longevity curve". Instead of a Marginal Decade, a "Bonus Decade".
+
+## Chapter 3, part 2
+Strategy comes before tactics (Sun Tzu: "Tactics without strategy is the noise before defeat"). Ali
+against Foreman (Kinshasa, 1974): his objective was to win; his strategy was to anger Foreman and let him
+exhaust himself; his tactics were lead rights and the "rope-a-dope". He won by knockout in the eighth.
+The book follows objective, then strategy, then tactics.
+
+## Chapter 3, part 3
+Our strategy. The Horsemen share one big risk factor, age, and their risk rises exponentially with it.
+He quotes the 2013 "hallmarks of aging" paper: aging is "a progressive loss of physiological integrity"
+and the primary risk factor for cancer, diabetes, heart disease and neurodegeneration. Disease works for
+decades before a heart attack. Healthspan declines along three vectors: cognitive (processing speed,
+memory, executive function); physical (frailty, loss of muscle, strength, bone, stamina, stability and
+balance; the "activities of daily living" checklist, such as making a meal, bathing, shopping); and
+emotional, which is largely independent of age (happiness tends to bottom out around forty-seven). A
+fifty-two-year-old's strength and VO2 max may already barely cover the activities they hope to do at
+eighty. The decline is not inevitable; he believes it is "largely optional". Lifespan and healthspan are
+"tightly intertwined": more muscle strength and cardiorespiratory fitness cut all-cause death risk more
+than any cocktail of drugs, so tactics aim at healthspan first.
+
+## Chapter 3, part 4
+Tactics. Medicine 2.0 has two tactics, procedures and medications; Medicine 3.0 has five domains woven
+into daily life: exercise, nutrition, sleep, emotional health and exogenous molecules (drugs, hormones,
+supplements, which the book mostly leaves out). Exercise breaks into strength, stability, aerobic
+efficiency and peak aerobic capacity; he now calls it the most potent longevity "drug". In nutrition the
+first-order term is how much you eat. Sleep, which he long ignored, is critical to repair; he now thinks
+Not-Thin Peter's biggest problem was how little he slept. Emotional health matters as much as the rest;
+his therapist Esther Perel asked: "Why would you want to live longer if you're so unhappy?"
+
+## Chapter 3, part 5
+From evidence based to evidence informed. Randomized trials run six months to five or six years; there
+will never be a trial of cardiovascular prevention for a healthy forty-year-old. So he triangulates five
+kinds of evidence: centenarian studies (human, but observational); animal models (he takes an
+intervention seriously if it works across species "from worms to monkeys"); human studies of the
+Horsemen; molecular mechanisms of aging; and Mendelian randomization (MR), which uses random genetic
+variation as a natural experiment. MR shows low LDL cholesterol does not cause cancer, while higher LDL
+is causally linked to cardiovascular disease. In biology we only reduce uncertainty; he seeks "longevity
+alpha", an edge in the odds. Tactics should change as life and the science change (Mike Tyson: everyone
+has a plan until they get punched in the mouth).
 
 ## Chapter 4
 Centenarians. Anecdotes of long-lived smokers and drinkers (Richard Overton, Jeanne Calment, who died

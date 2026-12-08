@@ -387,6 +387,24 @@ export const ScaleFigure = z.object({
   claims: z.array(Claim).min(1), // what the figure shows, with its sources
 });
 
+/**
+ * A schematic chart redrawn from what a book's figure shows (or from sourced numbers): a few labelled
+ * curves on plain axes. Never a copy of the book's image; the caption says it is a schematic.
+ */
+export const CurvesFigure = z.object({
+  kind: z.literal("curves"),
+  title: label(),
+  x: z.object({ label: label(), min: z.number(), max: z.number(), ticks: z.array(z.number()) }),
+  y: z.object({ label: label(), min: z.number(), max: z.number() }),
+  series: z
+    .array(z.object({ label: label(), line: z.enum(["solid", "dashed", "dotted"]), points: z.array(z.tuple([z.number(), z.number()])).min(2) }))
+    .min(1),
+  guide: z.object({ y: z.number(), label: label() }).optional(), // a horizontal reference line
+  notice: question().optional(),
+  claims: z.array(Claim).min(1),
+});
+export const Figure = z.discriminatedUnion("kind", [ScaleFigure, CurvesFigure]);
+
 /** Chapter anchor (S3): the chapter's argument as one line and the moves that build it. */
 export const ArgumentMapBlock = z.object({
   ...blockBase,
@@ -394,7 +412,7 @@ export const ArgumentMapBlock = z.object({
   props: z.object({
     heading: label().optional(),
     thesis: Claim,
-    steps: z.array(z.object({ id: id(), name: label(), claims: z.array(Claim).min(1), figure: ScaleFigure.optional() })).min(2),
+    steps: z.array(z.object({ id: id(), name: label(), claims: z.array(Claim).min(1), figure: Figure.optional() })).min(2),
   }),
 });
 
