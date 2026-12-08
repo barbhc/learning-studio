@@ -64,6 +64,29 @@ Requirements:
 - **L5 (Should).** A lesson may borrow one block from another type, placed after the main work and folded shut. Example: where the Proverbs come from, at the end of the close reading.
 - **L6 (Later).** When a topic fits none of the four, the companion says so and proposes a prototype of a new shape. It does not force the topic into the nearest one.
 
+## Book topics (added 6 December 2026)
+
+Barb chose Learning Studio as the one hub for books as well as topics. A book becomes a topic, and
+each chapter a lesson in the shape of her Sapiens reading companion: Primer, Notes, My highlights,
+Fact check, then the usual rebuild, quiz, explain and review. The pilot is Outlive (Peter Attia, 2023).
+
+| | Chapter |
+| --- | --- |
+| Her question | What does this chapter argue, does it hold up, and what did I make of it? |
+| What stays on screen | The chapter's argument as numbered moves |
+| Steps | Primer (before reading: what to watch for, key terms, a question to carry, guesses), Notes (the argument), Highlights and fact check, Rebuild, Quiz, Explain, Save |
+| Rebuild from memory | Put the moves of the argument in order |
+| What review asks | Order the moves, why does the author say this, explain it |
+| Sources | The book, read in full; her own highlights export; dated research for the fact check |
+| Failure to avoid | A summary that replaces reading the chapter |
+
+- **B1 (Must).** A Book topic names its book, which is one of its sources and is read in full before any chapter is written. Each chapter lesson names its chapter and anchors on the chapter's argument map.
+- **B2 (Must).** A chapter lesson opens with a primer read before the chapter: what to watch for, key terms, a question to carry, and guesses. It then asks her to go and read the chapter.
+- **B3 (Must).** Her highlights are quoted word for word from her export and placed beside the move of the argument they belong to.
+- **B4 (Must).** The fact check labels each checked claim of the book Holds up, Updated, Disputed or Interpretation. Every label but Interpretation cites evidence from a dated source other than the book; Disputed shows at least two named views.
+- **B5 (Must).** No spoilers: nothing in a chapter lesson cites the book past that chapter.
+- **B6 (Should).** A book can be marked "keep me current"; every fact check row records the day it was checked, so a re-check every few months can find what is stale (the re-check itself is a later step).
+
 ## What every lesson shares
 
 All four shapes run the same seven steps, in this order: guess, learn, explore, rebuild from memory, quiz, explain it back, record.
@@ -71,8 +94,8 @@ All four shapes run the same seven steps, in this order: guess, learn, explore, 
 - **S1 (Must).** A lesson opens with a guess before any teaching, and shows the guess again at the end.
 - **S2 (Must).** A clear explanation comes before anything interactive.
 - **S3 (Must).** Each lesson has one anchor that stays in view while she works. The type decides what it is.
-- **S4 (Must).** Each lesson ends with a rebuild from memory, a short quiz with reasons for each answer, and an explanation in her own words.
-- **S5 (Must).** Every statement carries a tag and a numbered source. Tags are: The text, Context, Debated, My reasoning. Nothing is stated without one.
+- **S4 (Must).** Each lesson ends with a rebuild from memory (for a book chapter, one Check step: quick multiple choice on what the author said, then on thinking it through, with optional answers in her own words that she marks herself and that never hold her up), a short quiz with reasons for each answer, and an explanation in her own words.
+- **S5 (Must).** Every statement carries a tag and a numbered source. Tags are: The text, Context, Debated, My reasoning. Nothing is stated without one. On the page, every statement shows its numbered sources, but only Debated and My reasoning show their tag; The text and Context are the ordinary case, said once at the top of the lesson and kept for screen readers (Barb, 7 Dec 2026: a tag on every line is distracting).
 - **S6 (Must).** Where sources disagree, both sides are shown by name, and no side is marked correct.
 - **S7 (Must).** The Ask box is on every lesson. It answers only from that lesson's sources and says so when they do not cover the question.
 - **S8 (Must).** Finishing a lesson saves a record: her guess, her answers, her explanation, and the items that will come back in review.

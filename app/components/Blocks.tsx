@@ -1,4 +1,5 @@
 import type { BlockView, DeskView, NumberedSource, PathView, SorterView, WhatIfView } from "../../core/view.ts";
+import { ArgumentMap, FactCheck, Highlights, Primer } from "./BookBlocks.tsx";
 import { Claims } from "./Claim.tsx";
 import { Facts, SystemPicture, WhatIf, WorkingModel } from "./MechanismBlocks.tsx";
 import { ReadingDesk, type DeskProps } from "./ReadingDesk.tsx";
@@ -92,5 +93,13 @@ export function BlockView({
       return <WorkedExample block={block} />;
     case "Practice":
       return <Practice block={block} live={live} />;
+    case "Primer":
+      return <Primer block={block} />;
+    case "ArgumentMap":
+      return <ArgumentMap block={block} />;
+    case "Highlights":
+      return <Highlights block={block} />;
+    case "FactCheck":
+      return <FactCheck block={block} />;
   }
 }

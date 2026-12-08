@@ -4,8 +4,8 @@ import type { TopicStage } from "../../core/stage.ts";
 import type { LessonSummary, TopicPayload } from "../../core/view.ts";
 import { api, ApiError } from "../api.ts";
 
-const TYPES = ["mechanism", "story", "literature", "skill"] as const;
-const TYPE_NAMES: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill" };
+const TYPES = ["mechanism", "story", "literature", "skill", "chapter"] as const;
+const TYPE_NAMES: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill", chapter: "Book chapter" };
 const cap = (s: string) => s[0]!.toUpperCase() + s.slice(1);
 
 /** Where the topic stands, in one line (spec: "Adding a topic"). Never pretends work is happening. */
@@ -234,7 +234,7 @@ function PlanRow({
             Type
           </label>
           <select id={`type-${l.lessonId}`} value={type} onChange={(e) => setType(e.target.value)}>
-            {TYPES.map((t) => (
+            {TYPES.filter((t) => t !== "chapter" || l.type === "chapter").map((t) => (
               <option key={t} value={t}>
                 {TYPE_NAMES[t]}
               </option>

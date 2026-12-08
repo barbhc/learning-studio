@@ -31,7 +31,9 @@
   --tile-red: #a12b2b;
   --tile-index: #5e5245;
 
-  /* fonts: two families, self-hosted (see app/main.tsx) */
+  /* fonts: system sans for text; serif kept for mahjong tile faces; mono for labels outside reading pages */
+  /* Barb, 7 Dec 2026: text in the system sans (San Francisco on Mac and iPhone), like the Claude desktop app */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, "Helvetica Neue", Arial, sans-serif;
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
 

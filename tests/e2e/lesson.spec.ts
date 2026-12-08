@@ -120,7 +120,7 @@ for (const scheme of ["light", "dark"] as const)
       );
       expect(small, path).toEqual([]);
       const body = await page.evaluate(() => getComputedStyle(document.body).fontFamily);
-      expect(body).toContain("Source Serif 4");
+      expect(body).toContain("-apple-system"); // the system sans (Barb, 7 Dec 2026)
     }
     await ctx.close();
   });

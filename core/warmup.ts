@@ -14,7 +14,7 @@ export function warmupItems(t: TopicContent, lesson: Lesson, record: LearnerReco
     const prev = t.lessons.find((l) => l.id === t.topic.path[i]!.lessonId);
     if (!prev || !record.topics[t.topic.id]?.lessons[prev.id]?.finishedOn) continue;
     const items = reviewItemsOf(prev)
-      .filter((it) => it.form !== "explain" && it.form !== "order")
+      .filter((it) => it.form !== "explain" && it.form !== "order" && it.form !== "recall")
       .slice(0, 2);
     return items.length ? { from: prev, items } : null;
   }

@@ -4,7 +4,7 @@ import type { Approvals, PendingTopic } from "../../core/approvals.ts";
 import { SourceCard } from "../components/SourceCard.tsx";
 import { api, ApiError } from "../api.ts";
 
-const TYPE_NAMES: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill" };
+const TYPE_NAMES: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill", chapter: "Book chapter" };
 
 /** A10: the plan of one topic, shown in brief, with the one action that matters here. */
 function PlanCard({ t, onAccept }: { t: PendingTopic; onAccept: () => Promise<void> }) {

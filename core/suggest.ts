@@ -25,7 +25,7 @@ export type Suggestion = {
   question?: string;
 };
 
-const TYPE: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill" };
+const TYPE: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill", chapter: "Book chapter" };
 const NOT_NOW_DAYS = 14;
 const key = (...parts: string[]) => parts.join("--");
 /** "the Bible story path", "the San Francisco wastewater path": a title that already says path keeps it once. */
