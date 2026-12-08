@@ -29,7 +29,7 @@
       "limits": "Barb's own ebook copy, quoted briefly. The ebook has no page numbers, so notes name the chapter and its part.",
       "retrievedOn": "2026-12-07",
       "notesFile": "notes/attia-outlive.md",
-      "notesHash": "7eb23a3952722344"
+      "notesHash": "d064456638e8e93e"
     },
     {
       "id": "highlights",
@@ -119,6 +119,66 @@
       "retrievedOn": "2026-12-08",
       "notesFile": "notes/ference-2017.md",
       "notesHash": "10281dec1598e1ea"
+    },
+    {
+      "id": "rinella-2023",
+      "publisher": "Journal of Hepatology (EASL), with Hepatology and Annals of Hepatology",
+      "title": "A multisociety Delphi consensus statement on new fatty liver disease nomenclature",
+      "author": "Mary E. Rinella, Philip N. Newsome and others, NAFLD Nomenclature consensus group",
+      "published": "24 June 2023",
+      "url": "https://doi.org/10.1016/j.jhep.2023.06.003",
+      "kind": "scholar",
+      "usedFor": "Fact check: the new names for fatty liver disease, NAFLD to MASLD and NASH to MASH (chapter 6)",
+      "readInFull": true,
+      "limits": "Read in full on the Journal of Hepatology site; the panellist list and references were skimmed.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/rinella-2023.md",
+      "notesHash": "a6d588d9fd640d7e"
+    },
+    {
+      "id": "aha-2026",
+      "publisher": "American Heart Association Newsroom",
+      "title": "Lp(a) HORIZON trial: Lp(a) fell by 78%, but cardiovascular outcomes unexpectedly neutral",
+      "author": "American Heart Association, on the trial led by Steven E. Nissen and others",
+      "published": "7 November 2026",
+      "url": "https://newsroom.heart.org/news/lp-a-horizon-trial-lp-a-fell-by-78-but-cardiovascular-outcomes-unexpectedly-neutral",
+      "kind": "other",
+      "usedFor": "Fact check: whether lowering Lp(a) with a drug prevents heart attacks and strokes (chapter 7)",
+      "readInFull": true,
+      "limits": "A news release on an NEJM trial whose full text needs an account. One drug, in people with heart disease.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/aha-2026.md",
+      "notesHash": "5d10e8bcc8aff9f1"
+    },
+    {
+      "id": "qmul-2026",
+      "publisher": "Queen Mary University of London",
+      "title": "Major NHS trial provides new evidence on multi-cancer blood test",
+      "author": "Queen Mary University of London, on the NHS-Galleri trial (Peter Sasieni and others)",
+      "published": "23 September 2026",
+      "url": "https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/major-nhs-trial-provides-new-evidence-on-multi-cancer-blood-test.html",
+      "kind": "other",
+      "usedFor": "Fact check: what the first randomized trial of the Galleri blood test found (chapter 8)",
+      "readInFull": true,
+      "limits": "The trial unit's news release; the NEJM paper needs an account. Funded by GRAIL; no data yet on deaths.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/qmul-2026.md",
+      "notesHash": "25b73c9e034b17ef"
+    },
+    {
+      "id": "vandyck-2023",
+      "publisher": "New England Journal of Medicine",
+      "title": "Lecanemab in Early Alzheimer's Disease",
+      "author": "Christopher H. van Dyck and others (Clarity AD)",
+      "published": "29 November 2022",
+      "url": "https://doi.org/10.1056/NEJMoa2212948",
+      "kind": "scholar",
+      "usedFor": "Fact check: whether any anti-amyloid drug has slowed Alzheimer's disease (chapter 9)",
+      "readInFull": true,
+      "limits": "Read in full at NEJM.org (text, not tables). Funded by the drug's makers; 18 months of treatment.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/vandyck-2023.md",
+      "notesHash": "ce222fbf75dd831a"
     }
   ],
   "path": [
@@ -144,6 +204,69 @@
       "lessonId": "ch03-objective-strategy-tactics",
       "title": "Chapter 3: Objective, Strategy, Tactics",
       "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch04-centenarians",
+      "title": "Chapter 4: Centenarians",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch05-eat-less-live-longer",
+      "title": "Chapter 5: Eat Less, Live Longer",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch06-crisis-of-abundance",
+      "title": "Chapter 6: The Crisis of Abundance",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch07-the-ticker",
+      "title": "Chapter 7: The Ticker",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch08-the-runaway-cell",
+      "title": "Chapter 8: The Runaway Cell",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch09-chasing-memory",
+      "title": "Chapter 9: Chasing Memory",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch10-thinking-tactically",
+      "title": "Chapter 10: Thinking Tactically",
+      "minutes": 15,
       "type": "chapter",
       "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
       "onPath": true,

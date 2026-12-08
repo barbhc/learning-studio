@@ -249,13 +249,16 @@ function partsOf(claims: Claim[], book: string): string {
   for (const c of claims)
     if (c.kind === "text")
       for (const ct of c.cite)
-        if (ct.src === book) {
-          const p = ct.at
-            .replace(/^Chapter \d+,\s*/i, "")
-            .replace(/^part\s*/i, "");
-          if (!parts.includes(p)) parts.push(p);
-        }
+        if (ct.src === book)
+          for (const at of ct.at.split(";")) {
+            const p = at
+              .trim()
+              .replace(/^Chapter \d+,\s*/i, "")
+              .replace(/^part\s*/i, "");
+            if (p && !parts.includes(p)) parts.push(p);
+          }
   if (!parts.length) return "";
+  if (parts.every((p) => /^\d+$/.test(p))) parts.sort((a, b) => Number(a) - Number(b));
   if (parts.every((p) => /^\d+$/.test(p)))
     return parts.length === 1
       ? `Part ${parts[0]}`
