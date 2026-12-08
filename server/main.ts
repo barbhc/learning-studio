@@ -2,10 +2,9 @@ import { serve } from "@hono/node-server";
 import { serveStatic } from "@hono/node-server/serve-static";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { checkContent } from "../core/check.ts";
 import { isDay } from "../core/dates.ts";
 import { createApp } from "./app.ts";
-import { loadContent } from "./content.ts";
+import { loadContent, servedContent } from "./content.ts";
 import { defaultDataDir, openStore, PREV, RECORD } from "./store.ts";
 import { AgentSdkTutor, NotConnected, type TutorClient } from "./tutor.ts";
 
@@ -36,13 +35,11 @@ if (trying) {
 // Content is read once at start. A lesson that fails the content check is not served.
 // LEARNING_STUDIO_CONTENT points at another topics folder; the end-to-end tests use it for a fixture.
 const loaded = process.env.LEARNING_STUDIO_CONTENT ? loadContent(process.env.LEARNING_STUDIO_CONTENT) : loadContent();
-const problems = [...loaded.errors, ...checkContent(loaded.set)];
+const { content, problems } = servedContent(loaded);
 if (problems.length) {
   console.error(`The content check found ${problems.length} problem(s); the lessons involved are held back:`);
   for (const p of problems) console.error(`  ${p}`);
 }
-const bad = new Set(problems.map((p) => /^lesson ([a-z0-9-]+):/.exec(p)?.[1]).filter(Boolean));
-const content = loaded.set.map((t) => ({ ...t, lessons: t.lessons.filter((l) => !bad.has(l.id)) }));
 
 let tutor: TutorClient = new NotConnected();
 if (process.env.LEARNING_STUDIO_ASK !== "off") {

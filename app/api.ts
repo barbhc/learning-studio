@@ -17,10 +17,20 @@ export class ApiError extends Error {
   }
 }
 
+/**
+ * How a call reaches the routes. On the Mac it is fetch, to the local server. The phone app has
+ * no server: app/phone/boot.ts swaps in a transport that runs the same routes inside the page.
+ */
+type Transport = (path: string, init: RequestInit) => Promise<Response>;
+let transport: Transport = (path, init) => fetch(path, init);
+export function setTransport(t: Transport) {
+  transport = t;
+}
+
 async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
   let res: Response;
   try {
-    res = await fetch(path, { ...init, headers: { ...HEADERS, ...(init.body ? { "content-type": "application/json" } : {}) } });
+    res = await transport(path, { ...init, headers: { ...HEADERS, ...(init.body ? { "content-type": "application/json" } : {}) } });
   } catch {
     throw new ApiError(0, "The app's server is not running. Start it with npm start, then reload.");
   }
@@ -61,6 +71,8 @@ export const api = {
   topic: (id: string) => call<TopicPayload>(`/api/topics/${id}`),
   decide: (topicId: string, sourceId: string, seq: number, status: "approved" | "rejected", reason?: string) =>
     post<{ seq: number; status: string }>(`/api/topics/${topicId}/sources/${sourceId}`, { seq, status, ...(reason ? { reason } : {}) }),
+  decideMany: (topicId: string, ids: string[], seq: number, status: "approved" | "rejected") =>
+    post<{ seq: number; statuses: Record<string, string> }>(`/api/topics/${topicId}/sources`, { seq, status, ids }),
   lesson: (topicId: string, lessonId: string) => call<LessonPayload>(`/api/lessons/${topicId}/${lessonId}`),
   act: (topicId: string, lessonId: string, seq: number, action: Action) => post<ActResult>(`/api/lessons/${topicId}/${lessonId}/progress`, { seq, action }),
   ask: (topicId: string, lessonId: string, question: string) => post<AskResult>("/api/ask", { topicId, lessonId, question }),

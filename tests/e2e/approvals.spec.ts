@@ -48,3 +48,14 @@ test("A10 once everything is decided, the page says so and Today drops its banne
   await expect(page.locator("[data-approvals]")).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Approvals", exact: true })).toBeVisible();
 });
+
+test("A11 sources from one site are one group: one tap approves them all", async ({ page, server }) => {
+  await page.goto(`${server.url}/approvals`);
+  const group = page.locator('[data-source-group="Encyclopaedia Britannica"]');
+  await expect(group).toBeVisible();
+  await expect(group.locator(".group-titles li")).toHaveCount(8);
+  await group.getByRole("button", { name: "Approve all 8" }).click();
+  await expect(group).toHaveCount(0); // decided, so no longer waiting
+  await page.goto(`${server.url}/topics/bible`);
+  await expect(page.locator('[data-source-group="Encyclopaedia Britannica"]')).toContainText("8 approved");
+});

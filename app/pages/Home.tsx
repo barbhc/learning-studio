@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import { shortDay } from "../../core/dates.ts";
 import type { HomePayload, LessonSummary } from "../../core/view.ts";
 import { api } from "../api.ts";
+import { LeftPage, RightPage, PageIndex } from "../duo/Pages.tsx";
+import { useDuoPose } from "../duo/useDuoPose.ts";
 
 const STEP_NAMES: Record<string, string> = { guess: "Guess", learn: "Learn", explore: "Read closely", rebuild: "Rebuild", quiz: "Quiz", explain: "Explain", record: "Save" };
 
@@ -48,6 +50,7 @@ const STAGE: Record<string, string> = {
 };
 
 export function Home() {
+  const pose = useDuoPose();
   const [data, setData] = useState<HomePayload | null>(null);
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
@@ -68,7 +71,8 @@ export function Home() {
     );
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar" aria-label="Main">
         <Link to="/">Back to today</Link>
         <Link to="/next">What next</Link>
@@ -91,6 +95,9 @@ export function Home() {
           </div>
         </div>
       )}
+      {pose === "open" && <PageIndex label="Your topics" items={data.topics.map((t) => ({ id: `h-${t.id}`, title: t.title, note: STAGE[t.stage.stage] }))} />}
+      </LeftPage>
+      <RightPage>
       {data.topics.map((t) => (
         <section key={t.id} aria-labelledby={`h-${t.id}`}>
           <div className="row spread">
@@ -112,6 +119,7 @@ export function Home() {
           </ul>
         </section>
       ))}
+      </RightPage>
     </main>
   );
 }

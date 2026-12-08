@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": 1,
+  "id": "ch01-sleep",
+  "topicId": "protocols",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 1: Protocols for Sleep",
+  "summary": "Huberman's fifteen sleep protocols, from morning sunlight to jet lag, with a check of his REM, morning-person and caffeine claims against the studies.",
+  "minutes": 30,
+  "goals": [
+    "Say why light at the right times is his first lever for sleep.",
+    "Name the habits he says to time or avoid before bed: caffeine, alcohol, screens, bright light.",
+    "Describe what NSDR is and when to use it."
+  ],
+  "sources": [
+    "huberman-protocols",
+    "pase-2017",
+    "jones-2019",
+    "drake-2013"
+  ],
+  "chapter": {
+    "n": 1,
+    "title": "Protocols for Sleep"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Light as the clock-setter",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch how often light comes back: morning sunlight is protocol 1, and light, dark and screens run through the rest.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 1, Sleep Protocol 1; Chapter 1, Sleep Protocol 3; Chapter 1, Sleep Protocol 14"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Order of importance",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "He lists the protocols in order of importance, so the first few matter most.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 1, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "How strong the evidence is",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "He flags weak evidence himself: delayed caffeine has no trial, and supplement studies are often small.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 1, Sleep Protocol 9; Chapter 1, Sleep Protocol 11"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "SCN",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "The suprachiasmatic nucleus, the brain's master circadian clock, which light from the eyes sets each day.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 1, Sleep Protocol 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Adenosine",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "A molecule that builds sleep pressure while you are awake; caffeine blocks it, and naps clear some of it.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 1, Sleep Protocol 7; Chapter 1, Sleep Protocol 11"
+              }
+            ]
+          }
+        },
+        {
+          "term": "NSDR",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Non-sleep deep rest: his name for a guided relaxation adapted from yoga nidra, done awake, lying down.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 1, Sleep Protocol 8"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, note which two or three of these you already do, and which one would be easiest to add."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How soon after waking does he want sunlight in your eyes?",
+      "options": [
+        "Within thirty to sixty minutes",
+        "Around midday",
+        "Any time before sunset"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Within thirty to sixty minutes of waking, for five to ten minutes on a clear morning and longer when it is cloudy.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 1, Sleep Protocol 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "What bedroom temperature does he recommend?",
+      "options": [
+        "72 to 75 degrees F",
+        "65 to 68 degrees F",
+        "Under 60 degrees F"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "65 to 68 degrees F, and no more than 70, because the body's core temperature has to fall for sleep.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 1, Sleep Protocol 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "If you take melatonin, what dose does he suggest?",
+      "options": [
+        "3 to 10 mg",
+        "10 mg or more",
+        "0.5 to 1.5 mg"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "0.5 to 1.5 mg, much lower than the 3 to 10 mg pills commonly sold, and he says the evidence of benefit is clear only for some groups.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 1, Sleep Protocol 9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How the book works",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "A protocol, in his words, is “an established formula”: a simple practice for the greatest result in the least time.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Introduction, part 1"
+              }
+            ]
+          },
+          {
+            "id": "i2",
+            "kind": "text",
+            "text": "He rejects “biohacking”: the protocols are tools built on how the body works, not shortcuts, and you don't have to buy anything.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Introduction, part 1"
+              }
+            ]
+          },
+          {
+            "id": "i3",
+            "kind": "text",
+            "text": "Within each chapter the protocols run in order of importance, each with what to do, the science, then common questions.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Introduction, part 3"
+              }
+            ]
+          },
+          {
+            "id": "i4",
+            "kind": "text",
+            "text": "He wants you to be “a systematic observer of you”: try a protocol, note what changes, and note what happens when you stop.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Introduction, part 3"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Sleep is the foundation of mental and physical health and performance, and you control it mostly through light, timing, temperature and what you take before bed.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 1, opening; Chapter 1, Sleep Protocol 1"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Sleep is the foundation",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Sleep underpins mental health, physical health and performance: “We win by sleeping.”",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, opening"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Poor sleep is linked to heart disease, diabetes, obesity, depression, dementia and accidents.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, opening"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "The goal is to sleep well on 90 to 95 percent of nights; most people need seven to eight hours.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, opening"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Night-time phone use makes many people meet the definition of shift workers.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, opening"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Bright mornings, dim nights",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Light sets your body clock: get sunlight in your eyes early, some again late in the day, and little after dark.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 1; Chapter 1, Sleep Protocol 2; Chapter 1, Sleep Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Morning sunlight, five to thirty minutes depending on cloud, suppresses leftover melatonin and boosts the morning cortisol rise.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "He calls cortisol in the morning a wakefulness hormone, not a stress hormone; late-day cortisol is the problem.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Ten to fifteen minutes of late-afternoon sun partly protects against artificial light later.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2e",
+                "kind": "text",
+                "text": "At night even a little bright light can shift the clock; use dim, low, amber or red lights.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 2; Chapter 1, Sleep Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2f",
+                "kind": "text",
+                "text": "Keep screens out of the bedroom and off for an hour before bed; he calls this one of the chapter's most potent protocols.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 14"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "A steady schedule, and why REM matters",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Keep bed and wake times within about thirty minutes, six to seven nights a week: “Consistent does not mean neurotic.”",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Your chronotype is partly genetic; he cites a study of nearly 700,000 people linking being a morning person to better mental health.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "A sleep cycle takes about ninety minutes, and REM takes up more of each cycle as the night goes on.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "He cites a 2017 study: each 1 percent less REM sleep went with about 9 percent higher dementia risk.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3e",
+                "kind": "text",
+                "text": "A burst of alertness one to three hours before bed, the wake maintenance zone, is normal.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Cool down, and rest without sleep",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Your core temperature must fall to fall asleep: keep the room cool and warm your hands and feet first.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "A warm shower or bath before bed triggers a compensating drop in core temperature.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Keep naps to about twenty minutes, never over ninety, and skip them if you struggle to sleep at night.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 7"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "NSDR, ten to thirty minutes of guided relaxation, restores energy after a short night and can help you get back to sleep.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 8"
+                  }
+                ]
+              },
+              {
+                "id": "s4e",
+                "kind": "text",
+                "text": "In a study of 41 people with insomnia, twice-daily yoga nidra helped them fall asleep faster and sleep more efficiently.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 8"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Caffeine, alcohol and cannabis",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Time caffeine and avoid alcohol and cannabis as sleep aids: each one disturbs sleep.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 11; Chapter 1, Sleep Protocol 12; Chapter 1, Sleep Protocol 13"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "No caffeine in the eight to ten hours before bed, because it blocks adenosine, the sleep-pressure molecule.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 11"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Delaying caffeine thirty to ninety minutes after waking is optional; he says no clinical trial supports it.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 11"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Alcohol helps you fall asleep but suppresses REM and deep sleep; if you drink, stop eight hours before bed.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 12"
+                  }
+                ]
+              },
+              {
+                "id": "s5e",
+                "kind": "text",
+                "text": "THC strongly reduces REM sleep; evidence that CBD helps sleep is insufficient.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 13"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Supplements and sleep drugs come last",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Try the behaviours first; supplements and prescription sleep drugs are later steps, with a doctor.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 9; Chapter 1, Sleep Protocol 10"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "His starter stack, thirty minutes before bed, is magnesium, apigenin and theanine; add one at a time.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 9"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "He admits supplement studies are often small and conflicting, and labels often don't match what's inside.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 9"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "Benzodiazepines are addictive; Ambien carries a boxed warning; cognitive behavioural therapy works for lasting insomnia.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 10"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m7",
+            "name": "Beating jet lag",
+            "claims": [
+              {
+                "id": "s7a",
+                "kind": "text",
+                "text": "Jet lag is beaten with the same levers, light first, then temperature, meals, exercise and social cues.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 15"
+                  }
+                ]
+              },
+              {
+                "id": "s7b",
+                "kind": "text",
+                "text": "Flying east is harder; for two days before, wake thirty to forty-five minutes earlier and get bright light at once.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 15"
+                  }
+                ]
+              },
+              {
+                "id": "s7c",
+                "kind": "text",
+                "text": "For trips under two days, stay on home time.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 1, Sleep Protocol 15"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Each 1 percent less REM sleep went with about 9 percent higher dementia risk.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 1, Sleep Protocol 4"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "The Framingham study found exactly that (hazard ratio 0.91 per point of REM), in 321 people over 60 followed for up to 19 years.",
+                "cite": [
+                  {
+                    "src": "pase-2017",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It was small, 32 dementia cases, and shows an association; the authors call for confirmation.",
+                "cite": [
+                  {
+                    "src": "pase-2017",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m3"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "A study of nearly 700,000 people showed a causal link between being a morning person and better mental health.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 1, Sleep Protocol 4"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "Using genes as a natural experiment, it found morningness causally linked to better well-being and lower schizophrenia risk.",
+                "cite": [
+                  {
+                    "src": "jones-2019",
+                    "at": "mental health"
+                  }
+                ]
+              },
+              {
+                "id": "fn2b",
+                "kind": "context",
+                "text": "For depression the evidence was only suggestive, and the authors ask for the results to be treated with some caution.",
+                "cite": [
+                  {
+                    "src": "jones-2019",
+                    "at": "caveats"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m3"
+          },
+          {
+            "id": "f3",
+            "claim": {
+              "id": "fb3",
+              "kind": "text",
+              "text": "Avoid caffeine in the eight to ten hours before bed.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 1, Sleep Protocol 11"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn3",
+                "kind": "context",
+                "text": "In a placebo-controlled trial, 400 mg of caffeine taken even six hours before bed cut measured sleep by more than an hour.",
+                "cite": [
+                  {
+                    "src": "drake-2013",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn3b",
+                "kind": "context",
+                "text": "People did not clearly notice the loss at six hours, which may be why late caffeine seems harmless.",
+                "cite": [
+                  {
+                    "src": "drake-2013",
+                    "at": "results"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m5"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch1c1",
+      "form": "choice",
+      "prompt": "What does he call the first and most important sleep protocol?",
+      "options": [
+        "A cool bedroom",
+        "Sunlight in your eyes soon after waking",
+        "A magnesium supplement",
+        "No screens before bed"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch1c2",
+      "form": "choice",
+      "prompt": "Why does he want caffeine stopped eight to ten hours before bed?",
+      "options": [
+        "It raises body temperature",
+        "It suppresses melatonin",
+        "It blocks adenosine, which builds sleep pressure"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch1c3",
+      "form": "choice",
+      "prompt": "What does alcohol do to sleep, in his account?",
+      "options": [
+        "Suppresses REM and deep sleep, though it helps you nod off",
+        "Has no effect under two drinks",
+        "Mainly delays sleep onset"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch1c4",
+      "form": "choice",
+      "prompt": "What should come before supplements or sleep drugs?",
+      "options": [
+        "A sleep tracker",
+        "A doctor's prescription",
+        "The behaviours: light, timing, temperature"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s6a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch1rc1",
+      "form": "recall",
+      "prompt": "Name three ways light, used at the right time, helps sleep.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s2b"
+        },
+        {
+          "see": "s2d"
+        },
+        {
+          "see": "s2e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch1rc2",
+      "form": "recall",
+      "prompt": "What is NSDR and when would you use it?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch1t1",
+      "form": "choice",
+      "prompt": "You wake at 5 a.m., before sunrise. What would he suggest?",
+      "options": [
+        "Wait for sunrise, then go outside",
+        "Bright indoor lights or a light box now, sunlight once it's up",
+        "Skip light that day"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch1t2",
+      "form": "choice",
+      "prompt": "You slept badly and have a big afternoon. Which option fits his advice?",
+      "options": [
+        "A two-hour nap",
+        "Ten to thirty minutes of NSDR, or a short nap",
+        "Extra caffeine at 5 p.m."
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4c"
+        },
+        {
+          "see": "s4d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch1t3",
+      "form": "choice",
+      "prompt": "What did a placebo-controlled trial find about caffeine six hours before bed?",
+      "options": [
+        "No effect on sleep",
+        "It cut measured sleep by more than an hour",
+        "It only mattered for people who rarely drink coffee"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn3"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f3"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what would a good day for sleep look like, from waking to lights out, by Huberman's protocols?",
+    "checklist": [
+      "Sunlight early, and some late in the day",
+      "Caffeine stopped eight to ten hours before bed, no alcohol near bedtime",
+      "Dim lights and no screens in the last hour; a cool room"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s2a",
+      "s5a",
+      "s4a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch1c1",
+      "ch1c2",
+      "ch1c3",
+      "ch1c4",
+      "ch1t1",
+      "ch1t2",
+      "ch1t3"
+    ],
+    "extra": []
+  }
+}
