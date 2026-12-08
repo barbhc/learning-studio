@@ -296,6 +296,72 @@
       "readInFull": true,
       "retrievedOn": "2026-12-04",
       "notesHash": "f9936cd929473e89"
+    },
+    {
+      "id": "web-noah",
+      "publisher": "World English Bible (public domain), via bible-api.com",
+      "title": "Genesis 6:5 to 9:17",
+      "url": "https://bible-api.com/genesis+6?translation=web",
+      "kind": "primary",
+      "usedFor": "The words of the flood story, verse by verse",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/web-noah.md",
+      "notesHash": "77e9f5b3dcec7fca"
+    },
+    {
+      "id": "brit-noah",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Noah",
+      "author": "Britannica Editors",
+      "url": "https://www.britannica.com/topic/Noah",
+      "kind": "reference",
+      "usedFor": "Noah's place in Genesis, the Babylonian parallels, and how Genesis differs from them",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/brit-noah.md",
+      "notesHash": "30b651a07f9715f8"
+    },
+    {
+      "id": "brit-flood",
+      "publisher": "Encyclopaedia Britannica",
+      "title": "Flood myth",
+      "author": "Britannica Editors",
+      "url": "https://www.britannica.com/topic/flood-myth",
+      "kind": "reference",
+      "usedFor": "The Sumerian, Babylonian and other flood stories",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/brit-flood.md",
+      "notesHash": "cf193b4c85eca4d1"
+    },
+    {
+      "id": "ham",
+      "publisher": "Answers in Genesis",
+      "title": "Creation Basics: Was Noah's Flood Local or Global?",
+      "author": "Ken Ham",
+      "published": "12 April 2024",
+      "url": "https://answersingenesis.org/blogs/ken-ham/2024/04/12/was-noahs-flood-local-or-global/",
+      "kind": "other",
+      "usedFor": "One side of the debate: a global flood",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/ham.md",
+      "notesHash": "422e43db38e58f24"
+    },
+    {
+      "id": "ross",
+      "publisher": "Reasons to Believe",
+      "title": "Does the Bible Say Noah's Flood Was Global or Universal?",
+      "author": "Hugh Ross",
+      "published": "2 November 2016",
+      "url": "https://reasons.org/christianity/bible/does-the-bible-say-noah-s-flood-was-global-or-universal",
+      "kind": "other",
+      "usedFor": "The other side: a flood universal to humanity but not global",
+      "retrievedOn": "2026-12-08",
+      "readInFull": true,
+      "notesFile": "notes/ross.md",
+      "notesHash": "7567e28f2d8eb503"
     }
   ],
   "path": [
@@ -315,7 +381,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "six-proverbs",
