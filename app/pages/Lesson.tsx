@@ -27,6 +27,7 @@ import { SuggestionCard } from "../components/Suggestions.tsx";
 import { ExerciseAnswer } from "../components/SkillBlocks.tsx";
 import { PathStrip, type Live } from "../components/StoryBlocks.tsx";
 import { Warmups } from "../components/Warmups.tsx";
+import { useDuoPose } from "../duo/useDuoPose.ts";
 
 type Shown = Exclude<Step, "done">;
 const SHOWN = STEPS.filter((s): s is Shown => s !== "done");
@@ -112,6 +113,7 @@ export function LessonPage() {
   const [view, setView] = useState<Shown | null>(null);
   const queue = useRef<Promise<unknown>>(Promise.resolve());
   const seq = useRef(0);
+  const pose = useDuoPose();
 
   useEffect(() => {
     api.lesson(topicId, lessonId).then(
@@ -220,6 +222,7 @@ export function LessonPage() {
     (p) => progress?.guesses[p.id] !== undefined,
   );
   const canNext = next && (current !== "guess" || guessesDone);
+  const pinnedLeft = pose === "open" && (current === "learn" || current === "explore");
 
   const go = async (s: Shown) => {
     setNotice(null);
@@ -236,6 +239,15 @@ export function LessonPage() {
     if (!finished) await act({ kind: "step", step: s });
     setView(s);
     window.scrollTo({ top: 0 });
+    // On the open phone each page scrolls by itself: a new step starts at the top of the right page,
+    // and the left page brings the lesson's picture into view when the step uses it.
+    for (const el of document.querySelectorAll(".duo-page")) el.scrollTop = 0;
+    if (pose === "open" && (s === "learn" || s === "explore"))
+      requestAnimationFrame(() => {
+        const left = document.querySelector<HTMLElement>(".duo-left");
+        const pic = left?.querySelector<HTMLElement>("[data-anchor]");
+        if (left && pic) left.scrollTop = pic.getBoundingClientRect().top - left.getBoundingClientRect().top - 24;
+      });
   };
 
   const map = [...lesson.learn, ...lesson.explore].find(
@@ -250,7 +262,10 @@ export function LessonPage() {
   return (
     <ClaimContext.Provider value={ctx}>
       <MovesContext.Provider value={moves}>
-        <main className={`wrap${lesson.type === "chapter" ? " reading" : ""}`}>
+        <main className={`wrap paged lesson${lesson.type === "chapter" ? " reading" : ""}`}>
+          {/* Two pages on the open iPhone Duo (app/duo/duo.css). Everywhere else both wrappers are
+              display: contents, so the page is laid out exactly as before. */}
+          <div className="duo-page duo-left">
           <nav className="topbar" aria-label="Lesson">
             <Link to={`/topics/${topicId}`}>Back to {data.topicTitle}</Link>
             <p className="micro">
@@ -302,7 +317,11 @@ export function LessonPage() {
               </li>
             ))}
           </ol>
+          {/* On the open phone the lesson's picture sits on the left page, beside the step it goes with. */}
+          {pinnedLeft && <PinnedSystem data={data} act={act} focus={spot.item} step={current} />}
+          </div>
 
+          <div className="duo-page duo-right">
           {notice && (
             <p className="notice" role="status">
               {notice}
@@ -324,7 +343,7 @@ export function LessonPage() {
                 TYPE_INTROS[lesson.type]?.[current] ||
                 INTROS[current]}
             </p>
-            {(current === "learn" || current === "explore") && (
+            {(current === "learn" || current === "explore") && !pinnedLeft && (
               <PinnedSystem
                 data={data}
                 act={act}
@@ -374,6 +393,7 @@ export function LessonPage() {
           )}
 
           <Sources sources={data.sources} folded={lesson.type === "chapter"} />
+          </div>
         </main>
         <Ask
           topicId={topicId}

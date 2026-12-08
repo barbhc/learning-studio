@@ -18,9 +18,14 @@
     "e2e": "vite build && playwright test",
     "ask-probe": "tsx scripts/ask-probe.ts",
     "hash-notes": "tsx scripts/hash-notes.ts",
-    "inbox": "tsx scripts/inbox.ts"
+    "inbox": "tsx scripts/inbox.ts",
+    "build:phone": "vite build --mode phone",
+    "ios": "npm run build:phone && cap sync ios && cap open ios"
   },
   "dependencies": {
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/ios": "^8.6.3",
     "@fontsource/ibm-plex-mono": "^5.2.7",
     "@fontsource/source-serif-4": "^5.2.9",
     "@hono/node-server": "^1.19.6",
@@ -31,6 +36,7 @@
     "zod": "^4.1.12"
   },
   "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
     "@playwright/test": "1.63.0",
     "@types/node": "^22.19.1",
     "@types/react": "^19.2.6",

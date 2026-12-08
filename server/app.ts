@@ -34,7 +34,7 @@ import {
   type SuggestionsPayload,
   type TopicPayload,
 } from "../core/view.ts";
-import { ConflictError, TooLargeError, type Store } from "./store.ts";
+import { ConflictError, TooLargeError, type Store } from "./store-shared.ts";
 import { checkReply, lessonMaterial, NotConnected, type TutorClient } from "./tutor.ts";
 
 /** The header the page sends on every /api call. A page from another site cannot send it without a preflight. */
@@ -47,6 +47,12 @@ export type AppOptions = {
   devPort?: number; // the Vite dev server, which forwards /api here
   tutor?: TutorClient;
   trying?: string; // LEARNING_STUDIO_TODAY: a chosen date, against a copy of the record
+  /**
+   * The phone app runs these same routes inside its own page, with no network at all
+   * (app/phone/boot.ts). There is no host name or origin to check there, so those two checks
+   * are left out. The Mac's server never sets this.
+   */
+  inPage?: boolean;
 };
 
 const step = z.enum(STEPS);
@@ -66,6 +72,7 @@ type Action = z.infer<typeof Action>;
 const Write = z.object({ seq: z.number().int().nonnegative(), action: Action });
 const Approval = z.object({ seq: z.number().int().nonnegative(), status: z.enum(["approved", "rejected"]), reason: z.string().max(2_000).optional() });
 const Seq = z.object({ seq: z.number().int().nonnegative() });
+const ManyApprovals = z.object({ seq: z.number().int().nonnegative(), status: z.enum(["approved", "rejected"]), ids: z.array(z.string()).min(1).max(200) });
 
 class HttpError extends Error {
   constructor(
@@ -90,7 +97,7 @@ export function createApp(o: AppOptions) {
 
   // Only this Mac, by its own name: a page on another site that rebinds a name to 127.0.0.1 is refused.
   app.use("*", async (c, next) => {
-    if (!hosts.has(c.req.header("host") ?? "")) return c.text("Unknown host", 421);
+    if (!o.inPage && !hosts.has(c.req.header("host") ?? "")) return c.text("Unknown host", 421);
     await next();
     c.header("Content-Security-Policy", "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");
     c.header("X-Content-Type-Options", "nosniff");
@@ -101,7 +108,7 @@ export function createApp(o: AppOptions) {
     if (c.req.header(APP_HEADER) !== "1") return c.json({ error: "missing app header" }, 403);
     if (c.req.method !== "GET") {
       const origin = c.req.header("origin");
-      if (!origin || !origins.has(origin)) return c.json({ error: "writes come only from this app's own page" }, 403);
+      if (!o.inPage && (!origin || !origins.has(origin))) return c.json({ error: "writes come only from this app's own page" }, 403);
       if (!(c.req.header("content-type") ?? "").startsWith("application/json")) return c.json({ error: "send JSON" }, 415);
     }
     c.header("Cache-Control", "no-store");
@@ -329,6 +336,25 @@ export function createApp(o: AppOptions) {
       };
     }, b.seq);
     return c.json({ seq: r.seq, status: sourceStatus(r, t.topic.id, s) });
+  });
+
+  /** A11: several sources of one topic decided in one tap, saved one by one in a single write. */
+  app.post("/api/topics/:topicId/sources", async (c) => {
+    const { t } = find(c.req.param("topicId"));
+    const b = await body(c, ManyApprovals);
+    const chosen = b.ids.map((id) => {
+      const s = t.topic.sources.find((x) => x.id === id);
+      if (!s) throw new HttpError(404, `no such source: ${id}`);
+      return s;
+    });
+    const r = o.store.update((rec, today) => {
+      const ap = approvalsFor(rec, t.topic.id);
+      for (const s of chosen) {
+        const prev = ap.sources[s.id];
+        ap.sources[s.id] = { status: b.status, on: today, url: s.url, history: [...(prev?.history ?? []), { status: b.status, on: today }] };
+      }
+    }, b.seq);
+    return c.json({ seq: r.seq, statuses: Object.fromEntries(chosen.map((s) => [s.id, sourceStatus(r, t.topic.id, s)])) });
   });
 
   app.get("/api/lessons/:topicId/:lessonId", (c) => {

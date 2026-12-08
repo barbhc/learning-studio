@@ -5,6 +5,7 @@ import "@fontsource/source-serif-4/700.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import "./styles/tokens.css";
 import "./styles/app.css";
+import "./duo/duo.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
@@ -18,6 +19,13 @@ import { Today } from "./pages/Today.tsx";
 import { TopicPage } from "./pages/Topic.tsx";
 import { CalendarPage } from "./pages/Calendar.tsx";
 import { WhatNext } from "./pages/WhatNext.tsx";
+import { watchPose } from "./duo/pose.ts";
+
+// The phone app runs the routes inside the page (app/phone/boot.ts). The Mac build leaves this out.
+if (import.meta.env.MODE === "phone") await (await import("./phone/boot.ts")).bootPhone();
+
+// The iPhone Duo pose, on <html> as data-duo. Only the installed app on a Duo ever gets one.
+watchPose({ native: !!(window as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.(), search: location.search });
 
 function NotFound() {
   return (
