@@ -19,4 +19,8 @@ export const INTERACTIVES: Record<string, { controls: Record<string, string[]> }
   "circle-slices": { controls: { slices: ["s8", "s16", "s32"] } },
   // a post and a tower casting shadows in the same sun
   "similar-shadows": { controls: { sun: ["low", "mid", "high"] } },
+  // one dollar under simple and compound interest
+  "interest-growth": { controls: { rate: ["r2", "r5", "r10"], years: ["y10", "y20", "y30"] } },
+  // twenty-two multiplications by 0.9, 1 or 1.1
+  "growth-decay": { controls: { factor: ["f09", "f1", "f11"] } },
 };

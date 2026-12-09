@@ -76,6 +76,16 @@ function expectedAnswer(name: string, a: number, b: number): number {
   if (name === "hypotenuse" || name === "missing-leg" || name === "grid-distance") return -1; // checked below by a² + b² = c²
   if (name === "word-number") return [1, 2, 10, 32, 42, 74, 86, 67, 93, 55, 826, 951, 367, 17, 82, 741, 805, 922, 746, 9205, 362, 793, 12, 97, 8261][a]!;
   if (name === "day-of-week") return new Date(Date.UTC(a, Math.floor(b / 100) - 1, b % 100)).getUTCDay();
+  if (name === "pct-of") return (a * b) / 100;
+  if (name === "pct-what") return (a * 100) / b;
+  if (name === "pct-up" || name === "pct-down") return (Math.abs(b - a) * 100) / a;
+  if (name === "ratio-split") return (a / (Math.floor(b / 100) + (b % 100))) * Math.floor(b / 100);
+  if (name === "scale-recipe") return (a % 100) * b;
+  if (name === "sale-price") return a - (a * b) / 100;
+  if (name === "original-price") return a;
+  if (name === "simple-interest") return (a * Math.floor(b / 100) * (b % 100)) / 100;
+  if (name === "compound-years") return Math.round(a * (1 + Math.floor(b / 10) / 100) ** (b % 10));
+  if (name === "rule-70") return 70 / a;
   throw new Error(`no expected answer for ${name}`);
 }
 

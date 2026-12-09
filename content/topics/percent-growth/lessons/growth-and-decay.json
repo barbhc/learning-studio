@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "id": "growth-and-decay",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Exponential Growth and Decay",
+  "summary": "Multiply by the same number again and again. Above 1 it climbs ever faster; below 1 it fades toward zero; at exactly 1 nothing happens.",
+  "minutes": 25,
+  "goals": [
+    "Say what a power is: repeated multiplication",
+    "Tell growth from decay by whether the multiplier is above or below 1",
+    "Use the laws of powers to combine them"
+  ],
+  "sources": [
+    "elwes-powers",
+    "elwes-percentages"
+  ],
+  "predict": [
+    {
+      "id": "p-small",
+      "prompt": "Multiply by 1.1, twenty-two times over. About how big does 1 become?",
+      "options": [
+        "About 3",
+        "More than 8",
+        "About 22"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-small-r",
+          "kind": "context",
+          "text": "Even numbers close to 1 move fast: 1.1 to the power 22 is more than 8, while 0.9 to the power 22 is already less than 0.1.",
+          "cite": [
+            {
+              "src": "elwes-powers",
+              "at": "decay"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "One multiplier, many steps",
+        "parts": [
+          {
+            "id": "power",
+            "name": "Power",
+            "claim": {
+              "id": "sys-power",
+              "kind": "context",
+              "text": "A power is repeated multiplication: 5 to the power 4 is 5 × 5 × 5 × 5. Another word for the power is the exponent.",
+              "cite": [
+                {
+                  "src": "elwes-powers",
+                  "at": "repeated; exponential-growth"
+                }
+              ]
+            }
+          },
+          {
+            "id": "growth",
+            "name": "Above 1",
+            "claim": {
+              "id": "sys-growth",
+              "kind": "context",
+              "text": "A number bigger than 1 grows when multiplied by itself, and the more times, the bigger.",
+              "cite": [
+                {
+                  "src": "elwes-powers",
+                  "at": "decay"
+                }
+              ]
+            }
+          },
+          {
+            "id": "one",
+            "name": "Exactly 1",
+            "claim": {
+              "id": "sys-one",
+              "kind": "context",
+              "text": "The dividing line is 1: 1 × 1 × … × 1 is always 1.",
+              "cite": [
+                {
+                  "src": "elwes-powers",
+                  "at": "decay"
+                }
+              ]
+            }
+          },
+          {
+            "id": "decay",
+            "name": "Below 1",
+            "claim": {
+              "id": "sys-decay",
+              "kind": "context",
+              "text": "A number between 0 and 1 shrinks when multiplied by itself: exponential decay, the flipside of growth.",
+              "cite": [
+                {
+                  "src": "elwes-powers",
+                  "at": "decay"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "growth",
+      "block": "Claims",
+      "props": {
+        "heading": "Exponential growth",
+        "claims": [
+          {
+            "id": "sessa",
+            "kind": "context",
+            "text": "On Sessa's chessboard the grains go 1, 2, 4, 8: the exponent of 2 grows by one from square to square, a classic example of exponential growth.",
+            "cite": [
+              {
+                "src": "elwes-powers",
+                "at": "exponential-growth"
+              }
+            ]
+          },
+          {
+            "id": "zero",
+            "kind": "context",
+            "text": "By convention any number to the power 0 is 1, so the first square's single grain is 2 to the power 0.",
+            "cite": [
+              {
+                "src": "elwes-powers",
+                "at": "exponential-growth"
+              }
+            ]
+          },
+          {
+            "id": "interest-link",
+            "kind": "context",
+            "text": "Money growing at 5% a year is multiplied by 1.05 each year: after 10 years, 1.05 to the power 10, about 1.63 times as much.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "interest"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "laws",
+      "block": "Claims",
+      "props": {
+        "heading": "The laws of powers",
+        "claims": [
+          {
+            "id": "add",
+            "kind": "context",
+            "text": "To multiply two powers of the same number, add the exponents: 2³ × 2⁴ = 2⁷.",
+            "cite": [
+              {
+                "src": "elwes-powers",
+                "at": "laws"
+              }
+            ]
+          },
+          {
+            "id": "times",
+            "kind": "context",
+            "text": "A power of a power multiplies the exponents: (2³)⁴ = 2¹².",
+            "cite": [
+              {
+                "src": "elwes-powers",
+                "at": "laws"
+              }
+            ]
+          },
+          {
+            "id": "why-add",
+            "kind": "reasoning",
+            "text": "Three 2s multiplied by four more 2s is seven 2s in all, which is why the exponents add.",
+            "cite": [],
+            "basedOn": [
+              "add"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "growth-decay",
+        "heading": "See it work: 22 multiplications",
+        "controls": [
+          {
+            "id": "factor",
+            "label": "Multiply by",
+            "states": [
+              {
+                "id": "f09",
+                "label": "0.9",
+                "tone": "warn",
+                "claims": [
+                  {
+                    "id": "wm-09",
+                    "kind": "context",
+                    "text": "Multiplying by 0.9 twenty-two times leaves less than 0.1 of where you started.",
+                    "cite": [
+                      {
+                        "src": "elwes-powers",
+                        "at": "decay"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "f1",
+                "label": "1",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-1",
+                    "kind": "context",
+                    "text": "Multiplying by 1 changes nothing, however many times.",
+                    "cite": [
+                      {
+                        "src": "elwes-powers",
+                        "at": "decay"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "f11",
+                "label": "1.1",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-11",
+                    "kind": "context",
+                    "text": "Multiplying by 1.1 twenty-two times gives more than 8 times as much.",
+                    "cite": [
+                      {
+                        "src": "elwes-powers",
+                        "at": "decay"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-half",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if a price fell 10% a year for 22 years?",
+        "options": [
+          "It would be about 0.9 to the power 22, less than a tenth of the start",
+          "It would reach zero after 10 years",
+          "It would fall by 220%"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-half-r",
+            "kind": "reasoning",
+            "text": "Each 10% fall multiplies by 0.9, so 22 of them multiply by 0.9 to the power 22, less than 0.1. It never quite reaches zero.",
+            "cite": [],
+            "basedOn": [
+              "sys-decay",
+              "wm-09"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-split",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Is 1.1 to the power 22 the same as 1.1 to the power 11, squared?",
+        "options": [
+          "Yes: a power of a power multiplies the exponents",
+          "No: it is double",
+          "Only for whole numbers"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-split-r",
+            "kind": "reasoning",
+            "text": "(1.1 to the power 11) to the power 2 is 1.1 to the power 11 × 2 = 22.",
+            "cite": [],
+            "basedOn": [
+              "times"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "gd-rb-sessa",
+      "form": "order",
+      "prompt": "Put Sessa's first squares in order.",
+      "options": [
+        "4 grains",
+        "1 grain",
+        "8 grains",
+        "2 grains"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "sessa"
+        }
+      ],
+      "spot": {
+        "block": "growth"
+      }
+    },
+    {
+      "id": "gd-rb-line",
+      "form": "choice",
+      "prompt": "Which multiplier makes repeated multiplication shrink toward zero?",
+      "options": [
+        "1.01",
+        "1",
+        "0.99"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "sys-decay"
+        },
+        {
+          "see": "sys-one"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "decay"
+      }
+    },
+    {
+      "id": "gd-rb-law",
+      "form": "choice",
+      "prompt": "2³ × 2⁴ is:",
+      "options": [
+        "2⁷",
+        "2¹²",
+        "4⁷"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "add"
+        }
+      ],
+      "spot": {
+        "block": "laws"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "gd-q-close",
+      "form": "what-if",
+      "prompt": "What if the multiplier were 1.01 instead of 1.1?",
+      "options": [
+        "It would still grow without limit, just more slowly",
+        "It would stay at 1",
+        "It would decay"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-growth"
+        }
+      ],
+      "spot": {
+        "block": "system"
+      }
+    },
+    {
+      "id": "gd-q-zero",
+      "form": "choice",
+      "prompt": "What is 7 to the power 0?",
+      "options": [
+        "0",
+        "1",
+        "7"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "zero"
+        }
+      ],
+      "spot": {
+        "block": "growth"
+      }
+    },
+    {
+      "id": "gd-q-interest",
+      "form": "choice",
+      "prompt": "Money at 5% a year for 10 years is multiplied by:",
+      "options": [
+        "1.05 × 10",
+        "1.05 to the power 10",
+        "0.05 to the power 10"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "interest-link"
+        }
+      ],
+      "spot": {
+        "block": "growth"
+      }
+    },
+    {
+      "id": "gd-q-decay",
+      "form": "what-if",
+      "prompt": "A medicine's level falls 10% an hour. After 22 hours, about how much is left?",
+      "options": [
+        "Less than a tenth",
+        "None",
+        "Exactly a tenth"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-half-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-half"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why a steady 10% rise and a steady 10% fall behave so differently over many years.",
+    "checklist": [
+      "Did I say a 10% rise multiplies by 1.1 and a 10% fall by 0.9?",
+      "Did I say above 1 grows and below 1 decays, with 1 the dividing line?",
+      "Did I give the numbers for 22 steps: more than 8, less than 0.1?"
+    ],
+    "keyPoints": [
+      "sys-growth",
+      "sys-decay",
+      "p-small-r"
+    ]
+  },
+  "review": {
+    "use": [
+      "gd-rb-sessa",
+      "gd-rb-line",
+      "gd-rb-law",
+      "gd-q-close",
+      "gd-q-interest",
+      "gd-q-decay"
+    ],
+    "extra": [
+      {
+        "id": "gd-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what decides whether repeated multiplication grows or decays?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-one"
+          },
+          {
+            "see": "sys-growth"
+          },
+          {
+            "see": "sys-decay"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

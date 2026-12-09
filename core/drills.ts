@@ -692,6 +692,137 @@ const exact = (r: Rng, qlo: number, qhi: number, blo: number, bhi: number): [num
 };
 const notRound = (n: number) => n % 10 !== 0;
 
+/* ---------------------------------------------------- percent, ratio and growth */
+
+const dec2 = (n: number) => `0.${String(n).padStart(2, "0")}`;
+
+/** a% of b: multiply, then divide by 100. */
+function pctOf(a: number, b: number): Worked {
+  const ans = (a * b) / 100;
+  return {
+    head: `What is ${a}% of ${b}?`,
+    steps: [{ q: `${a} × ${b} =`, ans: a * b }, { q: `${a * b} ÷ 100 =`, ans }],
+    tape: [{ line: `${dec2(a)} × ${b}`, note: "% to decimal" }, { line: `${a * b} ÷ 100` }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** a is what percent of b: the part over the total, times 100. */
+function pctWhat(a: number, b: number): Worked {
+  const ans = (a * 100) / b;
+  return {
+    head: `${a} is what percent of ${b}?`,
+    steps: [{ q: `${a} × 100 =`, ans: a * 100 }, { q: `${a * 100} ÷ ${b} =`, ans }],
+    tape: [{ line: `${a} ÷ ${b} × 100`, note: "part ÷ total" }, { line: `${a * 100} ÷ ${b}` }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** Percent change from a to b, measured against the old number a. */
+function pctChange(a: number, b: number): Worked {
+  const d = Math.abs(b - a);
+  const ans = (d * 100) / a;
+  const way = b > a ? "increase" : "decrease";
+  return {
+    head: `From ${a} to ${b}: what is the percent ${way}?`,
+    steps: [{ q: b > a ? `${b} − ${a} =` : `${a} − ${b} =`, ans: d }, { q: `${d} × 100 =`, ans: d * 100 }, { q: `${d * 100} ÷ ${a} =`, ans }],
+    tape: [{ line: `change ${d}`, note: "new against old" }, { line: `${d} ÷ ${a} × 100`, note: "over the old number" }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** Split a total a in the ratio p:q, with b = p × 100 + q. The answer is the first share. */
+function ratioSplit(a: number, b: number): Worked {
+  const p = Math.floor(b / 100);
+  const q = b % 100;
+  const n = p + q;
+  const one = a / n;
+  return {
+    head: `Split ${a} in the ratio ${p}:${q}. How big is the first share?`,
+    steps: [{ q: `${p} + ${q} =`, ans: n }, { q: `${a} ÷ ${n} =`, ans: one }, { q: `${one} × ${p} =`, ans: one * p }],
+    tape: [{ line: `${n} parts`, note: "add the ratio" }, { line: `one part is ${one}` }, { line: `${one * p}`, final: true }],
+    answer: one * p,
+  };
+}
+
+/** Scale a recipe: a = cups × 100 + cookies per cup. How many cookies from b cups? */
+function scaleRecipe(a: number, b: number): Worked {
+  const cups = Math.floor(a / 100);
+  const per = a % 100;
+  const made = cups * per;
+  return {
+    head: `${cups} cups of flour make ${made} cookies. How many cookies from ${b} cups?`,
+    steps: [{ q: `${made} ÷ ${cups} =`, ans: per }, { q: `${per} × ${b} =`, ans: per * b }],
+    tape: [{ line: `${per} a cup`, note: "unit rate" }, { line: `${per} × ${b}` }, { line: `${per * b}`, final: true }],
+    answer: per * b,
+  };
+}
+
+/** Sale price: price a less b% of it. */
+function salePrice(a: number, b: number): Worked {
+  const off = (a * b) / 100;
+  return {
+    head: `A $${a} item is ${b}% off. What is the sale price, in dollars?`,
+    steps: [{ q: `${b}% of ${a} =`, ans: off }, { q: `${a} − ${off} =`, ans: a - off }],
+    tape: [{ line: `${a} × (1 − ${dec2(b)})` }, { line: `${a} − ${off}`, note: "the discount" }, { line: `${a - off}`, final: true }],
+    answer: a - off,
+  };
+}
+
+/** The original price a, worked back from the sale price after b% off. */
+function originalPrice(a: number, b: number): Worked {
+  const keep = 100 - b;
+  const sale = (a * keep) / 100;
+  return {
+    head: `After ${b}% off, an item costs $${sale}. What was the original price, in dollars?`,
+    steps: [{ q: `100 − ${b} =`, ans: keep }, { q: `${sale} × 100 =`, ans: sale * 100 }, { q: `${sale * 100} ÷ ${keep} =`, ans: a }],
+    tape: [{ line: `${sale} is ${keep}% of the price`, note: "what is left" }, { line: `${sale} ÷ ${dec2(keep)}` }, { line: `${a}`, final: true }],
+    answer: a,
+  };
+}
+
+/** Simple interest on a dollars for t years at r%, with b = r × 100 + t. */
+function simpleInterest(a: number, b: number): Worked {
+  const r = Math.floor(b / 100);
+  const t = b % 100;
+  const year = (a * r) / 100;
+  return {
+    head: `Simple interest on $${a} at ${r}% a year for ${t} years, in dollars?`,
+    steps: [{ q: `${r}% of ${a} =`, ans: year }, { q: `${year} × ${t} =`, ans: year * t }],
+    tape: [{ line: `I = P × r × t` }, { line: `${year} a year × ${t}` }, { line: `${year * t}`, final: true }],
+    answer: year * t,
+  };
+}
+
+/** Compound growth year by year: a dollars at r% for y years, with b = r × 10 + y. */
+function compoundYears(a: number, b: number): Worked {
+  const r = Math.floor(b / 10);
+  const y = b % 10;
+  const steps: Worked["steps"] = [];
+  let v = a;
+  for (let i = 1; i <= y; i++) {
+    const next = v + (v * r) / 100;
+    steps.push({ q: `Year ${i}: ${v} + ${r}% =`, ans: next });
+    v = next;
+  }
+  return {
+    head: `$${a} grows at ${r}% a year, compounded yearly. What is it after ${y} years, in dollars?`,
+    steps,
+    tape: [{ line: `${a} × ${1 + r / 100} each year` }, ...steps.slice(0, -1).map((st) => ({ line: `${st.ans}` })), { line: `${v}`, final: true }],
+    answer: v,
+  };
+}
+
+/** The rule of 70: money doubles in about 70 ÷ a years at a% a year. */
+function ruleOf70(a: number, _b: number): Worked {
+  return {
+    head: `About how many years does money take to double at ${a}% a year?`,
+    steps: [{ q: `70 ÷ ${a} =`, ans: 70 / a }],
+    tape: [{ line: `70 ÷ ${a}`, note: "the rule of 70" }, { line: `${70 / a}`, final: true }],
+    answer: 70 / a,
+  };
+}
+
 export const DRILLS: Record<string, Drill> = {
   // lesson 1, adding left to right
   "add-two": { make: (r) => [ri(r, 21, 89), ri(r, 12, 89)], work: addPlaces },
@@ -749,6 +880,18 @@ export const DRILLS: Record<string, Drill> = {
   "hypotenuse": { make: (r) => [ri(r, 0, 14), 0], work: hypotenuse },
   "missing-leg": { make: (r) => [ri(r, 0, 14), 0], work: missingLeg },
   "grid-distance": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: gridDistance },
+  // percent, ratio and growth
+  "pct-of": { make: (r) => until(r, (r) => [ri(r, 1, 19) * 5, ri(r, 1, 20) * 20], (a, b) => (a * b) % 100 === 0), work: pctOf },
+  "pct-what": { make: (r) => { const b = [20, 25, 40, 50, 80, 200, 250, 400, 500][ri(r, 0, 8)]!; return until(r, (r) => [(b * ri(r, 1, 19) * 5) / 100, b], (a) => Number.isInteger(a)); }, work: pctWhat },
+  "pct-up": { make: (r) => { const a = [20, 40, 50, 80, 200, 400, 500][ri(r, 0, 6)]!; return until(r, (r) => [a, a + (a * ri(r, 1, 30) * 5) / 100], (_a, b) => Number.isInteger(b)); }, work: pctChange },
+  "pct-down": { make: (r) => { const a = [20, 40, 50, 80, 200, 400, 500][ri(r, 0, 6)]!; return until(r, (r) => [a, a - (a * ri(r, 1, 18) * 5) / 100], (_a, b) => Number.isInteger(b)); }, work: pctChange },
+  "ratio-split": { make: (r) => { const p = ri(r, 1, 7), q = ri(r, 1, 5); return [(p + q) * ri(r, 2, 25) * 10, p * 100 + q]; }, work: ratioSplit },
+  "scale-recipe": { make: (r) => [ri(r, 2, 6) * 100 + ri(r, 2, 8) * 5, ri(r, 7, 30)], work: scaleRecipe },
+  "sale-price": { make: (r) => until(r, (r) => [ri(r, 1, 25) * 20, ri(r, 1, 15) * 5], (a, b) => (a * b) % 100 === 0), work: salePrice },
+  "original-price": { make: (r) => until(r, (r) => [ri(r, 1, 25) * 20, ri(r, 1, 15) * 5], (a, b) => (a * (100 - b)) % 100 === 0), work: originalPrice },
+  "simple-interest": { make: (r) => [ri(r, 1, 50) * 100, ri(r, 1, 9) * 100 + ri(r, 1, 10)], work: simpleInterest },
+  "compound-years": { make: (r) => [ri(r, 1, 5) * 1000, [10, 20][ri(r, 0, 1)]! * 10 + ri(r, 2, 3)], work: compoundYears },
+  "rule-70": { make: (r) => [[1, 2, 5, 7, 10, 14, 35][ri(r, 0, 6)]!, 0], work: ruleOf70 },
   // Mahjong lesson 1, know the tiles
   "tile-group": { make: (r) => [ri(r, 0, TILE_COUNT - 1), 0], work: tileGroup },
   "tile-name": { make: (r) => [ri(r, 0, TILE_COUNT - 1), ri(r, 0, SEED_MAX)], work: tileNameOf },
