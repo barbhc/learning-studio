@@ -239,7 +239,7 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
               {worked.tiles
                 ? allRight
                   ? `Right: ${worked.answerText}. Try another.`
-                  : `It is ${worked.answerText}. Each tile is named above; try another.`
+                  : `The answer: ${worked.answerText}. Try another.`
                 : allRight
                   ? "Every step right. Say the running totals aloud and try another."
                   : `Compare each line with the model. The answer is ${worked.answer}.`}
@@ -289,7 +289,7 @@ export function ExerciseAnswer({
         ) : (
           <TypedAnswer id={id} label={worked.steps[0]?.q ?? worked.head} picked={picked} mark={mark} disabled={disabled} onCheck={onCheck} />
         )}
-        {named && picked !== answer && <p className="small">It is {worked.answerText}.</p>}
+        {named && <p className="small">The answer: {worked.answerText}.</p>}
       </div>
     );
   }
