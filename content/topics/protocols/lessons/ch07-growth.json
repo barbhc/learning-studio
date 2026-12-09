@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 1,
+  "id": "ch07-growth",
+  "topicId": "protocols",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 7: Protocols for Personal Growth",
+  "summary": "Huberman's tools for your relationship with yourself: staying present, James Hollis's daily practice, expressive writing and reframing grief.",
+  "minutes": 30,
+  "goals": [
+    "Say what present-tethered awareness is and why a wandering mind matters.",
+    "Describe Hollis's “Shut Up. Suit Up. Show Up.”",
+    "Explain how to do expressive writing and how he reframes grief."
+  ],
+  "sources": [
+    "huberman-protocols",
+    "killingsworth-2023"
+  ],
+  "chapter": {
+    "n": 7,
+    "title": "Protocols for Personal Growth"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Thinking as simulation",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Thoughts are simulations run on the brain's sensory and motor machinery, and they can be directed.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Not positive thinking",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "He says this is not positive thinking or manifesting.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "When to get help",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Clinical depression needs professional support; only a qualified professional can assess trauma.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, Personal Growth Protocol 1; Chapter 7, Personal Growth Protocol 3"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Present-tethered awareness",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Noticing when your thoughts have left the present and bringing them back with questions only answerable here and now.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, Personal Growth Protocol 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Default mode network",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "A brain network overactive in rumination and depression, quieted by anything that takes your attention outward.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, Personal Growth Protocol 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Expressive writing",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "James Pennebaker's method: write 15 to 20 minutes about a hard experience, four days in a row.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, Personal Growth Protocol 3"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, notice which protocol you'd find easiest to try this week, and which you'd avoid."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How much of waking time did one study find minds wander?",
+      "options": [
+        "About 10 percent",
+        "Nearly half",
+        "Almost all"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Nearly 50 percent, in Killingsworth and Gilbert's 2010 study: “A wandering mind is an unhappy mind”.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 7, Personal Growth Protocol 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "How long and how often is expressive writing?",
+      "options": [
+        "15 to 20 minutes, four days in a row",
+        "One hour, once",
+        "Five minutes daily for a year"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "15 to 20 minutes, on a timer, four consecutive days.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 7, Personal Growth Protocol 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How does he describe grief?",
+      "options": [
+        "A sign of weakness",
+        "Something to avoid thinking about",
+        "A search for a missing reward"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "As searching for a reward that never comes, and a learning process.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 7, Personal Growth Protocol 4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "A different kind of chapter",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "Earlier chapters took a biological lens; this one is about your relationship with yourself, and could have been called “Protocols for Thinking”.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, opening"
+              }
+            ]
+          },
+          {
+            "id": "i2",
+            "kind": "text",
+            "text": "Social connection is vital to health and longevity.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, opening"
+              }
+            ]
+          },
+          {
+            "id": "i3",
+            "kind": "text",
+            "text": "He draws on the Jungian analyst James Hollis and on an expressive-writing protocol for unresolved pain.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 7, opening"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "You can direct your thoughts: stay present, follow a daily practice of gratitude, preparation, accountability and time alone, write through hard experiences, and reframe grief.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 7, opening"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Stay in the present",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Through the day, check whether your thoughts are on the present, and re-tether with questions only answerable here and now.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Minds wander nearly half of waking time, and in a 2010 study “A wandering mind is an unhappy mind”; he calls the link causative.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Daydreaming during easy, familiar tasks can help creativity; wandering during hard, negative experiences hurts mood.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "He cites Kahneman (2010): above about $75,000 a year, more income did not raise daily happiness.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1e",
+                "kind": "text",
+                "text": "Every few weeks, list what concerns you and what you can control today.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Shut Up. Suit Up. Show Up.",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Hollis's daily practice: “Shut Up. Suit Up. Show Up.”",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Shut up: no whining, and a gratitude practice that looks for something you'd otherwise take for granted.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Suit up: prepare for your roles, with a physical ritual for switching tasks; show up: be accountable in them.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Gratitude is linked to more optimism, better sleep and lower cardiovascular risk; a study of 49,275 nurses linked it to lower mortality.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Time alone",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Step out of stimulus-response mode daily, alone, with something unrelated to your roles: draw, read, look at the sky, no phone.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "A diary study of 178 people found chosen solitude happier and less stressful.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "He aims for five quiet minutes a day and an hour a week on something unrelated to work.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Write it out",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Write 15 to 20 minutes about a hard experience, four days in a row: what happened, what you felt then and now, and the lasting effects.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "In Pennebaker's first study, mood fell right after writing, but students made fewer health centre visits over six months.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "It is not a cure; if it doesn't help, stop.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Reframe grief",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "See grief as a missing reward, and spend 10 to 30 minutes a day feeling the attachment fully.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "In a UCLA study, yearning activated the brain's reward centre: grief is searching for a reward that never comes.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Avoid “what if” and “if only” thinking, which is linked to longer grief and depression.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "It doesn't replace grief therapy; watch drinking, and keep dinner plans and exercise.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 7, Personal Growth Protocol 4"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Above about $75,000 a year, more income did not raise daily happiness.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 7, Personal Growth Protocol 1"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "In 2023 Kahneman and Killingsworth jointly found the plateau holds only for the least happy 20 percent; for most people happiness keeps rising with income.",
+                "cite": [
+                  {
+                    "src": "killingsworth-2023",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "The link is weak, about five points on a 100-point scale from $15,000 to $250,000, and correlational.",
+                "cite": [
+                  {
+                    "src": "killingsworth-2023",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-09",
+            "beside": "m1"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch7c1",
+      "form": "choice",
+      "prompt": "What does present-tethered awareness ask you to do?",
+      "options": [
+        "Plan the future in detail",
+        "Notice when your mind wanders and bring it back to here and now",
+        "Replay past events"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch7c2",
+      "form": "choice",
+      "prompt": "What does “Suit Up” mean in Hollis's practice?",
+      "options": [
+        "Prepare for your roles",
+        "Buy new clothes",
+        "Exercise first thing"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch7c3",
+      "form": "choice",
+      "prompt": "What should you write about in expressive writing?",
+      "options": [
+        "A happy memory",
+        "Your to-do list",
+        "A hard experience: what happened, what you felt, the effects"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch7c4",
+      "form": "choice",
+      "prompt": "Which thinking does he say to avoid when grieving?",
+      "options": [
+        "“What if” and “if only”",
+        "Remembering the person",
+        "Talking to friends"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch7rc1",
+      "form": "recall",
+      "prompt": "Describe the three parts of “Shut Up. Suit Up. Show Up.”",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2b"
+        },
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch7rc2",
+      "form": "recall",
+      "prompt": "How does he describe grief, and what does he suggest doing each day?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch7t1",
+      "form": "choice",
+      "prompt": "You're replaying an argument from last week. What would he suggest?",
+      "options": [
+        "Keep replaying until it's solved",
+        "Re-tether: ask what you can see, hear or feel right now",
+        "Suppress the feeling"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch7t2",
+      "form": "choice",
+      "prompt": "Expressive writing made you feel worse after day one. What does he say?",
+      "options": [
+        "That can happen at first; if it doesn't help over time, stop",
+        "Write for two hours instead",
+        "It means you did it wrong"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4b"
+        },
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch7t3",
+      "form": "choice",
+      "prompt": "What did Kahneman and Killingsworth find in 2023 about income and happiness?",
+      "options": [
+        "Happiness stops at $75,000 for everyone",
+        "For most people it keeps rising; the plateau is only for the least happy",
+        "Income has no link to happiness"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn1"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: which of his personal growth practices would you build into a normal week, and how?",
+    "checklist": [
+      "Catching a wandering mind and re-tethering",
+      "A daily practice: gratitude, preparing for roles, time alone"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s1a",
+      "s2a",
+      "s3a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch7c1",
+      "ch7c2",
+      "ch7c3",
+      "ch7c4",
+      "ch7t1",
+      "ch7t2",
+      "ch7t3"
+    ],
+    "extra": []
+  }
+}

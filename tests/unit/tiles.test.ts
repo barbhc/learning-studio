@@ -6,7 +6,12 @@ import { groupOf, isHonor, readings, tileName } from "../../core/tiles.ts";
 import { answerFor, itemView } from "../../core/view.ts";
 import { allContent } from "./helpers.ts";
 
-const TILE_DRILLS = Object.keys(DRILLS).filter((n) => !/^(add|sub|comp)-/.test(n));
+/** The Mahjong drills, named, since Mental Math and the other math topics add drills of their own. */
+const TILE_DRILLS = [
+  "tile-group", "tile-name", "tile-lookalike", "tile-find", "hand-honors", "hand-odd-suit", "set-kind", "hand-win", "hand-pair",
+  "claim-take", "claim-who", "kong-ok", "wall-left", "hand-size", "seat-wind", "wind-value", "next-banker", "set-points",
+  "double-up", "score-hand", "name-hand", "wait-pick", "wait-count", "loner", "safer-discard", "faan-count", "faan-min",
+];
 
 /** Mental math with its sources read, so a lesson in it can be changed and checked. */
 function mentalMath(): TopicContent[] {
@@ -27,7 +32,7 @@ describe("Tile drills (L4, Mahjong)", () => {
   });
 
   it("L4 each tile drill makes the same tiles from the same seed, and its answer points at the right one", () => {
-    expect(TILE_DRILLS).toHaveLength(27);
+    for (const name of TILE_DRILLS) expect(DRILLS[name], name).toBeDefined();
     for (const name of TILE_DRILLS)
       for (let i = 0; i < 300; i++) {
         const p = problemOf(name, `seed-${i}`);

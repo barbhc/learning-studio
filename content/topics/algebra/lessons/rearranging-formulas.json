@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "id": "rearranging-formulas",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "skill",
+  "title": "Rearranging Formulas",
+  "summary": "A formula can be turned around to give whichever quantity you need, with the same balancing moves as any equation.",
+  "minutes": 20,
+  "goals": [
+    "Solve a formula for the letter you need",
+    "Turn Celsius-to-Fahrenheit around into Fahrenheit-to-Celsius",
+    "Use a rearranged formula with real numbers"
+  ],
+  "sources": [
+    "elwes-equations",
+    "elwes-graphs",
+    "elwes-algebra",
+    "openstax-52",
+    "openstax-58"
+  ],
+  "predict": [
+    {
+      "id": "p-drive",
+      "prompt": "Distance = rate × time. You drive 150 miles at 50 miles an hour. How long does it take?",
+      "options": [
+        "3 hours",
+        "200 hours",
+        "7,500 hours"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-drive-r",
+          "kind": "reasoning",
+          "text": "Divide both sides of d = rt by r: t = d ÷ r = 150 ÷ 50 = 3 hours.",
+          "cite": [],
+          "basedOn": [
+            "isolate"
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: Fahrenheit to Celsius",
+        "drill": "f-to-c",
+        "a": 212,
+        "b": 0,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 212 take away 32 is 180, 180 divided by 9 is 20, and 20 times 5 is 100.",
+          "cite": [],
+          "basedOn": [
+            "undo-order"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "block": "Claims",
+      "props": {
+        "heading": "Solving a formula for one letter",
+        "claims": [
+          {
+            "id": "formula",
+            "kind": "context",
+            "text": "A formula describes the relationship between variables; formulas are used in the sciences, in medicine for dosing and body mass index, and in spreadsheets.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "formula"
+              }
+            ]
+          },
+          {
+            "id": "isolate",
+            "kind": "context",
+            "text": "To solve a formula for a variable is to get that variable alone on one side of the equal sign, with everything else on the other side.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "formula"
+              }
+            ]
+          },
+          {
+            "id": "balance",
+            "kind": "context",
+            "text": "The moves are the ones for any equation: keep it balanced, doing the same to both sides.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "balance"
+              }
+            ]
+          },
+          {
+            "id": "examples",
+            "kind": "context",
+            "text": "Examples: solve d = rt for t, I = Prt for t, the triangle area A = ½bh for h, P = 2L + 2W for L.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "formula-examples"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "temp",
+      "block": "Claims",
+      "props": {
+        "heading": "Turning a temperature rule around",
+        "claims": [
+          {
+            "id": "f-formula",
+            "kind": "context",
+            "text": "F = 9/5 C + 32 converts Celsius to Fahrenheit.",
+            "cite": [
+              {
+                "src": "openstax-58",
+                "at": "temperature"
+              }
+            ]
+          },
+          {
+            "id": "f-elwes",
+            "kind": "context",
+            "text": "In words: multiply the Celsius temperature by 1.8 and add 32.",
+            "cite": [
+              {
+                "src": "elwes-graphs",
+                "at": "celsius"
+              }
+            ]
+          },
+          {
+            "id": "f-quiz",
+            "kind": "context",
+            "text": "Elwes's own quiz phrases it the same way: times nine, divided by five, plus thirty-two.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "quizzes"
+              }
+            ]
+          },
+          {
+            "id": "undo-order",
+            "kind": "reasoning",
+            "text": "To go back from Fahrenheit, undo the last step first: take away 32, then multiply by 5/9. So C = (F − 32) × 5 ÷ 9.",
+            "cite": [],
+            "basedOn": [
+              "f-formula",
+              "balance"
+            ]
+          },
+          {
+            "id": "kelvin",
+            "kind": "context",
+            "text": "Kelvin is Celsius plus 273, a formula you can also run backward.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "temperature"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it helps",
+        "claims": [
+          {
+            "id": "why-one",
+            "kind": "reasoning",
+            "text": "One formula, turned around, answers several questions: d = rt gives the distance, the time or the speed, whichever you're missing.",
+            "cite": [],
+            "basedOn": [
+              "isolate",
+              "examples"
+            ]
+          },
+          {
+            "id": "why-check",
+            "kind": "reasoning",
+            "text": "Check a rearranged formula with numbers you know: 100°C is 212°F, and (212 − 32) × 5 ÷ 9 is 100.",
+            "cite": [],
+            "basedOn": [
+              "undo-order"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "solve-for-t",
+            "name": "Time from distance and speed",
+            "note": "t = d ÷ r."
+          },
+          {
+            "drill": "f-to-c",
+            "name": "Fahrenheit to Celsius",
+            "note": "Take 32, divide by 9, times 5."
+          },
+          {
+            "drill": "perimeter-length",
+            "name": "Length from the perimeter",
+            "note": "L = (P − 2W) ÷ 2."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "rf-rb-1",
+      "form": "exercise",
+      "drill": "solve-for-t",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "isolate"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "rf-rb-2",
+      "form": "exercise",
+      "drill": "f-to-c",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "undo-order"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "rf-rb-3",
+      "form": "exercise",
+      "drill": "perimeter-length",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "examples"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "rf-q-1",
+      "form": "choice",
+      "prompt": "Solve d = rt for r:",
+      "options": [
+        "r = d ÷ t",
+        "r = d × t",
+        "r = t ÷ d"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "isolate"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "rf-q-2",
+      "form": "choice",
+      "prompt": "To turn F = 9/5 C + 32 around, what do you undo first?",
+      "options": [
+        "The + 32",
+        "The × 9/5",
+        "Nothing; swap F and C"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "undo-order"
+        }
+      ],
+      "spot": {
+        "block": "temp"
+      }
+    },
+    {
+      "id": "rf-q-3",
+      "form": "choice",
+      "prompt": "How can you check a formula you rearranged?",
+      "options": [
+        "Try numbers you already know",
+        "Rearrange it again",
+        "You can't"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "why-check"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "rf-q-4",
+      "form": "choice",
+      "prompt": "Which tool relies on formulas to make its calculations?",
+      "options": [
+        "Spreadsheets",
+        "Dictionaries",
+        "Maps"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "formula"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to change F = 9/5 C + 32 into a rule for Celsius.",
+    "checklist": [
+      "Did I say undo the + 32 first?",
+      "Did I say then undo the × 9/5?",
+      "Did I check it with 212°F and 100°C?"
+    ],
+    "keyPoints": [
+      "undo-order",
+      "balance",
+      "why-check"
+    ]
+  },
+  "review": {
+    "use": [
+      "rf-rb-1",
+      "rf-rb-2",
+      "rf-rb-3",
+      "rf-q-1",
+      "rf-q-2",
+      "rf-q-3"
+    ],
+    "extra": [
+      {
+        "id": "rf-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what does it mean to solve a formula for one letter?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "isolate"
+          },
+          {
+            "see": "balance"
+          }
+        ],
+        "spot": {
+          "block": "rule"
+        }
+      }
+    ]
+  }
+}

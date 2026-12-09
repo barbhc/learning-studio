@@ -1,0 +1,578 @@
+{
+  "schemaVersion": 1,
+  "id": "feeding-5000",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Feeding the Five Thousand",
+  "summary": "Watch five loaves and two fish feed a crowd in Mark's gospel, and see how the disciples, who hand out the bread, still miss what it means.",
+  "minutes": 20,
+  "goals": [
+    "Retell the five beats of the feeding in order",
+    "Name the numbers in the story: loaves, fish, baskets and people",
+    "Explain how Mark uses the disciples' misunderstanding"
+  ],
+  "sources": [
+    "web-mark6",
+    "yale-nt-martin",
+    "bp-mark"
+  ],
+  "predict": [
+    {
+      "id": "p-left",
+      "prompt": "How much food is left over?",
+      "options": [
+        "None",
+        "Twelve baskets of pieces",
+        "Five loaves",
+        "Seven baskets"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-left-r",
+          "kind": "text",
+          "text": "\"They took up twelve baskets full of broken pieces and also of the fish.\"",
+          "cite": [
+            {
+              "src": "web-mark6",
+              "at": "6:43"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-first",
+      "prompt": "What do the disciples first suggest?",
+      "options": [
+        "Pray for food",
+        "Share their own lunch",
+        "Go fishing",
+        "Send the crowd away to buy bread"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-first-r",
+          "kind": "text",
+          "text": "\"Send them away, that they may go into the surrounding country and villages, and buy themselves bread.\"",
+          "cite": [
+            {
+              "src": "web-mark6",
+              "at": "6:36"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Mark is the earliest surviving gospel, probably written around the year 70.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-oral-tradition"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "The feeding comes in the Galilee half of Mark (1:14 to 9:50); about a third of Mark is spent on Jesus's last week in Jerusalem.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-not-biographies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-mark6",
+        "textLabel": "World English Bible, Mark 6:30-44",
+        "beats": [
+          {
+            "id": "rest",
+            "name": "Looking for rest",
+            "range": "6:30 to 6:33",
+            "verses": [
+              {
+                "at": "6:30",
+                "text": "6:30 The apostles gathered themselves together to Jesus, and they told him all things, whatever they had done, and whatever they had taught."
+              },
+              {
+                "at": "6:31",
+                "text": "6:31 He said to them, “You come apart into a deserted place, and rest awhile.” For there were many coming and going, and they had no leisure so much as to eat."
+              },
+              {
+                "at": "6:32",
+                "text": "6:32 They went away in the boat to a deserted place by themselves."
+              },
+              {
+                "at": "6:33",
+                "text": "6:33 They saw them going, and many recognized him and ran there on foot from all the cities. They arrived before them and came together to him."
+              }
+            ],
+            "summary": {
+              "id": "beat-rest",
+              "kind": "text",
+              "text": "The apostles come back and report. Jesus takes them by boat to a deserted place to rest, but crowds see them and run ahead on foot from all the towns.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:30; 6:31; 6:32; 6:33"
+                }
+              ]
+            }
+          },
+          {
+            "id": "shepherd",
+            "name": "Sheep without a shepherd",
+            "range": "6:34 to 6:36",
+            "verses": [
+              {
+                "at": "6:34",
+                "text": "6:34 Jesus came out, saw a great multitude, and he had compassion on them, because they were like sheep without a shepherd, and he began to teach them many things."
+              },
+              {
+                "at": "6:35",
+                "text": "6:35 When it was late in the day, his disciples came to him, and said, “This place is deserted, and it is late in the day."
+              },
+              {
+                "at": "6:36",
+                "text": "6:36 Send them away, that they may go into the surrounding country and villages, and buy themselves bread, for they have nothing to eat.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-shepherd",
+              "kind": "text",
+              "text": "Jesus has compassion on them, \"because they were like sheep without a shepherd,\" and teaches. Late in the day the disciples say: send them away to buy bread.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:34; 6:35; 6:36"
+                }
+              ]
+            }
+          },
+          {
+            "id": "you",
+            "name": "\"You give them something to eat\"",
+            "range": "6:37 to 6:38",
+            "verses": [
+              {
+                "at": "6:37",
+                "text": "6:37 But he answered them, “You give them something to eat.” They asked him, “Shall we go and buy two hundred denarii worth of bread, and give them something to eat?”"
+              },
+              {
+                "at": "6:38",
+                "text": "6:38 He said to them, “How many loaves do you have? Go see.” When they knew, they said, “Five, and two fish.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-you",
+              "kind": "text",
+              "text": "Jesus answers, \"You give them something to eat.\" Two hundred denarii worth of bread? He asks what they have: five loaves and two fish.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:37; 6:38"
+                }
+              ]
+            }
+          },
+          {
+            "id": "blessed",
+            "name": "Blessed and broken",
+            "range": "6:39 to 6:41",
+            "verses": [
+              {
+                "at": "6:39",
+                "text": "6:39 He commanded them that everyone should sit down in groups on the green grass."
+              },
+              {
+                "at": "6:40",
+                "text": "6:40 They sat down in ranks, by hundreds and by fifties."
+              },
+              {
+                "at": "6:41",
+                "text": "6:41 He took the five loaves and the two fish, and looking up to heaven, he blessed and broke the loaves, and he gave to his disciples to set before them, and he divided the two fish among them all."
+              }
+            ],
+            "summary": {
+              "id": "beat-blessed",
+              "kind": "text",
+              "text": "He has the people sit in groups on the green grass, by hundreds and fifties. He looks up to heaven, blesses and breaks the loaves, and gives them to the disciples to hand out.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:39; 6:40; 6:41"
+                }
+              ]
+            }
+          },
+          {
+            "id": "twelve",
+            "name": "Twelve baskets",
+            "range": "6:42 to 6:44",
+            "verses": [
+              {
+                "at": "6:42",
+                "text": "6:42 They all ate, and were filled."
+              },
+              {
+                "at": "6:43",
+                "text": "6:43 They took up twelve baskets full of broken pieces and also of the fish."
+              },
+              {
+                "at": "6:44",
+                "text": "6:44 Those who ate the loaves were five thousand men."
+              }
+            ],
+            "summary": {
+              "id": "beat-twelve",
+              "kind": "text",
+              "text": "All eat and are filled. They gather twelve baskets of pieces. Those who ate were five thousand men.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:42; 6:43; 6:44"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Jesus",
+            "role": "The shepherd",
+            "claim": {
+              "id": "cast-jesus",
+              "kind": "text",
+              "text": "Moved with compassion, he teaches the crowd and then feeds them.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:34; 6:41"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The disciples",
+            "role": "The ones who serve",
+            "claim": {
+              "id": "cast-disc",
+              "kind": "text",
+              "text": "They want to send the crowd away, then carry the bread to them.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:36; 6:41"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The crowd",
+            "role": "Sheep without a shepherd",
+            "claim": {
+              "id": "cast-crowd",
+              "kind": "text",
+              "text": "Five thousand men, who run ahead on foot to find him.",
+              "cite": [
+                {
+                  "src": "web-mark6",
+                  "at": "6:33; 6:44"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "miss",
+      "block": "Claims",
+      "props": {
+        "heading": "The disciples who don't understand",
+        "claims": [
+          {
+            "id": "mi-1",
+            "kind": "context",
+            "text": "In Mark the disciples keep misunderstanding Jesus. Martin points to the verses right after this feeding (6:52) and to chapter 8 (8:17-21), where the loaves come up again.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-messianic-secret"
+              }
+            ]
+          },
+          {
+            "id": "mi-2",
+            "kind": "context",
+            "text": "Readers know from the first verse who Jesus is, \"Son of God\"; the people in the story mostly don't. The one human who recognizes him is the centurion at the cross.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-messianic-secret"
+              }
+            ]
+          },
+          {
+            "id": "mi-3",
+            "kind": "context",
+            "text": "Jesus also keeps telling people to stay quiet about him, which scholars call the messianic secret; they often spread the news anyway.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-messianic-secret"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-mark",
+        "title": "BibleProject: Mark",
+        "length": "9:32",
+        "what": "An overview of the gospel of Mark."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "fed-rb-beats",
+      "form": "order",
+      "prompt": "Put the five beats in order.",
+      "options": [
+        "Twelve baskets",
+        "Looking for rest",
+        "Blessed and broken",
+        "Sheep without a shepherd",
+        "\"You give them something to eat\""
+      ],
+      "answer": [
+        1,
+        3,
+        4,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "beat-rest"
+        },
+        {
+          "see": "beat-shepherd"
+        },
+        {
+          "see": "beat-you"
+        },
+        {
+          "see": "beat-blessed"
+        },
+        {
+          "see": "beat-twelve"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "fed-rb-have",
+      "form": "choice",
+      "prompt": "What food do the disciples have?",
+      "options": [
+        "Five loaves and two fish",
+        "Seven loaves and a few fish",
+        "Two loaves and five fish",
+        "Nothing at all"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "beat-you"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "you"
+      }
+    },
+    {
+      "id": "fed-rb-why",
+      "form": "choice",
+      "prompt": "Why does Jesus have compassion on the crowd?",
+      "options": [
+        "They are sick",
+        "They are like sheep without a shepherd",
+        "They are poor",
+        "They are lost in the desert"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-shepherd"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "shepherd"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "fed-q-count",
+      "form": "choice",
+      "prompt": "How many men ate?",
+      "options": [
+        "Five hundred",
+        "Four thousand",
+        "Five thousand",
+        "Twelve thousand"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-twelve"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "twelve"
+      }
+    },
+    {
+      "id": "fed-q-miss",
+      "form": "choice",
+      "prompt": "How does Mark show the disciples, after the feeding as before?",
+      "options": [
+        "They keep misunderstanding Jesus",
+        "They understand at once",
+        "They leave him",
+        "They tell everyone"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "mi-1"
+        }
+      ],
+      "spot": {
+        "block": "miss"
+      }
+    },
+    {
+      "id": "fed-q-who",
+      "form": "choice",
+      "prompt": "In Mark, who is the one human who recognizes Jesus as Son of God?",
+      "options": [
+        "Peter",
+        "Pilate",
+        "The centurion at the cross",
+        "John the Baptizer"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "mi-2"
+        }
+      ],
+      "spot": {
+        "block": "miss"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the feeding of the five thousand, and what the disciples missed.",
+    "checklist": [
+      "I told the loaves and fish, the blessing and the twelve baskets",
+      "I said Mark's disciples keep misunderstanding, even after the loaves"
+    ],
+    "keyPoints": [
+      "beat-you",
+      "beat-blessed",
+      "beat-twelve",
+      "mi-1"
+    ]
+  },
+  "review": {
+    "use": [
+      "fed-rb-beats",
+      "fed-rb-have",
+      "fed-rb-why",
+      "fed-q-count",
+      "fed-q-miss",
+      "fed-q-who"
+    ],
+    "extra": [
+      {
+        "id": "fed-x-explain",
+        "form": "explain",
+        "prompt": "Tell the feeding of the five thousand from memory, from the boat to the baskets.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-rest"
+          },
+          {
+            "see": "beat-shepherd"
+          },
+          {
+            "see": "beat-you"
+          },
+          {
+            "see": "beat-blessed"
+          },
+          {
+            "see": "beat-twelve"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,803 @@
+{
+  "schemaVersion": 1,
+  "id": "ch17-emotional-health",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 17: Work in Progress",
+  "summary": "Attia as the patient: why emotional health may matter most, where harmful patterns come from, and the daily tools he uses. Includes the epilogue.",
+  "minutes": 30,
+  "goals": [
+    "Say why Attia ranks emotional health so highly.",
+    "Describe the Trauma Tree.",
+    "Name some of the tools he uses day to day."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "cdc-2026"
+  ],
+  "chapter": {
+    "n": 17,
+    "title": "Work in Progress"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Roots and branches",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch how adult patterns trace back to childhood.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 17, part 5"
+              }
+            ]
+          }
+        },
+        {
+          "name": "A daily practice",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch how he treats emotional health like exercise.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 17, part 6; Chapter 17, part 12"
+              }
+            ]
+          }
+        },
+        {
+          "name": "The why",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "In the epilogue, watch what he says longevity is for.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Epilogue"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Deaths of despair",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Deaths from overdoses, liver disease and suicide.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 17, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Trauma Tree",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "A picture of how childhood trauma (roots) shapes adult behaviour (branches).",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 17, part 5"
+              }
+            ]
+          }
+        },
+        {
+          "term": "DBT",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Dialectical behaviour therapy: skills for regulating emotions and tolerating distress.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 17, part 12"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "This chapter is personal and touches on trauma and despair. Read at your own pace."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "What does Attia now think may be the most important part of healthspan?",
+      "options": [
+        "Fitness",
+        "Nutrition",
+        "Emotional health"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Emotional health.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 17, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Which is a DBT technique he uses?",
+      "options": [
+        "Ice-cold water on the face",
+        "Skipping meals",
+        "Working longer hours"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Cold water on the face, which calms the body quickly.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 17, part 12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "What does he call the most important ingredient in longevity?",
+      "options": [
+        "Genes",
+        "Money",
+        "The why"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "The why: why live longer, for what, and for whom.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Epilogue"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 17 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With him arriving at a treatment centre, unable to name any feeling except anger.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 17, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Emotional health may matter more than anything else in the book; harmful patterns grow from old wounds, and like fitness it takes daily practice with real tools, because a long life is only worth it if it's a good one.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 17, part 3; Chapter 17, part 13"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "The doctor as patient",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Outwardly successful, he was out of control: anger, detachment and a need to achieve.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "When his newborn son stopped breathing and was revived, he stayed away for ten days, which he still regrets.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "At his wife's urging, he went to a residential treatment programme.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 1; Chapter 17, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Why emotional health matters most",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "He now thinks emotional health may be the most important part of healthspan.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "The CDC estimated more than 100,000 Americans died of drug overdoses in one year, April 2020 to April 2021.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "These deaths of despair lowered life expectancy for some groups: a mental health crisis in disguise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Loneliness is linked to much higher mortality; connection matters as much as blood sugar or lipids.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "The Trauma Tree",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Adult patterns such as addiction and uncontrolled anger often grow from childhood trauma, the roots of the tree.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Five kinds of root: abuse, neglect, abandonment, enmeshment and witnessing tragic events.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Trauma is not adversity; one test is whether you'd want your own child to go through it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Its branches include addiction, codependency, habitual anger and attachment problems.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Emotional health is a practice",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Emotional health is broader than mental illness: how we regulate emotions and manage relationships.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Like exercise or sleep, it needs early, daily work, not a quick fix.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 6; Chapter 17, part 12"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Men are often taught to hide depression, which comes out as isolation and anger.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 7"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Tools he uses",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Reframing: see a situation through the other person's eyes before reacting.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 8"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Value \"eulogy virtues\", who you are, over résumé virtues.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 8"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Dialectical behaviour therapy (DBT) teaches skills to regulate emotions and tolerate distress.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 12"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Quick resets: cold water on the face, breathing in for four seconds and out for six, and \"opposite action\".",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 12"
+                  }
+                ]
+              },
+              {
+                "id": "s5e",
+                "kind": "text",
+                "text": "Speaking to himself as he would to a friend quieted his inner critic over months.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 12"
+                  }
+                ]
+              },
+              {
+                "id": "s5f",
+                "kind": "text",
+                "text": "A weekly therapy session is not optional.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 12"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "If I can change, you can",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Change starts with believing it's possible and that you deserve better.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 13"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "He found more joy in being than in doing.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 17, part 13"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "Longevity is meaningless if your life and relationships are miserable; the most important ingredient is the why.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Epilogue"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "A friend who survived a plane landing in the Hudson River told him people get old when they stop thinking about the future.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Epilogue"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "the tools that I use, derive from a school of psychology known as dialectical behavior therapy, or DBT, developed in the 1990s by Marsha Linehan. Based on the principles of cognitive behavioral therapy, which seeks to teach patients new ways of thinking about or acting on their problems, DBT was developed to help individuals with more serious and potentially dangerous issues, such as an inability to regulate their emotions and a propensity to harm themselves or even attempt suicide.” The problems begin when these adaptive children grow up to become maladaptive, dysfunctional adults. This dysfunction is represented by the four branches of the trauma tree: (1) addiction, not only to vices such as drugs, alcohol, and gambling, but also to socially acceptable things such as work, exercise, and perfectionism (check); (2) codependency, or excessive psychological reliance on another person; (3) habituated survival strategies, such as a propensity to anger and rage (check); (4) attachment disorders, difficulty forming and maintaining connections or meaningful relationships with others (check). Trauma generally falls into five categories: (1) abuse (physical or sexual, but also emotional or spiritual); (2) neglect; (3) abandonment; (4) enmeshment (the blurring of boundaries between adults and children); and (5) witnessing tragic events. ---",
+              "src": "highlights",
+              "at": "Chapter 17, highlight 1"
+            },
+            "beside": "m4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Attia cites more than 100,000 US overdose deaths in a year, from April 2020 to April 2021.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 17, part 3"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "Overdose deaths have fallen three years in a row: about 70,000 in 2025, down almost 14 percent from 2024.",
+                "cite": [
+                  {
+                    "src": "cdc-2026",
+                    "at": "2025 figures"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "They had already fallen almost 27 percent in 2024, from about 110,000 in 2023.",
+                "cite": [
+                  {
+                    "src": "cdc-2026",
+                    "at": "2024 figures"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m2"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch17c1",
+      "form": "choice",
+      "prompt": "What sits at the roots of the Trauma Tree?",
+      "options": [
+        "Childhood trauma",
+        "Bad luck",
+        "Genes alone"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch17c2",
+      "form": "choice",
+      "prompt": "How can you tell trauma from ordinary adversity, per the chapter?",
+      "options": [
+        "Trauma is always physical",
+        "There's no difference",
+        "Ask if you'd want your child to go through it"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch17c3",
+      "form": "choice",
+      "prompt": "How does depression often show up in men?",
+      "options": [
+        "As extra cheerfulness",
+        "As isolation and anger",
+        "It doesn't"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch17c4",
+      "form": "choice",
+      "prompt": "What does Attia say is not optional?",
+      "options": [
+        "A daily ice bath",
+        "A weekly therapy session",
+        "Medication"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5f"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch17rc1",
+      "form": "recall",
+      "prompt": "What is the difference between résumé and eulogy virtues?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch17rc2",
+      "form": "recall",
+      "prompt": "What quick tools does he use when emotions run high?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch17t1",
+      "form": "choice",
+      "prompt": "You're about to snap at someone for a small mistake. Which tool fits?",
+      "options": [
+        "Reframe: picture their day first",
+        "Work harder",
+        "Ignore your feelings"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch17t2",
+      "form": "choice",
+      "prompt": "You feel like skipping a family outing to keep working. What's 'opposite action'?",
+      "options": [
+        "Keep working",
+        "Cancel both",
+        "Go on the outing, since changing behaviour can change mood"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s5d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch17t3",
+      "form": "choice",
+      "prompt": "Are US overdose deaths still over 100,000 a year?",
+      "options": [
+        "Yes, and rising",
+        "No: they fell to about 70,000 in 2025",
+        "They were never that high"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn1"
+        },
+        {
+          "see": "fn1b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia treat emotional health as part of longevity?",
+    "checklist": [
+      "A long life isn't worth it if you're miserable",
+      "Emotional health affects physical health and habits"
+    ],
+    "keyPoints": [
+      "s2a",
+      "s6c"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch17c1",
+      "ch17c2",
+      "ch17c3",
+      "ch17c4",
+      "ch17t1",
+      "ch17t2",
+      "ch17t3"
+    ],
+    "extra": []
+  }
+}

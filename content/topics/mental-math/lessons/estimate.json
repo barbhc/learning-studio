@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "id": "estimate",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Estimating Tips, Tax and Percentages",
+  "summary": "Tips and sales tax in your head from 10%, and quick guesses for big sums and products that land close to the exact answer.",
+  "minutes": 20,
+  "goals": [
+    "Work out 10%, 15%, 20% and 25% tips in your head",
+    "Add sales tax with a fractional percent",
+    "Guess a sum, quotient or product closely, and know if the guess is high or low"
+  ],
+  "sources": [
+    "benjamin-shermer"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "A 15% tip on $42?",
+      "options": [
+        "$5.80",
+        "$6.30",
+        "$6.60"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "10% of $42 is $4.20, half of that is $2.10, and together they make $6.30, exactly 15%.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch0-tips"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-est",
+      "prompt": "88 × 54 is exactly 4,752. Which guess comes closest?",
+      "options": [
+        "90 × 50 = 4,500",
+        "90 × 52 = 4,680",
+        "100 × 50 = 5,000"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-est-r",
+          "kind": "context",
+          "text": "90 × 52 = 4,680 is off by 1.5%; 90 × 50 = 4,500 is off by 252, about 5%. Moving both numbers by 2, in opposite directions, keeps the guess close.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch5-multiplication"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: move both numbers the same amount",
+        "drill": "est-product",
+        "a": 88,
+        "b": 54,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 88 goes up 2 to 90, so 54 goes down 2 to 52. 90 × 52 is 4680.",
+          "cite": [],
+          "basedOn": [
+            "closer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tips",
+      "block": "Claims",
+      "props": {
+        "heading": "Tips from 10%",
+        "claims": [
+          {
+            "id": "t10",
+            "kind": "context",
+            "text": "10% is multiplying by 0.1, which moves the decimal point: 10% of $42 is $4.20. 20% is double that: $8.40.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-tips"
+              }
+            ]
+          },
+          {
+            "id": "t15",
+            "kind": "context",
+            "text": "For 15%, the most popular way is 10% plus half of it: $4.20 + $2.10 = $6.30. Averaging the 10% and 20% tips gives the same.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-tips"
+              }
+            ]
+          },
+          {
+            "id": "t25",
+            "kind": "context",
+            "text": "For 25%, halve twice: $42, then $21, then $10.50.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-tips"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tax",
+      "block": "Claims",
+      "props": {
+        "heading": "Sales tax",
+        "claims": [
+          {
+            "id": "tax6",
+            "kind": "context",
+            "text": "6% of $58: 58 × 6 = 348, so $3.48.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-sales-tax"
+              }
+            ]
+          },
+          {
+            "id": "taxhalf",
+            "kind": "context",
+            "text": "For 6½%, add half the dollar amount as cents: half of 58 is 29, so $3.48 + 29¢ = $3.77.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-sales-tax"
+              }
+            ]
+          },
+          {
+            "id": "taxq",
+            "kind": "context",
+            "text": "A quarter percent is the dollar amount divided by 4, as cents. 7¼% of $124: 124 × 7 = 868, so $8.68, plus 31¢ is $8.99. For 7.75%, triple the quarter percent: $8.68 + 93¢ = $9.61.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-sales-tax"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "guess",
+      "block": "Claims",
+      "props": {
+        "heading": "Good enough guesses",
+        "claims": [
+          {
+            "id": "round100",
+            "kind": "context",
+            "text": "Round to the nearest hundred: 8,367 + 5,819 ≈ 8,400 + 5,800 = 14,200, only 14 off the exact 14,186. Rounding to thousands (8,000 + 6,000) gives 14,000, which is further off.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-addition"
+              }
+            ]
+          },
+          {
+            "id": "mag",
+            "kind": "context",
+            "text": "In division, first and most important, find the size of the answer. $5,000,000 a year ÷ 365 days: 365 × 10,000 = 3,650,000 is about right, so the answer is in the tens of thousands, about $14,000 a day (exactly $13,698.63).",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-division"
+              }
+            ]
+          },
+          {
+            "id": "closer",
+            "kind": "context",
+            "text": "For a product, move both numbers the same amount in opposite directions: 88 × 54 ≈ 90 × 52 = 4,680, off by 1.5%. It also turns the problem into a two-by-one.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-multiplication"
+              }
+            ]
+          },
+          {
+            "id": "direction",
+            "kind": "context",
+            "text": "Moving the numbers farther apart gives a guess a little low; moving them closer together gives one a little high. 73 × 65 = 4,745, and 70 × 68 = 4,760 is a little high. The bigger the rounding, the bigger the error.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-multiplication"
+              }
+            ]
+          },
+          {
+            "id": "rule70",
+            "kind": "context",
+            "text": "The rule of 70: to find how many years money takes to double, divide 70 by the interest rate. At 5%, 70 ÷ 5 = 14 years; at 7%, about 10 years.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-interest"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "t5",
+            "kind": "context",
+            "text": "Half of the 10% tip is 5%: on $42, $2.10.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch0-tips"
+              }
+            ]
+          },
+          {
+            "id": "why15",
+            "kind": "reasoning",
+            "text": "15% is 10% plus 5%, and 5% is half of 10%. So 10% plus half of it is exactly 15%, not an estimate.",
+            "cite": [],
+            "basedOn": [
+              "t15",
+              "t5"
+            ]
+          },
+          {
+            "id": "why25",
+            "kind": "reasoning",
+            "text": "25% is a quarter, and halving twice divides by 4.",
+            "cite": [],
+            "basedOn": [
+              "t25"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "tip-15",
+            "name": "15% tip",
+            "note": "10%, then half of it."
+          },
+          {
+            "drill": "tip-20",
+            "name": "20% tip",
+            "note": "10%, then double it."
+          },
+          {
+            "drill": "tip-25",
+            "name": "25%",
+            "note": "Halve twice."
+          },
+          {
+            "drill": "est-product",
+            "name": "Guess a product",
+            "note": "Move both numbers the same amount in opposite directions."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "est-rb-1",
+      "form": "exercise",
+      "drill": "tip-15",
+      "prompt": "Work out the tip in your head and type it in dollars.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "t15"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "est-rb-2",
+      "form": "exercise",
+      "drill": "tip-25",
+      "prompt": "Work it out in your head and type it in dollars.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "t25"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "est-rb-3",
+      "form": "exercise",
+      "drill": "tip-20",
+      "prompt": "Work out the tip in your head and type it in dollars.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "t10"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "est-rb-4",
+      "form": "exercise",
+      "drill": "est-product",
+      "prompt": "Move the bigger number to the nearest ten, move the other the same amount the other way, and type the product.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "closer"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "est-q-1",
+      "form": "choice",
+      "prompt": "Why does 10% plus half of it give exactly 15%?",
+      "options": [
+        "Half of 10% is 5%, and 10% + 5% = 15%",
+        "It's close enough for a tip",
+        "Because 15 is halfway between 10 and 20"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "t5"
+        },
+        {
+          "see": "why15"
+        }
+      ],
+      "spot": {
+        "block": "tips"
+      }
+    },
+    {
+      "id": "est-q-2",
+      "form": "choice",
+      "prompt": "73 × 65 ≈ 70 × 68 = 4,760. Is that guess high or low?",
+      "options": [
+        "Low, because 70 is less than 73",
+        "High, because the numbers moved closer together",
+        "Exact, because both moved by 3"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "direction"
+        }
+      ],
+      "spot": {
+        "block": "guess"
+      }
+    },
+    {
+      "id": "est-q-3",
+      "form": "choice",
+      "prompt": "6½% of $58: why add 29¢ to the 6% tax of $3.48?",
+      "options": [
+        "Half a percent is half the dollar amount, as cents",
+        "29 is half of 58, so it's a round-up",
+        "Tax is always rounded to the nearest 25¢"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "taxhalf"
+        }
+      ],
+      "spot": {
+        "block": "tax"
+      }
+    },
+    {
+      "id": "est-q-4",
+      "form": "choice",
+      "prompt": "What should you find first when guessing $5,000,000 ÷ 365?",
+      "options": [
+        "The last digit",
+        "Whether the answer is in the thousands, tens of thousands or more",
+        "The remainder"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "mag"
+        }
+      ],
+      "spot": {
+        "block": "guess"
+      }
+    },
+    {
+      "id": "est-q-5",
+      "form": "choice",
+      "prompt": "At 7% interest, about how long until money doubles?",
+      "options": [
+        "7 years",
+        "About 10 years",
+        "About 14 years"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "rule70"
+        }
+      ],
+      "spot": {
+        "block": "guess"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd work out a 15% tip on $64 in your head, and why your method gives exactly 15%.",
+    "checklist": [
+      "Did I take 10% by moving the decimal point: $6.40?",
+      "Did I add half of that, $3.20, to get $9.60?",
+      "Did I say why: half of 10% is 5%, and 10% + 5% = 15%?"
+    ],
+    "keyPoints": [
+      "t10",
+      "t15",
+      "why15"
+    ]
+  },
+  "review": {
+    "use": [
+      "est-rb-1",
+      "est-q-1",
+      "est-rb-4",
+      "est-q-2",
+      "est-rb-2",
+      "est-q-5"
+    ],
+    "extra": [
+      {
+        "id": "est-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you make a close guess at a two-digit product, and how do you know if it's high or low?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "closer"
+          },
+          {
+            "see": "direction"
+          }
+        ],
+        "spot": {
+          "block": "guess"
+        }
+      }
+    ]
+  }
+}

@@ -812,34 +812,730 @@ blindly; the action is the patient's responsibility. No ideology (not "keto" or 
 mind about long water-only fasts: the muscle loss and undernourishment outweigh the metabolic benefit for
 all but the most overnourished. The goal: make each decade better than the one before.
 
-## Chapter 11, Exercise (summary)
+## Chapter 11, part 1
+Epigraph from Muhammad Ali: he never won a fight in the ring, he won in preparation. His friend John
+Griffin asked whether to do more cardio or more weights; Attia's two-thousand-word reply grew into a
+manifesto and then this book. He dislikes either-or framing (cardio or weights, low-carb or plant-based):
+it turns exercise and nutrition into religious wars. Exercise has more power than any other tactical
+domain to determine how you live the rest of your life: even a fairly minimal amount can lengthen life
+by several years, delays chronic disease across the board, reverses physical decline and can slow or
+reverse cognitive decline. If you adopt only one new set of habits from the book, it must be exercise.
+77 percent of the US population doesn't exercise. Going from zero to ninety minutes a week can reduce
+the risk of dying from all causes by 14 percent. His answer to cardio or weights: yes and yes.
 
-"The Most Powerful Longevity Drug." John Griffin's cardio-or-weights question; the reply grew into this book. 77 percent of US population do not exercise; going from zero to ninety minutes a week cuts all-cause mortality by 14 percent. US guidelines: 150 minutes moderate aerobic plus two strength days, too vague. VO2 max perhaps the single most powerful marker for longevity: 2018 JAMA study (120,000+): below average vs top quartile double the risk, worse than smoking (HR 1.40); bottom quartile nearly four times, five times vs elite; "no observed upper limit of benefit." 2022 JACC veterans study (750,000; Kokkinos): least fit 4.09 times vs top 2 percent. Five Bradford Hill-style reasons for partial causality. Muscle: low strength double risk of death; strength in hypertensive men 48 percent lower mortality. Ioannidis: exercise as good as or better than drugs for coronary heart disease, prediabetes, stroke. BDNF, brain. Muscle mass falls steeply after 65 and 75; by 80, 8 kg lost. Falls the leading cause of accidental death over 65; 800,000 hospitalized a year (CDC). His mother began lifting at 67. Sophie's decline; Attia's one-dimensional cycling. The Centenarian Decathlon: list the ten-plus physical tasks you want to do in your last decade, then train backwards (strength declines 8 to 17 percent per decade; carry a 30-lb grandchild at 80 means 50 to 55 lb now; hilly hike needs VO2 max about 30). Jack LaLanne. "An athlete of life."
+## Chapter 11, part 2
+Regular exercisers live as much as a decade longer than sedentary people, with less metabolic disease;
+benefits begin with any amount above zero, even brisk walking. US guidelines (150 minutes of moderate
+aerobic activity a week plus two days of strength training) are as vague as prescribing "chemotherapy"
+without a drug, dose or schedule. Aerobic fitness = how well the body delivers oxygen to muscles and how
+well muscles extract it. Peak aerobic fitness, VO2 max (the maximum rate at which a person can use
+oxygen, in ml/kg/min), is perhaps the single most powerful marker for longevity. At rest someone his
+size uses about 300 ml of oxygen a minute; jogging 2,500 to 3,000; running uphill 4,000 to 5,000 or more.
+An average forty-five-year-old man has a VO2 max around 40; an elite endurance athlete the high 60s and
+above; an unfit person in their thirties or forties the high 20s (Mike Joyner). A 2018 JAMA study of more
+than 120,000 people: smoking carries a 40 percent higher risk of all-cause death (HR 1.40); below-average
+VO2 max (25th to 50th percentile) carries double the risk of the top quartile, so poor fitness carries a
+greater relative risk of death than smoking. The bottom quartile is nearly four times likelier to die than
+the top quartile, five times more than the elite (top 2.3 percent); climbing from the bottom quartile to
+below average nearly halves the risk. A 2022 JACC study of 750,000 US veterans aged thirty to ninety-five
+(figure 9, Kokkinos 2022) confirmed it: hazard ratios relative to the top 2 percent were 4.09 for the
+least fit (under 20th percentile), 2.88 low (21st-40th), 2.13 moderate (41st-60th), 1.66 fit (61st-80th),
+1.39 high (81st-97th); for comparison chronic kidney disease 1.49, smoking 1.40, diabetes 1.34, cancer
+1.33, cardiovascular disease 1.28, hypertension 1.14. "Being unfit carried a greater risk than any of the
+cardiac risk factors examined." Confounders exist, but five Bradford Hill factors (large effect,
+consistency, dose response, biological plausibility, experimental support) make him confident of at least
+partial causality. JAMA authors: no observed upper limit of benefit. He doubts a high VO2 max offsets
+smoking or high blood pressure, but higher is better, period, and it can be raised by training.
 
-## Chapter 12, Training 101 (summary)
+## Chapter 11, part 3
+Muscle may be almost as powerfully linked to longevity. In about 4,500 people over fifty followed ten
+years, low muscle mass meant 40 to 50 percent higher mortality; what matters is strength, not mere mass:
+low strength meant double the risk; low mass or strength plus metabolic syndrome, 3 to 3.33 times. In
+about 1,500 hypertensive men over forty followed about eighteen years, even in the bottom half of aerobic
+fitness, the strongest third had almost 48 percent lower mortality than the weakest. John Ioannidis
+compared trials: exercise did as well as or better than several drug classes at reducing death from
+coronary heart disease, prediabetes or diabetes, and stroke (not heart failure). Exercise strengthens the
+heart and circulation, improves mitochondria and the metabolism of glucose and fat; muscles consume energy
+efficiently. Muscles release cytokines that strengthen immunity and build muscle and bone; endurance
+exercise raises BDNF, which helps the hippocampus (memory); exercise keeps brain vessels healthy. He thinks
+exercise matters even more for healthspan than lifespan: worthwhile even if it cost a year of life. With
+age, aerobic capacity falls (lower maximum heart rate), muscle and strength decline, bones grow fragile,
+balance falters: "gradually, and then suddenly". Muscle mass and activity hold steady into middle age but
+fall steeply after about sixty-five and more after seventy-five. By eighty the average person has lost
+eight kilograms (about eighteen pounds) of muscle from the peak; active people lose three to four. In a
+Chilean study of about 1,400 people averaging seventy-four, after twelve years about 50 percent of the
+lowest lean-mass quartile had died versus 20 percent of the highest. Muscle is the "exoskeleton". Falls are
+by far the leading cause of accidental death at sixty-five and older (figure 10, CDC 2021; fall deaths per
+100,000 read from the chart: near zero under fifty-five, about 17 at 65-74, about 65 at 75-84, about 275 at
+85 and older); 800,000 older people are hospitalized for falls each year. Sarcopenia raises fall risk and
+worsens surgery outcomes. Older British adults with sarcopenia were nearly six times likelier to report low
+quality of life a decade later. His mother began lifting weights at sixty-seven, which changed her life; he
+lifts heavy four times a week. Doctors rarely test grip strength or know your VO2 max; physical therapy
+comes only after injury, so think of this as "prehab".
 
-Three dimensions: aerobic endurance and efficiency, strength, stability. Zone 2 (Iñigo San Millán): the maximum effort without accumulating lactate (about 1.7 to 2.0 mmol), roughly 70 to 85 percent of real max heart rate, "talk test"; builds mitochondria and metabolic flexibility; San Millán and Brooks study (pros burn fat at high output, metabolic-syndrome men glucose only); NIMGU; about three hours a week (four 45-minute sessions) minimum; track watts/kg. VO2 max: test yearly; aim for elite for your age, then elite two decades younger; declines about 10 percent per decade, up to 15 percent after fifty; independence threatened below about 18 (men) / 15 (women); octogenarian skiers 38 vs 21; +6 ml/kg/min equals twelve years younger; Robert Marchand at 101 to 103. Training: one or two sessions a week of 4-minute hard / 4-minute easy intervals, four to six times. Strength: muscle mass declines from the thirties; strength lost two to three times faster than mass, power faster still (type 2 fibers); ten days bed rest cost 3.3 lb lean mass at average age 67; frailty criteria; bone mineral density by DEXA yearly; hip fracture over 65 kills 15 to 36 percent within a year. Strength as retirement saving; carrying as our superpower; rucking (Michael Easter). Four foundations: grip strength (men's grip 121 lb in 1985 vs 101 lb in 2015), concentric and eccentric loading, pulling, hip-hinging. Patient standards: farmer's carry of body weight (men) / 75 percent (women) for one minute; dead hang two minutes men, ninety seconds women at forty; three-second step-down from an 18-inch block.
+## Chapter 11, part 4
+Sophie (Becky's mother, chapter 3) was active (golf, gardening) until shoulder and knee injuries and
+surgeries; her activity fell to almost zero, she grew depressed, and cognitive decline followed. Attia had
+been a one-sport obsessive (boxing, running, open-water swimming, then cycling time trials): high VO2 max
+and power but not strong, flexible or stable, a one-dimensional athlete; how many old marathoners still
+race? After cycling he drifted (running, Pilates, bootcamp, HIIT) with no goal. At Sophie's funeral
+(officially pneumonia, really the slow pull of aging over decades) he decided to adopt the philosophy of a
+decathlete, the "World's Greatest Athlete", good at many events, a generalist who trains like a
+specialist. The Centenarian Decathlon: the ten or so most important physical tasks you want to be able to
+do for the rest of your life, especially in the Marginal Decade. Examples: hike 1.5 miles on a hilly
+trail; get up off the floor using at most one arm; pick up a young child; carry two five-pound grocery
+bags five blocks; lift a twenty-pound suitcase into an overhead bin; balance on one leg thirty seconds;
+have sex; climb four flights of stairs in three minutes; open a jar; thirty jump-rope skips. His full list
+has more than fifty items; patients want all of them. The math: strength declines about 8 to 17 percent
+per decade, accelerating, so to lift a thirty-pound grandchild at eighty you need to lift fifty to
+fifty-five pounds now; a hilly hike needs a VO2 max of about 30, and an average score of 30 today will
+decline; climbing four flights in your eighties means nearly sprinting them now. Patients settle on ten to
+fifteen events, which determine their training. His own events include swimming half a mile in twenty
+minutes, carrying thirty-pound dumbbells for a minute, a fifty-pound bow, five pull-ups, ninety steps in
+two minutes (VO2 max 32), a one-minute dead hang. Many very old people already run marathons and lift
+weights; Jack LaLanne trained daily until his death at ninety-six. Stop pointlessly "exercising"; train
+with the purpose of being a strong hundred-year-old: like an archer training at 100 yards, aiming at
+one hundred makes every decade before it better. Become an athlete of life.
 
-## Chapter 13, The Gospel of Stability (summary)
+## Chapter 12, part 1
+Epigraph from Sir John Templeton: superior performance requires doing something different from the
+majority. The goal is to optimize exercise for longevity, a three-dimensional problem: aerobic endurance and
+efficiency (cardio), strength, and stability. Cardio is a continuum from an easy walk to a sprint; two
+regions matter: long steady zone 2 work and maximal aerobic efforts (VO2 max). Strength: muscles adapt to
+resistance; the goal is also to avoid injury. Stability, covered in the next chapter, is as important as
+aerobic fitness and strength: the foundation that lets us do everything else without injury; Sophie likely
+lacked it. Zone 2: the point is not calories but fuels; aerobic exercise done a specific way improves the
+use of glucose and especially fat. Mitochondria burn both and matter for metabolic and brain health; it is
+impossible to be healthy without healthy mitochondria. Zone 2 is the second of five training intensities:
+slow enough to keep talking, fast enough that the conversation is a little strained. Iñigo San Millán
+(University of Colorado; coach of Tour de France champion Tadej Pogačar) studies exercise, mitochondria and
+diseases such as cancer and type 2 diabetes. Fatty acids can be burned only in mitochondria; the ability to
+use both fuels is "metabolic flexibility". San Millán and George Brooks compared professional cyclists,
+moderately active men and sedentary men with metabolic syndrome at about 80 percent of maximum heart rate:
+the pros burned mostly fat at high power; the metabolic-syndrome group relied almost entirely on glucose
+from the first pedal stroke. Pros spend 80 percent of thirty to thirty-five weekly hours in zone 2. San
+Millán thinks zone 2 matters even more for nonathletes: it builds an endurance base and prevents chronic
+disease by improving mitochondria. Zone 2 uses mainly type 1 (slow-twitch) fibers; harder efforts recruit
+type 2 fibers that make more lactate. Technically, zone 2 is the highest effort sustainable without
+accumulating lactate (production matched by clearance); he aims for lactate of 1.7 to 2.0 millimoles.
+Without a lactate meter: about 70 to 85 percent of your true maximum heart rate, or the talk test (at the top
+of zone 2 you can talk but don't want to; can't speak in full sentences = zone 3; comfortable conversation =
+zone 1). Pros produced about 300 watts in zone 2 (over 4 W/kg); the sedentary group about 100 watts (about
+1 W/kg). People with obesity or metabolic problems have higher resting lactate and can barely use their
+fat stores.
 
-Injury is the missing reason older people stop moving; Attia's back surgeries in his twenties. CDC: over 27 percent of Americans over 45 report chronic pain. First commandment: "First, do thyself no harm." Stability defined as the subconscious ability to harness, decelerate or stop force; race car vs street car analogy; acute injuries usually rest on chronic weakness. Beth Lewis; DNS (dynamic neuromuscular stabilization, Prague, children with cerebral palsy) relearns infant movement patterns. Breathing first: three types (Mr. Stay Puft hyperinflated, Sad Guy compressed, Yogini uncontrolled); 360-degree breathing and intra-abdominal pressure. Feet ("toe yoga," four corners, supination/pronation); balance on one leg at fifty and older correlated with longevity. Spine (slow Cat/Cow), shoulders (Scapular CARs), hands and grip. No heavy loads for patients until about six months of basic stability work. Film yourself. "Slow down, go fast" (Thomas Merrill). Step-up described in detail. Barry, near eighty, rebuilt strength and balance; the "Barry Get-Up" (rise from the floor with one arm or none) is in every patient's assessment.
+## Chapter 12, part 2
+A hallmark of aging is the decline in number and quality of mitochondria, but aerobic exercise creates new
+ones (mitochondrial biogenesis) and recycles bad ones (mitophagy); use them or lose them. Muscle is the
+largest glycogen sink; glucose uptake during exercise can rise up to a hundredfold, partly through
+non-insulin-mediated glucose uptake (NIMGU), which bypasses insulin resistance, so exercise helps both
+type 1 and type 2 diabetes (a type 1 patient walks six to ten miles a day and needs a fraction of his
+insulin). Zone 2 is easy to do: a brisk or uphill walk, cycling, jogging, swimming. Beginners benefit from
+two 30-minute sessions a week; about three hours a week (four 45-minute sessions) seems the minimum for most
+people to improve. He rides about an hour four times a week. Track progress as zone 2 watts per kilogram
+(about 2 for a reasonably fit person, 3 very fit, 4+ pros) or a faster zone 2 pace. Zone 2 also helps
+cognition (blood flow to the brain, BDNF). It is the foundation of the house. VO2 max: a hard,
+minutes-long effort short of a sprint, at the maximum rate of oxygen use. Introduced after five or six
+months of zone 2. All his patients are tested at least yearly. Figure 11 (Liguori 2020; values read from
+the chart, ml/kg/min): the 95th percentile falls from about 61 at 25 to 53 at 35, 48 at 45, 43 at 55, 36 at
+65 and 32 at 75; the 50th percentile from about 43 at 25 to 36 at 35, 32 at 45, 28 at 55, 24 at 65 and 21
+at 75; the 5th percentile from about 25 at 25 to 23, 20, 18, 15 and 14 at 75. Briskly climbing stairs needs
+about 32; jogging 6 mph about 36. An average thirty-five-year-old man (mid-30s) can run a ten-minute mile;
+at seventy only the fittest 5 percent can. He wants patients in the elite range for their age and sex (top
+2 percent), then elite for twenty years younger. A fifty-year-old woman at the 50th percentile (about 32)
+can hike now, but VO2 max falls about 10 percent per decade, up to 15 percent after fifty, so she'd be near
+21 at eighty; to hike then she needs about 45 to 49 now. Below about 18 (men) or 15 (women), independent
+living is threatened. Moving from the bottom quartile to the next is associated with almost 50 percent lower
+all-cause mortality. Trainability: studies show about 13 percent gains in eight to ten weeks and 17 percent
+in twenty-four to fifty-two weeks in elderly subjects, but studies are too short; it's a two-year project.
+Octogenarian lifelong cross-country skiers averaged 38 versus 21 for untrained men. Raising VO2 max by
+6 ml/kg/min (about 25 percent) equals subtracting twelve years of age. Robert Marchand raised his from 31 to
+35 after 101 and broke his own one-hour cycling record at 103. Training: one or two VO2 max sessions a week
+on top of zone 2: four minutes at the hardest pace you can sustain for four minutes, four minutes easy,
+repeated four to six times; recover fully between sets. A single weekly session usually suffices for
+nonathletes. A Heathrow sprint with suitcases showed why: real life needs going slow for a long time and
+sometimes hard and fast (hunting was 95 percent slow, 5 percent all-out). Strength: muscle mass declines
+from the thirties; an eighty-year-old man has about 40 percent less thigh muscle than at twenty-five. Andy
+Galpin: strength is lost two to three times faster than mass, and power two to three times faster than
+strength, mainly because type 2 (fast-twitch) fibers atrophy; only heavy resistance training preserves them.
+Ten days of bed rest cost healthy sixty-seven-year-olds an average of 3.3 pounds of lean mass. Sarcopenia
+marks frailty (three of five: unintended weight loss, exhaustion, low activity, slow walking, weak grip).
+Among sixty-two frail seniors averaging seventy-eight, after six months of strength training half gained no
+muscle: muscle is hard to regain late.
 
-## Chapter 14, Nutrition 3.0 (summary)
+## Chapter 12, part 3
+He measures bone mineral density (hips and lumbar spine, by DEXA) in every patient every year; guidelines
+screen only women at sixty-five and men at seventy. Bone density peaks in the late twenties, then declines,
+faster for women after menopause without hormone therapy (estrogen matters for bone in both sexes). Risk
+factors: family history, smoking, long corticosteroid use, estrogen-blocking drugs, low muscle mass,
+undernourishment. After sixty-five, 15 to 36 percent die within a year of a hip fracture. His four
+strategies for low or falling bone density: nutrition (protein, total energy); heavy load-bearing activity
+(strength training stimulates bone more than running, which beats swimming or cycling); hormone therapy if
+indicated; drugs if indicated. Check your bone density every few years, especially if your sports are not
+weight-bearing.
 
-Replace "diet" with "nutritional biochemistry." Attia gave up added sugar on September 8, 2009, after his wife suggested he "work on being a little less not thin" (same episode as chapter 1); three years on a ketogenic diet; now no dogma (Dunning-Kruger "Mount Stupid"). Three questions again (over/undernourished, under/adequately muscled, metabolically healthy). Nutrition basics: not too many or too few calories, enough protein and essential fats, vitamins and minerals, avoid pathogens and toxins; "Beyond that, we know relatively little with complete certainty." Epidemiology vs clinical trials; Bradford Hill criteria; red/processed meat HR 1.17 vs smoking 10 to 25 times; food frequency questionnaires; Ioannidis "Nutritional epidemiology is a scandal"; Allison's mouse experiment (healthy user bias); alcohol: Mendelian randomization JAMA study finds no healthy dose. WHI low-fat arm (28 vs 37 percent fat) tested effectiveness, not efficacy. PREDIMED: olive oil 31 percent and nuts 28 percent lower stroke/heart attack/death vs low-fat; later retracted and reanalyzed, conclusions not materially changed. Individual variation and compliance.
+## Chapter 12, part 4
+Strength training is like retirement saving: build a reserve of muscle and bone early; the benefits
+compound. What matters most is how much heavy stuff you can carry: carrying is our species' superpower. He
+rucks (walks fast with a loaded pack, fifty to sixty pounds) three or four days a week for an hour, uphill
+and down, without his phone; inspired by Michael Easter's The Comfort Crisis. Goal: carry a quarter to a
+third of body weight. Four foundations of his strength training: grip strength; concentric and eccentric
+loading (lifting and lowering with control); pulling at all angles (rows, pull-ups); hip-hinging (deadlift,
+squat, step-ups, hip thrusts, single-leg variants). A large literature links better grip strength in midlife
+and later to lower mortality, as robust as for VO2 max and muscle mass; grip proxies overall strength and
+the ability to catch yourself. Men aged twenty to twenty-four averaged 121 pounds of grip in 1985 but 101 in
+2015. Train grip with farmer's carries: men should carry half their body weight in each hand for a minute,
+women 75 percent of that (a lofty goal that can take a year). Dead hang test at forty: men two minutes,
+women ninety seconds. Eccentric test: step down from an eighteen-inch block taking three seconds; eccentric
+strength protects against falls and knee injuries; rucking downhill builds it. Hip-hinge: bend at the hips,
+not the spine; approach heavy loading carefully, starting with single-leg step-ups and split-stance Romanian
+deadlifts. He doesn't describe technique in the book (best learned in person; videos with Beth Lewis);
+new patients stop heavy lifting until tested for stability.
 
-## Chapter 15, Putting Nutritional Biochemistry into Practice (summary)
+## Chapter 13, part 1
+Epigraph from Thomas à Kempis: the loftier the building, the deeper the foundation. A typical seventy-year-old
+does less than half the moderate-to-vigorous activity she did at forty, and it declines faster after
+seventy. Attia thinks the missing factor is injury: older people stop exercising because they got hurt and
+never got back on the horse. In his twenties, in medical school, a back injury needed two surgeries (one
+botched); for months he could barely function and lay on the floor. More than 27 percent of Americans over
+forty-five report chronic pain; 10 to 12 percent say it limited their activities most days or every day.
+Back pain is a leading cause of disability, a big driver of opioid prescriptions and dubious surgery, and
+costs an estimated $635 billion a year in the US. Injured college athletes report lower quality of life in
+middle and older age. His first commandment of fitness: first, do thyself no harm. Stability is the key,
+plus a change of mindset: stop trying to crush every workout; focus on doing things right, with safe, ideal
+movement patterns; work smart rather than too hard.
 
-The Standard American Diet (SAD) solves four problems (plenty, cheap, storable, palatable) but not harmlessness; leading US calorie source is "grain-based desserts." Three levers: caloric restriction (CR), dietary restriction (DR), time restriction (TR). Monkey studies: Wisconsin 2009 (CR monkeys lived longer; chow 28.5 percent sucrose) vs NIH 2012 (no lifespan difference; chow about 4 percent sugar); quality may matter as much as quantity; CR monkeys had 50 percent lower cancer. DR: Eduardo, HbA1c 9.7 to 5.3 percent in about five months (carbs and Gatorade out, metformin). "The patient has not failed the treatment; the treatment has failed the patient." Alcohol: net negative; under seven drinks a week, no more than two a day. Carbs and continuous glucose monitoring (CGM): target average glucose at or below 100 mg/dL (HbA1c 5.1), SD under 15; 2011 study mortality rises with HbA1c even below diabetes; 2019 study top quartile glucose variability 2.67 times mortality. Protein: RDA 0.8 g/kg too low; minimum 1.6 g/kg, ideally about 2.2 g/kg (1 g/lb), in four servings; plant protein less bioavailable; leucine. Fats: aim MUFA 50 to 55 percent, SFA 15 to 20 percent; EPA+DHA 8 to 12 percent of red-cell membranes; Cochrane 2018 PUFA and 2020 saturated-fat reviews show small effects. TR: 16/8 from mouse study; Weiss 2020 trial (116 people) found no benefit; alternate-day fasting loses more muscle; Tom Dayspring's hypocaloric fasting week lost 67 lb. Conclusion: nutrition is mainly a rescue tactic; "Bad nutrition can hurt us more than good nutrition can help us"; energy balance first; protein most important; "Go outside and exercise."
+## Chapter 13, part 2
+Stability is not the same as "core" or strong abs; it is the foundation for cardio and strength. Most
+"acute" injuries (a torn ACL or hamstring) are rarely sudden: an underlying chronic weakness or lack of
+stability is the real iceberg. Definition: stability is the subconscious ability to harness, decelerate or
+stop force, adjusting position and tension without much conscious thought. Race car analogy: his 460-hp
+street BMW was seconds slower per lap than a 165-hp track car with a stiffer chassis and stickier tires,
+because the track car transmitted force better through corners. In the gym, the street car is the
+big-muscled man who is always injured; the track car can deadlift twice his weight, serve hard and run up a
+mountain. Stability is about transmitting force efficiently and safely; without it force leaks out through
+the path of least resistance, usually the knees, elbows, shoulders or spine: joint injuries almost always
+result from such energy leaks. It lets a seventy-five-year-old keep playing tennis and an eighty-year-old
+not fall off an unexpected curb.
 
-## Chapter 16, The Awakening (summary)
+## Chapter 13, part 3
+He swam the Catalina Channel with a torn labrum worsened by four hours a day of training; surgery came
+fifteen years later. Trainer Beth Lewis (a former professional dancer and powerlifter) filmed his squat:
+he shifted his whole body to the right, compensating for old injuries and weaknesses (figure 13, before and
+after photos). We cheat around existing injuries and limitations and create new problems. Fixing it took
+nine months and retrained his brain as well as his body.
 
-Sleep. Residency (nearly 120 hours a week), fell asleep at a traffic light, woke in Patterson Park. Kirk Parsley: why hasn't evolution gotten rid of sleep? We need about seven and a half to eight and a half hours. One bad night hurts performance; athletes sleeping under six hours were 2.5 times more likely to be injured (2014); Stanford basketball. "Old-man blood" in SEALs; Attia's own Not-Thin Peter phase had high insulin, high triglycerides and testosterone in the bottom 5 percent of US men, and he now thinks a decade of sleep deprivation contributed. Van Cauter: 4.5 hours for four days gives insulin levels of obese diabetics and about 50 percent lower glucose disposal; nine studies show insulin resistance up by up to a third. Sleep over eleven hours: nearly 50 percent higher mortality. Short sleep and CVD; Mendelian randomization: under six hours about 20 percent higher heart attack risk. Brain: deep NREM consolidates memory and clears amyloid-beta and tau (glymphatic); REM for creativity, procedural memory, emotional processing. Sleep drugs (Ambien, benzodiazepines) give poor-quality sleep; trazodone at low dose improves architecture. Assessment: trackers, Pittsburgh Sleep Quality Index, Epworth Sleepiness Scale (10+ excessive), Insomnia Severity Index, chronotype, STOP-BANG for apnea. Better sleep: dark, cool (about 65°F) room; no alcohol; no food three hours before bed; no screens; caffeine half-life up to six hours; fixed wake time; eight-to-nine-hour sleep opportunity; CBT-I for insomnia.
+## Chapter 13, part 4
+Beth and trainer Michael Stromsness use dynamic neuromuscular stabilization (DNS), based on the way babies
+learn to move. It began with Czech neurologists in Prague in the 1960s working with children with cerebral
+palsy, who improved when taken through the stages of rolling, crawling, sitting and standing. Healthy people
+lose these patterns as they grow up: his toddler son squats perfectly; his fourteen-year-old daughter, after
+years of sitting in school chairs, couldn't. Most adults can't squat correctly even without weight, though
+lying on their backs they can reach the position: range of motion isn't the problem; stabilizing the torso
+under load is. Michael Rintala: DNS is like a software upgrade for anything you do.
 
-## Chapter 17, Work in Progress (summary)
+## Chapter 13, part 5
+His practice holds back strength training and tests like dead hangs and weighted step-ups until patients
+have some stability: build the foundation first. Stability problems are individual, so there is no
+one-size-fits-all prescription; see DNS and the Postural Restoration Institute (PRI). He does an hour of
+dedicated stability training twice a week and ten to fifteen minutes on other days.
 
-Emotional health, with Attia as the patient. The Bridge to Recovery (Kentucky), after his near fistfight and after staying in New York for ten days when his infant son had stopped breathing (July 11, 2017). Suicide in the top ten causes of death at all ages; overdoses over 100,000 in a year (CDC, April 2020 to April 2021); "deaths of despair" (Case and Deaton 2015) lowered life expectancy for some groups. Emotional health may be the most important component of healthspan; loneliness linked to mortality. Trauma Tree: five root categories (abuse, neglect, abandonment, enmeshment, witnessing tragic events), big-T and little-t; four branches (addiction, codependency, habituated survival strategies, attachment disorders). Mental vs emotional health; DSM-5 limits. Terrence Real on covert male depression; shame flipped into grandiosity. Tools: emotional ecology, reframing (David Foster Wallace "This Is Water"), eulogy vs résumé virtues (David Brooks). April 2020 breakdown; three weeks at PCS (Phoenix); forty-seven affirmations. DBT (Marsha Linehan): mindfulness plus emotion regulation, distress tolerance, interpersonal effectiveness, self-management; distress tolerance window; inner Bobby Knight; ice water; 4-second inhale, 6-second exhale; opposite action; rucking; weekly therapy. "If I can change, you can change."
+## Chapter 13, part 6
+Stability training starts with the breath. We breathe more than twenty thousand times a day; how we breathe
+affects how we move and our mental state (deep, steady breathing activates the calming parasympathetic
+system; rapid, ragged breathing the fight-or-flight sympathetic system). Poor breathing affects motor control
+and injury risk: combining a breathing challenge with a weight challenge reduced subjects' ability to
+stabilize the spine (like shoveling snow while breathing hard). A simple test: lie on your back, one hand on
+the belly and one on the chest, and notice which rises. Beth's three breathing types: "Mr. Stay Puft"
+(hyperinflated upper-chest breather, arched lower back, pelvis tilted forward, prone to lower back pain);
+"Sad Guy" (compressed, head and shoulders forward, rounded midback); "Yogini" (uncontrolled: very flexible
+but little control, prone to joint injuries).
 
-## Epilogue (summary)
+## Chapter 13, part 7
+Types overlap. Attia was a Stay Puft: ribs flared on inhaling, "duck butt", hamstrings disconnected, so he
+deadlifted with back and glutes only; he needed to work on the exhale (Sad Guys work on the inhale, through
+the nose). Exercise: lie with legs on a bench, inhale quietly expanding the whole rib cage front, sides and
+back; exhale fully through pursed lips; pause; five breaths, two to three sets. In DNS the abdomen is a
+cylinder (diaphragm on top, pelvic floor below); inflating it creates intra-abdominal pressure (IAP), which
+stabilizes the spine like a cap on a plastic bottle; breathe so the waistband expands all around. IAP is the
+foundation of everything in stability training. Stay Pufts hold weight in front of the sternum; Sad Guys
+work on cross-body rotation and bodyweight split-leg work; Yoginis do closed-chain exercises (push-ups) and
+use machines with a limited range of motion, as should beginners. Our stability strategies work 95 percent
+of the time but fail under speed, weight, novelty (a stair in the dark) and when breathing is taxed.
 
-Longevity is meaningless if your life and relationships are miserable; "the most important ingredient in the whole longevity equation is the why." His obsession was fear of dying. Ric Elias (Hudson River landing, January 2009): "I think people get old when they stop thinking about the future."
+## Chapter 13, part 8
+Stability travels through the feet, our contact with the ground, like a car's tires; years in thick-soled
+shoes weaken them. In his "before" squat his feet were rolled onto their outer edges (supinated). "Toe yoga"
+builds toe strength and control: feel the four corners of each foot (base of big toe, base of little toe,
+inside and outside of heel); lift and spread all toes, then lower only the big toe, and so on. The big toe
+drives push-off; weak toes make the ankle, knee, hip and spine more vulnerable and can limit getting up off
+the floor. Pronation is like underinflated tires; supination like overinflated ones; we need to move in and
+out of both. He grounds his feet before any lift and lifts barefoot or in minimal shoes. Balance test: stand
+with one foot in front of the other and close your eyes; ten seconds is respectable. The ability to balance
+on one leg at fifty and older is correlated with longevity, like grip strength.
+
+## Chapter 13, part 9
+The spine (lumbar, thoracic, cervical) is the structure to protect; "tech neck" is degeneration from looking
+down at phones. A very slow Cat/Cow builds segmental control, one vertebra at a time (inhale on Cow, exhale on
+Cat), so load spreads evenly instead of hitting hinge points. The shoulder trades stability for range of
+motion (throwing a spear); with seventeen muscular attachments it is more vulnerable than the hip. Scapular
+CARs (controlled articular rotations) build scapular control. Hands transmit force; weak rotator cuffs go with
+weak grip; train grip deliberately, use all the fingers, keep the wrist straight. Grip also matters for
+reacting: catching a railing. A deadlift is as much about feet and hands as hamstrings and glutes. His
+patients practice these basics for at least six months before heavy loads. Don't rely on trainers forever
+(like never taking off a wetsuit when learning to swim). Film your important sets to close the gap between
+what you think you do and what you do.
+
+## Chapter 13, part 10
+He had to stop lifting heavy; months later he could deadlift again, starting at 95 pounds instead of 400.
+His driving coach Thomas Merrill: to go faster, go slower. Step-up (a single-leg hip-hinge, safe for
+beginners, trains the eccentric phase): a box sixteen to twenty inches high (or twelve), front foot flat
+with toe mounds and heel connected, 60 percent of weight on the front leg; inhale to create IAP, glide the
+front femur back to load hamstring and glute; push down through the front foot and exhale as you stand; step
+down slowly, about three seconds (two is good), controlled by the hamstring; five to six reps per side,
+body weight first, then a dumbbell or kettlebell in each hand; if you can't control the descent, it's too
+heavy; keep ribs and head over or ahead of the pelvis. Barry: an executive who spent fifty years sitting,
+retired near eighty in constant pain and made rebuilding his body his new job, working with Beth.
+His goal was a pull-up; he began with breathing, slow Cat/Cow, foot work, balance, one-leg drills and dancing,
+then walking lunges, abdominal pressure, push-ups, agility ladder and jumping drills (landing in a squat off
+yoga blocks, to catch himself on an unexpected step). He learned to get up off the ground with one arm or
+none: the "Barry Get-Up", now part of every patient's assessment and a Centenarian Decathlon event. Exercise
+can make people functionally younger even starting from zero. Barry: "If you're not pushing ahead, you're
+going backwards."
+
+## Chapter 14, part 1
+Epigraph from Richard Feynman: religion is a culture of faith; science is a culture of doubt. Attia dreads
+talking about diet and nutrition at parties: they are poorly understood, emotionally loaded and muddled by bad
+information; we know far less about nutrition than about subatomic particles. Clickbait epidemiology (an ounce
+of tree nuts a day lowers cancer risk exactly 18 percent) on one side, almost uniformly flawed clinical trials
+on the other; forty thousand diet books on Amazon can't all be right. Extreme tribalism: low-fat, vegan,
+carnivore, Paleo, low-carb, Atkins. He spent three years on a ketogenic diet and is associated with low-carb;
+he gave up added sugar on September 8, 2009, which reversed his incipient metabolic syndrome. He now places
+himself past "Mount Stupid" on the Dunning-Kruger curve (figure 14) and is no longer a dogmatic advocate of
+any way of eating, including keto or fasting. The assumption that one diet works best for everyone is
+absolutely incorrect; his patients taught him humility. Avoid the word "diet": foods are molecules that
+interact with our enzymes, genes, metabolism and microbiome, and each of us reacts differently. Call it
+"nutritional biochemistry": Nutrition 3.0, scientifically rigorous, highly personalized, driven by feedback
+and data, about what works for your body and what you can stick to.
+
+## Chapter 14, part 2
+The questions from chapter 10: under- or overnourished? Under- or adequately muscled? Metabolically healthy?
+Poor metabolic health correlates highly with being overnourished and undermuscled, so for most patients the
+goal is fewer calories plus more lean mass: less energy, more protein, plus exercise. Undernourished patients
+usually lack protein; any intervention that compromises muscle is a nonstarter. He no longer believes
+nutrition can extend lifespan and healthspan almost magically the way exercise does. Distinguish behavior that
+maintains health from tactics that correct disease: a cast heals a broken arm but atrophies a normal one;
+very restrictive diets or fasting to treat obesity, NAFLD or type 2 diabetes differ from a plan for a
+metabolically healthy person. Nutrition boils down to a few rules: don't eat too many calories or too few;
+get enough protein and essential fats; get needed vitamins and minerals; avoid pathogens and toxins. Beyond
+that, we know relatively little with certainty. Old clichés are directionally right: if your great-grandmother
+wouldn't recognize it, skip it; the store perimeter beats the middle; plants are very good; animal protein is
+"safe"; we evolved as omnivores. Two kinds of evidence: epidemiology and clinical trials. Epidemiology helped
+stop cholera in London and scrotal cancer in chimney sweeps, and led to smoking bans, but in nutrition it
+yields absurd associations (twelve hazelnuts a day adding two years of life). It can't separate correlation
+from causation: diet soda is linked to belly fat and diabetes risk, but who drinks diet soda? People worried
+about their weight. Bradford Hill's most important criterion, experiment, is the hardest in nutrition (you
+can't randomize children to a lifetime of Big Macs). Nutrition effect sizes are small: a 2017 Harvard/WHO
+analysis found red and processed meat raised colorectal cancer risk 17 percent (HR 1.17), versus ten to
+twenty-five times for smoking and lung cancer; few nutrition studies show even a 50 percent rise. Data come
+from food frequency questionnaires that rely on recall. He thinks an HR of 1.17 may not matter much versus
+another protein like chicken. People are "majoring in the minor": small dietary variations matter less than
+assumed.
+
+## Chapter 14, part 3
+John Ioannidis: food is so complex that epidemiology can't isolate any nutrient; "Nutritional epidemiology is
+a scandal." Food choices are confounded by genes, society, money, education, health, marketing and religion.
+David Allison's mice: randomized to low, medium and unlimited calories, the low-calorie mice lived longest; but
+within the unlimited group, analyzed as an observational cohort, mice that ate more lived longer, because the
+healthiest mice had the biggest appetites: healthy user bias. Moderate drinking studies are tainted the same
+way (drinkers in old age are healthy enough to drink; abstainers often have health reasons). A recent JAMA
+Mendelian randomization study found that once factors accompanying moderate drinking (lower BMI, affluence,
+not smoking) are removed, any benefit disappears; no dose of alcohol is "healthy".
+
+## Chapter 14, part 4
+Clinical trials allow causal inference but trade off size, duration and control: you can either trust large
+groups to follow a diet for years or feed a handful of people in a metabolic ward for weeks. Compliance is the
+key issue in nutrition research and diets: can you stick to it? The Women's Health Initiative tested a
+low-fat, high-fiber diet in nearly fifty thousand women for eight years (from 1993, nearly $750 million) and
+found no significant difference in breast or colorectal cancer, cardiovascular disease or mortality; but the
+"low-fat" group ate about 28 percent of calories from fat versus 37 percent for controls, so it compared two
+similar diets. Efficacy (perfect conditions and adherence) differs from effectiveness (real life): the WHI
+shows only that prescribing a low-fat diet in that population didn't improve health.
+
+## Chapter 14, part 5
+PREDIMED, one of the best (or least bad) trials: nearly 7,500 Spanish adults with at least three risk
+factors; one group got a liter of olive oil a week, another nuts (an ounce a day), controls a lower-fat diet.
+Stopped in 2013 after four and a half years: olive oil cut stroke, heart attack and death about 31 percent
+versus low-fat, nuts 28 percent; about as powerful as statins for primary prevention by number needed to treat.
+A post hoc analysis found cognitive improvement with the Mediterranean diets versus decline on low-fat. It
+was later retracted and reanalyzed for randomization errors without materially changing the conclusions; he
+sees performance bias as the bigger problem. That doesn't mean a Mediterranean diet suits everyone. Diet
+studies hide large individual variation: averages show a few pounds lost, while some lose a lot and others
+gain. Two issues: compliance, and how a diet affects your individual metabolism. "Diets don't work" really
+means diet X doesn't work for everyone.
+
+## Chapter 15, part 1
+Epigraph from Orson Welles (dinners for four). Most patients arrive on some diet and are dissatisfied. As a
+resident he went vegan for six months and lost nothing: chips, snacks and a daily veggie sub, a vegan version
+of the Standard American Diet (SAD). The SAD solves four old problems (enough food, cheap, preserved,
+palatable) but not a fifth: harmlessness; like cigarettes, the harm is an externality. Its core: added sugar,
+refined low-fiber carbohydrates, processed oils, dense calories; not all processed food is bad (cheese).
+The leading source of calories for Americans is "grain-based desserts" (USDA). The SAD makes us
+overnourished while displacing protein. Almost every diet uses one or more of three strategies: caloric
+restriction (CR, eat less in total), dietary restriction (DR, cut particular foods) and time restriction (TR,
+limit when you eat, up to multiday fasts). About two-thirds of us are overnourished. CR is the most
+effective (how bodybuilders lose fat and keep muscle) but must be done perfectly, tracking everything. DR is
+the most common; it works only if the food cut is a big part of intake, and you can still overeat. TR is
+perhaps the easiest, but people overeat in their window and most end up protein deficient, often losing
+muscle while fat stays the same. CR: excess calories spill over into liver, viscera and muscle; in animals
+eating less lengthens life. In humans CR means calorie counting (how Weight Watchers works); the obstacles are
+hunger and meticulous tracking. Two monkey studies: Wisconsin (2009, Science) found rhesus monkeys on about
+25 percent fewer calories lived markedly longer, with less age-related disease and more gray matter; the NIH
+study (2012), nearly identical, found no significant lifespan difference. The key difference was food:
+Wisconsin's semipurified chow was 28.5 percent sucrose (more than vanilla Häagen-Dazs) plus corn oil and
+cornstarch; NIH's was about 4 percent sugar, from whole ingredients. Over 40 percent of Wisconsin controls
+developed insulin resistance and prediabetes versus one in seven NIH controls diabetic. Lessons: avoiding
+diabetes and junk food matters for longevity; calories link to cancer (CR monkeys had 50 percent less
+cancer); food quality may matter as much as quantity; if your diet is good and you are metabolically healthy,
+slight restriction, or just not overeating, may be enough (NIH controls naturally ate about 10 percent fewer
+calories). He doubts deep long-term CR is worth weaker immunity, muscle loss and constant hunger, especially
+in older people. DR: our ancestors were opportunistic omnivores and metabolically healthy; with abundant food
+we need walls around what we eat. Steps can be graded: cut sugar-sweetened drinks, then juice, then added
+sugar, then carbohydrates generally. Carbohydrate restriction often reduces appetite; low-fat can fail if
+the low-fat foods are high-carb junk. You can still overeat on DR (Wagyu and bacon); restricting protein is a
+bad idea; swapping carbs for lots of saturated fat can send apoB sky-high. Metabolisms differ: the same keto
+or low-fat diet makes some people lose weight and others gain. His patient Eduardo, a fit construction worker
+under forty with type 2 diabetes (HbA1c 9.7 percent), cut tortillas, rice, starchy beans and three or four
+liters of sports drinks a day, plus metformin; in about five months his HbA1c was 5.3 percent and he lost
+about twenty-five pounds. Keto helped Attia and Eduardo but failed some patients (no weight loss, unsustainable,
+or apoB soaring). Steve Rosenberg: the patient has not failed the treatment; the treatment has failed the
+patient. The art is finding each person's mix of four macronutrients: alcohol, carbohydrates, protein, fat.
+Alcohol (7 kcal/g) has no nutritional purpose: empty calories, it delays fat oxidation and prompts mindless
+eating; ethanol is a potent carcinogen, linked to Alzheimer's mainly through poor sleep, and burdens the
+liver. Moderate-drinking benefits are confounded by healthy user bias. He urges fewer than seven drinks a
+week and no more than two on any day. Carbohydrates are neither good nor bad: match dose to tolerance and
+demand. Repeated glucose spikes may themselves be harmful. Continuous glucose monitoring (CGM): a sensor in
+the upper arm sends real-time glucose to a phone; far better than one fasting glucose a year and more
+actionable than HbA1c. Costs about $120 a month; healthy patients usually need a month or two. Critics cite
+no randomized trials; but a 2011 study of twenty thousand people found mortality rose steadily with average
+glucose even in the nondiabetic range, and a 2019 study found the most variable quartile had 2.67 times the
+mortality of the most stable. Two phases: insight, then behavior change (the Hawthorne effect). Especially
+useful with APOE e4, where big spikes appear even in young people. His targets: average glucose at or below
+100 mg/dL (about HbA1c 5.1 percent) with a standard deviation under 15, avoiding spikes above 160. We are more
+insulin sensitive in the morning: front-load carbs. One night of bad sleep cripples glucose disposal; glucose
+rising overnight suggests stress (cortisol). Eating carbs after exercise or mixed with other foods leaves a
+smaller footprint. CGM measures one variable: bacon all day gives a great trace, so he also tracks weight,
+body composition, lipids, uric acid, insulin and liver enzymes. CGM lessons: refined carbs spike most; fiber
+blunts (he eats over fifty grams of fiber a day); rice and oatmeal are surprisingly glycemic, brown rice
+barely less than white; fructose isn't measured but usually comes with glucose; aerobic exercise lowers
+glucose while intense and strength exercise raise it briefly; sleeping five to six hours versus eight raises
+peak glucose about 10 to 20 mg/dL and overall 5 to 10; stress raises glucose; nonstarchy vegetables have
+virtually no impact; protein-and-fat foods barely move it, lean protein a little, low-fat protein shakes more;
+effects stack; tracking itself changes behavior. Protein (from the Greek for "primary") builds muscle,
+enzymes, hormones and antibodies; nine amino acids must come from food. In the frail-seniors study, the group
+given protein shakes with strength training gained about three pounds of lean mass. Protein is not stored;
+excess is excreted as urea. The RDA of 0.8 g/kg is a joke: elderly people eating it lose muscle within two
+weeks. He doubts mouse studies favoring low protein apply to humans. His minimum is 1.6 g/kg/day; for active
+people with normal kidneys about 2.2 g/kg (one gram per pound) is a good start: a 180-pound person needs at
+least 130 grams, ideally about 180, spread over four servings of about 0.25 g per pound (a six-ounce serving
+of meat or fish gives about 40 to 45 grams). The safe upper limit is about 3.7 g/kg. Older people may need
+more (anabolic resistance); track lean mass and adjust. He has a whey shake, a high-protein snack and two
+protein meals. Plant protein is less bioavailable (about 60 to 70 percent, Don Layman) and lower in
+methionine, lysine and tryptophan; whey beats soy isolate. Aim for about three to four grams a day of leucine
+and lysine and at least one gram of methionine to maintain muscle; to build, two to three grams of leucine per
+serving four times a day. In the Health ABC study of more than two thousand older adults, the lowest protein
+quintile (10 percent of calories) lost 40 percent more muscle over three years than the highest (18 percent).
+Protein also improved liver fat, insulin sensitivity and satiety in studies. Don't ignore protein: it is the
+one macronutrient you must not shortchange. Fat (9 kcal/g) is fuel and building block. Types: saturated
+(SFA), monounsaturated (MUFA), polyunsaturated (PUFA: omega-6 and omega-3; marine EPA and DHA, plant ALA).
+Every fatty food contains all three. Patients typically eat 30 to 40 percent each MUFA and SFA and 20 to 30
+percent PUFA, with six to ten times more omega-6 than omega-3. He aims for MUFA 50 to 55 percent, SFA 15 to
+20 percent, PUFA filling the gap, and more EPA and DHA, targeting 8 to 12 percent of red blood cell membranes
+(omega-3 index): more olive oil, avocados, nuts, salmon, anchovies; less butter, lard and corn, soybean and
+sunflower oil. US soybean oil consumption rose over a thousandfold since 1909; linoleic acid in body fat rose
+136 percent in fifty years. Trans fats raised apoB and are banned. He once blamed seed oils but now isn't sure:
+a 2018 Cochrane review (forty-nine studies, over twenty-four thousand people) found more PUFA probably makes
+little or no difference to death but slightly reduces heart events; a 2020 Cochrane review (fifteen trials,
+over fifty-six thousand people) found cutting saturated fat reduced combined cardiovascular events 17 percent
+but had little or no effect on all-cause or cardiovascular death; a 2020 scoping review of fifty-nine reviews
+found mainly no association of fat types with chronic disease. Population data can't guide individuals when
+effects are this small. MUFA seems best (PREDIMED, Lyon Heart), then PUFA slightly over SFA. Some people's
+apoB jumps with saturated fat, others' (like his) don't; then choose between medication and cutting saturated
+fat. Most people need EPA and DHA supplements unless they eat a lot of fatty fish. TR (fasting): powerful but
+with serious downsides. Not eating drops insulin, empties liver fat, and after about three days brings
+starvation ketosis, when hunger fades; long fasts turn down mTOR, speed autophagy and activate FOXO. But the
+evidence is weak. Three kinds of TR: daily eating windows (16/8 is barely enough; 18/6 or 20/4 usually needed)
+come from a mouse study, and a sixteen-hour fast for a mouse is like days for a human; a 2020 trial (Ethan
+Weiss) of 116 people found no weight loss or cardiometabolic benefit on 16/8, though an early window (8 a.m.
+to 2 p.m.) lowered glucose and insulin in another study. Sixteen hours is too short for autophagy or mTOR
+effects; you will likely miss your protein target and may overeat, gaining fat and losing muscle. He uses
+windows only as a brake on snacking and late-night eating ("lonely mouth").
+
+## Chapter 15, part 2
+Alternate-day fasting: subjects lost weight but lost more lean mass than those eating 25 percent fewer
+calories daily, and were less active (James Betts). Frequent prolonged fasting is neither necessary nor wise
+for most; rule: eat enough to keep muscle and activity. Fasting helps some patients for whom nothing else
+worked: Tom Dayspring, in his mid-sixties, 240 pounds at five foot eight (BMI 36.5), with NAFLD or NASH,
+couldn't stick to keto for years and could barely walk a block. Plan: one week a month, Monday to Friday,
+about 700 calories a day, mostly fat (a hypocaloric fast), and the rest of the month a starch- and
+sugar-restricted diet eaten between noon and 8 p.m. Hunger vanished after day three; his blood markers went
+from mostly red to green, liver enzymes normalized, blood pressure fell, he stopped many medications, could
+climb stairs, and lost sixty-seven pounds. Because fasting costs muscle, he uses it only in extremis.
+Conclusion: nutrition is important but not the most powerful tool; it is more a rescue tactic for severe
+metabolic problems, and essential for older people building muscle. Bad nutrition hurts more than good
+nutrition helps. The first-, second- and third-order terms are energy balance; CR, DR and TR are tools to
+reduce intake sustainably, without compromising protein, the most important macronutrient. Zone 2 and muscle
+help dispose of glucose. If your risk is cardiovascular, focus on saturated fats (which raise apoB in some
+people) and excess carbs (triglycerides). If he could eliminate one food for everyone it would be
+fructose-sweetened drinks, sodas and fruit juices: eat fruit instead. The best plan is the one you can
+sustain. Stop overthinking nutrition: put the book down, go outside and exercise.
+
+## Chapter 16, part 1
+Epigraph from Gandhi: each night when I sleep, I die; each morning I am reborn. As a resident Attia averaged
+nearly 120 hours a week, often more than thirty hours straight. After about sixty hours awake he fell asleep
+at traffic lights, pulled over, lay down in Baltimore's Patterson Park "for thirty minutes" and woke six hours
+later in the middle of the night. He opposed limiting residents to 80 hours a week. One sleepless night can
+equal being legally drunk; sleep-deprived medical staff make more errors and cause more deaths; he once
+face-planted into a patient's drapes before surgery after a forty-eight-hour shift. Chronic sleep debt is a
+more insidious killer: insufficient sleep (under seven hours a night on average) is associated with outcomes
+from colds to fatal heart attacks, raises the risk of metabolic dysfunction up to type 2 diabetes and upsets
+hormones. Sleep is critical for cognition, memory and emotional balance; the brain cleans itself during sleep;
+sleeping well helps preserve cognition and stave off Alzheimer's. The evidence is largely observational, but
+unlike nutrition there is one input, key findings are confirmed in clinical studies, and the data point the
+same way. Matthew Walker (Why We Sleep): the decimation of sleep is having a catastrophic impact. Fixing
+patients' sleep makes other tactics work better.
+
+## Chapter 16, part 2
+In 2012 he argued to Kirk Parsley, a former Navy SEAL and SEAL physician, that five or six hours was plenty.
+Parsley asked: if sleep is unimportant, why hasn't evolution gotten rid of it? Asleep we do nothing useful and
+are vulnerable, yet every animal studied sleeps (horses standing, dolphins one half-brain at a time, elephants
+four hours, brown bats nineteen). Sleep is evolutionarily non-negotiable, as fundamental to health as
+stability is to strength. Assess and fix your sleep as you would your lipids or fitness.
+
+## Chapter 16, part 3
+We need about seven and a half to eight and a half hours a night; cave studies suggest the cycle may be
+hard-wired; much less or much more causes problems. One bad night lowers endurance, VO2 max and one-rep max
+strength. Young athletes sleeping under six hours were more than two and a half times likelier to be injured
+than those sleeping eight or more (2014). Stanford basketball players aiming for ten hours improved shooting
+accuracy 9 percent and sprint times in five weeks; LeBron James aims for nine or ten hours plus a nap. In a AAA
+survey 32 percent of drivers said they had driven in the past month while struggling to keep their eyes open.
+Sleep-deprived people underestimate the effects ("baseline resetting"). Parsley found SEALs had the hormone
+levels and inflammatory markers of men decades older, "old-man blood", from chronic sleep disruption. Attia,
+as Not-Thin Peter, had high insulin, high triglycerides and testosterone in the bottom 5 percent; he now bets a
+few months of perfect sleep could have fixed 80 percent of his problems even on a bad diet. Eve van Cauter:
+healthy young people sleeping 4.5 hours a night for four days had the insulin levels of obese middle-aged
+diabetics and about 50 percent less capacity to dispose of glucose; at least nine studies find sleep
+deprivation raises insulin resistance by up to a third. Meta-analyses link short sleep to type 2 diabetes
+and metabolic syndrome; sleeping eleven hours or more is linked to nearly 50 percent higher all-cause
+mortality; poor or short sleep is associated with higher risk of hypertension (17 percent), cardiovascular
+disease (16 percent), coronary heart disease (26 percent) and obesity (38 percent). The link is stress: poor
+sleep and stress feed each other through the sympathetic nervous system and cortisol, which raises blood
+pressure and blood glucose (high overnight glucose on CGM usually means cortisol). Short sleep lowers leptin
+(fullness) and raises ghrelin (hunger); short sleepers ate about 300 extra calories the next day. Sleep and
+the heart: poor sleep keeps heart rate and blood pressure up (higher resting heart rate, lower heart rate
+variability). Meta-analyses: under six hours is associated with about 6 to 26 percent more cardiovascular
+disease. A Mendelian randomization study confirmed that under six hours carried about 20 percent higher heart
+attack risk, and six to nine hours lowered risk even in people with high genetic risk of coronary disease.
+Sleep and the brain: poor sleep was seen as an early symptom of Alzheimer's but may be a cause. Sleep stages:
+light and deep non-REM (deep sleep, brain waves of one to four cycles a second, dominating the first half of
+the night) and REM (dreaming, body paralyzed, later in the night), in cycles of about ninety minutes (Vikas
+Jain, his sleep physician). Deep sleep moves important memories from the hippocampus to the cortex; deep
+sleep amount predicts next-day memory scores. REM helps the young brain develop, creativity, problem solving
+and procedural (movement) memory, and separates emotions from memories; veterans with PTSD lack REM (high
+noradrenaline). REM-deprived people misread friendly faces as menacing. In deep sleep the brain's waste
+system (Rochester researchers) floods cerebrospinal fluid between neurons and clears amyloid-beta and tau;
+people sleeping under seven hours for decades have more of both. Alzheimer's worsens sleep (less deep and REM
+sleep; up to half develop sleep apnea) and sleep disturbance precedes dementia by years; insomnia affects 30
+to 50 percent of older adults; poor sleep quality predicted cognitive impairment one year later. Good sleep
+in older adults goes with lower risk of MCI and Alzheimer's; treating sleep disturbance may delay MCI by about
+eleven years (one study). Deep sleep declines from the late twenties or thirties, mostly between nineteen and
+sixty; growth hormone pulses parallel it. Sleep in the forties to sixties seems especially important for
+preventing dementia. Sleep drugs: about a dozen FDA-approved; Ambien earned $4 billion in two years; the US
+market is about $28 billion a year. Ambien and Lunesta induce unconsciousness without the brain work of deep or
+REM sleep; Ambien reduced deep sleep without adding REM. Orexin blockers (Dayvigo, Quviviq) look promising
+but are expensive. Benzodiazepines (Valium, Xanax) don't improve sleep quality and are linked to cognitive
+decline. Regular users of these get weaned off as top priority. Trazodone, an old antidepressant, improves
+sleep architecture at low doses (50 to 100 mg); ashwagandha has also helped.
+
+## Chapter 16, part 4
+Tips won't fix true insomnia or sleep apnea. First, give yourself permission to sleep. Track sleep with
+wearables (heart rate, HRV, movement, breathing; reasonable, not perfect accuracy), but take a tracker holiday
+if scores make you anxious. Questionnaires: the Pittsburgh Sleep Quality Index (the best validated), the
+Epworth Sleepiness Scale (eight situations scored 0 to 3; 10 or more means excessive sleepiness), the
+Insomnia Severity Index. Chronotypes (morning person or night owl) are largely genetic, possibly so that some
+of a group were always awake; teenagers shift later. Screen for obstructive sleep apnea (STOP-BANG): snoring,
+high blood pressure, tiredness, stopped breathing seen by a partner, BMI over thirty, being male; it affects
+heart and dementia risk. Sleeping better: darkness first (light is the enemy of sleep): remove LEDs and
+visible clocks; evening light, especially blue LED light, blocks melatonin; dim lights two hours before bed;
+interactive devices before bed hurt sleep more than passive ones like TV or books (Michael Gradisar); screens
+and social media may be our most destructive habit; no phone or laptop in bed. Keep the bedroom cool, about
+65°F; body temperature falls about one degree Celsius at sleep onset; a warm bath helps. Cut or quit
+alcohol: it sedates but impairs REM and causes waking later in the night; students drinking nine drinks a
+week did worse on memory tests; his own limit is two drinks. Caffeine blocks adenosine, which builds "sleep
+pressure"; its half-life is up to six hours; slow metabolizers should stop at one or two cups before noon.
+Sleep restriction is used to treat insomnia; naps can relieve too much sleep pressure. Zone 2 exercise
+(not within two or three hours of bed) and daytime sunlight help. Avoid work email and news before bed; write
+down a plan for a nagging issue; meditate. His rules: no alcohol (or one drink before about 6 p.m.); no food
+within three hours of bed; no stimulating electronics for two hours before bed; nothing anxiety-producing for
+an hour before; sauna, hot tub or hot bath before bed; a cool room (mid-sixties) and cool bed; total darkness
+or an eye mask; a sleep opportunity of at least eight, preferably nine, hours in bed; a fixed wake-up time,
+even on weekends; don't obsess or clock-watch. If awake, get up and do something relaxing but purposeless (tea,
+a boring book; Vikas Jain); you may be a night owl. For persistent insomnia, Cognitive Behavioral Therapy for
+Insomnia (CBT-I), including sleep restriction, works better than sleeping pills. Sleep is a performance
+enhancer and, like exercise, a wonder drug for brain, heart and metabolism.
+
+## Chapter 17, part 1
+Epigraph from Terrence Real: every man is a bridge between the legacy he inherited and the one he passes on.
+Weeks before Christmas, Attia arrived at The Bridge to Recovery, a residential program in Bowling Green,
+Kentucky. At the first emotional check-in he couldn't describe his feelings, only a simmering rage, and felt he
+didn't belong with "these broken people". A fellow participant told him, "Nobody shows up here on a winning
+streak."
+
+## Chapter 17, part 2
+He was heading for rock bottom: weeks earlier he nearly started a fistfight in a parking lot, which could have
+cost him everything. Outwardly successful (practice, family, health, a book contract), he was out of control.
+On July 11, 2017, his month-old son Ayrton stopped breathing; the nanny and his wife Jill, a nurse, revived him
+with CPR. Attia, in New York, answered without emotion and didn't come home for ten days; he still feels sick
+about it. His friend Paul Conti, a psychiatrist and trauma expert, urged him to go to the Bridge: addiction
+takes many forms and often grows from past trauma; he saw anger, detachment, obsessiveness and an
+insecurity-fueled need to achieve. Attia resisted, hung up on the intake interviewer, until Jill told him he
+was hurting her and the children badly.
+
+## Chapter 17, part 3
+Here he is the patient, not the physician. Emotional health may be more important than everything else in the
+book, and it is intertwined with physical health: his angry episode could have triggered a cardiac event.
+Suicide is among the top ten causes of death in every age group from teens to eighties. Ken Baldwin, who
+survived a jump from the Golden Gate Bridge in 1985, realized as he fell that everything he thought unfixable
+was fixable, except having jumped. Many more slow-roll toward early death through stress, anger, alcohol and
+drugs, and reckless behavior ("parasuicide"). The CDC estimates more than 100,000 Americans died of drug
+overdoses between April 2020 and April 2021, about as many as from diabetes; overdoses are almost 40 percent of
+accidental deaths. Deaths of despair (overdose, liver disease, suicide) have lowered life expectancy for some
+groups, notably middle-aged white Americans (Anne Case and Angus Deaton, 2015): a mental health crisis in
+disguise. He now believes emotional health may be the most important component of healthspan: longevity is
+worth little without happiness, fulfillment and connection. Living alone or feeling lonely is linked to much
+higher mortality and worsens with age (people around seventy-five spend about seven hours a day alone).
+Connection is as imperative as glucose metabolism or lipoproteins. It works both ways: depressed or stressed
+patients struggle to exercise or get screened. Attia was physically healthy but miserable; his therapist
+Esther Perel asked, "Why would you want to live longer if you're so unhappy?"
+
+## Chapter 17, part 4
+At the Bridge there were no phones or books; his only relief was a 4:30 a.m. workout. He judged his roommate
+and stayed silent at check-ins for days. When telling his life story to the group he described childhood abuse
+matter-of-factly and minimized it: it led him to boxing, discipline, mathematics and medicine (volunteering in
+college at a shelter for abused teenagers led him to choose medicine over an aerospace PhD). A therapist, Julie
+Vincent, asked whether he would be okay with the same thing happening to his almost-five-year-old son. That
+broke through, and he began the hard work of unpacking forty years.
+
+## Chapter 17, part 5
+The Trauma Tree: adult behaviors such as addiction and uncontrolled anger are adaptations to childhood
+trauma; we see the trunk and branches but must look at the roots. Five kinds of trauma: abuse (physical,
+sexual, emotional, spiritual), neglect, abandonment, enmeshment (blurred boundaries between adults and
+children) and witnessing tragic events. "Big-T" trauma (such as rape) and "little-t" traumas (such as an
+alcoholic parent's household) can both shape a life; little-t is harder to address because we dismiss it.
+Therapist Jeff English: trauma means moments of perceived helplessness, which to a child's brain may seem
+life-or-death. Trauma is not adversity: some stressors help. Litmus test: would you want your child to
+experience it? Losing a race is fine; being screamed at for it in public is not. A 2019 study: junior
+scientists who narrowly missed NIH funding and stayed in science later outperformed those just funded. What
+matters most is how the child adapts: wounded children become adaptive children, then maladaptive adults. Four
+branches: addiction (including socially acceptable ones such as work, exercise and perfectionism),
+codependency, habituated survival strategies such as anger and rage, and attachment disorders. There is no
+pill; it takes hard work and time.
+
+## Chapter 17, part 6
+Medicine 2.0 diagnoses from the DSM-5 (991 pages), but stories are unique; Paul Conti: no person is a "code".
+The disease model (diagnose, prescribe, bill, or send someone away for two weeks) fits emotional health
+poorly. Mental health covers disease states such as clinical depression and schizophrenia; emotional health is
+broader: how we regulate emotions and manage relationships. Attia had no mental illness per se but serious
+emotional health problems. Emotional health needs a Medicine 3.0 shift: long-term prevention, early detection,
+hard work, tailored to the person; addressing it early may help avoid clinical depression and chronic anxiety.
+It takes daily practice like exercise, nutrition and sleep. It is harder than physical health because people
+often don't recognize they need to change.
+
+## Chapter 17, part 7
+He left the Bridge after two weeks, against advice: only the end of the beginning. At home he worked with
+therapists Esther Perel and Lorie Teagno (with Jill), then Terrence Real, author of I Don't Want to Talk About
+It: women's depression tends to be overt, while men are socialized to hide it and channel it into anger. Attia
+realized he had been deeply depressed as a teenager and in college, with classic covert male depression:
+isolation and anger. His journal: "90% of male rage is helplessness masquerading as frustration." Real: shame
+flips into grandiosity, from one-down victim to one-up avenger; it works short term and wreaks havoc long term.
+Children take a parent's anger as aimed at them, and trauma passes down generations; Real compares family
+pathology to a forest fire until one person turns to face the flames. Attia wanted to be that person.
+
+## Chapter 17, part 8
+Tools: treat relationships as an emotional ecology (why poison your own environment?); these are skills that
+can be learned. Changes: daily one-on-one time with each child without phones; checking in each day on Jill's
+experience; limiting phone and work hours; one work-free day a week; a vacation alone with Jill. Reframing:
+seeing a situation through someone else's eyes, against our default self-centeredness (David Foster Wallace,
+"This Is Water"); for example, picturing his wife's day before reacting about the groceries. David Brooks's
+The Road to Character: "résumé virtues" versus "eulogy virtues"; at the funeral of a woman his age, her family
+spoke only of who she was. He decided to change.
+
+## Chapter 17, part 9
+He became more present with his family but stayed brutal with himself: self-loathing; a patient told him "I
+need to be great in order to feel like I'm not worthless." Missing an archery shot or spinning in his driving
+simulator triggered rage; he had an inner Bobby Knight screaming at him and believed it drove his success,
+though it produced only résumé virtues. Radical thought: who cares how well you perform if you're miserable?
+Paul Conti urged more residential treatment; he refused.
+
+## Chapter 17, part 10
+COVID doubled or tripled his workload; he dropped meditation. In late April 2020 he had a frightening
+self-destructive episode of rage and despair, including thoughts of ending his life; his wife asked him to leave
+the house. After forty-eight hours on the phone with his therapists, he went to Psychological Counseling
+Services (PCS) in Phoenix, which Terry Real recommended.
+
+## Chapter 17, part 11
+Over three weeks of remote therapy he saw that he had built perfectionism and workaholism on performance-based
+self-esteem, resting on shame, some from trauma, some inherited, worsened by self-loathing; hence sports that
+demand perfection. He was asked to write forty-seven affirmations, one per year of life, and stalled at five or
+six until day nineteen, when exploring why he had hidden his birthdays since about age seven, he accepted that
+the child he was hadn't deserved any of it. Then affirmations poured out ("I am flawed, but not defective"; "I
+am not my shame"; "I will find a way to love myself"). Jacob Riis: the stonecutter's rock splits at the
+hundred-and-first blow, but it was all the blows before.
+
+## Chapter 17, part 12
+Lasting change needs learned tools and sensors, practiced daily; no quick fixes. Antidepressants, mood
+stabilizers, meditation, and MDMA or psilocybin with skilled guidance (he used both) can help, but are adjuncts
+to real psychotherapy; the biggest mistake is believing you're cured too soon. Like the Challenger disaster,
+his meltdown had warning signs; the goal is to spot them early, Medicine 3.0 for emotions. He uses dialectical
+behavior therapy (DBT), developed in the 1990s by Marsha Linehan from cognitive behavioral therapy for people
+who can't regulate emotions or who self-harm; trials show it helps suicidal and self-harming patients stop; it
+is skills-based, with a workbook and daily exercises, to break the chain stimulus, emotion, thought, action.
+DBT: an overarching theme of mindfulness plus four pillars: emotion regulation, distress tolerance,
+interpersonal effectiveness and self-management; he focuses on the first two with his DBT therapist Andy White.
+He pictures distress tolerance as a window (figure 15): exercise, sleep, good nutrition, family time,
+medication, social connection, nature and non-judgmental recreation widen it; overcommitting narrows it; learn
+to say no. Mindfulness creates a gap between stimulus and response; much suffering comes from thoughts about
+the past or future (the Buddha, Seneca: "we suffer more often in imagination than in reality", Hamlet). He
+recorded his self-talk after archery, driving or cooking and sent it to his therapist; asked how he would talk
+to a best friend who did the same, he practiced kinder self-talk daily for about four months, and the inner
+critic faded. Emotional dysregulation is "inflammation of the psyche" (Jim Kochalka); anger feeds shame and
+shame feeds anger. DBT tactics: an abrupt sensory change (ice water on the face, a cold shower or ice bath)
+stimulates the vagus nerve and calms the body; slow breathing, four seconds in and six out; "opposite action":
+when he wanted to keep working on a family Sunday he joined the trip to the creek and his mood changed:
+changing behavior can change mood. Rucking in nature works as walking meditation (Ryan Holiday's
+"stillness"); nature's fractal patterns may reduce stress. Most important: a weekly therapy session (not
+optional), starting with a physical check-in (sleep, pain, conflict), plus journaling. He follows "green-light"
+behaviors daily, forgives daily mistakes; activities should be consistent with your own values.
+
+## Chapter 17, part 13
+If I can change, you can change: it begins with believing real change is possible and that you deserve better.
+Stigma, cost and time off make it hard to admit a problem and ask for help; we must make it okay to be
+vulnerable. He found more joy in being than in doing: the point of living, and of outliving. Paulo Coelho:
+maybe the journey is about unbecoming everything that isn't really you.
+
+## Epilogue
+Looking back on his treatment, he came to see how emotional health relates to longevity. He used to hold a
+"Silicon Valley" view: biology can be hacked again and again, longevity is an engineering problem, everything
+optimized with fasting protocols and sleep gadgets. Five years, two inpatient stays and the near loss of his
+marriage and children changed his mind: "longevity is meaningless if your life sucks", or if your
+relationships do; a résumé does not matter at eulogy time. "The most important ingredient in the whole
+longevity equation is the why": why live longer, for what, for whom. His obsession was really fear of dying,
+made more frantic by having children; he was running from death while avoiding living. His physical and
+cognitive health were great while his emotional health was tanking. His biggest regret: much of his misery and
+the pain he caused others could have been avoided had he understood this sooner. As recovery went on, the
+preoccupation with dying faded; his daily practices felt welcome rather than grim, and he looked forward. His
+friend Ric Elias was one of 155 passengers on the US Airways flight that landed in the Hudson River in January
+2009; small factors decided whether they lived. Attia realized he had been mourning the past, wanting more
+runway to make things right, looking backward. Elias: "I think people get old when they stop thinking about
+the future"; people who talk about their dreams and what they still look forward to are young. Closing:
+a toast to staying young while growing older.

@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "id": "samples-and-surveys",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Samples, Surveys and Margins of Error",
+  "summary": "A survey asks a few to learn about many. A random sample's answer wobbles, by less as the sample grows, and the margin of error says by how much. Bias is a different problem that no sample size fixes.",
+  "minutes": 25,
+  "goals": [
+    "Say why a random sample can stand in for a population",
+    "Use 100 ÷ √(sample size) for a poll's largest margin of error",
+    "Tell random wobble from bias in wording, priming and who answers"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-poll",
+      "prompt": "A poll of 1,000 people finds 40% prefer coffee to tea. Roughly what range is the whole population likely to be in?",
+      "options": [
+        "37% to 43%",
+        "39% to 41%",
+        "20% to 60%"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-poll-r",
+          "kind": "context",
+          "text": "A survey of 1,000 has a margin of error of about ± 3%, so 40% becomes 40 ± 3%, between 37% and 43%.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch9-margin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "From a sample to everyone",
+        "parts": [
+          {
+            "id": "sample",
+            "name": "The sample",
+            "claim": {
+              "id": "sys-sample",
+              "kind": "context",
+              "text": "What people told us is a fact about our sample; it is only a step toward the truth for everyone.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-chain"
+                }
+              ]
+            }
+          },
+          {
+            "id": "random",
+            "name": "Random picking",
+            "claim": {
+              "id": "sys-random",
+              "kind": "context",
+              "text": "Random sampling is the crucial way to avoid bias. George Gallup: you can judge a pan of soup from a spoonful \"provided you have given it a good stir\".",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-random"
+                }
+              ]
+            }
+          },
+          {
+            "id": "margin",
+            "name": "Margin of error",
+            "claim": {
+              "id": "sys-margin",
+              "kind": "context",
+              "text": "For a percentage from a random sample, the margin of error is at most plus or minus 100 divided by the square root of the sample size.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch9-margin"
+                }
+              ]
+            }
+          },
+          {
+            "id": "bias",
+            "name": "Bias",
+            "claim": {
+              "id": "sys-bias",
+              "kind": "context",
+              "text": "Masses of data do not guarantee a good sample: in 2015 UK pollsters sampled thousands and still did badly, because their samples weren't representative.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-big-not-enough"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "wobble",
+      "block": "Claims",
+      "props": {
+        "heading": "Why a sample wobbles",
+        "claims": [
+          {
+            "id": "size",
+            "kind": "context",
+            "text": "Drawing bigger and bigger random samples from 796 men, small samples were bumpy and swayed by single values; as the sample grew the mean settled toward about 15.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch7-sample-size"
+              }
+            ]
+          },
+          {
+            "id": "bootstrap",
+            "kind": "context",
+            "text": "To see how much an estimate could vary, resample from the sample itself, 1,000 times: the range holding 95% of the results is a 95% uncertainty interval, or margin of error.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch7-bootstrap"
+              }
+            ]
+          },
+          {
+            "id": "uncertainty",
+            "kind": "context",
+            "text": "\"Anyone can make an estimate, but being able to realistically assess its possible error is a crucial element of statistical science.\"",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch7-uncertainty"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "sample-intervals",
+        "heading": "See it work: four samples from the same 796 men",
+        "controls": [
+          {
+            "id": "size",
+            "label": "Sample size",
+            "states": [
+              {
+                "id": "n10",
+                "label": "10 men",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-10",
+                    "kind": "context",
+                    "text": "The first 10 men gave a mean of 21.1 partners, with a 95% interval from 10.4 to 34.6.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "n50",
+                "label": "50 men",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-50",
+                    "kind": "context",
+                    "text": "50 men gave 18.8, with an interval from 12.2 to 27.2.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "n200",
+                "label": "200 men",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-200",
+                    "kind": "context",
+                    "text": "200 men gave 15.4, with an interval from 12.7 to 18.6.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "n796",
+                "label": "All 796",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-796",
+                    "kind": "context",
+                    "text": "All 796 gave 14.9, with an interval from 13.4 to 16.6: the intervals get narrower as the sample grows.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      },
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch7-narrower"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-small",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if a survey finds 7% of just 100 people are unemployed, instead of 7% of thousands?",
+        "options": [
+          "Same 7%, but you should trust it far less",
+          "It's just as reliable",
+          "It must be wrong"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "small",
+            "kind": "context",
+            "text": "Seven out of 100 people gives 7% too, but you would trust it far less: sample size should affect your confidence.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch7-uncertainty"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "real",
+      "block": "Claims",
+      "props": {
+        "heading": "Where surveys go wrong",
+        "claims": [
+          {
+            "id": "unemployment",
+            "kind": "context",
+            "text": "\"UK unemployment fell by 3,000\" came with a margin of error of ± 77,000: it could have fallen by 80,000 or risen by 74,000.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch7-unemployment"
+              }
+            ]
+          },
+          {
+            "id": "polls",
+            "kind": "context",
+            "text": "Before the 2017 UK election, polls of 1,000 people varied far more than ± 3%. Spiegelhalter doubles any quoted margin of error in a poll to allow for systematic errors.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch9-polls"
+              }
+            ]
+          },
+          {
+            "id": "wording",
+            "kind": "context",
+            "text": "52% supported giving 16- and 17-year-olds the vote, but only 37% supported the identical \"reducing the voting age from 18 to 16\".",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-wording"
+              }
+            ]
+          },
+          {
+            "id": "priming",
+            "kind": "context",
+            "text": "Official surveys find about 10% of young people feel lonely; a BBC online questionnaire that first asked about lacking companionship found 42%.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-priming"
+              }
+            ]
+          },
+          {
+            "id": "draft",
+            "kind": "context",
+            "text": "The 1969 Vietnam draft lottery didn't mix its birthday capsules: 26 of 31 December birthdays were drafted against 14 in January.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-draft"
+              }
+            ]
+          },
+          {
+            "id": "root",
+            "kind": "reasoning",
+            "text": "The rule of thumb shrinks slowly: 100 people give up to ± 10%, 400 give ± 5%, and 1,000 about ± 3%, because the square roots are 10, 20 and about 32.",
+            "cite": [],
+            "basedOn": [
+              "sys-margin"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "ss-rb-random",
+      "form": "choice",
+      "prompt": "What is the crucial way to avoid bias in a sample?",
+      "options": [
+        "Pick people at random",
+        "Ask as many people as possible",
+        "Ask volunteers"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-random"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "random"
+      }
+    },
+    {
+      "id": "ss-rb-margin",
+      "form": "choice",
+      "prompt": "For a random poll of 1,000 people, about how big is the margin of error?",
+      "options": [
+        "± 3%",
+        "± 10%",
+        "± 0.1%"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-margin"
+        },
+        {
+          "see": "p-poll-r"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "margin"
+      }
+    },
+    {
+      "id": "ss-rb-bias",
+      "form": "choice",
+      "prompt": "Does a huge sample cure a biased one?",
+      "options": [
+        "No: masses of data don't guarantee a good sample",
+        "Yes, always",
+        "Only above a million people"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-bias"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "bias"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ss-q-narrow",
+      "form": "choice",
+      "prompt": "As the sample grows from 10 men to all 796, what happens to the 95% interval?",
+      "options": [
+        "It gets narrower",
+        "It gets wider",
+        "It stays the same"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-796"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "ss-q-root",
+      "form": "choice",
+      "prompt": "Using 100 ÷ √(sample size), what's the largest margin of error for a poll of 400?",
+      "options": [
+        "± 5%",
+        "± 20%",
+        "± 0.25%"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "root"
+        }
+      ],
+      "spot": {
+        "block": "real"
+      }
+    },
+    {
+      "id": "ss-q-small",
+      "form": "what-if",
+      "prompt": "What if 7% comes from just 100 people?",
+      "options": [
+        "Same 7%, but trust it far less",
+        "It's equally reliable",
+        "It must be wrong"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "small"
+        }
+      ],
+      "spot": {
+        "block": "wi-small"
+      }
+    },
+    {
+      "id": "ss-q-wording",
+      "form": "choice",
+      "prompt": "Two questions asked the same thing about voting at 16 and got 52% and 37% support. What changed the answer?",
+      "options": [
+        "The wording",
+        "The sample size",
+        "Chance"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wording"
+        }
+      ],
+      "spot": {
+        "block": "real"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what \"± 3%\" on a poll means, and what it doesn't cover.",
+    "checklist": [
+      "Did I say the true figure is probably within 3 points either way?",
+      "Did I say it shrinks as the sample grows?",
+      "Did I say it doesn't cover bias, like wording or who answered?"
+    ],
+    "keyPoints": [
+      "sys-margin",
+      "wm-796",
+      "sys-bias"
+    ]
+  },
+  "review": {
+    "use": [
+      "ss-rb-random",
+      "ss-rb-margin",
+      "ss-rb-bias",
+      "ss-q-narrow",
+      "ss-q-root",
+      "ss-q-small"
+    ],
+    "extra": [
+      {
+        "id": "ss-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how does Gallup's pan of soup explain random sampling?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-random"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

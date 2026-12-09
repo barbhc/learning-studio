@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "id": "ch13-stability",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 13: The Gospel of Stability",
+  "summary": "Why stability, not strength alone, keeps you exercising for life, and how Attia rebuilds it from breath, feet and slow movement.",
+  "minutes": 30,
+  "goals": [
+    "Define stability in Attia's terms.",
+    "Explain why breathing comes first.",
+    "Describe how to rebuild movement safely."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 13,
+    "title": "The Gospel of Stability"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Hidden weakness",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch why most \"sudden\" injuries aren't sudden.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 13, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "The breath",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch how breathing steadies the spine.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 13, part 7"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Barry",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch what a man near eighty rebuilt.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 13, part 10"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Stability",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "The subconscious ability to harness, slow down or stop force.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 13, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "DNS",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Dynamic neuromuscular stabilization, training based on how babies learn to move.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 13, part 4"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Intra-abdominal pressure",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Pressure built by breathing into the whole waist, which steadies the spine.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 13, part 7"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, think about an old injury you still move around."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Why do many older people stop exercising, in Attia's view?",
+      "options": [
+        "They get bored",
+        "They get injured and never get back to it",
+        "They run out of time"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Injury.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 13, part 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Where does Attia's stability training start?",
+      "options": [
+        "The breath",
+        "Heavy squats",
+        "Running"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "With the breath.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 13, part 6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "What did Barry learn to do near eighty?",
+      "options": [
+        "Run a marathon",
+        "Swim a mile",
+        "Get up off the floor with one arm or none"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Get up off the floor with one arm or none.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 13, part 10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 13 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With his own back injury in medical school, which left him on the floor for months.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 13, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Stability, the subconscious control of force, is the foundation that lets you keep training without injury; it is rebuilt slowly, starting with the breath, feet and spine, before heavy loads.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 13, part 1; Chapter 13, part 10"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "First, do no harm",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Injury may be the missing reason older people stop exercising: they get hurt and never get back to it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "More than 27 percent of Americans over forty-five report chronic pain.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "His first commandment of fitness: first, do yourself no harm.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Stop trying to crush every workout; focus on moving well.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "What stability is",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Stability is the subconscious ability to harness, slow down or stop force.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Most sudden injuries rest on an older, hidden weakness.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Like a race car's chassis, a stable body transmits force instead of leaking it into knees, shoulders or spine.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Filming his squat showed him shifting his whole body to one side to protect old injuries.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Moving like a baby",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "His trainers use DNS, built on the way babies learn to roll, crawl, sit and stand.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Most adults can't squat well, though lying down they can reach the position: the problem is holding the torso steady under load.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "He holds back heavy lifting until patients have the basics, often six months of work.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 5; Chapter 13, part 9"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "It starts with the breath",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "How we breathe affects both how we move and how calm we feel.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Breathing into the whole waist creates pressure in the abdomen that steadies the spine like a cap on a bottle.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Stability holds most of the time but fails under speed, heavy weight, something new, or hard breathing.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 7"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Feet, spine, shoulders, hands",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "The feet are the body's tyres; \"toe yoga\" rebuilds strength and control in weak toes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 8"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Being able to balance on one leg at fifty and older is linked to living longer.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 8"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "A very slow Cat/Cow teaches the spine to move one vertebra at a time.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 9"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Film your important sets to see what you really do.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 9"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Slow down to go fast",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "He went back to deadlifting at 95 pounds instead of 400.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 10"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "The step-up, lowered slowly over about three seconds, is a safe single-leg exercise for beginners.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 10"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "Barry, near eighty after fifty years at a desk, rebuilt his strength and balance and learned to rise from the floor with one arm or none.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 10"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "Exercise can make people functionally younger even starting from zero.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 13, part 10"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "Stability is tricky to define precisely, but we intuitively know what it is. A technical definition might be: stability is the subconscious ability to harness, decelerate, or stop force. A stable person can react to internal or external stimuli to adjust position and muscular tension appropriately without a tremendous amount of conscious thought.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 1"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "Short for dynamic neuromuscular stabilization, DNS sounds complicated, but it is based on the simplest, most natural movements we make: the way we moved when we were babies. The theory behind DNS is that the sequence of movements that young children undergo on their way to learning how to walk is not random or accidental but part of a program of neuromuscular development that is essential to our ability to move correctly. As we go through this sequence of motions, our brain learns how to control our body and develop ideal patterns of movement.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 2"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "I suggest visiting the websites for DNS (www.rehabps.com) and the Postural Restoration Institute (PRI) (www.posturalrestoration.com), the two leading exponents of what I’m talking about here. Stability is an integral part of my training program. Twice a week, I spend an hour doing dedicated stability training, based on the principles of DNS, PRI, and other practices, with ten to fifteen minutes per day on the other days.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 3"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "Stability training begins at the most basic level, with the breath.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 4"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "Beth identifies three types of breathing styles and associated phenotypes, which she jokingly calls “Mr. Stay Puft,” the “Sad Guy,” and the “Yogini”—each corresponding to a different set of stability strategies: Mr. Stay Puft HYPERINFLATED. This person is an upper-chest breather who tends to pull up into spinal extension for both respiration and stability. Their lumbar spine is in hyperextension, while their pelvis lives in anterior (forward) tilt, meaning their butt sticks out. They are always pulling up into themselves, trying to look like they are in charge. They have a limited sense of grounding in the feet, and limited ability to pronate to absorb shock (the feet turn outward, or supinate). All of the above makes them quite susceptible to lower back pain, as well as tightness in their calves and hips. Sad Guy COMPRESSED. Everything about them is sort of scrunched down and tight. Their head juts forward, and so do their shoulders, which kind of roll to the front because they are always pulling forward to try and take in more air. Their midback rolls in an overly flexed or hyperkyphotic posture, and they have limited neck and upper limb motion. Sometimes their lower legs externally rotate, and the feet overpronate. Gravity is weighing them down. Yogini UNCONTROLLED. These folks have extreme passive range of motion (i.e., flexibility)—and extremely limited ability to control it. They can often do a toe touch and put their palms flat on the floor, but because of their lack of control, these people are quite prone to joint injuries. They are always trying to find themselves in space, fidgeting and twitching; they compensate for their excessive flexibility by trying to stabilize primarily with their neck and jaw. It is very hard for them to put on lean mass (muscle). Sometimes they have very high anxiety, and possibly also a breathing pattern disorder.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 5"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "Beth likes to start with an exercise that builds awareness of the breath and strengthens the diaphragm, which not only is important to breathing but is an important stabilizer in the body. She has the patient lie on their back with legs up on a bench or chair, and asks them to inhale as quietly as possible, with the least amount of movement possible. An ideal inhalation expands the entire rib cage—front, sides, and back—while the belly expands at the same time, allowing the respiratory and pelvic diaphragm to descend. The telltale is that it is quiet. A noisy inhale looks and feels more dramatic, as the neck, chest, or belly will move first, and the diaphragm cannot descend freely, making it more difficult to get air in. Now, exhale fully through pursed lips for maximum compression and air resistance, to strengthen the diaphragm. Blow all that air out, fully emptying yourself before your shoulders round or your face or jaw gets tense. Very soon, you will see how a full exhale prepares you for a good inhale, and vice versa. Repeat the process for five breaths and do two to three sets. Be sure to pause after each exhale for at least two counts to hold the isometric contraction—this is key, in DNS.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 6"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "In DNS, you learn to think of the abdomen as a cylinder, surrounded by a wall of muscle, with the diaphragm on top and the pelvic floor below. When the cylinder is inflated, what you’re feeling is called intra-abdominal pressure, or IAP. It’s critical to true core activation and foundational to DNS training. Learning to fully pressurize the cylinder, by creating IAP, is important to safe movement because the cylinder effectively stabilizes the spine. Here’s another quick exercise to help you understand how to create IAP: breathe all the way in, so you feel as if you are inflating the cylinder on all sides and pulling air all the way down into your pelvic floor, the bottom of the cylinder. You’re not actually “breathing” there, in the sense that air is actually entering your pelvis; you’re seeking maximal lung expansion, which in turn sort of pushes your diaphragm down. With every inhale, focus on expanding the cylinder around its whole diameter and not merely raising the belly. If you do this correctly, you will feel the entire circumference of your shorts expand evenly around your waist, even in the back, not just in the front. When you exhale, the diaphragm comes back up, and the ribs should rotate inward again as your waistband contracts.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 7"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "Toe yoga (which I hate, by the way) is a series of exercises intended to improve the dexterity and intrinsic strength of our toes, as well as our ability to control them with our mind.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 8"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "Toe yoga is a lot harder than it sounds, which is why I’ve posted a video demonstration of this and other exercises at www.peterattiamd.com/outlive/videos. First, Beth tells her students to think of their feet as having four corners, each of which needs to be rooted firmly on the ground at all times, like the legs of a chair. As you stand there, try to feel each “corner” of each foot pressing into the ground: the base of your big toe, the base of your pinky toe, the inside and outside of your heel. This is easy, and revelatory; when was the last time you felt that grounded? Try to lift all ten toes off the ground and spread them as wide as you can. Now try to put just your big toe back on the floor, while keeping your other toes lifted. Trickier than you’d think, right? Now do the opposite: keep four toes on the floor and lift only your big toe. Then lift all five toes, and try to drop them one by one, starting with your big toe. (You get the idea.)",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 9"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "Feet are also crucial to balance, another important element of stability. One key test in our movement assessment is to have our patients stand with one foot in front of the other and try to balance. Now close your eyes and see how long you can hold the position. Ten seconds is a respectable time; in fact, the ability to balance on one leg at ages fifty and older has been correlated with future longevity, just like grip strength. (Pro tip: balancing becomes a lot easier if you first focus on grounding your feet, as described above.)",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 10"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "The spine has three parts: lumbar (lower back), thoracic (midback), and cervical (neck) spine. Radiologists see so much degeneration in the cervical spine, brought on by years of hunching forward to look at phones, that they have a name for it: “tech neck.” This is why it’s important to (a) put down the phone, and (b) try to develop some proprioceptive awareness around your spine, so that you really understand what extension (bending back) and flexion (bending forward) feel like, at the level of each single vertebra. The easiest way to start this process is to get on your hands and knees and go through an extremely slowed-down, controlled Cat/Cow sequence, similar to the basic yoga poses of the same names.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 11"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "Beth taught me a simple exercise to help understand the importance of scapular positioning and control, a movement known as Scapular CARs, for controlled articular rotations: Stand with your feet shoulder-width apart and place a medium to light resistance band under your feet, one handle in each hand (a very light dumbbell also works). Keeping your arms at your sides, raise your shoulder blades, and then squeeze them back and together; this is retraction, which is where we want them to be when under load. Then drop them down your back. Finally, bring them forward to the starting point. We start out moving in squares like this, but the goal is to learn enough control that we can move our scapulae in smooth circles. A large part of what we’re working on in stability training is this kind of neuromuscular control, reestablishing the connection between our brain and key muscle groups and joints.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 12"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "Because we are not “training” grip in our daily lives, we must be deliberate in our workouts, focusing on initiating movement with the hands and utilizing all the fingers with our upper body movements. Adding carries to your training is a great way to train grip, but it is important always to be mindful of what your fingers are doing and how force is being transmitted through them. One way that Beth likes to illustrate the importance of this is via a basic bicep curl with a (light) dumbbell. First, try the curl with your wrist bent slightly backward, just a bit out of line with your forearm. Now try the same bicep curl with your wrist straight. Which one felt stronger and more powerful? Which one felt like the fingers were more involved? It’s about building awareness of the importance of your fingers, as the last link in the chain.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 13"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "Hip-Hinging 101: How to Do a Step-Up",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 14"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h15",
+            "quote": {
+              "text": "First, find a box or a sturdy chair such that when your foot is on the step your thigh will be parallel to the floor. For most people this is about sixteen to twenty inches, but if that is too difficult start with twelve inches. Place one foot on the box, making sure that the big toe and pinky toe mounds and the entire heel are connected firmly to its surface (I like to do these barefoot). The back foot remains on the floor, roughly twelve inches behind the box, with roughly 40 percent of your weight on the back leg and 60 percent on the front leg. Keep your front hip flexed, spine tall, chest heavy (ribs down), arms relaxed by your sides, and eyes forward. Now, slightly shift your head, ribs, and pelvis forward at the same time as you quietly but fully inhale through your nose, allowing the diaphragm to descend and creating intra-abdominal pressure. You should feel pressure in the center of the front foot, toward the heel, but keep your toes connected to the box. Glide your front femur back slightly, so that you feel a stretch in both the hamstring and the glute max; they should be very slightly loaded. This sensation is the essence of the hip-hinge. You want to lead with your glutes and hamstrings, not pelvis or ribs. All of your power will come from these muscles working together, and not your back. Keep your knee behind your toes, and your pelvis and ribs in alignment, and load your front foot evenly, not favoring either the toes/forefoot or heel. With your front foot, push down on the box with intent and with minimal push-off assistance from the back foot. Lift yourself off the floor, exhaling as you initiate the movement, extend the hip, and stand up straight on top of the box. Your head and ribs should finish directly over the pelvis. Bring your rear leg through to finish beside and a little in front of the working leg. Everything should arrive at the same time, as you complete the exhale (feeling the compression in the ribs). Hold this position for a second or two. On the way down, step the nonworking (now front) foot off the back of the box as your head, ribs, and shoulders shift slightly forward and the hip flexes to (once again) prepare the hamstring and glute to lower your weight. Load the front of the stationary foot, the toes actively flexed into the box. As you lower your body down and back through space, feel the weight shifting from the forefoot into the midfoot, and finally to the heel, in a smooth, coordinated fashion that is controlled by the hamstring (think: slowly rocking backward). Keep the tempo as slow and even as possible; aim for three seconds from step-off to landing (difficult; two seconds is good). As the back foot lowers, your weight continues to shift back until you “land.” Avoid shifting more than 40 percent of your weight to the back foot, to reduce the temptation to use forward momentum to start the next rep. Repeat. Do five to six reps on each side. Start with body weight only, but once you have the movement…",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 15"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h16",
+            "quote": {
+              "text": "Back when I used to fly every week, I tried a clever trick that Michael Rintala showed me: put two tennis balls in an athletic sock about four to six inches apart, and position them just about at the level of my kidneys, or where my thoracic spine meets my lumbar spine. Then, with every breath I try to make sure I expand fully enough to feel the tennis balls on both sides. The idea is that it cues your breathing.",
+              "src": "highlights",
+              "at": "Chapter 13, highlight 16"
+            },
+            "beside": "m6"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch13c1",
+      "form": "choice",
+      "prompt": "What is stability, as Attia defines it?",
+      "options": [
+        "The subconscious ability to harness, slow down or stop force",
+        "Strong abs",
+        "Flexibility"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch13c2",
+      "form": "choice",
+      "prompt": "What usually lies under a \"sudden\" injury?",
+      "options": [
+        "Bad luck",
+        "Too much rest",
+        "An older, hidden weakness"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch13c3",
+      "form": "choice",
+      "prompt": "What does breathing into the whole waist do?",
+      "options": [
+        "Burns more fat",
+        "Builds pressure that steadies the spine",
+        "Stretches the hamstrings"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch13c4",
+      "form": "choice",
+      "prompt": "What balance ability at fifty and older is linked to longer life?",
+      "options": [
+        "Walking backwards",
+        "Doing a handstand",
+        "Standing on one leg"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch13rc1",
+      "form": "recall",
+      "prompt": "Why does Attia hold patients back from heavy lifting at first?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s3b"
+        },
+        {
+          "see": "s3c"
+        },
+        {
+          "see": "s1c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch13rc2",
+      "form": "recall",
+      "prompt": "How did Barry rebuild his body?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s6c"
+        },
+        {
+          "see": "s6d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch13t1",
+      "form": "choice",
+      "prompt": "You hurt your knee on a run 'out of nowhere'. What would Attia look for?",
+      "options": [
+        "An underlying weakness or lost stability",
+        "A new pair of shoes",
+        "Nothing, it was bad luck"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2b"
+        },
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch13t2",
+      "form": "choice",
+      "prompt": "You want to start lifting after years off. What's the chapter's first step?",
+      "options": [
+        "Max out on day one",
+        "Avoid all strength work",
+        "Breathing, foot and spine basics before heavy loads"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s3c"
+        },
+        {
+          "see": "s4a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch13t3",
+      "form": "choice",
+      "prompt": "Your form breaks down in the last hard reps. Why, per the chapter?",
+      "options": [
+        "Stability fails under heavy load and hard breathing",
+        "You need more caffeine",
+        "It's a sign of progress"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia call stability the foundation for exercise?",
+    "checklist": [
+      "It controls force so it doesn't leak into joints",
+      "It keeps you training without injury"
+    ],
+    "keyPoints": [
+      "s2a",
+      "s2c",
+      "s1a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch13c1",
+      "ch13c2",
+      "ch13c3",
+      "ch13c4",
+      "ch13t1",
+      "ch13t2",
+      "ch13t3"
+    ],
+    "extra": []
+  }
+}

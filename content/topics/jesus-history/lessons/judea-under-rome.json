@@ -1,0 +1,1026 @@
+{
+  "schemaVersion": 1,
+  "id": "judea-under-rome",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "Judea under Rome and the Temple",
+  "summary": "See who ruled Jerusalem before Jesus, walk into the Temple court by court, meet the powers of his day, and weigh what pressed hardest on ordinary Jews.",
+  "minutes": 30,
+  "goals": [
+    "Put Jerusalem's rulers in order, from Babylon to Rome",
+    "Describe how the Temple worked as a centre of worship, money and power",
+    "Say what \"messiah\" meant and why the title was dangerous under Rome"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-temple",
+      "prompt": "Whose building was the Jerusalem Temple that Jesus knew?",
+      "options": [
+        "King Solomon's",
+        "Herod the Great's",
+        "The Maccabees'",
+        "Pontius Pilate's"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-temple-r1",
+          "kind": "context",
+          "text": "The Babylonians destroyed Solomon's Temple in 586 BCE. The Temple of Jesus's day was the one Herod the Great rebuilt and expanded on Mount Moriah.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch1-before-rome"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "ch2-herods-temple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-tax",
+      "prompt": "Taxes, Temple tithes and Roman tribute together could take how much of a farmer's yearly harvest?",
+      "options": [
+        "About a tenth",
+        "About a quarter",
+        "Nearly half",
+        "Almost nothing"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-tax-r",
+          "kind": "context",
+          "text": "Aslan estimates that for farmers it \"could amount to nearly half their annual yield\". Debt and drought then cost many their land.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch2-peasants"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "An occupied land",
+        "claims": [
+          {
+            "id": "occ-pompey",
+            "kind": "context",
+            "text": "Rome took Jerusalem in 63 BCE, when the general Pompey stepped into a civil war between two Hasmonaean brothers. Rome ruled Judea from then on.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch1-before-rome"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l3-augustus"
+              }
+            ]
+          },
+          {
+            "id": "occ-troops",
+            "kind": "context",
+            "text": "Roman troops were stationed throughout Judea, with about six hundred soldiers in the Antonia Fortress at a corner of the Temple wall, by Aslan's figure.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch1-occupation"
+              }
+            ]
+          },
+          {
+            "id": "occ-priests",
+            "kind": "context",
+            "text": "Rome ruled through a few wealthy priestly families, who collected taxes and tribute and kept order. Rome appointed and removed the high priest, and kept his robes between festivals.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch1-rome-and-priests"
+              }
+            ]
+          },
+          {
+            "id": "occ-tolerance",
+            "kind": "context",
+            "text": "Rome let Jews keep the Sabbath and their rites, and excused them from sacrificing to other gods. Martin calls Rome persecuting religion as such a \"Hollywood idea\": Rome acted only when a group looked rebellious.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l3-religion"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch1-tolerance"
+              }
+            ]
+          },
+          {
+            "id": "occ-tax",
+            "kind": "context",
+            "text": "Rome farmed out tax collection to local bidders who kept whatever they raised above the quota, which is why tax collectors are hated in the gospels.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l3-pax-romana"
+              }
+            ]
+          },
+          {
+            "id": "occ-gap",
+            "kind": "context",
+            "text": "Martin: Judea was a small backwater, never truly independent, yet its Psalms promised world rule to the king in Jerusalem. Jesus was born into that gap.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-takeaways"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rulers",
+      "block": "Timeline",
+      "props": {
+        "heading": "Who ruled Jerusalem",
+        "from": -600,
+        "to": 40,
+        "rows": [
+          {
+            "from": -586,
+            "to": -586,
+            "claim": {
+              "id": "tl-babylon",
+              "kind": "context",
+              "text": "Babylon destroys Jerusalem and Solomon's Temple in 586 BCE; Persia later lets the Jews return and rebuild",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch1-before-rome"
+                }
+              ]
+            }
+          },
+          {
+            "from": -323,
+            "to": -198,
+            "claim": {
+              "id": "tl-greeks",
+              "kind": "context",
+              "text": "After Alexander the Great dies in 323 BCE, the Ptolemies of Egypt",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch1-before-rome"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l3-hellenization"
+                }
+              ]
+            }
+          },
+          {
+            "from": -198,
+            "to": -164,
+            "claim": {
+              "id": "tl-seleucids",
+              "kind": "context",
+              "text": "The Seleucids of Syria; Antiochus IV tries to end the worship of Israel's God",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch1-before-rome"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l4-hellenizers"
+                }
+              ]
+            }
+          },
+          {
+            "from": -164,
+            "to": -63,
+            "claim": {
+              "id": "tl-hasmon",
+              "kind": "context",
+              "text": "The Maccabees retake the Temple in 164 BCE; their family rules as priest-kings",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch1-before-rome"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l4-maccabees"
+                }
+              ]
+            }
+          },
+          {
+            "from": -37,
+            "to": -4,
+            "claim": {
+              "id": "tl-herod",
+              "kind": "context",
+              "text": "Herod the Great, made \"King of the Jews\" by the Roman Senate",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch2-herod-rise"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l4-rome-herod"
+                }
+              ]
+            }
+          },
+          {
+            "from": 6,
+            "to": 40,
+            "claim": {
+              "id": "tl-province",
+              "kind": "context",
+              "text": "From 6 CE Judea is a Roman province under Roman governors, Pontius Pilate among them from 26",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch2-herod-sons"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "temple",
+      "block": "Claims",
+      "props": {
+        "heading": "A temple-state",
+        "claims": [
+          {
+            "id": "tmp-one",
+            "kind": "context",
+            "text": "There was one Temple, the only place to offer sacrifice to God, and Aslan writes that \"The sacrifice is the Temple's primary purpose.\"",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-1-temple"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-1-temple-state"
+              }
+            ]
+          },
+          {
+            "id": "tmp-bank",
+            "kind": "context",
+            "text": "The Temple was also Judea's calendar, its bank and chief financial institution, and the archive of its records. Aslan calls Judea \"a temple-state\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-1-temple-state"
+              }
+            ]
+          },
+          {
+            "id": "tmp-coins",
+            "kind": "context",
+            "text": "Money changers swapped foreign coins for the shekel, the only money the Temple accepted, and collected the half-shekel tax paid by adult men. Pilgrims bought unblemished animals to sacrifice.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-1-temple"
+              }
+            ]
+          },
+          {
+            "id": "tmp-theocracy",
+            "kind": "context",
+            "text": "Josephus coined the word \"theocracy\" for how Jerusalem was governed.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-1-temple-state"
+              }
+            ]
+          },
+          {
+            "id": "tmp-resent",
+            "kind": "context",
+            "text": "Many Jews resented the wealthy priestly nobility; a handful of noble families held the high priesthood.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-1-temple-state"
+              }
+            ]
+          },
+          {
+            "id": "tmp-eagle",
+            "kind": "context",
+            "text": "Herod placed a golden eagle, the sign of Rome, over the Temple's main gate, and had sacrifices offered for Augustus as \"the Son of God\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-herods-temple"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "courts",
+      "block": "Sequence",
+      "props": {
+        "heading": "Into the Temple, court by court",
+        "intro": "Each court was smaller and more restricted than the one before.",
+        "columns": [
+          {
+            "label": "From the outside in",
+            "steps": [
+              {
+                "id": "ct-gentiles",
+                "kind": "context",
+                "text": "Court of Gentiles: open to everyone",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-1-courts"
+                  }
+                ]
+              },
+              {
+                "id": "ct-women",
+                "kind": "context",
+                "text": "Court of Women: as far as a Jewish woman could go; a plaque warned non-Jews to go no farther, on pain of death",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-1-courts"
+                  }
+                ]
+              },
+              {
+                "id": "ct-israel",
+                "kind": "context",
+                "text": "Court of Israelites: Jewish men",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-1-courts"
+                  }
+                ]
+              },
+              {
+                "id": "ct-priests",
+                "kind": "context",
+                "text": "Court of Priests, with the altar",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-1-courts"
+                  }
+                ]
+              },
+              {
+                "id": "ct-holy",
+                "kind": "context",
+                "text": "Holy of Holies: empty, entered only by the high priest, once a year on Yom Kippur",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-1-courts"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who held power",
+        "people": [
+          {
+            "name": "Pompey",
+            "role": "Roman general",
+            "claim": {
+              "id": "cast-pompey",
+              "kind": "context",
+              "text": "Took Jerusalem in 63 BCE and began Roman rule.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch1-before-rome"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l3-augustus"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Herod the Great",
+            "role": "Client king for Rome, 37 to 4 BCE",
+            "claim": {
+              "id": "cast-herod",
+              "kind": "context",
+              "text": "An Idumean noble made king by the Roman Senate. He killed most of the Sanhedrin, built in Greek style, taxed heavily and rebuilt the Temple. Augustus joked he would rather be Herod's pig than his son.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch2-herod-rise"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch2-herod-rule"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l4-rome-herod"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Herod Antipas",
+            "role": "Ruler of Galilee",
+            "claim": {
+              "id": "cast-antipas",
+              "kind": "context",
+              "text": "One of Herod's sons, given Galilee and Peraea when Augustus split the kingdom. None of the sons was called king.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch2-herod-sons"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l4-rome-herod"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pontius Pilate",
+            "role": "Roman governor of Judea from 26",
+            "claim": {
+              "id": "cast-pilate",
+              "kind": "context",
+              "text": "After 6 CE Roman officials such as Pilate ruled Judea directly.",
+              "cite": [
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l4-rome-herod"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The high priest",
+            "role": "Head of the Temple and the Sanhedrin",
+            "claim": {
+              "id": "cast-hp",
+              "kind": "context",
+              "text": "Held religious and political power, including arrests near the Temple; appointed and removed by Rome.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch1-rome-and-priests"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sects",
+      "block": "Sorter",
+      "props": {
+        "heading": "Three Jewish groups",
+        "prompt": "Josephus counted twenty-four Jewish sects. Sort these descriptions into the three most influential.",
+        "columns": [
+          "Pharisees",
+          "Sadducees",
+          "Essenes"
+        ],
+        "items": [
+          {
+            "id": "sx-law",
+            "text": "Mostly lower- and middle-class scholars who interpreted the law for ordinary people",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "sx-law-n",
+                "kind": "context",
+                "text": "Aslan describes the Pharisees as mostly lower- and middle-class rabbis and scholars.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch2-sects"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sx-rich",
+            "text": "Wealthier priests, more ready to accommodate Rome",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "sx-rich-n",
+                "kind": "context",
+                "text": "Aslan describes the Sadducees as wealthier priests, more accommodating to Rome.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch2-sects"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sx-qumran",
+            "text": "A mostly priestly movement that separated from the Temple",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "sx-qumran-n",
+                "kind": "context",
+                "text": "The Essenes kept apart from the Temple, based at Qumran by the Dead Sea.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch2-sects"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sx-desert",
+            "text": "Withdrew to the desert by the Dead Sea",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "sx-desert-n",
+                "kind": "context",
+                "text": "One theory links the Dead Sea Scrolls, found in the late 1940s, to a community that withdrew to the desert.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l4-responses"
+                  },
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch2-sects"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "sx-note",
+          "kind": "context",
+          "text": "Josephus counted twenty-four sects in all; these three were the most influential.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch2-sects"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "messiah",
+      "block": "Claims",
+      "props": {
+        "heading": "What \"messiah\" meant",
+        "claims": [
+          {
+            "id": "ms-word",
+            "kind": "context",
+            "text": "Messiah means \"anointed one\": oil poured on someone given an office from God, such as a king, a priest or a prophet.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-messiah"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-rome-herod"
+              }
+            ]
+          },
+          {
+            "id": "ms-david",
+            "kind": "context",
+            "text": "By Jesus's day the messiah was popularly expected to be a descendant of David who would restore David's kingdom.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-messiah"
+              }
+            ]
+          },
+          {
+            "id": "ms-hebrew",
+            "kind": "context",
+            "text": "In the Hebrew Bible the word is used for anointing kings, priests, the Persian king Cyrus, even Saul's shield, and never for a future saviour; that hope took shape during the Babylonian Exile.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch2"
+              }
+            ]
+          },
+          {
+            "id": "ms-treason",
+            "kind": "context",
+            "text": "Messiah was a royal title, and claiming kingship without the Roman Senate's say was treason.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-rome-herod"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pressure",
+      "block": "Debate",
+      "props": {
+        "heading": "What weighed on ordinary Jews?",
+        "a": {
+          "label": "Aslan, on claiming to be messiah",
+          "quote": {
+            "text": "tantamount to declaring war on Rome",
+            "src": "aslan-zealot",
+            "at": "ch2-messiah"
+          }
+        },
+        "b": {
+          "label": "Martin, on the Roman peace",
+          "quote": {
+            "text": "by keeping the poor poor",
+            "src": "yale-nt-martin",
+            "at": "l3-pax-romana"
+          }
+        },
+        "question": "For a Galilean villager in Jesus's day, which do you think weighed most?",
+        "options": [
+          "Foreign rule as an insult to God",
+          "Taxes, debt and losing the land",
+          "Jews divided over how far to go along with Greek and Roman ways"
+        ],
+        "notes": [
+          {
+            "id": "pr-aslan",
+            "kind": "debated",
+            "text": "Aslan argues that zealous Jews saw foreign rule, and a high priest serving Rome, as an insult to God, because the land was to be kept for God alone.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch1-exceptionalism"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "pr-aslan-land",
+            "kind": "debated",
+            "text": "Aslan also stresses money: family farms swallowed by estates, and debt turning peasants into tenants or slaves, some of whom took up arms as \"bandits\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-peasants"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-bandits"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "pr-martin",
+            "kind": "debated",
+            "text": "Martin stresses that Jews disagreed among themselves: some accepted Greek ways, some withdrew, some revolted and some waited for God to act. He reads the Maccabean crisis as partly a debate inside Judaism.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-responses"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-hellenizers"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "pr-martin-peace",
+            "kind": "debated",
+            "text": "Martin says the Roman peace may have felt oppressive to the poor and to non-Romans.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l3-pax-romana"
+              }
+            ],
+            "side": "Dale Martin"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-courts",
+      "form": "order",
+      "prompt": "Walk into the Temple: put the courts in order from the outside in.",
+      "options": [
+        "Court of Priests",
+        "Court of Women",
+        "Holy of Holies",
+        "Court of Gentiles",
+        "Court of Israelites"
+      ],
+      "answer": [
+        3,
+        1,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "ct-gentiles"
+        },
+        {
+          "see": "ct-women"
+        },
+        {
+          "see": "ct-israel"
+        },
+        {
+          "see": "ct-priests"
+        },
+        {
+          "see": "ct-holy"
+        }
+      ],
+      "spot": {
+        "block": "courts"
+      }
+    },
+    {
+      "id": "rb-rulers",
+      "form": "order",
+      "prompt": "Put Jerusalem's rulers in order, earliest first.",
+      "options": [
+        "Herod the Great",
+        "The Maccabees (Hasmonaeans)",
+        "Babylon",
+        "Roman governors such as Pilate",
+        "The Seleucids of Syria"
+      ],
+      "answer": [
+        2,
+        4,
+        1,
+        0,
+        3
+      ],
+      "reason": [
+        {
+          "see": "tl-babylon"
+        },
+        {
+          "see": "tl-seleucids"
+        },
+        {
+          "see": "tl-hasmon"
+        },
+        {
+          "see": "tl-herod"
+        },
+        {
+          "see": "tl-province"
+        }
+      ],
+      "spot": {
+        "block": "rulers"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-messiah",
+      "form": "choice",
+      "prompt": "What does \"messiah\" mean?",
+      "options": [
+        "Saviour",
+        "Anointed one",
+        "Son of God",
+        "Teacher"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ms-word"
+        }
+      ],
+      "spot": {
+        "block": "messiah"
+      }
+    },
+    {
+      "id": "q-highpriest",
+      "form": "choice",
+      "prompt": "Under Roman rule, who decided who would be high priest?",
+      "options": [
+        "The Sanhedrin",
+        "The people of Jerusalem",
+        "Rome",
+        "The Pharisees"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "occ-priests"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-sadducees",
+      "form": "choice",
+      "prompt": "Which group does Aslan describe as wealthier priests, more ready to accommodate Rome?",
+      "options": [
+        "Pharisees",
+        "Sadducees",
+        "Essenes",
+        "Bandits"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sx-rich-n"
+        }
+      ],
+      "spot": {
+        "block": "sects",
+        "item": "sx-rich"
+      }
+    },
+    {
+      "id": "q-galilee",
+      "form": "choice",
+      "prompt": "Who ruled Galilee, where Jesus grew up, after Herod the Great died?",
+      "options": [
+        "Pontius Pilate",
+        "Herod Antipas",
+        "The high priest",
+        "Pompey"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "cast-antipas"
+        }
+      ],
+      "spot": {
+        "block": "cast"
+      }
+    },
+    {
+      "id": "q-6ce",
+      "form": "choice",
+      "prompt": "What changed in Judea in 6 CE?",
+      "options": [
+        "The Temple was destroyed",
+        "Herod was made king",
+        "It became a Roman province ruled directly by Rome",
+        "The Maccabees retook it"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "tl-province"
+        }
+      ],
+      "spot": {
+        "block": "rulers"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what kind of place Judea was when Jesus was born.",
+    "checklist": [
+      "I said Rome had ruled since 63 BCE, through Herod and then its own governors",
+      "I said Rome governed through the priestly families and chose the high priest",
+      "I described the Temple as the centre of worship, money and power",
+      "I said what \"messiah\" meant, and why the title was dangerous",
+      "I named a pressure Aslan stresses and one Martin stresses"
+    ],
+    "keyPoints": [
+      "occ-pompey",
+      "occ-priests",
+      "tmp-bank",
+      "ms-word",
+      "ms-treason",
+      "pr-aslan",
+      "pr-martin"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-courts",
+      "rb-rulers",
+      "q-messiah",
+      "q-highpriest",
+      "q-sadducees",
+      "q-galilee",
+      "q-6ce"
+    ],
+    "extra": [
+      {
+        "id": "x-judea",
+        "form": "explain",
+        "prompt": "From memory: who held power in Judea in Jesus's day, and what was the Temple for?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "occ-pompey"
+          },
+          {
+            "see": "occ-priests"
+          },
+          {
+            "see": "tmp-one"
+          },
+          {
+            "see": "tmp-bank"
+          }
+        ],
+        "spot": {
+          "block": "temple"
+        }
+      }
+    ]
+  }
+}

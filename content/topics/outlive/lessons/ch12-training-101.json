@@ -1,0 +1,1077 @@
+{
+  "schemaVersion": 1,
+  "id": "ch12-training-101",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 12: Training 101",
+  "summary": "How Attia trains for longevity: zone 2 for the base, VO2 max intervals for the ceiling, and heavy strength work for muscle and bone.",
+  "minutes": 30,
+  "goals": [
+    "Describe zone 2 and why it builds metabolic health.",
+    "Explain how VO2 max is trained and why it declines.",
+    "Name Attia's four foundations of strength."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 12,
+    "title": "Training 101"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Fuel, not calories",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch why zone 2 is about which fuel you burn.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 12, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Elite for your age",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch the targets he sets for VO2 max.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 12, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Grip",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch why such a simple test predicts so much.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 12, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Zone 2",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "The highest effort you can hold without lactate building up; you can talk, but not comfortably.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 12, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Mitochondria",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "The parts of cells that burn fat and glucose for energy.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 12, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Eccentric loading",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Lowering a weight, or yourself, with control.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 12, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, notice which of the three dimensions your own exercise leaves out."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How much zone 2 does Attia say most people need to improve?",
+      "options": [
+        "Ten minutes a day",
+        "About three hours a week",
+        "One long session a month"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "About three hours a week, such as four 45-minute sessions.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 12, part 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Which is lost fastest with age?",
+      "options": [
+        "Muscle mass",
+        "Strength",
+        "Power"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Power, then strength, then mass.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 12, part 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Which builds bone most?",
+      "options": [
+        "Heavy strength training",
+        "Swimming",
+        "Cycling"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Heavy strength training, then running; swimming and cycling least.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 12, part 3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 12 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "By framing exercise for longevity as a problem in three dimensions.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 12, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Train all three dimensions: a big base of zone 2, regular VO2 max intervals to raise the ceiling, and heavy carrying, pulling and hinging to keep muscle and bone, because each declines with age.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 12, part 1; Chapter 12, part 4"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Three dimensions of fitness",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Exercise for longevity has three parts: aerobic endurance, strength and stability.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "For cardio, two regions matter most: long, steady zone 2 work and short, maximal VO2 max efforts.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Zone 2, the foundation",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Zone 2 is steady effort where you can still talk, but would rather not.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "It builds healthy mitochondria, which burn fat as well as glucose.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 1; Chapter 12, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Professional cyclists burned mostly fat at high power; men with metabolic syndrome relied almost entirely on glucose.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "About three hours a week, such as four 45-minute sessions, seems to be the minimum for most people.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2e",
+                "kind": "text",
+                "text": "Working muscles take up glucose without needing insulin, so exercise helps even with insulin resistance.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "VO2 max, the ceiling",
+            "figure": {
+              "kind": "curves",
+              "title": "VO2 max falls with age, at every level of fitness",
+              "x": {
+                "label": "Age",
+                "min": 25,
+                "max": 75,
+                "ticks": [
+                  25,
+                  35,
+                  45,
+                  55,
+                  65,
+                  75
+                ]
+              },
+              "y": {
+                "label": "VO2 max (ml/kg/min)",
+                "min": 0,
+                "max": 65
+              },
+              "series": [
+                {
+                  "label": "Fittest 5 percent",
+                  "line": "solid",
+                  "points": [
+                    [
+                      25,
+                      61
+                    ],
+                    [
+                      35,
+                      53
+                    ],
+                    [
+                      45,
+                      48
+                    ],
+                    [
+                      55,
+                      43
+                    ],
+                    [
+                      65,
+                      36
+                    ],
+                    [
+                      75,
+                      32
+                    ]
+                  ]
+                },
+                {
+                  "label": "Middle",
+                  "line": "dashed",
+                  "points": [
+                    [
+                      25,
+                      43
+                    ],
+                    [
+                      35,
+                      36
+                    ],
+                    [
+                      45,
+                      32
+                    ],
+                    [
+                      55,
+                      28
+                    ],
+                    [
+                      65,
+                      24
+                    ],
+                    [
+                      75,
+                      21
+                    ]
+                  ]
+                },
+                {
+                  "label": "Least fit 5 percent",
+                  "line": "dotted",
+                  "points": [
+                    [
+                      25,
+                      25
+                    ],
+                    [
+                      35,
+                      23
+                    ],
+                    [
+                      45,
+                      20
+                    ],
+                    [
+                      55,
+                      18
+                    ],
+                    [
+                      65,
+                      15
+                    ],
+                    [
+                      75,
+                      14
+                    ]
+                  ]
+                }
+              ],
+              "guide": {
+                "y": 32,
+                "label": "Brisk stairs"
+              },
+              "notice": "Our own redrawing of the book's figure 11 (Liguori 2020), with values read from its chart.",
+              "claims": [
+                {
+                  "id": "fg1",
+                  "kind": "text",
+                  "text": "At seventy-five, only the fittest 5 percent still have the VO2 max of about 32 needed to climb stairs briskly.",
+                  "cite": [
+                    {
+                      "src": "attia-outlive",
+                      "at": "Chapter 12, part 2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "VO2 max falls about 10 percent a decade, and up to 15 percent after fifty.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "He wants patients elite for their age and sex, then elite for people twenty years younger.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Raising VO2 max by 6 ml/kg/min is like taking twelve years off your age.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Train it once or twice a week: four minutes as hard as you can sustain, four minutes easy, four to six times.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Strength, muscle and bone",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Strength is lost two to three times faster than muscle, and power faster still, as fast-twitch fibres shrink.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Ten days of bed rest cost healthy sixty-seven-year-olds an average of 3.3 pounds of lean mass.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "After sixty-five, 15 to 36 percent of people die within a year of a hip fracture.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "He checks bone density every year; heavy strength training builds bone more than running, swimming or cycling.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Carry heavy things",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Strength training is like retirement saving: build the reserve early and it compounds.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "His four foundations: grip, controlled lifting and lowering, pulling, and hinging at the hips.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Better grip strength in midlife and later is linked to lower mortality.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Goals: carry half your body weight in each hand for a minute (women 75 percent of that), and hang from a bar for up to two minutes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 12, part 4"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "The three dimensions in which we want to optimize our fitness are aerobic endurance and efficiency (aka cardio), strength, and stability.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 1"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "How we utilize different fuels, glucose and fatty acids, is critical not only to our fitness but also to our metabolic and overall health. Aerobic exercise, done in a very specific way, improves our ability to utilize glucose and especially fat as fuel. The key here are the mitochondria, those tiny little intracellular organelles that produce much of our energy. These cellular “engines” can burn both glucose and fat, and thus they are fundamental to our metabolic health. Healthy mitochondria are also important to maintaining the health of our brain, and to controlling potential bad actors like oxidative stress and inflammation. I am convinced that it is impossible to be healthy without also having healthy mitochondria, which is why I place a great deal of emphasis on long, steady endurance training in zone 2.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 2"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "Zone 2 is more or less the same in all training models: going at a speed slow enough that one can still maintain a conversation but fast enough that the conversation might be a little strained. It translates to aerobic activity at a pace somewhere between easy and moderate.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 3"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "Our mitochondria can convert both glucose and fatty acids to energy—but while glucose can be metabolized in multiple different ways, fatty acids can be converted to energy only in the mitochondria. Typically, someone working at a lower relative intensity will be burning more fat, while at higher intensities they would rely more on glucose. The healthier and more efficient your mitochondria, the greater your ability to utilize fat, which is by far the body’s most efficient and abundant fuel source. This ability to use both fuels, fat and glucose, is called “metabolic flexibility,”",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 4"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "When we are exercising in zone 2, most of the work is being done by our type 1, or “slow-twitch,” muscle fibers. These are extremely dense with mitochondria and thus well-suited for slow-paced, efficient endurance work. We can go for a long time without feeling fatigued. If we pick up the pace, we begin to recruit more type 2 (“fast-twitch”) muscle fibers, which are less efficient but more forceful. They also generate more lactate in the process, because of the way they create ATP. Lactate itself is not bad; trained athletes are able to recycle it as a type of fuel. The problem is that lactate becomes lactic acid when paired with hydrogen ions, which is what causes that acute burning you feel in your muscles during a hard effort. In technical terms, San Millán describes zone 2 as the maximum level of effort that we can maintain without accumulating lactate. We still produce it, but we’re able to match production with clearance. The more efficient our mitochondrial “engine,” the more rapidly we can clear lactate, and the greater effort we can sustain while remaining in zone 2. If we are “feeling the burn” in this type of workout, then we are likely going too hard, creating more lactate than we can eliminate.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 5"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "If you know your maximum heart rate—not estimated, but your actual maximum, the highest number you’ve ever seen on a heart rate monitor—your zone 2 will correspond to between approximately 70 and 85 percent of that peak number, depending on your fitness levels. That’s a big range, so when starting people out, I prefer they rely on their rate of perceived exertion, or RPE, also known as the “talk test.” How hard are you working? How easy is it to speak? If you’re at the top of zone 2, you should be able to talk but not particularly interested in holding a conversation. If you can’t speak in complete sentences at all, you’re likely into zone 3, which means you’re going too hard, but if you can comfortably converse, you’re likely in zone 1, which is too easy. Tags: tip, health, fitness",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 6"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "Mitochondria are incredibly plastic, and when we do aerobic exercise, it stimulates the creation of many new and more efficient mitochondria through a process called mitochondrial biogenesis, while eliminating ones that have become dysfunctional via a recycling process called mitophagy (which is like autophagy, touched on in chapter 5, but for mitochondria). A person who exercises frequently in zone 2 is improving their mitochondria with every run, swim, or bike ride. But if you don’t use them, you lose them. This is another reason why zone 2 is such a powerful mediator of metabolic health and glucose homeostasis. Muscle is the largest glycogen storage sink in the body, and as we create more mitochondria, we greatly increase our capacity for disposing of that stored fuel, rather than having it end up as fat or remaining in our plasma. Chronic",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 7"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "Studies have found that while we are exercising, our overall glucose uptake increases as much as one-hundred-fold compared to when we are at rest. What’s interesting is that this glucose uptake occurs via multiple pathways. There is the usual, insulin-signaled way that we’re familiar with, but exercise also activates other pathways, including one called non-insulin-mediated glucose uptake, or NIMGU, where glucose is transported directly across the cell membrane without insulin being involved at all. This in turn explains why exercise, especially in zone 2, can be so effective in managing both type 1 and type 2 diabetes: It enables the body to essentially bypass insulin resistance in the muscles to draw down blood glucose levels.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 8"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "it seems that about three hours per week of zone 2, or four 45-minute sessions, is the minimum required for most people to derive a benefit and make improvements, Tags: favorite, tip, health",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 9"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "One way to track your progression in zone 2 is to measure your output in watts at this level of intensity. (Many stationary bikes can measure your wattage as you ride.) You take your average wattage output for a zone 2 session and divide it by your weight to get your watts per kilogram, which is the number we care about. So if you weigh 60 kilos (about 132 pounds) and can generate 125 watts in zone 2, that works out to a bit more than 2 watts/kg, which is about what one would expect from a reasonably fit person. These are rough benchmarks, but someone who is very fit will be able to produce 3 watts/kg, while professional cyclists put out 4 watts/kg and up. It’s not the number that matters, but how much you are improving over time. (If you’re a runner or a walker, the same principle applies: As you improve, your zone 2 pace will get faster.)",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 10"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "Maximum Aerobic Output: VO2 Max If zone 2 represents a steady state, where you are kind of cruising along at a sustainable pace, VO2 max efforts are almost the opposite. This is a much higher level of intensity—a hard, minutes-long effort, but still well short of an all-out sprint. At VO2 max, we are using a combination of aerobic and anaerobic pathways to produce energy, but we are at our maximum rate of oxygen consumption. Oxygen consumption is the key.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 11"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "I push my patients to train for as high a VO2 max as possible, so that they can maintain a high level of physical function as they age. Ideally, I want them to target the “elite” range for their age and sex (roughly the top 2 percent). If they achieve that level, I say good job—now let’s reach for the elite level for your sex, but two decades younger.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 12"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "There is a logic to it. Let’s say you are a fifty-year-old woman, and you enjoy hiking in the mountains; that’s how you want to spend your retirement. That kind of activity would require a VO2 max of about 30, give or take. Let’s also assume, for the sake of argument, that you’re in the 50th percentile for your age; that puts you at about 32 ml/kg/min. You can do that hike now! That seems like good news—but it’s really the bad news. Studies suggest that your VO2 max will decline by roughly 10 percent per decade—and up to 15 percent per decade after the age of fifty. So simply having average or even above-average VO2 max now just won’t cut it. We are planning for you to live for another thirty years, or forty. If you are only starting at 32 ml/kg/min now, at fifty, you can expect to be closer to 21 ml/kg/min at age eighty. These are not abstract numbers; they represent a profound decline in function. It’s the difference between walking easily up a flight of stairs versus struggling to even walk on an inclined surface. It’s a far cry from hiking in the Dolomites. To arrive in her ninth decade with a sufficient level of fitness to achieve her goal, our fifty-year-old would need to have a VO2 max of about 45 to 49 right now. This is the top tier for her sex, but two decades younger.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 13"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "the way we train VO2 max is pretty similar to the way elite athletes do it: by supplementing our zone 2 work with one or two VO2 max workouts per week. Where HIIT intervals are very short, typically measured in seconds, VO2 max intervals are a bit longer, ranging from three to eight minutes—and a notch less intense. I do these workouts on my road bike, mounted to a stationary trainer, or on a rowing machine, but running on a treadmill (or a track) could also work. The tried-and-true formula for these intervals is to go four minutes at the maximum pace you can sustain for this amount of time—not an all-out sprint, but still a very hard effort. Then ride or jog four minutes easy, which should be enough time for your heart rate to come back down to below about one hundred beats per minute. Repeat this four to six times and cool down.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 14"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h15",
+            "quote": {
+              "text": "You want to make sure that you get as close to fully recovered as possible before beginning the next set. If you fail to recover sufficiently between sets, you will not be able to reach your peak effort in the working sets and you’ll consequently miss the desired adaptation.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 15"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h16",
+            "quote": {
+              "text": "we lose muscle strength about two to three times more quickly than we lose muscle mass. And we lose power (strength x speed) two to three times faster than we lose strength. This is because the biggest single change in the aging muscle is the atrophy of our fast twitch or type 2 muscle fibers. Ergo, our training must be geared towards improving these with heavy resistance training.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 16"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h17",
+            "quote": {
+              "text": "Another metric that we track closely in our patients is their bone density (technically, bone mineral density or BMD). We measure BMD in every patient, every year, looking at both of their hips and their lumbar spine using DEXA. This also measures body fat and lean mass, so it’s a useful tool across all of the body-composition domains that we care about.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 17"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h18",
+            "quote": {
+              "text": "When we detect low or rapidly declining BMD in a middle-aged person, we use the following four strategies: Optimize nutrition, focusing on protein and total energy needs (see nutrition chapters). Heavy loading-bearing activity. Strength training, especially with heavy weights, stimulates the growth of bone—more than impact sports such as running (though running is better than swimming/cycling). Bones respond to mechanical tension and estrogen is the key hormone in mediating the mechanical signal (weight bearing) to a chemical one telling the body to lay down more bone. HRT, if indicated. Drugs to increase BMD, if indicated.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 18"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h19",
+            "quote": {
+              "text": "A far more important measure of strength, I’ve concluded, is how much heavy stuff you can carry.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 19"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h20",
+            "quote": {
+              "text": "(A good goal is to be able to carry one-quarter to one-third of your body weight once you develop enough strength and stamina.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 20"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h21",
+            "quote": {
+              "text": "Fundamentally I structure my training around exercises that improve the following: Grip strength, how hard you can grip with your hands, which involves everything from your hands to your lats (the large muscles on your back). Almost all actions begin with the grip. Attention to both concentric and eccentric loading for all movements, meaning when our muscles are shortening (concentric) and when they are lengthening (eccentric). In other words, we need to be able to lift the weight up and put it back down, slowly and with control. Rucking down hills is a great way to work on eccentric strength, because it forces you to put on the “brakes.” Pulling motions, at all angles from overhead to in front of you, which also requires grip strength (e.g., pull-ups and rows). Hip-hinging movements, such as the deadlift and squat, but also step-ups, hip-thrusters, and countless single-leg variants of exercises that strengthen the legs, glutes, and lower back.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 21"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h22",
+            "quote": {
+              "text": "Training grip strength is not overly complicated. One of my favorite ways to do it is the classic farmer’s carry, where you walk for a minute or so with a loaded hex bar or a dumbbell or kettlebell in each hand. (Bonus points: Hold the kettlebell up vertically, keeping your wrist perfectly straight and elbow cocked at ninety degrees, as though you were carrying it through a crowded room.) One of the standards we ask of our male patients is that they can carry half their body weight in each hand (so full body weight in total) for at least one minute, and for our female patients we push for 75 percent of that weight. Tags: fitness, health, tip, personal",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 22"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h23",
+            "quote": {
+              "text": "a farmer’s carry is pretty straightforward (weight in each hand, arms at sides, walk). The most important tip is to keep your shoulder blades down and back, not pulled up or hunched forward.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 23"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h24",
+            "quote": {
+              "text": "Another way to test your grip is by dead-hanging from a pull-up bar for as long as you can. (This is not an everyday exercise; rather, it’s a once-in-a-while test set.) You grab the bar and just hang there, supporting your body weight. This is a simple but sneakily difficult exercise that also helps strengthen the critically important scapular (shoulder) stabilizer muscles, which we will talk about in the next chapter. Here we like to see men hang for at least two minutes and women for at least ninety seconds at the age of forty. (We reduce the goal slightly for each decade past forty.) Tags: health, personal, tip",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 24"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h25",
+            "quote": {
+              "text": "eccentric loading means loading the muscle as it is lengthening, such as when you lower a bicep curl. It’s more intuitive when lifting something to focus on the concentric phase, such as curling the dumbbell with your biceps. This is the strength of a muscle getting shorter. One of the tests we have our patients perform is stepping onto and off an eighteen-inch block and taking three full seconds to reach the ground (a forward step down, like descending a very tall step). The stepping up part is comparatively easy, but most people initially struggle with a controlled three-second descent. That requires eccentric strength and control.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 25"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h26",
+            "quote": {
+              "text": "Training eccentric strength is relatively simple. Big picture, it means focusing on the “down” phase of lifts ranging from pull-ups or pull-downs to deadlifts to rows; rucking downhill, carrying a weighted pack, is a great way to build both eccentric strength as well as spatial awareness and control, which are important parts of stability training",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 26"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h27",
+            "quote": {
+              "text": "Next is pulling, which is closely related to grip strength. Pulling motions are how we exert our will on the world, whether we are hoisting a bag of groceries out of the car trunk or climbing El Capitan. It is an anchor movement. In the gym, it typically takes the form of rows, where you’re pulling the weight toward your body, or pull-ups. A rowing machine, something I love to use for VO2 max training, is another simple and effective way to work on pulling strength.",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 27"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h28",
+            "quote": {
+              "text": "The final foundational element of strength is hip-hinging, which is what it sounds like: You bend at the hips—not the spine—to harness your body’s largest muscles, the gluteus maximus and the hamstrings. (I",
+              "src": "highlights",
+              "at": "Chapter 12, highlight 28"
+            },
+            "beside": "m5"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch12c1",
+      "form": "choice",
+      "prompt": "How do you know you're in zone 2?",
+      "options": [
+        "You can't speak at all",
+        "You can talk, but would rather not",
+        "You could sing"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch12c2",
+      "form": "choice",
+      "prompt": "What does a VO2 max session look like?",
+      "options": [
+        "Four minutes hard, four easy, four to six times",
+        "An hour at an easy pace",
+        "Ten seconds all-out, once"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch12c3",
+      "form": "choice",
+      "prompt": "What share of people over sixty-five die within a year of a hip fracture?",
+      "options": [
+        "About 1 percent",
+        "Over 80 percent",
+        "15 to 36 percent"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch12c4",
+      "form": "choice",
+      "prompt": "Which is NOT one of Attia's four strength foundations?",
+      "options": [
+        "Grip",
+        "Running speed",
+        "Pulling"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch12rc1",
+      "form": "recall",
+      "prompt": "Why does zone 2 matter for metabolic health?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2b"
+        },
+        {
+          "see": "s2c"
+        },
+        {
+          "see": "s2e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch12rc2",
+      "form": "recall",
+      "prompt": "Why aim for elite VO2 max now?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch12t1",
+      "form": "choice",
+      "prompt": "You're fifty and average for VO2 max. What happens by eighty if nothing changes?",
+      "options": [
+        "You'll keep your current level",
+        "It falls roughly 10 to 15 percent a decade, near the level where daily life gets hard",
+        "It rises with age"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "fg1"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch12t2",
+      "form": "choice",
+      "prompt": "You only swim and cycle. What would Attia add first for your bones?",
+      "options": [
+        "Heavy load-bearing strength work",
+        "More swimming",
+        "Stretching"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch12t3",
+      "form": "choice",
+      "prompt": "An older friend is laid up for two weeks after surgery. Why does Attia worry?",
+      "options": [
+        "Rest always builds muscle",
+        "It only affects the young",
+        "Lean mass drops fast with bed rest and is hard to regain"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what are the three dimensions of Attia's training, and what does each protect?",
+    "checklist": [
+      "Zone 2 and VO2 max for aerobic fitness",
+      "Strength for muscle and bone",
+      "Stability to avoid injury"
+    ],
+    "keyPoints": [
+      "s1a",
+      "s2b",
+      "s4d"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch12c1",
+      "ch12c2",
+      "ch12c3",
+      "ch12c4",
+      "ch12t1",
+      "ch12t2",
+      "ch12t3"
+    ],
+    "extra": []
+  }
+}

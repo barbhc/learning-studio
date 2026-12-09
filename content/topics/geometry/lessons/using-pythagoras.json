@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "id": "using-pythagoras",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "skill",
+  "title": "Using Pythagoras: Missing Sides and Distances",
+  "summary": "Find a missing side of any right triangle, and the straight-line distance between two points on a map grid.",
+  "minutes": 20,
+  "goals": [
+    "Find the hypotenuse from the two legs",
+    "Find a leg from the hypotenuse and the other leg",
+    "Find the distance between two points on a grid"
+  ],
+  "sources": [
+    "openstax-108",
+    "joyce-i47",
+    "joyce-euclid"
+  ],
+  "predict": [
+    {
+      "id": "p-hyp",
+      "prompt": "A right triangle has legs 5 and 12. The hypotenuse?",
+      "options": [
+        "13",
+        "17",
+        "60"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-hyp-r",
+          "kind": "reasoning",
+          "text": "25 + 144 = 169, and 13 × 13 = 169.",
+          "cite": [],
+          "basedOn": [
+            "abc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-crow",
+      "prompt": "You walk 6 blocks east and 3 blocks north. As the crow flies, is the distance more or less than 9 blocks?",
+      "options": [
+        "More",
+        "Less",
+        "Exactly 9"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-crow-r",
+          "kind": "context",
+          "text": "The horizontal and vertical gaps are the legs and the distance is the hypotenuse: √(36 + 9) = √45, about 6.7, shorter than the 9 blocks walked.",
+          "cite": [
+            {
+              "src": "openstax-108",
+              "at": "distance"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: the hypotenuse",
+        "drill": "hypotenuse",
+        "a": 1,
+        "b": 0,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 5 squared is 25, 12 squared is 144, together 169, and the square root of 169 is 13.",
+          "cite": [],
+          "basedOn": [
+            "abc"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rules",
+      "block": "Claims",
+      "props": {
+        "heading": "Three ways to use it",
+        "claims": [
+          {
+            "id": "abc",
+            "kind": "context",
+            "text": "The squares of the two legs add to the square of the hypotenuse: a² + b² = c². With legs 6 and 8, c² = 100, so c = 10. The theorem is used to find unknown sides of right triangles.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "pythagoras-statement"
+              }
+            ]
+          },
+          {
+            "id": "leg",
+            "kind": "reasoning",
+            "text": "To find a leg, run it backward: take the square of the other leg from the square of the hypotenuse, then the square root.",
+            "cite": [],
+            "basedOn": [
+              "abc"
+            ]
+          },
+          {
+            "id": "dist",
+            "kind": "context",
+            "text": "The distance formula comes straight from the theorem: the horizontal and vertical gaps between two points are the legs, and the distance is the hypotenuse.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "distance"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triples",
+      "block": "Claims",
+      "props": {
+        "heading": "Whole-number triangles",
+        "claims": [
+          {
+            "id": "babylon",
+            "kind": "context",
+            "text": "The Old Babylonians could construct Pythagorean triples such as 3, 4, 5.",
+            "cite": [
+              {
+                "src": "joyce-i47",
+                "at": "history"
+              }
+            ]
+          },
+          {
+            "id": "special",
+            "kind": "context",
+            "text": "Some triangles have fixed side ratios: 45°-45°-90° is 1 : 1 : √2, and 30°-60°-90° is 1 : √3 : 2.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "special-triangles"
+              }
+            ]
+          },
+          {
+            "id": "rounded",
+            "kind": "context",
+            "text": "Most answers are not whole numbers: √45 is about 6.7.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "distance"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "i47",
+            "kind": "context",
+            "text": "Euclid's I.47: the square on the side opposite the right angle equals the squares on the other two sides.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "I.47-statement"
+              }
+            ]
+          },
+          {
+            "id": "why-square-root",
+            "kind": "reasoning",
+            "text": "The theorem is about areas of squares, so the final square root turns the area of the big square back into the length of its side.",
+            "cite": [],
+            "basedOn": [
+              "i47"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "hypotenuse",
+            "name": "Hypotenuse",
+            "note": "Square both legs, add, take the square root."
+          },
+          {
+            "drill": "missing-leg",
+            "name": "Missing leg",
+            "note": "Square the hypotenuse, take away the other leg's square, square root."
+          },
+          {
+            "drill": "grid-distance",
+            "name": "Distance on a grid",
+            "note": "Across and up are the legs."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "up-rb-1",
+      "form": "exercise",
+      "drill": "hypotenuse",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "abc"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "up-rb-2",
+      "form": "exercise",
+      "drill": "missing-leg",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "leg"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "up-rb-3",
+      "form": "exercise",
+      "drill": "grid-distance",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "dist"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "up-q-1",
+      "form": "choice",
+      "prompt": "A 13-foot ladder leans on a wall with its foot 5 feet out. How high does it reach?",
+      "options": [
+        "8 feet",
+        "12 feet",
+        "18 feet"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "leg"
+        }
+      ],
+      "spot": {
+        "block": "rules"
+      }
+    },
+    {
+      "id": "up-q-2",
+      "form": "choice",
+      "prompt": "Which is a right triangle's side set?",
+      "options": [
+        "3, 4, 5",
+        "3, 4, 6",
+        "2, 3, 4"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "babylon"
+        },
+        {
+          "see": "abc"
+        }
+      ],
+      "spot": {
+        "block": "triples"
+      }
+    },
+    {
+      "id": "up-q-3",
+      "form": "choice",
+      "prompt": "A square has sides of 1. How long is its diagonal?",
+      "options": [
+        "2",
+        "√2, about 1.4",
+        "1"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "special"
+        }
+      ],
+      "spot": {
+        "block": "triples"
+      }
+    },
+    {
+      "id": "up-q-4",
+      "form": "choice",
+      "prompt": "Why take a square root at the end?",
+      "options": [
+        "c² is the area of the big square; its side is the length",
+        "To make the answer smaller",
+        "Because the legs are squared"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "why-square-root"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to find the straight-line distance from (1, 2) to (4, 6) on a map grid.",
+    "checklist": [
+      "Did I find the gaps: 3 across and 4 up?",
+      "Did I square and add: 9 + 16 = 25?",
+      "Did I take the square root: 5?"
+    ],
+    "keyPoints": [
+      "dist",
+      "abc"
+    ]
+  },
+  "review": {
+    "use": [
+      "up-rb-1",
+      "up-rb-2",
+      "up-rb-3",
+      "up-q-1",
+      "up-q-3"
+    ],
+    "extra": [
+      {
+        "id": "up-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you find a missing leg of a right triangle?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "leg"
+          },
+          {
+            "see": "abc"
+          }
+        ],
+        "spot": {
+          "block": "rules"
+        }
+      }
+    ]
+  }
+}

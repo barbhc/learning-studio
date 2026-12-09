@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "id": "logarithms",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Logarithms: Counting the Multiplications",
+  "summary": "A logarithm answers \"how many times do I multiply?\". See powers, roots and logs as three ways to ask about the same three numbers.",
+  "minutes": 20,
+  "goals": [
+    "Read log₂8 = 3 as 2³ = 8",
+    "Say which of power, root or log a question needs",
+    "Say why logs turned multiplication into addition before calculators"
+  ],
+  "sources": [
+    "elwes-roots-logs",
+    "elwes-powers"
+  ],
+  "predict": [
+    {
+      "id": "p-log",
+      "prompt": "log₂8 asks: 2 to what power makes 8? The answer is:",
+      "options": [
+        "3",
+        "4",
+        "16"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-log-r",
+          "kind": "context",
+          "text": "log₂8 = 3 means exactly the same as 2³ = 8.",
+          "cite": [
+            {
+              "src": "elwes-roots-logs",
+              "at": "logs"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "Three corners of one triangle: 2³ = 8",
+        "parts": [
+          {
+            "id": "power",
+            "name": "Power",
+            "claim": {
+              "id": "sys-power",
+              "kind": "context",
+              "text": "2³ = ? is a question about powers: you know the base and the exponent.",
+              "cite": [
+                {
+                  "src": "elwes-roots-logs",
+                  "at": "triangle"
+                }
+              ]
+            }
+          },
+          {
+            "id": "root",
+            "name": "Root",
+            "claim": {
+              "id": "sys-root",
+              "kind": "context",
+              "text": "?³ = 8 is a question about roots: you know the exponent and the result.",
+              "cite": [
+                {
+                  "src": "elwes-roots-logs",
+                  "at": "triangle"
+                }
+              ]
+            }
+          },
+          {
+            "id": "log",
+            "name": "Logarithm",
+            "claim": {
+              "id": "sys-log",
+              "kind": "context",
+              "text": "2^? = 8 is a question about logarithms: you know the base and the result.",
+              "cite": [
+                {
+                  "src": "elwes-roots-logs",
+                  "at": "triangle"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "logs",
+      "block": "Claims",
+      "props": {
+        "heading": "What a logarithm is",
+        "claims": [
+          {
+            "id": "opposite",
+            "kind": "context",
+            "text": "Logarithms are \"just the opposites of powers\", the way subtraction undoes addition.",
+            "cite": [
+              {
+                "src": "elwes-roots-logs",
+                "at": "logs"
+              }
+            ]
+          },
+          {
+            "id": "count",
+            "kind": "context",
+            "text": "To find log₃9, ask how many times 3 must be multiplied by itself to make 9.",
+            "cite": [
+              {
+                "src": "elwes-roots-logs",
+                "at": "logs"
+              }
+            ]
+          },
+          {
+            "id": "roots",
+            "kind": "context",
+            "text": "A square root is squaring backward: 3 is the square root of 9. A cube box holding 64 cm³ is 4 cm wide.",
+            "cite": [
+              {
+                "src": "elwes-roots-logs",
+                "at": "roots"
+              }
+            ]
+          },
+          {
+            "id": "button",
+            "kind": "context",
+            "text": "On most calculators the button marked \"log\" means log to base 10.",
+            "cite": [
+              {
+                "src": "elwes-roots-logs",
+                "at": "calculator"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "law",
+      "block": "Claims",
+      "props": {
+        "heading": "Why logs were so useful",
+        "claims": [
+          {
+            "id": "law-c",
+            "kind": "context",
+            "text": "log(x × y) = log x + log y, for any base used throughout.",
+            "cite": [
+              {
+                "src": "elwes-roots-logs",
+                "at": "law"
+              }
+            ]
+          },
+          {
+            "id": "from-powers",
+            "kind": "context",
+            "text": "It comes from the first law of powers: multiplying powers of the same number adds their exponents.",
+            "cite": [
+              {
+                "src": "elwes-roots-logs",
+                "at": "law"
+              },
+              {
+                "src": "elwes-powers",
+                "at": "laws"
+              }
+            ]
+          },
+          {
+            "id": "tables",
+            "kind": "context",
+            "text": "Before calculators, 187 × 2012 was done by adding base-10 logs from a book of tables, 2.27184 + 3.30363 = 5.57547, and looking up the number with that log: 376,244.",
+            "cite": [
+              {
+                "src": "elwes-roots-logs",
+                "at": "tables"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "wi-double",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Money doubles every 10 years. How would a logarithm help you find when it is 8 times as big?",
+        "options": [
+          "log₂8 = 3 doublings, so 30 years",
+          "8 ÷ 2 = 4 doublings",
+          "It can't"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-double-r",
+            "kind": "reasoning",
+            "text": "8 is 2 multiplied by itself 3 times, so log₂8 = 3: three doublings of 10 years each.",
+            "cite": [],
+            "basedOn": [
+              "p-log-r",
+              "count"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-which",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "A square garden has an area of 49 square meters. Which question do you ask to find its side?",
+        "options": [
+          "A root: ?² = 49",
+          "A log: 2^? = 49",
+          "A power: 49² = ?"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-which-r",
+            "kind": "reasoning",
+            "text": "You know the exponent, 2, and the result, 49, so it is a root: 7, since 7² = 49.",
+            "cite": [],
+            "basedOn": [
+              "sys-root",
+              "roots"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "lg-rb-tables",
+      "form": "order",
+      "prompt": "Put the old log-table method for multiplying in order.",
+      "options": [
+        "Add the two logs",
+        "Look up the log of each number",
+        "Find the number whose log is the sum"
+      ],
+      "answer": [
+        1,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "tables"
+        }
+      ],
+      "spot": {
+        "block": "law"
+      }
+    },
+    {
+      "id": "lg-rb-which",
+      "form": "choice",
+      "prompt": "\"How many times must 3 be multiplied to make 81?\" is a question about:",
+      "options": [
+        "roots",
+        "logarithms",
+        "powers"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-log"
+        },
+        {
+          "see": "count"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "log"
+      }
+    },
+    {
+      "id": "lg-rb-read",
+      "form": "choice",
+      "prompt": "log₅125 = 3 means:",
+      "options": [
+        "5³ = 125",
+        "125³ = 5",
+        "3⁵ = 125"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "p-log-r"
+        }
+      ],
+      "spot": {
+        "block": "logs"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lg-q-law",
+      "form": "choice",
+      "prompt": "log₃11 + log₃2 is the same as:",
+      "options": [
+        "log₃13",
+        "log₃22",
+        "log₆13"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "law-c"
+        }
+      ],
+      "spot": {
+        "block": "law"
+      }
+    },
+    {
+      "id": "lg-q-why",
+      "form": "choice",
+      "prompt": "Why was the law of logarithms so valuable before calculators?",
+      "options": [
+        "It turned hard multiplications into easy additions",
+        "It made numbers smaller",
+        "It removed the need for decimals"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "tables"
+        }
+      ],
+      "spot": {
+        "block": "law"
+      }
+    },
+    {
+      "id": "lg-q-wi",
+      "form": "what-if",
+      "prompt": "What if money doubles every 7 years? How long to grow 16-fold?",
+      "options": [
+        "28 years: log₂16 = 4 doublings",
+        "16 × 7 = 112 years",
+        "8 years"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-double-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-double"
+      }
+    },
+    {
+      "id": "lg-q-button",
+      "form": "choice",
+      "prompt": "On a calculator, the button marked \"log\" usually gives:",
+      "options": [
+        "log to base 10",
+        "log to base 2",
+        "a square root"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "button"
+        }
+      ],
+      "spot": {
+        "block": "logs"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what log₂8 = 3 means, and how powers, roots and logs fit together.",
+    "checklist": [
+      "Did I say it means 2³ = 8?",
+      "Did I say each of the three asks for a different missing number?",
+      "Did I give the law: logs of a product add?"
+    ],
+    "keyPoints": [
+      "p-log-r",
+      "sys-log",
+      "law-c"
+    ]
+  },
+  "review": {
+    "use": [
+      "lg-rb-tables",
+      "lg-rb-which",
+      "lg-rb-read",
+      "lg-q-law",
+      "lg-q-why",
+      "lg-q-wi"
+    ],
+    "extra": [
+      {
+        "id": "lg-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what are the three questions you can ask about 2³ = 8?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-power"
+          },
+          {
+            "see": "sys-root"
+          },
+          {
+            "see": "sys-log"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

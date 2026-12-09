@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "id": "ch11-exercise",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 11: Exercise",
+  "summary": "Why fitness and strength may predict a long life better than any other measure, and how to train for the life you want at ninety.",
+  "minutes": 30,
+  "goals": [
+    "Say why VO2 max matters so much.",
+    "Explain why strength, not just muscle, protects older people.",
+    "Describe the Centenarian Decathlon."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 11,
+    "title": "Exercise"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Fitness vs smoking",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch how low fitness compares with smoking as a risk.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 11, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Gradually, then suddenly",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch how muscle and balance fall away after sixty-five.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 11, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Training backwards",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch how he plans training from tasks he wants at ninety.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 11, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "VO2 max",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "The maximum rate at which you can use oxygen, in ml per kg per minute.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 11, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Sarcopenia",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Age-related loss of muscle, which raises the risk of falls.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 11, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Centenarian Decathlon",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "The ten or so physical tasks you want to be able to do in your last decade.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 11, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, think about the three or four tasks you'd most want to manage at ninety."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Which carries a bigger risk of death: below-average fitness, or smoking?",
+      "options": [
+        "Smoking",
+        "They're about the same",
+        "Below-average fitness"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Below-average fitness: double the risk of the top quarter, against 1.4 times for smoking.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 11, part 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "What is the leading cause of accidental death from age sixty-five?",
+      "options": [
+        "Car crashes",
+        "Falls",
+        "Poisoning"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Falls, by far.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 11, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "To lift a thirty-pound grandchild at eighty, what must you lift now?",
+      "options": [
+        "Thirty pounds",
+        "Fifty to fifty-five pounds",
+        "Ten pounds"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Fifty to fifty-five pounds, because strength declines with each decade.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 11, part 4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 11 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With a friend's question, more cardio or more weights, whose long answer grew into this book.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 11, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Exercise is the most powerful longevity tool we have: aerobic fitness and strength each predict a long life better than most risk factors, so train now for the tasks you want to do in your last decade.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 11, part 1; Chapter 11, part 4"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "The most powerful longevity drug",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Exercise has more power than any other tactic to decide how you live the rest of your life.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Going from no exercise to ninety minutes a week can cut the risk of dying from any cause by 14 percent.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Cardio or weights? His answer is yes and yes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "If you adopt only one new set of habits from the book, it should be exercise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Fitness, measured as VO2 max",
+            "figure": {
+              "kind": "curves",
+              "title": "Low fitness carried more risk than smoking",
+              "x": {
+                "label": "Fitness percentile for age",
+                "min": 0,
+                "max": 100,
+                "ticks": [
+                  0,
+                  20,
+                  40,
+                  60,
+                  80,
+                  100
+                ]
+              },
+              "y": {
+                "label": "Risk of death compared with the fittest 2 percent",
+                "min": 0,
+                "max": 4.5
+              },
+              "series": [
+                {
+                  "label": "Risk of death",
+                  "line": "solid",
+                  "points": [
+                    [
+                      10,
+                      4.09
+                    ],
+                    [
+                      30,
+                      2.88
+                    ],
+                    [
+                      50,
+                      2.13
+                    ],
+                    [
+                      70,
+                      1.66
+                    ],
+                    [
+                      89,
+                      1.39
+                    ],
+                    [
+                      99,
+                      1.0
+                    ]
+                  ]
+                }
+              ],
+              "guide": {
+                "y": 1.4,
+                "label": "Smoking"
+              },
+              "notice": "Our own redrawing of the book's figure 9 (750,000 US veterans, JACC 2022), with values read from its chart.",
+              "claims": [
+                {
+                  "id": "fg1",
+                  "kind": "text",
+                  "text": "In 750,000 US veterans, the least fit had 4.09 times the risk of death of the fittest 2 percent; smoking carried 1.40.",
+                  "cite": [
+                    {
+                      "src": "attia-outlive",
+                      "at": "Chapter 11, part 2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "VO2 max, the most oxygen your body can use, may be the single most powerful marker for longevity.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "In a 2018 study of 120,000 people, below-average fitness doubled the risk of death compared with the top quarter, a bigger risk than smoking.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "The bottom quarter were nearly four times likelier to die than the top quarter.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Climbing from the bottom quarter to just below average nearly halves the risk, and there was no upper limit of benefit.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Strength, and the fall",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Low strength, not just low muscle mass, doubled the risk of death in people over fifty.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Exercise did as well as or better than several drugs at preventing death from heart disease, diabetes and stroke.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Muscle falls steeply after about sixty-five; by eighty the average person has lost about eight kilograms.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Falls are the leading cause of accidental death from age sixty-five, and 800,000 older people a year are hospitalised for one.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3e",
+                "kind": "text",
+                "text": "He sees exercise as \"prehab\": training before an injury, not therapy after it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "The Centenarian Decathlon",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "After years as a one-sport athlete, he decided to train like a decathlete, good at many things.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "List the ten or so physical tasks you want to do in your last decade, such as getting up off the floor or lifting a suitcase overhead.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Strength falls about 8 to 17 percent a decade, so lifting a thirty-pound grandchild at eighty means lifting fifty to fifty-five pounds now.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Train with a purpose, to be a strong hundred-year-old: an athlete of life.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 11, part 4"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "cardiorespiratory or aerobic fitness. This means how efficiently your body can deliver oxygen to your muscles, and how efficiently your muscles can extract that oxygen, enabling you to run (or walk) or cycle or swim long distances. It also comes into play in daily life, manifesting as physical stamina.",
+              "src": "highlights",
+              "at": "Chapter 11, highlight 1"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "It turns out that peak aerobic cardiorespiratory fitness, measured in terms of VO2 max, is perhaps the single most powerful marker for longevity. VO2 max represents the maximum rate at which a person can utilize oxygen. This is measured, naturally, while a person is exercising at essentially their upper limit of effort. (If you’ve ever had this test done, you will know just how unpleasant it is.) The more oxygen your body is able to use, the higher your VO2 max.",
+              "src": "highlights",
+              "at": "Chapter 11, highlight 2"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "The fitter I am, the more oxygen I can consume to make ATP, and the faster I can run up that hill. Eventually, I will reach the point at which I just can’t produce any more energy via oxygen-dependent pathways, and I’ll be forced to switch over to less efficient, less sustainable ways of producing power, such as those used in sprinting. The amount of oxygen that I am using at this level of effort represents my VO2 max. (And not long after that, I will “fail,” meaning I am no longer able to continue running up the hill at that pace.) VO2 max is typically expressed in terms of the volume of oxygen a person can use, per kilogram of body weight, per minute. An average forty-five-year-old man will have a VO2 max around 40 ml/kg/min, while an elite endurance athlete will likely score in the high 60s and above. An unfit person in their thirties or forties, on the other hand, might score only in the high 20s on a VO2 max test, Tags: fitness, key definition, health",
+              "src": "highlights",
+              "at": "Chapter 11, highlight 3"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "Someone in the bottom quartile of VO2 max for their age group (i.e., the least fit 25 percent) is nearly four times likelier to die than someone in the top quartile—and five times likelier to die than a person with elite-level (top 2.3 percent) VO2 max. That’s stunning. These benefits are not limited to the very fittest people either; even just climbing from the bottom 25 percent into the 25th to 50th percentile (e.g., least fit to below average) means you have cut your risk of death nearly in half, according to this study.",
+              "src": "highlights",
+              "at": "Chapter 11, highlight 4"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "exercise strengthens the heart and helps maintain the circulatory system. As we’ll see later in this chapter, it also improves the health of the mitochondria, the crucial little organelles that produce energy in our cells (among other things). That, in turn, improves our ability to metabolize both glucose and fat. Having more muscle mass and stronger muscles helps support and protect the body—and also maintains metabolic health, because those muscles consume energy efficiently.",
+              "src": "highlights",
+              "at": "Chapter 11, highlight 5"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "At a deeper biochemical level, exercise really does act like a drug. To be more precise, it prompts the body to produce its own, endogenous drug-like chemicals. When we are exercising, our muscles generate molecules known as cytokines that send signals to other parts of our bodies, helping to strengthen our immune system and stimulate the growth of new muscle and stronger bones. Endurance exercise such as running or cycling helps generate another potent molecule called brain-derived neurotrophic factor, or BDNF, that improves the health and function of the hippocampus, a part of the brain that plays an essential role in memory. Exercise helps keep the brain vasculature healthy, and it may also help preserve brain volume.",
+              "src": "highlights",
+              "at": "Chapter 11, highlight 6"
+            },
+            "beside": "m3"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch11c1",
+      "form": "choice",
+      "prompt": "What does Attia call perhaps the single most powerful marker for longevity?",
+      "options": [
+        "Body weight",
+        "VO2 max",
+        "Resting heart rate"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch11c2",
+      "form": "choice",
+      "prompt": "What did the 2018 study find about below-average fitness?",
+      "options": [
+        "It made no difference",
+        "It mattered only for smokers",
+        "It doubled the risk of death compared with the top quarter"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch11c3",
+      "form": "choice",
+      "prompt": "In older people, what mattered most for survival?",
+      "options": [
+        "Strength",
+        "Muscle mass alone",
+        "Height"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch11c4",
+      "form": "choice",
+      "prompt": "What is the Centenarian Decathlon?",
+      "options": [
+        "A race for people over a hundred",
+        "Ten sports to try this year",
+        "Your list of physical tasks you want to do in your last decade"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch11rc1",
+      "form": "recall",
+      "prompt": "Why does Attia think of exercise as prehab?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s3c"
+        },
+        {
+          "see": "s3d"
+        },
+        {
+          "see": "s3e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch11rc2",
+      "form": "recall",
+      "prompt": "How does he work out what you need to lift now?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch11t1",
+      "form": "choice",
+      "prompt": "You're in the bottom quarter for fitness. What gain does the chapter say is worth most?",
+      "options": [
+        "Moving up to just below average",
+        "Reaching elite level",
+        "None, it's genetic"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch11t2",
+      "form": "choice",
+      "prompt": "You want to carry your own suitcase onto planes at eighty-five. How would Attia train?",
+      "options": [
+        "Lift lighter weights to avoid injury",
+        "Lift well above a suitcase's weight now, because strength declines",
+        "Walk more instead"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4c"
+        },
+        {
+          "see": "s4d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch11t3",
+      "form": "choice",
+      "prompt": "A friend says cardio is enough. What would Attia reply?",
+      "options": [
+        "Both: fitness and strength each protect you",
+        "Agreed, cardio is all you need",
+        "Strength only"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s1c"
+        },
+        {
+          "see": "s3a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia rank exercise above every other longevity tactic?",
+    "checklist": [
+      "Fitness predicts death more strongly than smoking",
+      "Strength keeps older people independent and off the floor"
+    ],
+    "keyPoints": [
+      "s2b",
+      "s3a",
+      "s3d"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch11c1",
+      "ch11c2",
+      "ch11c3",
+      "ch11c4",
+      "ch11t1",
+      "ch11t2",
+      "ch11t3"
+    ],
+    "extra": []
+  }
+}

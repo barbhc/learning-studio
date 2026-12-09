@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "percent-change",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "skill",
+  "title": "Percent Change, Up and Down",
+  "summary": "Measure every change against where you started, and see why a big percent change can still be a small thing.",
+  "minutes": 20,
+  "goals": [
+    "Work out a percent increase or decrease",
+    "Always measure against the old number",
+    "Read a \"400% increase\" headline with care"
+  ],
+  "sources": [
+    "elwes-percentages",
+    "openstax-62"
+  ],
+  "predict": [
+    {
+      "id": "p-street",
+      "prompt": "A street goes from 200 residents to 250. What is the percent increase?",
+      "options": [
+        "20%",
+        "25%",
+        "50%"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-street-r",
+          "kind": "context",
+          "text": "The increase is 50 people, and 50 is one quarter of the starting 200: a 25% increase.",
+          "cite": [
+            {
+              "src": "elwes-percentages",
+              "at": "change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-400",
+      "prompt": "A headline says cases of a disease are \"up 400%\". What does that tell you about how common it is?",
+      "options": [
+        "It is spreading widely",
+        "Nothing on its own: it could be 1 case going to 5",
+        "It affects 4 in 100 people"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-400-r",
+          "kind": "context",
+          "text": "\"Up 400%\" may mean one case last month and five this month, within the usual variation.",
+          "cite": [
+            {
+              "src": "elwes-percentages",
+              "at": "warning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: a percent increase",
+        "drill": "pct-up",
+        "a": 200,
+        "b": 250,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: the change is 50, 50 times 100 is 5000, and 5000 divided by 200 is 25.",
+          "cite": [],
+          "basedOn": [
+            "rule"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "block": "Claims",
+      "props": {
+        "heading": "The rule",
+        "claims": [
+          {
+            "id": "rule",
+            "kind": "context",
+            "text": "\"Percentage increase or decrease is the difference between the old and new numbers, as a percentage of the old number.\"",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "change"
+              }
+            ]
+          },
+          {
+            "id": "start",
+            "kind": "context",
+            "text": "The increase is always gauged against the starting value: 250 against 200, not 200 against 250.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "change"
+              }
+            ]
+          },
+          {
+            "id": "words",
+            "kind": "context",
+            "text": "Sales signs and news reports are full of percent decreases (25% off) and increases (20% more).",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "discount"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "care",
+      "block": "Claims",
+      "props": {
+        "heading": "Handle with care",
+        "claims": [
+          {
+            "id": "warn",
+            "kind": "context",
+            "text": "\"Percentage increases and decreases provide no information whatsoever about how widespread a phenomenon is!\"",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "warning"
+              }
+            ]
+          },
+          {
+            "id": "same",
+            "kind": "context",
+            "text": "An increase of 1,000 cases could be 200% (from 500 to 1,500) or 0.1% (from 1,000,000 to 1,001,000).",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "warning"
+              }
+            ]
+          },
+          {
+            "id": "figures",
+            "kind": "context",
+            "text": "Statisticians often complain about the overuse of percent increase; reporting the actual figures is more informative.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "warning"
+              }
+            ]
+          },
+          {
+            "id": "stack",
+            "kind": "context",
+            "text": "Two discounts are rarely added: a 15% coupon on a 20% sale is applied to the price left after the first discount.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "two-discounts"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why-down",
+            "kind": "reasoning",
+            "text": "Down then up is not a round trip: 100 down 50% is 50, and 50 up 50% is only 75, because the second change is measured against the smaller number.",
+            "cite": [],
+            "basedOn": [
+              "start"
+            ]
+          },
+          {
+            "id": "why-stack",
+            "kind": "reasoning",
+            "text": "So 15% off and then 20% off leaves 85% of 80%, which is 68% of the price: 32% off, not 35%.",
+            "cite": [],
+            "basedOn": [
+              "stack"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "pct-up",
+            "name": "Percent increase",
+            "note": "Change ÷ old number × 100."
+          },
+          {
+            "drill": "pct-down",
+            "name": "Percent decrease",
+            "note": "Same rule, the change is a drop."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "ch-rb-1",
+      "form": "exercise",
+      "drill": "pct-up",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "rule"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ch-rb-2",
+      "form": "exercise",
+      "drill": "pct-down",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "rule"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ch-rb-3",
+      "form": "exercise",
+      "drill": "pct-up",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "start"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch-q-1",
+      "form": "choice",
+      "prompt": "A price falls 50%, then rises 50%. Compared with where it started it is:",
+      "options": [
+        "the same",
+        "lower",
+        "higher"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "why-down"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "ch-q-2",
+      "form": "choice",
+      "prompt": "Cases rose from 1,000,000 to 1,001,000. The percent increase is:",
+      "options": [
+        "1,000%",
+        "0.1%",
+        "10%"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "same"
+        }
+      ],
+      "spot": {
+        "block": "care"
+      }
+    },
+    {
+      "id": "ch-q-3",
+      "form": "choice",
+      "prompt": "You have a 15% coupon on an item already 20% off. In total you save:",
+      "options": [
+        "35%",
+        "32%",
+        "300%"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "why-stack"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "ch-q-4",
+      "form": "choice",
+      "prompt": "What should you ask when you read \"up 400%\"?",
+      "options": [
+        "Up from how many, to how many?",
+        "What is 400 divided by 100?",
+        "Nothing; it is clearly serious"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "warn"
+        },
+        {
+          "see": "figures"
+        }
+      ],
+      "spot": {
+        "block": "care"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why a price that drops 50% and then rises 50% ends up lower than it started.",
+    "checklist": [
+      "Did I say each change is measured against the number it starts from?",
+      "Did I give numbers, such as 100 to 50 to 75?",
+      "Did I say the rise is 50% of a smaller number?"
+    ],
+    "keyPoints": [
+      "rule",
+      "start",
+      "why-down"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch-rb-1",
+      "ch-rb-2",
+      "ch-rb-3",
+      "ch-q-1",
+      "ch-q-2",
+      "ch-q-4"
+    ],
+    "extra": [
+      {
+        "id": "ch-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what does a percent change tell you, and what doesn't it?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "rule"
+          },
+          {
+            "see": "warn"
+          }
+        ],
+        "spot": {
+          "block": "care"
+        }
+      }
+    ]
+  }
+}

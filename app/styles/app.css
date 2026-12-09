@@ -147,7 +147,7 @@ input[type="number"] { width: 7em; }
 /* Story blocks (phase 3) */
 .path-strip { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 3; background: var(--surface); border-bottom: 1px solid var(--line); padding: 8px 0; display: flex; flex-direction: column; gap: 6px; }
 .path-stops { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; overflow-x: auto; }
-.path-stop { display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; min-height: var(--target); padding: 6px 12px; border: 1px solid var(--line); border-radius: var(--radius-pill); font-size: var(--t-small); }
+.path-stop { flex: none; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; min-height: var(--target); padding: 6px 12px; border: 1px solid var(--line); border-radius: var(--radius-pill); font-size: var(--t-small); }
 .path-stop .n { font-family: var(--font-mono); font-size: var(--t-micro); }
 .path-stop.done { background: var(--tint); }
 .path-stop.here { border-color: var(--accent-fill); background: var(--accent-fill); color: var(--on-fill); font-weight: 600; }
@@ -180,6 +180,17 @@ input[type="number"] { width: 7em; }
 .draw .solid { fill: var(--gold); }
 .draw .ground { stroke: var(--good); stroke-width: 4; }
 .draw .trench { fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 5 4; }
+/* geometry drawings: edges, guide lines, and matched angles or areas in two colours */
+.draw .edge { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.draw .guide { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 6 5; fill: none; }
+.draw .mark-a { fill: var(--gold); stroke: none; }
+.draw .mark-b { fill: var(--water); stroke: none; }
+.draw .mark-c { fill: var(--good); stroke: none; }
+.draw .fill-a { fill: var(--gold); fill-opacity: 0.35; stroke: var(--ink); stroke-width: 2; }
+.draw .fill-b { fill: var(--water); fill-opacity: 0.35; stroke: var(--ink); stroke-width: 2; }
+.draw .line-a { fill: none; stroke: var(--gold); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.draw .line-b { fill: none; stroke: var(--water); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.draw .fill-c { fill: var(--good); fill-opacity: 0.35; stroke: var(--ink); stroke-width: 2; }
 .tone-ok { border-left-color: var(--good); }
 .tone-warn { border-left-color: var(--bad); }
 p.tone-ok { color: var(--good); }

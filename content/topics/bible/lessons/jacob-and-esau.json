@@ -1,0 +1,1278 @@
+{
+  "schemaVersion": 1,
+  "id": "jacob-and-esau",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Jacob and Esau",
+  "summary": "Read the twins' story in Genesis 25 and 27: a birthright sold for stew and a blessing stolen in disguise. Then weigh whether Jacob is in the wrong, and follow the trickster as he is tricked in turn.",
+  "minutes": 30,
+  "goals": [
+    "Retell the six beats of the twins' story in order",
+    "Explain how Jacob gets both the birthright and the blessing",
+    "Lay out named views on whether Jacob's deception is wrong"
+  ],
+  "sources": [
+    "web-jacob",
+    "brit-jacob",
+    "yale-ot-6",
+    "brit-gen",
+    "bp-gen2"
+  ],
+  "predict": [
+    {
+      "id": "p-price",
+      "prompt": "What does Esau get in exchange for his birthright?",
+      "options": [
+        "Land",
+        "A flock of sheep",
+        "Bread and lentil stew",
+        "His father's blessing"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-price-r",
+          "kind": "text",
+          "text": "\"Jacob gave Esau bread and stew of lentils. He ate and drank, rose up, and went his way. So Esau despised his birthright.\"",
+          "cite": [
+            {
+              "src": "web-jacob",
+              "at": "25:34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-who",
+      "prompt": "Whose idea is it to trick Isaac into blessing Jacob?",
+      "options": [
+        "Jacob's",
+        "Rebekah's",
+        "Esau's",
+        "Laban's"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-who-r",
+          "kind": "text",
+          "text": "Rebekah overhears Isaac and tells Jacob, \"obey my voice according to that which I command you.\" When Jacob fears a curse, she says, \"Let your curse be on me, my son.\"",
+          "cite": [
+            {
+              "src": "web-jacob",
+              "at": "27:5; 27:8; 27:13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Jacob is Abraham's grandson, the son of Isaac and Rebekah, and the traditional ancestor of the Twelve Tribes of Israel.",
+            "cite": [
+              {
+                "src": "brit-jacob",
+                "at": "who"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Hayes calls Jacob the most complex of the patriarchs and the classic trickster of folklore.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "trickster"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-jacob",
+        "textLabel": "World English Bible, Genesis 25:19 to 34 and 27:1 to 45",
+        "beats": [
+          {
+            "id": "twins",
+            "name": "Twins",
+            "range": "25:19 to 25:26",
+            "verses": [
+              {
+                "at": "25:19",
+                "text": "25:19 This is the history of the generations of Isaac, Abraham’s son. Abraham became the father of Isaac."
+              },
+              {
+                "at": "25:20",
+                "text": "25:20 Isaac was forty years old when he took Rebekah, the daughter of Bethuel the Syrian of Paddan Aram, the sister of Laban the Syrian, to be his wife."
+              },
+              {
+                "at": "25:21",
+                "text": "25:21 Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him, and Rebekah his wife conceived."
+              },
+              {
+                "at": "25:22",
+                "text": "25:22 The children struggled together within her. She said, “If it is so, why do I live?” She went to inquire of Yahweh."
+              },
+              {
+                "at": "25:23",
+                "text": "25:23 Yahweh said to her, “Two nations are in your womb. Two peoples will be separated from your body. The one people will be stronger than the other people. The elder will serve the younger.”"
+              },
+              {
+                "at": "25:24",
+                "text": "25:24 When her days to be delivered were fulfilled, behold, there were twins in her womb."
+              },
+              {
+                "at": "25:25",
+                "text": "25:25 The first came out red all over, like a hairy garment. They named him Esau."
+              },
+              {
+                "at": "25:26",
+                "text": "25:26 After that, his brother came out, and his hand had hold on Esau’s heel. He was named Jacob. Isaac was sixty years old when she bore them."
+              }
+            ],
+            "summary": {
+              "id": "beat-twins",
+              "kind": "text",
+              "text": "Rebekah is barren until Isaac prays. Her twins struggle inside her, and Yahweh tells her, \"The elder will serve the younger.\" Esau is born red and hairy; Jacob comes out holding his heel.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "25:21; 25:22; 25:23; 25:25; 25:26"
+                }
+              ]
+            }
+          },
+          {
+            "id": "stew",
+            "name": "The stew",
+            "range": "25:27 to 25:34",
+            "verses": [
+              {
+                "at": "25:27",
+                "text": "25:27 The boys grew. Esau was a skillful hunter, a man of the field. Jacob was a quiet man, living in tents."
+              },
+              {
+                "at": "25:28",
+                "text": "25:28 Now Isaac loved Esau, because he ate his venison. Rebekah loved Jacob."
+              },
+              {
+                "at": "25:29",
+                "text": "25:29 Jacob boiled stew. Esau came in from the field, and he was famished."
+              },
+              {
+                "at": "25:30",
+                "text": "25:30 Esau said to Jacob, “Please feed me with that same red stew, for I am famished.” Therefore his name was called Edom."
+              },
+              {
+                "at": "25:31",
+                "text": "25:31 Jacob said, “First, sell me your birthright.”"
+              },
+              {
+                "at": "25:32",
+                "text": "25:32 Esau said, “Behold, I am about to die. What good is the birthright to me?”"
+              },
+              {
+                "at": "25:33",
+                "text": "25:33 Jacob said, “Swear to me first.” He swore to him. He sold his birthright to Jacob."
+              },
+              {
+                "at": "25:34",
+                "text": "25:34 Jacob gave Esau bread and stew of lentils. He ate and drank, rose up, and went his way. So Esau despised his birthright."
+              }
+            ],
+            "summary": {
+              "id": "beat-stew",
+              "kind": "text",
+              "text": "Esau is a hunter, loved by Isaac; Jacob is a quiet man, loved by Rebekah. Famished, Esau swears away his birthright for bread and lentil stew.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "25:27; 25:28; 25:30; 25:33; 25:34"
+                }
+              ]
+            }
+          },
+          {
+            "id": "plan",
+            "name": "Rebekah's plan",
+            "range": "27:1 to 27:17",
+            "verses": [
+              {
+                "at": "27:1",
+                "text": "27:1 When Isaac was old, and his eyes were dim, so that he could not see, he called Esau his elder son, and said to him, “My son?” He said to him, “Here I am.”"
+              },
+              {
+                "at": "27:2",
+                "text": "27:2 He said, “See now, I am old. I don’t know the day of my death."
+              },
+              {
+                "at": "27:3",
+                "text": "27:3 Now therefore, please take your weapons, your quiver and your bow, and go out to the field, and take me venison."
+              },
+              {
+                "at": "27:4",
+                "text": "27:4 Make me savory food, such as I love, and bring it to me, that I may eat, and that my soul may bless you before I die.”"
+              },
+              {
+                "at": "27:5",
+                "text": "27:5 Rebekah heard when Isaac spoke to Esau his son. Esau went to the field to hunt for venison, and to bring it."
+              },
+              {
+                "at": "27:6",
+                "text": "27:6 Rebekah spoke to Jacob her son, saying, “Behold, I heard your father speak to Esau your brother, saying,"
+              },
+              {
+                "at": "27:7",
+                "text": "27:7 ‘Bring me venison, and make me savory food, that I may eat, and bless you before Yahweh before my death.’"
+              },
+              {
+                "at": "27:8",
+                "text": "27:8 Now therefore, my son, obey my voice according to that which I command you."
+              },
+              {
+                "at": "27:9",
+                "text": "27:9 Go now to the flock and get me two good young goats from there. I will make them savory food for your father, such as he loves."
+              },
+              {
+                "at": "27:10",
+                "text": "27:10 You shall bring it to your father, that he may eat, so that he may bless you before his death.”"
+              },
+              {
+                "at": "27:11",
+                "text": "27:11 Jacob said to Rebekah his mother, “Behold, Esau my brother is a hairy man, and I am a smooth man."
+              },
+              {
+                "at": "27:12",
+                "text": "27:12 What if my father touches me? I will seem to him as a deceiver, and I would bring a curse on myself, and not a blessing.”"
+              },
+              {
+                "at": "27:13",
+                "text": "27:13 His mother said to him, “Let your curse be on me, my son. Only obey my voice, and go get them for me.”"
+              },
+              {
+                "at": "27:14",
+                "text": "27:14 He went, and got them, and brought them to his mother. His mother made savory food, such as his father loved."
+              },
+              {
+                "at": "27:15",
+                "text": "27:15 Rebekah took the good clothes of Esau, her elder son, which were with her in the house, and put them on Jacob, her younger son."
+              },
+              {
+                "at": "27:16",
+                "text": "27:16 She put the skins of the young goats on his hands, and on the smooth of his neck."
+              },
+              {
+                "at": "27:17",
+                "text": "27:17 She gave the savory food and the bread, which she had prepared, into the hand of her son Jacob."
+              }
+            ],
+            "summary": {
+              "id": "beat-plan",
+              "kind": "text",
+              "text": "Old and nearly blind, Isaac asks Esau for venison so he can bless him. Rebekah overhears, cooks two young goats, and dresses Jacob in Esau's clothes with goatskins on his hands and neck.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "27:1; 27:4; 27:5; 27:9; 27:15; 27:16"
+                }
+              ]
+            }
+          },
+          {
+            "id": "blessing",
+            "name": "The stolen blessing",
+            "range": "27:18 to 27:29",
+            "verses": [
+              {
+                "at": "27:18",
+                "text": "27:18 He came to his father, and said, “My father?” He said, “Here I am. Who are you, my son?”"
+              },
+              {
+                "at": "27:19",
+                "text": "27:19 Jacob said to his father, “I am Esau your firstborn. I have done what you asked me to do. Please arise, sit and eat of my venison, that your soul may bless me.”"
+              },
+              {
+                "at": "27:20",
+                "text": "27:20 Isaac said to his son, “How is it that you have found it so quickly, my son?” He said, “Because Yahweh your God gave me success.”"
+              },
+              {
+                "at": "27:21",
+                "text": "27:21 Isaac said to Jacob, “Please come near, that I may feel you, my son, whether you are really my son Esau or not.”"
+              },
+              {
+                "at": "27:22",
+                "text": "27:22 Jacob went near to Isaac his father. He felt him, and said, “The voice is Jacob’s voice, but the hands are the hands of Esau.”"
+              },
+              {
+                "at": "27:23",
+                "text": "27:23 He didn’t recognize him, because his hands were hairy, like his brother, Esau’s hands. So he blessed him."
+              },
+              {
+                "at": "27:24",
+                "text": "27:24 He said, “Are you really my son Esau?” He said, “I am.”"
+              },
+              {
+                "at": "27:25",
+                "text": "27:25 He said, “Bring it near to me, and I will eat of my son’s venison, that my soul may bless you.” He brought it near to him, and he ate. He brought him wine, and he drank."
+              },
+              {
+                "at": "27:26",
+                "text": "27:26 His father Isaac said to him, “Come near now, and kiss me, my son.”"
+              },
+              {
+                "at": "27:27",
+                "text": "27:27 He came near, and kissed him. He smelled the smell of his clothing, and blessed him, and said, “Behold, the smell of my son is as the smell of a field which Yahweh has blessed."
+              },
+              {
+                "at": "27:28",
+                "text": "27:28 God give you of the dew of the sky, of the fatness of the earth, and plenty of grain and new wine."
+              },
+              {
+                "at": "27:29",
+                "text": "27:29 Let peoples serve you, and nations bow down to you. Be lord over your brothers. Let your mother’s sons bow down to you. Cursed be everyone who curses you. Blessed be everyone who blesses you.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-blessing",
+              "kind": "text",
+              "text": "Jacob says, \"I am Esau your firstborn.\" Isaac feels him, says the voice is Jacob's but the hands are Esau's, and blesses him as lord over his brothers.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "27:19; 27:22; 27:23; 27:29"
+                }
+              ]
+            }
+          },
+          {
+            "id": "cry",
+            "name": "Esau's cry",
+            "range": "27:30 to 27:40",
+            "verses": [
+              {
+                "at": "27:30",
+                "text": "27:30 As soon as Isaac had finished blessing Jacob, and Jacob had just gone out from the presence of Isaac his father, Esau his brother came in from his hunting."
+              },
+              {
+                "at": "27:31",
+                "text": "27:31 He also made savory food, and brought it to his father. He said to his father, “Let my father arise, and eat of his son’s venison, that your soul may bless me.”"
+              },
+              {
+                "at": "27:32",
+                "text": "27:32 Isaac his father said to him, “Who are you?” He said, “I am your son, your firstborn, Esau.”"
+              },
+              {
+                "at": "27:33",
+                "text": "27:33 Isaac trembled violently, and said, “Who, then, is he who has taken venison, and brought it me, and I have eaten of all before you came, and have blessed him? Yes, he will be blessed.”"
+              },
+              {
+                "at": "27:34",
+                "text": "27:34 When Esau heard the words of his father, he cried with an exceeding great and bitter cry, and said to his father, “Bless me, even me also, my father.”"
+              },
+              {
+                "at": "27:35",
+                "text": "27:35 He said, “Your brother came with deceit, and has taken away your blessing.”"
+              },
+              {
+                "at": "27:36",
+                "text": "27:36 He said, “Isn’t he rightly named Jacob? For he has supplanted me these two times. He took away my birthright. See, now he has taken away my blessing.” He said, “Haven’t you reserved a blessing for me?”"
+              },
+              {
+                "at": "27:37",
+                "text": "27:37 Isaac answered Esau, “Behold, I have made him your lord, and all his brothers I have given to him for servants. I have sustained him with grain and new wine. What then will I do for you, my son?”"
+              },
+              {
+                "at": "27:38",
+                "text": "27:38 Esau said to his father, “Have you but one blessing, my father? Bless me, even me also, my father.” Esau lifted up his voice, and wept."
+              },
+              {
+                "at": "27:39",
+                "text": "27:39 Isaac his father answered him, “Behold, of the fatness of the earth will be your dwelling, and of the dew of the sky from above."
+              },
+              {
+                "at": "27:40",
+                "text": "27:40 By your sword will you live, and you will serve your brother. It will happen, when you will break loose, that you shall shake his yoke from off your neck.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-cry",
+              "kind": "text",
+              "text": "Esau comes in from hunting. Isaac trembles, and Esau cries out, \"Have you but one blessing, my father?\" He is told he will serve his brother, until one day he breaks the yoke.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "27:30; 27:33; 27:34; 27:38; 27:40"
+                }
+              ]
+            }
+          },
+          {
+            "id": "flight",
+            "name": "Flight",
+            "range": "27:41 to 27:45",
+            "verses": [
+              {
+                "at": "27:41",
+                "text": "27:41 Esau hated Jacob because of the blessing with which his father blessed him. Esau said in his heart, “The days of mourning for my father are at hand. Then I will kill my brother Jacob.”"
+              },
+              {
+                "at": "27:42",
+                "text": "27:42 The words of Esau, her elder son, were told to Rebekah. She sent and called Jacob, her younger son, and said to him, “Behold, your brother Esau comforts himself about you by planning to kill you."
+              },
+              {
+                "at": "27:43",
+                "text": "27:43 Now therefore, my son, obey my voice. Arise, flee to Laban, my brother, in Haran."
+              },
+              {
+                "at": "27:44",
+                "text": "27:44 Stay with him a few days, until your brother’s fury turns away;"
+              },
+              {
+                "at": "27:45",
+                "text": "27:45 until your brother’s anger turn away from you, and he forgets what you have done to him. Then I will send, and get you from there. Why should I be bereaved of you both in one day?”"
+              }
+            ],
+            "summary": {
+              "id": "beat-flight",
+              "kind": "text",
+              "text": "Esau plans to kill Jacob once their father has died, so Rebekah sends Jacob to her brother Laban in Haran.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "27:41; 27:43"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Isaac",
+            "role": "The father",
+            "claim": {
+              "id": "cast-isaac",
+              "kind": "text",
+              "text": "Abraham's son. He loves Esau \"because he ate his venison\", and is old and nearly blind when he gives the blessing.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "25:19; 25:28; 27:1"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Rebekah",
+            "role": "The mother",
+            "claim": {
+              "id": "cast-rebekah",
+              "kind": "text",
+              "text": "Sister of Laban. She loves Jacob, plans the deception, and sends him away to save him.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "25:20; 25:28; 27:8; 27:43"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Esau",
+            "role": "The elder twin",
+            "claim": {
+              "id": "cast-esau",
+              "kind": "text",
+              "text": "Red and hairy at birth, a skilful hunter, \"a man of the field\". His other name, Edom, comes from the red stew.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "25:25; 25:27; 25:30"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Jacob",
+            "role": "The younger twin",
+            "claim": {
+              "id": "cast-jacob",
+              "kind": "text",
+              "text": "Born holding Esau's heel; \"a quiet man, living in tents.\"",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "25:26; 25:27"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Laban",
+            "role": "Rebekah's brother",
+            "claim": {
+              "id": "cast-laban",
+              "kind": "text",
+              "text": "Lives in Haran. Jacob flees to him.",
+              "cite": [
+                {
+                  "src": "web-jacob",
+                  "at": "25:20; 27:43"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "words",
+      "block": "Compare",
+      "props": {
+        "heading": "What God said, and what Isaac said",
+        "a": {
+          "label": "Genesis 25:23",
+          "quote": {
+            "text": "Yahweh said to her, “Two nations are in your womb. Two peoples will be separated from your body. The one people will be stronger than the other people. The elder will serve the younger.”",
+            "src": "web-jacob",
+            "at": "25:23"
+          }
+        },
+        "b": {
+          "label": "Genesis 27:29",
+          "quote": {
+            "text": "Let peoples serve you, and nations bow down to you. Be lord over your brothers. Let your mother’s sons bow down to you. Cursed be everyone who curses you. Blessed be everyone who blesses you.”",
+            "src": "web-jacob",
+            "at": "27:29"
+          }
+        },
+        "claims": [
+          {
+            "id": "words-1",
+            "kind": "text",
+            "text": "Before the twins are born Yahweh tells Rebekah that the elder will serve the younger. Isaac, blessing the son he thinks is Esau, says, \"Be lord over your brothers.\"",
+            "cite": [
+              {
+                "src": "web-jacob",
+                "at": "25:23; 27:29"
+              }
+            ]
+          },
+          {
+            "id": "words-2",
+            "kind": "context",
+            "text": "Scholars reading the story in its ancient setting suggest it explains Israel's relationship with Edom, the people said to come from Esau, which David made subject to Israel.",
+            "cite": [
+              {
+                "src": "brit-jacob",
+                "at": "edom"
+              }
+            ]
+          },
+          {
+            "id": "words-3",
+            "kind": "context",
+            "text": "Hayes notes that Israel and Edom were long-time enemies.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "twins"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "names",
+      "block": "Claims",
+      "props": {
+        "heading": "Names that tell the story",
+        "claims": [
+          {
+            "id": "names-1",
+            "kind": "context",
+            "text": "The name Jacob means both \"holding the heel\" and \"supplants\".",
+            "cite": [
+              {
+                "src": "brit-jacob",
+                "at": "name"
+              }
+            ]
+          },
+          {
+            "id": "names-2",
+            "kind": "text",
+            "text": "Esau says it himself: \"Isn't he rightly named Jacob? For he has supplanted me these two times.\"",
+            "cite": [
+              {
+                "src": "web-jacob",
+                "at": "27:36"
+              }
+            ]
+          },
+          {
+            "id": "names-3",
+            "kind": "context",
+            "text": "Later, after wrestling all night at the river Jabbok, Jacob is renamed Israel, \"he who has striven with God\".",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "jabbok; names"
+              },
+              {
+                "src": "brit-jacob",
+                "at": "wrestling"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "right",
+      "block": "Debate",
+      "props": {
+        "heading": "Is Jacob in the wrong?",
+        "a": {
+          "label": "Genesis 27:19",
+          "quote": {
+            "text": "Jacob said to his father, “I am Esau your firstborn. I have done what you asked me to do. Please arise, sit and eat of my venison, that your soul may bless me.”",
+            "src": "web-jacob",
+            "at": "27:19"
+          }
+        },
+        "b": {
+          "label": "Genesis 27:35",
+          "quote": {
+            "text": "He said, “Your brother came with deceit, and has taken away your blessing.”",
+            "src": "web-jacob",
+            "at": "27:35"
+          }
+        },
+        "question": "Is Jacob's deception wrong?",
+        "options": [
+          "Yes, even if God had chosen him",
+          "No: he is taking part in God's plan",
+          "The story itself pays him back",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "right-sarna",
+            "kind": "debated",
+            "text": "Because Jacob was chosen before birth, the trickery was not needed. That makes Rebekah's and Jacob's methods \"morally dubious\", and paints the young Jacob as grasping.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "predetermined"
+              }
+            ],
+            "side": "Nahum Sarna"
+          },
+          {
+            "id": "right-augustine",
+            "kind": "debated",
+            "text": "Jacob \"is not lying\": he is taking part in a divine mystery that God foretold to Rebekah.",
+            "cite": [
+              {
+                "src": "brit-jacob",
+                "at": "augustine"
+              }
+            ],
+            "side": "Augustine and Thomas Aquinas"
+          },
+          {
+            "id": "right-brettler",
+            "kind": "debated",
+            "text": "The Jacob stories are a morality tale whose message is \"trick and you shall be tricked\".",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "trickster"
+              }
+            ],
+            "side": "Marc Brettler"
+          },
+          {
+            "id": "right-note",
+            "kind": "context",
+            "text": "Britannica says the stories assume that all things happen by divine design, and that many readers are still troubled by Jacob's scheming.",
+            "cite": [
+              {
+                "src": "brit-jacob",
+                "at": "divine-design; troubled"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tricked",
+      "block": "Sequence",
+      "props": {
+        "heading": "The trickster tricked",
+        "intro": "Read down each column. Then look across: the same trick comes back.",
+        "columns": [
+          {
+            "label": "Jacob tricks",
+            "steps": [
+              {
+                "id": "tr-birthright",
+                "kind": "text",
+                "text": "He buys Esau's birthright while Esau is famished.",
+                "cite": [
+                  {
+                    "src": "web-jacob",
+                    "at": "25:29; 25:31; 25:33"
+                  }
+                ]
+              },
+              {
+                "id": "tr-blessing",
+                "kind": "text",
+                "text": "Disguised as his elder brother, he takes the blessing from his blind father.",
+                "cite": [
+                  {
+                    "src": "web-jacob",
+                    "at": "27:15; 27:19; 27:23"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Jacob is tricked (later in Genesis)",
+            "steps": [
+              {
+                "id": "tr-leah",
+                "kind": "context",
+                "text": "His uncle Laban gives him the elder daughter, Leah, in place of Rachel, the younger, after seven years of work.",
+                "cite": [
+                  {
+                    "src": "yale-ot-6",
+                    "at": "laban"
+                  },
+                  {
+                    "src": "brit-jacob",
+                    "at": "laban"
+                  }
+                ]
+              },
+              {
+                "id": "tr-laban-reply",
+                "kind": "context",
+                "text": "Laban says the younger may not be married before the elder, which Britannica calls \"a subtle counterargument\" to Jacob's own usurpation.",
+                "cite": [
+                  {
+                    "src": "brit-jacob",
+                    "at": "laban"
+                  }
+                ]
+              },
+              {
+                "id": "tr-sons",
+                "kind": "context",
+                "text": "Later his own sons deceive him too.",
+                "cite": [
+                  {
+                    "src": "yale-ot-6",
+                    "at": "trickster"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pattern",
+      "block": "Claims",
+      "props": {
+        "heading": "A pattern: the younger son wins",
+        "claims": [
+          {
+            "id": "pat-1",
+            "kind": "context",
+            "text": "Genesis and later books often turn the preference for the eldest son upside down: Cain and Abel, Isaac and Ishmael, Joseph and his brothers, David and his brothers, Solomon and Adonijah.",
+            "cite": [
+              {
+                "src": "brit-jacob",
+                "at": "firstborn-reversed"
+              }
+            ]
+          },
+          {
+            "id": "pat-2",
+            "kind": "context",
+            "text": "Readers explain the pattern differently: God's plan overriding human custom, God siding with the underdog, or a trickster's comedy that upends expectations.",
+            "cite": [
+              {
+                "src": "brit-jacob",
+                "at": "firstborn-reversed"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dates",
+      "block": "Timeline",
+      "props": {
+        "heading": "When the story may have mattered",
+        "from": -1100,
+        "to": -300,
+        "rows": [
+          {
+            "from": -1020,
+            "to": -922,
+            "claim": {
+              "id": "tl-david",
+              "kind": "context",
+              "text": "David's time, about 1020 to 922 BCE, when he made Edom subject to Israel.",
+              "cite": [
+                {
+                  "src": "brit-jacob",
+                  "at": "edom"
+                }
+              ]
+            }
+          },
+          {
+            "from": -1000,
+            "to": -901,
+            "claim": {
+              "id": "tl-j",
+              "kind": "context",
+              "text": "The Yahwist strand of Genesis: perhaps as early as 950 BCE.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          },
+          {
+            "from": -500,
+            "to": -401,
+            "claim": {
+              "id": "tl-p",
+              "kind": "context",
+              "text": "The Priestly strand of Genesis: usually dated to the 5th century BCE.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          }
+        ],
+        "claims": [
+          {
+            "id": "tl-hayes",
+            "kind": "context",
+            "text": "Hayes reads the patriarchal stories as literature rather than history, with truths that are \"social, political, ethical, existential\".",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "genre"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-gen2",
+        "title": "BibleProject: Genesis 12-50",
+        "length": "8:07",
+        "what": "An overview of the rest of Genesis, from Abraham to Joseph."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "jac-rb-beats",
+      "form": "order",
+      "prompt": "Put the six beats in order.",
+      "options": [
+        "Esau's cry",
+        "Twins",
+        "Flight",
+        "The stew",
+        "The stolen blessing",
+        "Rebekah's plan"
+      ],
+      "answer": [
+        1,
+        3,
+        5,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-twins"
+        },
+        {
+          "see": "beat-stew"
+        },
+        {
+          "see": "beat-plan"
+        },
+        {
+          "see": "beat-blessing"
+        },
+        {
+          "see": "beat-cry"
+        },
+        {
+          "see": "beat-flight"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "jac-rb-heel",
+      "form": "choice",
+      "prompt": "What is Jacob holding when he is born?",
+      "options": [
+        "Esau's hand",
+        "Esau's heel",
+        "A red thread",
+        "Nothing"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-heel-r",
+          "kind": "text",
+          "text": "\"His brother came out, and his hand had hold on Esau's heel. He was named Jacob.\"",
+          "cite": [
+            {
+              "src": "web-jacob",
+              "at": "25:26"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "twins"
+      }
+    },
+    {
+      "id": "jac-rb-skins",
+      "form": "choice",
+      "prompt": "How does Rebekah make Jacob feel like Esau to the touch?",
+      "options": [
+        "She rubs him with oil",
+        "She puts goatskins on his hands and neck",
+        "She gives him Esau's bow",
+        "She covers his face"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-skins-r",
+          "kind": "text",
+          "text": "\"She put the skins of the young goats on his hands, and on the smooth of his neck.\"",
+          "cite": [
+            {
+              "src": "web-jacob",
+              "at": "27:16"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "plan"
+      }
+    },
+    {
+      "id": "jac-rb-voice",
+      "form": "choice",
+      "prompt": "Feeling Jacob's hands, what does Isaac say?",
+      "options": [
+        "\"You smell of the field\"",
+        "\"The voice is Jacob's voice, but the hands are the hands of Esau\"",
+        "\"You are not my son\"",
+        "\"Bring me wine\""
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-voice-r",
+          "kind": "text",
+          "text": "\"The voice is Jacob's voice, but the hands are the hands of Esau.\"",
+          "cite": [
+            {
+              "src": "web-jacob",
+              "at": "27:22"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "blessing"
+      }
+    },
+    {
+      "id": "jac-rb-flee",
+      "form": "choice",
+      "prompt": "Where does Rebekah send Jacob?",
+      "options": [
+        "To Egypt",
+        "To Laban, her brother, in Haran",
+        "To Abraham's tomb",
+        "To Shechem"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-flee-r",
+          "kind": "text",
+          "text": "\"Arise, flee to Laban, my brother, in Haran.\"",
+          "cite": [
+            {
+              "src": "web-jacob",
+              "at": "27:43"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "flight"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "jac-q-oracle",
+      "form": "choice",
+      "prompt": "God tells Rebekah, before the twins are born, that the elder will serve the younger. What question does Nahum Sarna say that raises?",
+      "options": [
+        "Whether God can see the future",
+        "If Jacob was chosen anyway, why scheme for the blessing?",
+        "Whether Esau was really older",
+        "Why Isaac was not told"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "right-sarna"
+        }
+      ],
+      "spot": {
+        "block": "right"
+      }
+    },
+    {
+      "id": "jac-q-edom",
+      "form": "choice",
+      "prompt": "Why might a story about Esau serving his brother have mattered to Israel in David's time?",
+      "options": [
+        "Edom, Esau's people, had been made subject to Israel",
+        "Esau was David's ancestor",
+        "Edom lay inside Israel's borders",
+        "It didn't; the story is older"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "words-2"
+        },
+        {
+          "see": "tl-david"
+        }
+      ],
+      "spot": {
+        "block": "words"
+      }
+    },
+    {
+      "id": "jac-q-despised",
+      "form": "choice",
+      "prompt": "After the meal, what verdict does the narrator give on Esau?",
+      "options": [
+        "He was cheated",
+        "He despised his birthright",
+        "He forgave his brother",
+        "He was too young to know"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-despised-r",
+          "kind": "text",
+          "text": "\"So Esau despised his birthright.\"",
+          "cite": [
+            {
+              "src": "web-jacob",
+              "at": "25:34"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "stew"
+      }
+    },
+    {
+      "id": "jac-q-tricked",
+      "form": "choice",
+      "prompt": "Brettler sums up the Jacob stories as \"trick and you shall be tricked\". Which later event fits?",
+      "options": [
+        "Esau forgives him",
+        "Laban gives him Leah in place of Rachel",
+        "He dreams of a ladder",
+        "He is renamed Israel"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "tr-leah"
+        },
+        {
+          "see": "right-brettler"
+        }
+      ],
+      "spot": {
+        "block": "tricked"
+      }
+    },
+    {
+      "id": "jac-q-defence",
+      "form": "choice",
+      "prompt": "How do Augustine and Aquinas defend Jacob?",
+      "options": [
+        "Esau deserved it",
+        "Isaac knew all along",
+        "He is not lying, but taking part in a divine mystery foretold to Rebekah",
+        "Rebekah alone was to blame"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "right-augustine"
+        }
+      ],
+      "spot": {
+        "block": "right"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend how Jacob got his brother's birthright and blessing, and how readers judge what he did.",
+    "checklist": [
+      "I told the stew and the disguise, in order",
+      "I mentioned God's words to Rebekah before the twins were born",
+      "I gave at least two named views on whether Jacob was in the wrong"
+    ],
+    "keyPoints": [
+      "beat-stew",
+      "beat-blessing",
+      "words-1",
+      "right-sarna",
+      "right-augustine",
+      "right-brettler"
+    ]
+  },
+  "review": {
+    "use": [
+      "jac-rb-beats",
+      "jac-rb-heel",
+      "jac-rb-skins",
+      "jac-rb-voice",
+      "jac-rb-flee",
+      "jac-q-oracle",
+      "jac-q-edom",
+      "jac-q-despised",
+      "jac-q-tricked",
+      "jac-q-defence"
+    ],
+    "extra": [
+      {
+        "id": "jac-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Jacob and Esau from memory, and say why readers disagree about Jacob.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-twins"
+          },
+          {
+            "see": "beat-stew"
+          },
+          {
+            "see": "beat-plan"
+          },
+          {
+            "see": "beat-blessing"
+          },
+          {
+            "see": "beat-flight"
+          },
+          {
+            "see": "right-sarna"
+          },
+          {
+            "see": "right-augustine"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

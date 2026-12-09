@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "id": "right-triangle-trig",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Sine, Cosine and Tangent",
+  "summary": "Why a right triangle's angle fixes the ratios of its sides, and how sine, cosine and tangent turn an angle into a length.",
+  "minutes": 25,
+  "goals": [
+    "Say why one angle fixes a right triangle's side ratios",
+    "Name sine, cosine and tangent as ratios of sides",
+    "Use an angle of elevation to find a height"
+  ],
+  "sources": [
+    "openstax-108",
+    "openstax-103"
+  ],
+  "predict": [
+    {
+      "id": "p-same",
+      "prompt": "Two right triangles both have a 30° angle, one tiny and one huge. Is the shortest side over the hypotenuse the same in both?",
+      "options": [
+        "Yes",
+        "No, the bigger one has a bigger ratio",
+        "Only if the sides are whole numbers"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-same-r",
+          "kind": "reasoning",
+          "text": "Same angles make them similar, so their sides are in proportion: the ratio is the same. For 30° it is 1/2.",
+          "cite": [],
+          "basedOn": [
+            "sim",
+            "s30"
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "One angle, three ratios",
+        "parts": [
+          {
+            "id": "opp",
+            "name": "Opposite",
+            "claim": {
+              "id": "sys-sin",
+              "kind": "context",
+              "text": "sin θ = opposite ÷ hypotenuse.",
+              "cite": [
+                {
+                  "src": "openstax-108",
+                  "at": "trig-ratios"
+                }
+              ]
+            }
+          },
+          {
+            "id": "adj",
+            "name": "Adjacent",
+            "claim": {
+              "id": "sys-cos",
+              "kind": "context",
+              "text": "cos θ = adjacent ÷ hypotenuse.",
+              "cite": [
+                {
+                  "src": "openstax-108",
+                  "at": "trig-ratios"
+                }
+              ]
+            }
+          },
+          {
+            "id": "tan",
+            "name": "Tangent",
+            "claim": {
+              "id": "sys-tan",
+              "kind": "context",
+              "text": "tan θ = opposite ÷ adjacent.",
+              "cite": [
+                {
+                  "src": "openstax-108",
+                  "at": "trig-ratios"
+                }
+              ]
+            }
+          },
+          {
+            "id": "inv",
+            "name": "Back to the angle",
+            "claim": {
+              "id": "sys-inv",
+              "kind": "context",
+              "text": "A calculator gives the ratios; the inverse functions, sin⁻¹, cos⁻¹ and tan⁻¹, turn a ratio back into an angle.",
+              "cite": [
+                {
+                  "src": "openstax-108",
+                  "at": "trig-ratios"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "why",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the ratios are fixed",
+        "claims": [
+          {
+            "id": "sim",
+            "kind": "context",
+            "text": "Similar triangles have the same angles and differ only in size; their corresponding sides are proportional.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "similarity"
+              }
+            ]
+          },
+          {
+            "id": "rt",
+            "kind": "context",
+            "text": "A right triangle's angles add to 180°, with one of 90°, so knowing one other angle gives all three.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "angle-sum-proof; triangle-kinds"
+              }
+            ]
+          },
+          {
+            "id": "fixed",
+            "kind": "reasoning",
+            "text": "So every right triangle with a given angle is similar to every other, and the ratios of its sides depend only on that angle.",
+            "cite": [],
+            "basedOn": [
+              "sim",
+              "rt"
+            ]
+          },
+          {
+            "id": "origin",
+            "kind": "context",
+            "text": "Trigonometry developed around 200 BC from the need to find distances and angles in astronomy and surveying.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "trig-ratios"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "common",
+      "block": "Claims",
+      "props": {
+        "heading": "Angles worth knowing",
+        "claims": [
+          {
+            "id": "s30",
+            "kind": "context",
+            "text": "sin 30° = 1/2 and cos 60° = 1/2.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "common-angles"
+              }
+            ]
+          },
+          {
+            "id": "s45",
+            "kind": "context",
+            "text": "sin 45° = cos 45° = √2/2.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "common-angles"
+              }
+            ]
+          },
+          {
+            "id": "s60",
+            "kind": "context",
+            "text": "sin 60° = cos 30° = √3/2.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "common-angles"
+              }
+            ]
+          },
+          {
+            "id": "special",
+            "kind": "context",
+            "text": "In a 30°-60°-90° triangle the sides are 1 : √3 : 2; in a 45°-45°-90° triangle, 1 : 1 : √2.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "special-triangles"
+              }
+            ]
+          },
+          {
+            "id": "hyp2",
+            "kind": "context",
+            "text": "With hypotenuse 2 and a 60° angle, the sides are 1 and √3, matching the 30°-60°-90° ratio.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "common-angles"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "wi-kite",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "A kite flies on a 50-foot string at a 60° angle of elevation. How high is it?",
+        "options": [
+          "50 × sin 60°, about 43 feet",
+          "50 × cos 60°, 25 feet",
+          "50 feet"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "kite",
+            "kind": "context",
+            "text": "The angle of elevation is between the horizontal and the line of sight up to an object. One example: a kite on a 50-foot string at a 60° angle of elevation.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "elevation"
+              }
+            ]
+          },
+          {
+            "id": "kite-r",
+            "kind": "reasoning",
+            "text": "The height is opposite the 60° angle and the string is the hypotenuse, so height = 50 × sin 60° = 50 × √3/2, about 43 feet.",
+            "cite": [],
+            "basedOn": [
+              "sys-sin",
+              "s60"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-big",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "As an angle grows from 0° to 90°, what happens to its sine?",
+        "options": [
+          "It grows from 0 to 1",
+          "It shrinks from 1 to 0",
+          "It stays at 1/2"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "ends",
+            "kind": "context",
+            "text": "sin 0° = 0 and sin 90° = 1; cos 0° = 1 and cos 90° = 0.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "common-angles"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "depress",
+      "block": "Claims",
+      "props": {
+        "heading": "Looking down",
+        "claims": [
+          {
+            "id": "dep",
+            "kind": "context",
+            "text": "The angle of depression is between the horizontal and the line of sight down to an object.",
+            "cite": [
+              {
+                "src": "openstax-108",
+                "at": "elevation"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "tr-rb-chain",
+      "form": "order",
+      "prompt": "Put the reasoning in order.",
+      "options": [
+        "So the side ratios depend only on the angle",
+        "Two right triangles with the same other angle have all angles equal",
+        "So they are similar"
+      ],
+      "answer": [
+        1,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "rt"
+        },
+        {
+          "see": "sim"
+        },
+        {
+          "see": "fixed"
+        }
+      ],
+      "spot": {
+        "block": "why"
+      }
+    },
+    {
+      "id": "tr-rb-sin",
+      "form": "choice",
+      "prompt": "Sine is:",
+      "options": [
+        "opposite ÷ hypotenuse",
+        "adjacent ÷ hypotenuse",
+        "opposite ÷ adjacent"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-sin"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "opp"
+      }
+    },
+    {
+      "id": "tr-rb-tan",
+      "form": "choice",
+      "prompt": "Tangent is:",
+      "options": [
+        "opposite ÷ hypotenuse",
+        "opposite ÷ adjacent",
+        "hypotenuse ÷ adjacent"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-tan"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "tan"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "tr-q-kite",
+      "form": "what-if",
+      "prompt": "What if the kite string were at 30° instead of 60°, still 50 feet long?",
+      "options": [
+        "The kite is 25 feet up, since sin 30° = 1/2",
+        "Still about 43 feet",
+        "100 feet"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s30"
+        },
+        {
+          "see": "sys-sin"
+        }
+      ],
+      "spot": {
+        "block": "common"
+      }
+    },
+    {
+      "id": "tr-q-inv",
+      "form": "choice",
+      "prompt": "You know the ratio and want the angle. What do you use?",
+      "options": [
+        "The inverse function, such as sin⁻¹",
+        "The sine again",
+        "The Pythagorean theorem"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-inv"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "inv"
+      }
+    },
+    {
+      "id": "tr-q-45",
+      "form": "choice",
+      "prompt": "In a 45°-45°-90° triangle with legs of 1, the hypotenuse is:",
+      "options": [
+        "1",
+        "√2",
+        "2"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "special"
+        }
+      ],
+      "spot": {
+        "block": "common"
+      }
+    },
+    {
+      "id": "tr-q-why",
+      "form": "choice",
+      "prompt": "Why does a tiny 30° right triangle have the same sine as a huge one?",
+      "options": [
+        "They are similar, so their sides are in proportion",
+        "Sine ignores size by definition",
+        "It doesn't; the big one has a larger sine"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "fixed"
+        }
+      ],
+      "spot": {
+        "block": "why"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why the sine of 30° is always 1/2, whatever the size of the triangle.",
+    "checklist": [
+      "Did I say a right triangle with a 30° angle has angles 30°, 60° and 90°?",
+      "Did I say all such triangles are similar?",
+      "Did I say similar triangles have proportional sides, so the ratio is fixed?"
+    ],
+    "keyPoints": [
+      "rt",
+      "sim",
+      "fixed",
+      "s30"
+    ]
+  },
+  "review": {
+    "use": [
+      "tr-rb-chain",
+      "tr-rb-sin",
+      "tr-rb-tan",
+      "tr-q-kite",
+      "tr-q-inv",
+      "tr-q-why"
+    ],
+    "extra": [
+      {
+        "id": "tr-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what are sine, cosine and tangent?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-sin"
+          },
+          {
+            "see": "sys-cos"
+          },
+          {
+            "see": "sys-tan"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

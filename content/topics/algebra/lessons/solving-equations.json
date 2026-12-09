@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "solving-equations",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "skill",
+  "title": "Solving Linear Equations",
+  "summary": "Undo what was done to the unknown, last step first, doing the same to both sides. Then check.",
+  "minutes": 20,
+  "goals": [
+    "Solve an equation by keeping it balanced",
+    "Undo the steps in reverse order",
+    "Collect the xs on one side, and check the answer"
+  ],
+  "sources": [
+    "elwes-equations",
+    "openstax-52"
+  ],
+  "predict": [
+    {
+      "id": "p-think",
+      "prompt": "I think of a number, multiply it by 4, subtract 3, and get 17. What was my number?",
+      "options": [
+        "5",
+        "20",
+        "4"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-think-r",
+          "kind": "context",
+          "text": "4x − 3 = 17: add 3 to both sides to get 4x = 20, then divide by 4 to get x = 5.",
+          "cite": [
+            {
+              "src": "elwes-equations",
+              "at": "undo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: two steps to undo",
+        "drill": "solve-two-step",
+        "a": 403,
+        "b": 23,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: take 3 from both sides, 4x is 20; divide both sides by 4, x = 5. Check: 4 times 5 plus 3 is 23.",
+          "cite": [],
+          "basedOn": [
+            "balance",
+            "reverse",
+            "check"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "block": "Claims",
+      "props": {
+        "heading": "Keep it balanced",
+        "claims": [
+          {
+            "id": "backward",
+            "kind": "context",
+            "text": "Solving an equation means turning a calculation around and undoing it: doubled to get 6, so halve 6 to get 3.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "backward"
+              }
+            ]
+          },
+          {
+            "id": "balance",
+            "kind": "context",
+            "text": "The golden rule is to \"keep the equation balanced\": whatever you do to one side, do to the other.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "balance"
+              }
+            ]
+          },
+          {
+            "id": "same",
+            "kind": "context",
+            "text": "\"What you do to one side of the equation, you must do to the other side of the equation to preserve equality.\"",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "properties"
+              }
+            ]
+          },
+          {
+            "id": "reverse",
+            "kind": "context",
+            "text": "Undo the steps starting with the last one done. In 4x − 3 = 17 the multiplying came first, so deal with the −3 first.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "order"
+              }
+            ]
+          },
+          {
+            "id": "check",
+            "kind": "context",
+            "text": "You never need anyone to tell you whether you got it right: put the answer back in. 4 × 5 − 3 = 17 is true.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "check"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "both-sides",
+      "block": "Claims",
+      "props": {
+        "heading": "Xs on both sides",
+        "claims": [
+          {
+            "id": "collect",
+            "kind": "context",
+            "text": "3x − 2 = 2x + 4: take 2x from both sides to get x − 2 = 4, then add 2 to get x = 6. Collect the xs on one side and the numbers on the other.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "like-terms"
+              }
+            ]
+          },
+          {
+            "id": "simplify",
+            "kind": "context",
+            "text": "Simplify each side as much as possible first; it makes the rest of the steps easier.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "strategy"
+              }
+            ]
+          },
+          {
+            "id": "every",
+            "kind": "context",
+            "text": "Multiply or divide every term: multiplying 2 + x = x/3 by 3 gives 6 + 3x = x, not 2 + 3x = x.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "every-term"
+              }
+            ]
+          },
+          {
+            "id": "swap",
+            "kind": "context",
+            "text": "If 12 = 3x, you can swap the sides and write 3x = 12.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "swap"
+              }
+            ]
+          },
+          {
+            "id": "none",
+            "kind": "context",
+            "text": "A few equations have no solution, like 3(x + 4) = 4x + 8 − x, and some have infinitely many, like 2(x + 5) = 4(x + 3) − 2x − 2.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "no-solution"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "not-magic",
+            "kind": "context",
+            "text": "The algebra is \"not magic\", just a written-down version of the reasoning you'd use on a think-of-a-number puzzle.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "natural"
+              }
+            ]
+          },
+          {
+            "id": "why-none",
+            "kind": "reasoning",
+            "text": "Simplified, 3(x + 4) = 4x + 8 − x says 3x + 12 = 3x + 8, which no number makes true.",
+            "cite": [],
+            "basedOn": [
+              "none"
+            ]
+          },
+          {
+            "id": "recorde",
+            "kind": "context",
+            "text": "Robert Recorde chose two parallel lines for the equals sign in 1557, \"because no two things can be more equal.\"",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "recorde"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "solve-two-step",
+            "name": "Two steps",
+            "note": "Undo the + or −, then the ×."
+          },
+          {
+            "drill": "solve-both-sides",
+            "name": "Xs on both sides",
+            "note": "Collect the xs on the left first."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "se-rb-1",
+      "form": "exercise",
+      "drill": "solve-two-step",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "reverse"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "se-rb-2",
+      "form": "exercise",
+      "drill": "solve-two-step",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "balance"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "se-rb-3",
+      "form": "exercise",
+      "drill": "solve-both-sides",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "collect"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "se-q-1",
+      "form": "choice",
+      "prompt": "In 5x + 2 = 37, what do you undo first?",
+      "options": [
+        "The + 2",
+        "The × 5",
+        "Either, it makes no difference to the steps"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "reverse"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "se-q-2",
+      "form": "choice",
+      "prompt": "You divide the left side by 4. What must you do to the right side?",
+      "options": [
+        "Nothing",
+        "Divide it by 4",
+        "Multiply it by 4"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "balance"
+        },
+        {
+          "see": "same"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "se-q-3",
+      "form": "choice",
+      "prompt": "How do you know x = 6 solves 3x − 2 = 2x + 4?",
+      "options": [
+        "Put 6 back in: both sides are 16",
+        "Ask someone",
+        "It looks right"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "check"
+        },
+        {
+          "see": "collect"
+        }
+      ],
+      "spot": {
+        "block": "both-sides"
+      }
+    },
+    {
+      "id": "se-q-4",
+      "form": "choice",
+      "prompt": "What happens when you solve 3(x + 4) = 4x + 8 − x?",
+      "options": [
+        "x = 4",
+        "It has no solution",
+        "Every x works"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "why-none"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to solve 4x − 3 = 17, and how they can know they're right.",
+    "checklist": [
+      "Did I say do the same to both sides?",
+      "Did I undo the − 3 before the × 4?",
+      "Did I check by putting 5 back in?"
+    ],
+    "keyPoints": [
+      "balance",
+      "reverse",
+      "check"
+    ]
+  },
+  "review": {
+    "use": [
+      "se-rb-1",
+      "se-rb-2",
+      "se-rb-3",
+      "se-q-1",
+      "se-q-2",
+      "se-q-3"
+    ],
+    "extra": [
+      {
+        "id": "se-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is the golden rule for solving equations?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "balance"
+          },
+          {
+            "see": "check"
+          }
+        ],
+        "spot": {
+          "block": "rule"
+        }
+      }
+    ]
+  }
+}

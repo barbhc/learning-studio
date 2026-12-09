@@ -50,7 +50,9 @@ describe("approvals in one place", () => {
     const set = allContent();
     const a = pendingApprovals(set, fresh());
     const mm = a.topics.find((t) => t.id === "mental-math")!;
-    expect(mm.sources.find((s) => s.id === "benjamin-shermer")!.holds).toEqual(["Adding from Left to Right", "Subtracting with Complements"]);
+    const written = mm.sources.find((s) => s.id === "benjamin-shermer")!.holds;
+    expect(written.slice(0, 2)).toEqual(["Adding from Left to Right", "Subtracting with Complements"]); // in path order
+    expect(written).toContain("Checking an Answer by Casting Out Nines");
     expect(mm.sources.find((s) => s.id === "great-courses")!.holds).toEqual([]);
     const holding = a.topics.map((t) => t.sources.some((s) => s.holds.length > 0));
     expect(holding).toEqual([...holding].sort((x, y) => Number(y) - Number(x)));

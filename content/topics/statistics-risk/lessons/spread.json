@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "spread",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Spread: Range and Standard Deviation",
+  "summary": "An average alone hides how far the values scatter. The range, the middle half and the standard deviation each measure that scatter, and one wild value treats them very differently.",
+  "minutes": 20,
+  "goals": [
+    "Say what the range, the inter-quartile range and the standard deviation each measure",
+    "Predict which measure jumps when one extreme value arrives",
+    "Use \"within two standard deviations\" to judge what's ordinary"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-outlier",
+      "prompt": "Ten values sit between 40 and 60. Then the biggest is replaced by 98. Which measure of spread changes most?",
+      "options": [
+        "The range",
+        "The middle half (inter-quartile range)",
+        "Neither changes"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-outlier-r",
+          "kind": "context",
+          "text": "The range is very sensitive to extremes; the inter-quartile range, the central half of the data, is unaffected by them.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch2-spread"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "Three ways to measure spread",
+        "parts": [
+          {
+            "id": "range",
+            "name": "Range",
+            "claim": {
+              "id": "sys-range",
+              "kind": "context",
+              "text": "The range is the biggest value minus the smallest.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "glossary-terms"
+                }
+              ]
+            }
+          },
+          {
+            "id": "iqr",
+            "name": "Middle half",
+            "claim": {
+              "id": "sys-iqr",
+              "kind": "context",
+              "text": "The inter-quartile range runs from the 25th to the 75th percentile, so it holds the central half of the data.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch2-spread"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sd",
+            "name": "Standard deviation",
+            "claim": {
+              "id": "sys-sd",
+              "kind": "context",
+              "text": "The standard deviation measures spread around the mean; for reasonably symmetric data without long tails, most values lie within two standard deviations of the mean.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "glossary-terms"
+                }
+              ]
+            }
+          },
+          {
+            "id": "robust",
+            "name": "Robust measures",
+            "claim": {
+              "id": "sys-robust",
+              "kind": "context",
+              "text": "Measures not much affected by odd values, like the median and the inter-quartile range, are called robust.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch2-spread"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "why",
+      "block": "Claims",
+      "props": {
+        "heading": "Why one number isn't enough",
+        "claims": [
+          {
+            "id": "not-enough",
+            "kind": "context",
+            "text": "A single summary is not enough; we also need to know the spread.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-spread"
+              }
+            ]
+          },
+          {
+            "id": "vary",
+            "kind": "context",
+            "text": "Whatever we measure varies from place to place, person to person and time to time.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "intro-limits"
+              }
+            ]
+          },
+          {
+            "id": "beans-iqr",
+            "kind": "context",
+            "text": "For 915 jelly-bean guesses the range ran from 219 to 31,337, but the middle half lay between 1,109 and 2,599.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-jellybeans"
+              },
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-spread"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "spread-dots",
+        "heading": "See it work: one set of values, three measures",
+        "controls": [
+          {
+            "id": "data",
+            "label": "Values",
+            "states": [
+              {
+                "id": "tight",
+                "label": "Close together",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-tight",
+                    "kind": "reasoning",
+                    "text": "Values bunched near the middle give a small range, a narrow middle half and a small standard deviation.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-range",
+                      "sys-iqr"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "wide",
+                "label": "Spread out",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-wide",
+                    "kind": "reasoning",
+                    "text": "The same middle value with the values spread out: every measure of spread grows, though the mean stays put.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-range",
+                      "sys-sd"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "outlier",
+                "label": "One wild value",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-out",
+                    "kind": "context",
+                    "text": "Swap in one extreme value: the range jumps, while the inter-quartile range is unaffected.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch2-spread"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "measure",
+            "label": "Measure",
+            "states": [
+              {
+                "id": "range",
+                "label": "Range",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-range",
+                    "kind": "context",
+                    "text": "The range uses only the two most extreme values, so it is very sensitive to them.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch2-spread"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "iqr",
+                "label": "Middle half",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-iqr",
+                    "kind": "context",
+                    "text": "The shaded middle half holds the central half of the values, wherever the extremes fall.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch2-spread"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "sd",
+                "label": "±1 standard deviation",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-sd",
+                    "kind": "context",
+                    "text": "The standard deviation suits well-behaved, symmetric data; one extreme value can inflate it a lot.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch2-spread"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-drop",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if the single guess of 31,337 jelly beans is removed?",
+        "options": [
+          "The standard deviation falls from 2,422 to 1,398",
+          "Nothing changes",
+          "The median doubles"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "drop",
+            "kind": "context",
+            "text": "Removing that one guess cut the standard deviation from 2,422 to 1,398.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-spread"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "real",
+      "block": "Claims",
+      "props": {
+        "heading": "Spread in real data",
+        "claims": [
+          {
+            "id": "natsal",
+            "kind": "context",
+            "text": "Men aged 35 to 44 reported between 0 and 500 lifetime partners, but the middle half reported between 4 and 18.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "notes-tables"
+              }
+            ]
+          },
+          {
+            "id": "look",
+            "kind": "context",
+            "text": "\"There is no substitute for simply looking at data properly.\"",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-look"
+              }
+            ]
+          },
+          {
+            "id": "displays",
+            "kind": "context",
+            "text": "Strip charts show every point, box-and-whisker plots summarize with a box over the middle half, and histograms show the shape. There is no single correct display.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-displays"
+              }
+            ]
+          },
+          {
+            "id": "why-robust",
+            "kind": "reasoning",
+            "text": "So when data have a long tail, quote the median and the middle half; when they're symmetric, the mean and standard deviation work well.",
+            "cite": [],
+            "basedOn": [
+              "sys-robust",
+              "sys-sd"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "sp-rb-range",
+      "form": "choice",
+      "prompt": "What does the range measure?",
+      "options": [
+        "Biggest minus smallest",
+        "The central half",
+        "The typical distance from the mean"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-range"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "range"
+      }
+    },
+    {
+      "id": "sp-rb-iqr",
+      "form": "choice",
+      "prompt": "The inter-quartile range runs between which percentiles?",
+      "options": [
+        "25th and 75th",
+        "0th and 100th",
+        "50th and 95th"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-iqr"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "iqr"
+      }
+    },
+    {
+      "id": "sp-rb-robust",
+      "form": "choice",
+      "prompt": "Which pair is robust to a few odd values?",
+      "options": [
+        "Median and inter-quartile range",
+        "Mean and range",
+        "Mean and standard deviation"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-robust"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "robust"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sp-q-out",
+      "form": "choice",
+      "prompt": "One huge value arrives. Which measure barely moves?",
+      "options": [
+        "The inter-quartile range",
+        "The range",
+        "The standard deviation"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-out"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "sp-q-drop",
+      "form": "what-if",
+      "prompt": "What if the one guess of 31,337 jelly beans is removed?",
+      "options": [
+        "The standard deviation falls from 2,422 to 1,398",
+        "The range stays the same",
+        "Nothing changes"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "drop"
+        }
+      ],
+      "spot": {
+        "block": "wi-drop"
+      }
+    },
+    {
+      "id": "sp-q-sd",
+      "form": "choice",
+      "prompt": "For symmetric data, where do most values lie?",
+      "options": [
+        "Within two standard deviations of the mean",
+        "Above the mean",
+        "Outside the range"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-sd"
+        }
+      ],
+      "spot": {
+        "block": "system"
+      }
+    },
+    {
+      "id": "sp-q-natsal",
+      "form": "choice",
+      "prompt": "Partners reported ranged from 0 to 500, but the middle half from 4 to 18. Which describes most men better?",
+      "options": [
+        "4 to 18",
+        "0 to 500",
+        "Both equally"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "natsal"
+        },
+        {
+          "see": "why-robust"
+        }
+      ],
+      "spot": {
+        "block": "real"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why two groups with the same average can still be very different.",
+    "checklist": [
+      "Did I say an average alone hides the spread?",
+      "Did I name a measure of spread?",
+      "Did I say one extreme value moves the range but not the middle half?"
+    ],
+    "keyPoints": [
+      "not-enough",
+      "sys-range",
+      "sys-iqr"
+    ]
+  },
+  "review": {
+    "use": [
+      "sp-rb-range",
+      "sp-rb-iqr",
+      "sp-rb-robust",
+      "sp-q-out",
+      "sp-q-drop",
+      "sp-q-sd"
+    ],
+    "extra": [
+      {
+        "id": "sp-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is a robust measure, and name two.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-robust"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

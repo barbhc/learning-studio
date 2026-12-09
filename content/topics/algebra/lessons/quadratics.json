@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "id": "quadratics",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "skill",
+  "title": "Quadratic Equations",
+  "summary": "When x is squared, look for two numbers that multiply to one figure and add to another, then use the fact that only zero times something is zero.",
+  "minutes": 25,
+  "goals": [
+    "Multiply two brackets and undo it by factoring",
+    "Solve a quadratic with the zero product property",
+    "Solve x² = k, and see why there are two answers"
+  ],
+  "sources": [
+    "openstax-56",
+    "openstax-51"
+  ],
+  "predict": [
+    {
+      "id": "p-two",
+      "prompt": "x² = 9. How many numbers make this true?",
+      "options": [
+        "One: 3",
+        "Two: 3 and −3",
+        "None"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-two-r",
+          "kind": "context",
+          "text": "x² = 9 has two solutions, x = 3 and x = −3, written x = ±3, \"x is equal to positive or negative 3\".",
+          "cite": [
+            {
+              "src": "openstax-56",
+              "at": "square-root"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: factor, then solve",
+        "drill": "factor-quadratic",
+        "a": 203,
+        "b": 0,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: what multiplies to 6 and adds to 5? 2 and 3. So (x − 2)(x − 3) = 0, and x = 2 or x = 3.",
+          "cite": [],
+          "basedOn": [
+            "factor",
+            "zero"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "block": "Claims",
+      "props": {
+        "heading": "Squared unknowns",
+        "claims": [
+          {
+            "id": "quad",
+            "kind": "context",
+            "text": "In a quadratic equation the variable is squared; the general form is ax² + bx + c = 0. n(n + 1) = 42 is one too, since it simplifies to n² + n.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "quadratic"
+              }
+            ]
+          },
+          {
+            "id": "multiply",
+            "kind": "context",
+            "text": "Multiplying brackets uses the distributive property: (x + 2)(x + 3) = x² + 5x + 6.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "multiply"
+              }
+            ]
+          },
+          {
+            "id": "foil",
+            "kind": "context",
+            "text": "FOIL only works for two terms times two terms; the distributive property works for any number.",
+            "cite": [
+              {
+                "src": "openstax-51",
+                "at": "foil"
+              }
+            ]
+          },
+          {
+            "id": "factor",
+            "kind": "context",
+            "text": "Factoring undoes it: for x² + 5x + 6, find two numbers that multiply to 6 and add to 5. 1 and 6 add to 7; 2 and 3 add to 5.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "factor"
+              }
+            ]
+          },
+          {
+            "id": "zero",
+            "kind": "context",
+            "text": "\"The only way to get a product equal to zero is to multiply by zero itself.\" So if (x + 1)(x − 4) = 0, then x + 1 = 0 or x − 4 = 0.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "zero-product"
+              }
+            ]
+          },
+          {
+            "id": "first",
+            "kind": "context",
+            "text": "Set the equation equal to zero first: x² + 2x − 15 = −7 becomes x² + 2x − 8 = 0, then (x − 2)(x + 4) = 0, so x = 2 or x = −4.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "standard-first"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "roots",
+      "block": "Claims",
+      "props": {
+        "heading": "Square roots and the curve",
+        "claims": [
+          {
+            "id": "sq",
+            "kind": "context",
+            "text": "x² = 9 factors as (x + 3)(x − 3) = 0, so x = ±3. x² = 7 has no whole-number factors, but the square root property still solves it.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "square-root"
+              }
+            ]
+          },
+          {
+            "id": "parabola",
+            "kind": "context",
+            "text": "The graph of y = x² is not a line but a parabola: x = 2 and x = −2 both give 4. Every quadratic's graph has this shape.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "parabola"
+              }
+            ]
+          },
+          {
+            "id": "formula",
+            "kind": "context",
+            "text": "The quadratic formula \"works for all quadratic equations, even the quadratic equations we could not factor\".",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "formula"
+              }
+            ]
+          },
+          {
+            "id": "real",
+            "kind": "context",
+            "text": "Some answers the algebra gives, like negative lengths, don't fit the real situation.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "word-problems"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Al-Khwarizmi's square",
+        "claims": [
+          {
+            "id": "ak",
+            "kind": "context",
+            "text": "Al-Khwarizmi solved x² + 10x = 39 by halving 10 to 5, squaring it to 25, adding 39 to get 64, taking the root 8, and subtracting 5: the answer 3.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "al-khwarizmi"
+              }
+            ]
+          },
+          {
+            "id": "ak-shape",
+            "kind": "context",
+            "text": "In a picture, he added two 5-by-x strips to an x-by-x square and completed it with a 5-by-5 corner: (x + 5)² = 64. He ignored −13, since negative lengths don't exist.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "al-khwarizmi"
+              }
+            ]
+          },
+          {
+            "id": "garden",
+            "kind": "reasoning",
+            "text": "A garden of 15 square feet, 2 feet longer than wide: w(w + 2) = 15, so w² + 2w − 15 = 0, (w + 5)(w − 3) = 0, and the garden is 3 by 5 feet; w = −5 doesn't fit.",
+            "cite": [],
+            "basedOn": [
+              "zero",
+              "real"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "factor-quadratic",
+            "name": "Factor and solve",
+            "note": "Multiply to one, add to the other."
+          },
+          {
+            "drill": "square-root-solve",
+            "name": "x² equals a number",
+            "note": "Don't forget the negative answer."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "qd-rb-1",
+      "form": "exercise",
+      "drill": "factor-quadratic",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "factor"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "qd-rb-2",
+      "form": "exercise",
+      "drill": "square-root-solve",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "sq"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "qd-rb-3",
+      "form": "exercise",
+      "drill": "factor-quadratic",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "zero"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "qd-q-1",
+      "form": "choice",
+      "prompt": "(x − 3)(x − 5) = 0. What is x?",
+      "options": [
+        "3 or 5",
+        "−3 or −5",
+        "15"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "zero"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "qd-q-2",
+      "form": "choice",
+      "prompt": "Before factoring x² + 2x − 15 = −7, you should:",
+      "options": [
+        "Make the right side 0",
+        "Set each factor to −7",
+        "Take the square root"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "first"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "qd-q-3",
+      "form": "choice",
+      "prompt": "Which two numbers multiply to 12 and add to 7?",
+      "options": [
+        "3 and 4",
+        "2 and 6",
+        "1 and 12"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "factor"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "qd-q-4",
+      "form": "choice",
+      "prompt": "Why did al-Khwarizmi give only 3 for x² + 10x = 39, not −13?",
+      "options": [
+        "He worked with lengths, and a length can't be negative",
+        "He made a mistake",
+        "−13 doesn't work"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "ak-shape"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to solve x² − 5x + 6 = 0.",
+    "checklist": [
+      "Did I look for two numbers that multiply to 6 and add to 5?",
+      "Did I say one bracket must be zero?",
+      "Did I give both answers, 2 and 3?"
+    ],
+    "keyPoints": [
+      "factor",
+      "zero"
+    ]
+  },
+  "review": {
+    "use": [
+      "qd-rb-1",
+      "qd-rb-2",
+      "qd-rb-3",
+      "qd-q-1",
+      "qd-q-2",
+      "qd-q-3"
+    ],
+    "extra": [
+      {
+        "id": "qd-x-explain",
+        "form": "explain",
+        "prompt": "From memory: why does a product equal to zero tell you so much?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "zero"
+          }
+        ],
+        "spot": {
+          "block": "rule"
+        }
+      }
+    ]
+  }
+}

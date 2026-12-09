@@ -127,7 +127,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, try fresh products, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "divide-and-fractions",
@@ -136,7 +136,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, try fresh divisions, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "estimate",
@@ -145,7 +145,7 @@
       "type": "skill",
       "typeReason": "The aim is a close answer fast, so you practise on fresh everyday cases and compare with the exact one.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "two-digit-multiplication",
@@ -154,7 +154,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, try fresh products, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "check-your-answer",
@@ -163,7 +163,7 @@
       "type": "skill",
       "typeReason": "The aim is to catch your own mistakes, so you check fresh answers, some of them wrong.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "memorize-numbers",
@@ -172,7 +172,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you learn the code from an example and then encode fresh numbers.",
       "onPath": false,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "day-of-the-week",
@@ -181,7 +181,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you follow a worked date and then work out fresh ones.",
       "onPath": false,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "big-squares-and-cube-roots",
@@ -190,7 +190,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, try fresh numbers, compare, and try again.",
       "onPath": false,
-      "stage": "outlined"
+      "stage": "ready"
     }
   ]
 }

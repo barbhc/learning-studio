@@ -179,7 +179,7 @@ A topic goes from an idea to her queue in five steps, and two of them are hers.
 - **A4 (Must).** She can change the proposed type, drop or reorder lessons in the path, and add her own sources.
 - **A5 (Must).** Decisions that shape a whole topic are asked once and shown on the topic page. For the Bible path these were translation, book order and framing.
 - **A6 (Must).** Adding a third topic while two are active either parks it in Up next or pauses one active topic. She chooses.
-- **A7 (Should).** Lessons are written one or two ahead, not all at once, so the path can change as she gives verdicts.
+- **A7 (Should).** Lessons are written one or two ahead, not all at once, so the path can change as she gives verdicts. She can choose to open a topic's lessons as soon as they are written instead; she chose this for the Bible story path on 8 December 2026.
 - **A8 (Should).** After each lesson she gives a one-tap verdict: worked, mixed, or did not work, with an optional note. This is what steers shapes and suggestions.
 - **A10 (Must).** Everything waiting on her approval, plans and sources from every topic, is in one place she reaches from Today, which shows how many wait. She can accept a plan or approve or reject a source there, and each source says which written lessons it would open. Added 4 December 2026 at her request.
 - **A9 (Later).** A finished topic can be exported as notes to the Learning folder of her Obsidian vault. Thinking OS is never changed.

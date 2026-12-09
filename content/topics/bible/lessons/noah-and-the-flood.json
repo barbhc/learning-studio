@@ -1,0 +1,1551 @@
+{
+  "schemaVersion": 1,
+  "id": "noah-and-the-flood",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Noah and the Flood",
+  "summary": "Read Genesis 6 to 9 in seven beats, set the story beside older flood stories from Mesopotamia, then look at where readers split: one story or two woven together, and how far the waters reached.",
+  "minutes": 30,
+  "goals": [
+    "Retell the seven beats of Genesis 6 to 9 in order",
+    "Name what Genesis changes from the older Mesopotamian flood stories",
+    "Lay out two named views on how far the flood reached, with a source for each"
+  ],
+  "sources": [
+    "web-noah",
+    "brit-gen",
+    "brit-noah",
+    "brit-flood",
+    "yale-ot-4",
+    "ham",
+    "ross",
+    "bp-gen"
+  ],
+  "predict": [
+    {
+      "id": "p-why",
+      "prompt": "Why does God send the flood, according to Genesis?",
+      "options": [
+        "People are making too much noise",
+        "The gods have quarrelled",
+        "The earth is filled with violence",
+        "No reason is given"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-why-r",
+          "kind": "text",
+          "text": "\"The earth was corrupt before God, and the earth was filled with violence.\" God tells Noah he will bring an end to all flesh \"for the earth is filled with violence through them.\"",
+          "cite": [
+            {
+              "src": "web-noah",
+              "at": "6:11; 6:13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-pairs",
+      "prompt": "How many of each animal does Noah take into the ship?",
+      "options": [
+        "Two of every kind",
+        "Seven pairs of every kind",
+        "Both numbers appear, in different verses",
+        "The text doesn't say"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-pairs-r",
+          "kind": "text",
+          "text": "In 6:19 God says to bring two of every sort. In 7:2 Yahweh says to take seven pairs of every clean animal, and two of the animals that are not clean.",
+          "cite": [
+            {
+              "src": "web-noah",
+              "at": "6:19; 7:2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Noah and the Flood belongs to the primeval history of Genesis 1 to 11, after Creation, Eden and Cain and Abel, and before the Tower of Babel.",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "contents"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Noah first appears in Genesis 5:29 as the son of Lamech, ninth in descent from Adam.",
+            "cite": [
+              {
+                "src": "brit-noah",
+                "at": "lineage"
+              }
+            ]
+          },
+          {
+            "id": "where-3",
+            "kind": "context",
+            "text": "Because every surviving person descends from Noah's three sons, Britannica says the story sets \"a universal frame\" for Abraham, whose story begins in chapter 12.",
+            "cite": [
+              {
+                "src": "brit-noah",
+                "at": "universal-frame"
+              },
+              {
+                "src": "brit-gen",
+                "at": "contents"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-noah",
+        "textLabel": "World English Bible, Genesis 6:5 to 9:17",
+        "beats": [
+          {
+            "id": "corrupt",
+            "name": "Sorry he made man",
+            "range": "6:5 to 6:13",
+            "verses": [
+              {
+                "at": "6:5",
+                "text": "6:5 Yahweh saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of man’s heart was continually only evil."
+              },
+              {
+                "at": "6:6",
+                "text": "6:6 Yahweh was sorry that he had made man on the earth, and it grieved him in his heart."
+              },
+              {
+                "at": "6:7",
+                "text": "6:7 Yahweh said, “I will destroy man whom I have created from the surface of the ground—man, along with animals, creeping things, and birds of the sky—for I am sorry that I have made them.”"
+              },
+              {
+                "at": "6:8",
+                "text": "6:8 But Noah found favor in Yahweh’s eyes."
+              },
+              {
+                "at": "6:9",
+                "text": "6:9 This is the history of the generations of Noah: Noah was a righteous man, blameless among the people of his time. Noah walked with God."
+              },
+              {
+                "at": "6:10",
+                "text": "6:10 Noah became the father of three sons: Shem, Ham, and Japheth."
+              },
+              {
+                "at": "6:11",
+                "text": "6:11 The earth was corrupt before God, and the earth was filled with violence."
+              },
+              {
+                "at": "6:12",
+                "text": "6:12 God saw the earth, and saw that it was corrupt, for all flesh had corrupted their way on the earth."
+              },
+              {
+                "at": "6:13",
+                "text": "6:13 God said to Noah, “I will bring an end to all flesh, for the earth is filled with violence through them. Behold, I will destroy them and the earth."
+              }
+            ],
+            "summary": {
+              "id": "beat-corrupt",
+              "kind": "text",
+              "text": "Yahweh sees that human wickedness is great and is sorry he made man. The earth is filled with violence, but Noah finds favor.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "6:5; 6:6; 6:8; 6:11"
+                }
+              ]
+            }
+          },
+          {
+            "id": "ship",
+            "name": "Build a ship",
+            "range": "6:14 to 6:22",
+            "verses": [
+              {
+                "at": "6:14",
+                "text": "6:14 Make a ship of gopher wood. You shall make rooms in the ship, and shall seal it inside and outside with pitch."
+              },
+              {
+                "at": "6:15",
+                "text": "6:15 This is how you shall make it. The length of the ship shall be three hundred cubits, its width fifty cubits, and its height thirty cubits."
+              },
+              {
+                "at": "6:16",
+                "text": "6:16 You shall make a roof in the ship, and you shall finish it to a cubit upward. You shall set the door of the ship in its side. You shall make it with lower, second, and third levels."
+              },
+              {
+                "at": "6:17",
+                "text": "6:17 I, even I, do bring the flood of waters on this earth, to destroy all flesh having the breath of life from under the sky. Everything that is in the earth will die."
+              },
+              {
+                "at": "6:18",
+                "text": "6:18 But I will establish my covenant with you. You shall come into the ship, you, your sons, your wife, and your sons’ wives with you."
+              },
+              {
+                "at": "6:19",
+                "text": "6:19 Of every living thing of all flesh, you shall bring two of every sort into the ship, to keep them alive with you. They shall be male and female."
+              },
+              {
+                "at": "6:20",
+                "text": "6:20 Of the birds after their kind, of the livestock after their kind, of every creeping thing of the ground after its kind, two of every sort will come to you, to keep them alive."
+              },
+              {
+                "at": "6:21",
+                "text": "6:21 Take with you some of all food that is eaten, and gather it to yourself; and it will be for food for you, and for them.”"
+              },
+              {
+                "at": "6:22",
+                "text": "6:22 Thus Noah did. He did all that God commanded him."
+              }
+            ],
+            "summary": {
+              "id": "beat-ship",
+              "kind": "text",
+              "text": "God tells Noah to build a ship of gopher wood with three levels, and to bring his family and two of every sort of living thing. Noah does all that God commands.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "6:14; 6:16; 6:18; 6:19; 6:22"
+                }
+              ]
+            }
+          },
+          {
+            "id": "into",
+            "name": "Into the ship",
+            "range": "7:1 to 7:16",
+            "verses": [
+              {
+                "at": "7:1",
+                "text": "7:1 Yahweh said to Noah, “Come with all of your household into the ship, for I have seen your righteousness before me in this generation."
+              },
+              {
+                "at": "7:2",
+                "text": "7:2 You shall take seven pairs of every clean animal with you, the male and his female. Of the animals that are not clean, take two, the male and his female."
+              },
+              {
+                "at": "7:3",
+                "text": "7:3 Also of the birds of the sky, seven and seven, male and female, to keep seed alive on the surface of all the earth."
+              },
+              {
+                "at": "7:4",
+                "text": "7:4 In seven days, I will cause it to rain on the earth for forty days and forty nights. I will destroy every living thing that I have made from the surface of the ground.”"
+              },
+              {
+                "at": "7:5",
+                "text": "7:5 Noah did everything that Yahweh commanded him."
+              },
+              {
+                "at": "7:6",
+                "text": "7:6 Noah was six hundred years old when the flood of waters came on the earth."
+              },
+              {
+                "at": "7:7",
+                "text": "7:7 Noah went into the ship with his sons, his wife, and his sons’ wives, because of the floodwaters."
+              },
+              {
+                "at": "7:8",
+                "text": "7:8 Clean animals, unclean animals, birds, and everything that creeps on the ground"
+              },
+              {
+                "at": "7:9",
+                "text": "7:9 went by pairs to Noah into the ship, male and female, as God commanded Noah."
+              },
+              {
+                "at": "7:10",
+                "text": "7:10 After the seven days, the floodwaters came on the earth."
+              },
+              {
+                "at": "7:11",
+                "text": "7:11 In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month, on the same day all the fountains of the great deep burst open, and the sky’s windows opened."
+              },
+              {
+                "at": "7:12",
+                "text": "7:12 It rained on the earth forty days and forty nights."
+              },
+              {
+                "at": "7:13",
+                "text": "7:13 In the same day Noah, and Shem, Ham, and Japheth—the sons of Noah—and Noah’s wife and the three wives of his sons with them, entered into the ship—"
+              },
+              {
+                "at": "7:14",
+                "text": "7:14 they, and every animal after its kind, all the livestock after their kind, every creeping thing that creeps on the earth after its kind, and every bird after its kind, every bird of every sort."
+              },
+              {
+                "at": "7:15",
+                "text": "7:15 Pairs from all flesh with the breath of life in them went into the ship to Noah."
+              },
+              {
+                "at": "7:16",
+                "text": "7:16 Those who went in, went in male and female of all flesh, as God commanded him; then Yahweh shut him in."
+              }
+            ],
+            "summary": {
+              "id": "beat-into",
+              "kind": "text",
+              "text": "Yahweh tells Noah to take seven pairs of every clean animal. In Noah's six hundredth year the fountains of the deep burst open, the sky's windows open, and Yahweh shuts him in.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "7:2; 7:6; 7:11; 7:16"
+                }
+              ]
+            }
+          },
+          {
+            "id": "waters",
+            "name": "The waters rise",
+            "range": "7:17 to 7:24",
+            "verses": [
+              {
+                "at": "7:17",
+                "text": "7:17 The flood was forty days on the earth. The waters increased, and lifted up the ship, and it was lifted up above the earth."
+              },
+              {
+                "at": "7:18",
+                "text": "7:18 The waters rose, and increased greatly on the earth; and the ship floated on the surface of the waters."
+              },
+              {
+                "at": "7:19",
+                "text": "7:19 The waters rose very high on the earth. All the high mountains that were under the whole sky were covered."
+              },
+              {
+                "at": "7:20",
+                "text": "7:20 The waters rose fifteen cubits higher, and the mountains were covered."
+              },
+              {
+                "at": "7:21",
+                "text": "7:21 All flesh died that moved on the earth, including birds, livestock, animals, every creeping thing that creeps on the earth, and every man."
+              },
+              {
+                "at": "7:22",
+                "text": "7:22 All on the dry land, in whose nostrils was the breath of the spirit of life, died."
+              },
+              {
+                "at": "7:23",
+                "text": "7:23 Every living thing was destroyed that was on the surface of the ground, including man, livestock, creeping things, and birds of the sky. They were destroyed from the earth. Only Noah was left, and those who were with him in the ship."
+              },
+              {
+                "at": "7:24",
+                "text": "7:24 The waters flooded the earth one hundred fifty days."
+              }
+            ],
+            "summary": {
+              "id": "beat-waters",
+              "kind": "text",
+              "text": "The waters cover the high mountains. Every living thing on the ground dies; only Noah and those with him in the ship are left.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "7:19; 7:21; 7:23"
+                }
+              ]
+            }
+          },
+          {
+            "id": "dove",
+            "name": "The raven and the dove",
+            "range": "8:1 to 8:19",
+            "verses": [
+              {
+                "at": "8:1",
+                "text": "8:1 God remembered Noah, all the animals, and all the livestock that were with him in the ship; and God made a wind to pass over the earth. The waters subsided."
+              },
+              {
+                "at": "8:2",
+                "text": "8:2 The deep’s fountains and the sky’s windows were also stopped, and the rain from the sky was restrained."
+              },
+              {
+                "at": "8:3",
+                "text": "8:3 The waters continually receded from the earth. After the end of one hundred fifty days the waters decreased."
+              },
+              {
+                "at": "8:4",
+                "text": "8:4 The ship rested in the seventh month, on the seventeenth day of the month, on Ararat’s mountains."
+              },
+              {
+                "at": "8:5",
+                "text": "8:5 The waters receded continually until the tenth month. In the tenth month, on the first day of the month, the tops of the mountains were visible."
+              },
+              {
+                "at": "8:6",
+                "text": "8:6 At the end of forty days, Noah opened the window of the ship which he had made,"
+              },
+              {
+                "at": "8:7",
+                "text": "8:7 and he sent out a raven. It went back and forth, until the waters were dried up from the earth."
+              },
+              {
+                "at": "8:8",
+                "text": "8:8 He himself sent out a dove to see if the waters were abated from the surface of the ground,"
+              },
+              {
+                "at": "8:9",
+                "text": "8:9 but the dove found no place to rest her foot, and she returned into the ship to him, for the waters were on the surface of the whole earth. He put out his hand, and took her, and brought her to him into the ship."
+              },
+              {
+                "at": "8:10",
+                "text": "8:10 He waited yet another seven days; and again he sent the dove out of the ship."
+              },
+              {
+                "at": "8:11",
+                "text": "8:11 The dove came back to him at evening and, behold, in her mouth was a freshly plucked olive leaf. So Noah knew that the waters were abated from the earth."
+              },
+              {
+                "at": "8:12",
+                "text": "8:12 He waited yet another seven days, and sent out the dove; and she didn’t return to him anymore."
+              },
+              {
+                "at": "8:13",
+                "text": "8:13 In the six hundred first year, in the first month, the first day of the month, the waters were dried up from the earth. Noah removed the covering of the ship, and looked. He saw that the surface of the ground was dried."
+              },
+              {
+                "at": "8:14",
+                "text": "8:14 In the second month, on the twenty-seventh day of the month, the earth was dry."
+              },
+              {
+                "at": "8:15",
+                "text": "8:15 God spoke to Noah, saying,"
+              },
+              {
+                "at": "8:16",
+                "text": "8:16 “Go out of the ship, you, your wife, your sons, and your sons’ wives with you."
+              },
+              {
+                "at": "8:17",
+                "text": "8:17 Bring out with you every living thing that is with you of all flesh, including birds, livestock, and every creeping thing that creeps on the earth, that they may breed abundantly in the earth, and be fruitful, and multiply on the earth.”"
+              },
+              {
+                "at": "8:18",
+                "text": "8:18 Noah went out, with his sons, his wife, and his sons’ wives with him."
+              },
+              {
+                "at": "8:19",
+                "text": "8:19 Every animal, every creeping thing, and every bird, whatever moves on the earth, after their families, went out of the ship."
+              }
+            ],
+            "summary": {
+              "id": "beat-dove",
+              "kind": "text",
+              "text": "God remembers Noah and the waters go down. The ship rests on Ararat's mountains, a raven and then a dove are sent out, and the dove brings back an olive leaf. God tells everyone to leave the ship.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "8:1; 8:4; 8:7; 8:11; 8:16"
+                }
+              ]
+            }
+          },
+          {
+            "id": "altar",
+            "name": "The altar and the blessing",
+            "range": "8:20 to 9:7",
+            "verses": [
+              {
+                "at": "8:20",
+                "text": "8:20 Noah built an altar to Yahweh, and took of every clean animal, and of every clean bird, and offered burnt offerings on the altar."
+              },
+              {
+                "at": "8:21",
+                "text": "8:21 Yahweh smelled the pleasant aroma. Yahweh said in his heart, “I will not again curse the ground any more for man’s sake because the imagination of man’s heart is evil from his youth. I will never again strike every living thing, as I have done."
+              },
+              {
+                "at": "8:22",
+                "text": "8:22 While the earth remains, seed time and harvest, and cold and heat, and summer and winter, and day and night will not cease.”"
+              },
+              {
+                "at": "9:1",
+                "text": "9:1 God blessed Noah and his sons, and said to them, “Be fruitful, multiply, and replenish the earth."
+              },
+              {
+                "at": "9:2",
+                "text": "9:2 The fear of you and the dread of you will be on every animal of the earth, and on every bird of the sky. Everything that moves along the ground, and all the fish of the sea, are delivered into your hand."
+              },
+              {
+                "at": "9:3",
+                "text": "9:3 Every moving thing that lives will be food for you. As I gave you the green herb, I have given everything to you."
+              },
+              {
+                "at": "9:4",
+                "text": "9:4 But flesh with its life, that is, its blood, you shall not eat."
+              },
+              {
+                "at": "9:5",
+                "text": "9:5 I will surely require your life’s blood. At the hand of every animal I will require it. At the hand of man, even at the hand of every man’s brother, I will require the life of man."
+              },
+              {
+                "at": "9:6",
+                "text": "9:6 Whoever sheds man’s blood, his blood will be shed by man, for God made man in his own image."
+              },
+              {
+                "at": "9:7",
+                "text": "9:7 Be fruitful and multiply. Increase abundantly in the earth, and multiply in it.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-altar",
+              "kind": "text",
+              "text": "Noah builds an altar. Yahweh resolves never again to strike every living thing, and God blesses Noah's family: they may eat meat, but not its blood, and whoever sheds a person's blood will have his own blood shed.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "8:20; 8:21; 9:1; 9:3; 9:4; 9:6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "bow",
+            "name": "The rainbow",
+            "range": "9:8 to 9:17",
+            "verses": [
+              {
+                "at": "9:8",
+                "text": "9:8 God spoke to Noah and to his sons with him, saying,"
+              },
+              {
+                "at": "9:9",
+                "text": "9:9 “As for me, behold, I establish my covenant with you, and with your offspring after you,"
+              },
+              {
+                "at": "9:10",
+                "text": "9:10 and with every living creature that is with you: the birds, the livestock, and every animal of the earth with you, of all that go out of the ship, even every animal of the earth."
+              },
+              {
+                "at": "9:11",
+                "text": "9:11 I will establish my covenant with you: All flesh will not be cut off any more by the waters of the flood. There will never again be a flood to destroy the earth.”"
+              },
+              {
+                "at": "9:12",
+                "text": "9:12 God said, “This is the token of the covenant which I make between me and you and every living creature that is with you, for perpetual generations:"
+              },
+              {
+                "at": "9:13",
+                "text": "9:13 I set my rainbow in the cloud, and it will be a sign of a covenant between me and the earth."
+              },
+              {
+                "at": "9:14",
+                "text": "9:14 When I bring a cloud over the earth, that the rainbow will be seen in the cloud,"
+              },
+              {
+                "at": "9:15",
+                "text": "9:15 I will remember my covenant, which is between me and you and every living creature of all flesh, and the waters will no more become a flood to destroy all flesh."
+              },
+              {
+                "at": "9:16",
+                "text": "9:16 The rainbow will be in the cloud. I will look at it, that I may remember the everlasting covenant between God and every living creature of all flesh that is on the earth.”"
+              },
+              {
+                "at": "9:17",
+                "text": "9:17 God said to Noah, “This is the token of the covenant which I have established between me and all flesh that is on the earth.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-bow",
+              "kind": "text",
+              "text": "God makes a covenant with Noah, his descendants and every living creature: never again a flood to destroy the earth. The rainbow in the cloud is its sign.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "9:9; 9:10; 9:11; 9:13"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "God",
+            "role": "Judge, then covenant maker",
+            "claim": {
+              "id": "cast-god",
+              "kind": "text",
+              "text": "Grieves that he made humankind and decides to destroy it, then binds himself by a covenant never to flood the earth again.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "6:6; 6:7; 9:11"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Noah",
+            "role": "The righteous man",
+            "claim": {
+              "id": "cast-noah",
+              "kind": "text",
+              "text": "\"A righteous man, blameless among the people of his time.\" He is six hundred years old when the flood comes.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "6:9; 7:6"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Shem, Ham and Japheth",
+            "role": "Noah's sons",
+            "claim": {
+              "id": "cast-sons",
+              "kind": "text",
+              "text": "Noah's three sons, who go into the ship with their wives and with Noah and his wife.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "6:10; 7:13"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The raven and the dove",
+            "role": "Scouts",
+            "claim": {
+              "id": "cast-birds",
+              "kind": "text",
+              "text": "The raven goes back and forth. The dove comes back once with nothing, once with a freshly plucked olive leaf, and the third time not at all.",
+              "cite": [
+                {
+                  "src": "web-noah",
+                  "at": "8:7; 8:9; 8:11; 8:12"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "twice",
+      "block": "Compare",
+      "props": {
+        "heading": "Two of every sort, or seven pairs?",
+        "a": {
+          "label": "Genesis 6:19",
+          "quote": {
+            "text": "Of every living thing of all flesh, you shall bring two of every sort into the ship, to keep them alive with you. They shall be male and female.",
+            "src": "web-noah",
+            "at": "6:19"
+          }
+        },
+        "b": {
+          "label": "Genesis 7:2",
+          "quote": {
+            "text": "You shall take seven pairs of every clean animal with you, the male and his female. Of the animals that are not clean, take two, the male and his female.",
+            "src": "web-noah",
+            "at": "7:2"
+          }
+        },
+        "claims": [
+          {
+            "id": "twice-1",
+            "kind": "text",
+            "text": "The flood is forty days on the earth in 7:17, and the waters flood the earth one hundred fifty days in 7:24.",
+            "cite": [
+              {
+                "src": "web-noah",
+                "at": "7:17; 7:24"
+              }
+            ]
+          },
+          {
+            "id": "twice-2",
+            "kind": "text",
+            "text": "The instructions come under two names: Noah does all that \"God\" commanded in 6:22, and all that \"Yahweh\" commanded in 7:5.",
+            "cite": [
+              {
+                "src": "web-noah",
+                "at": "6:22; 7:5"
+              }
+            ]
+          },
+          {
+            "id": "twice-3",
+            "kind": "context",
+            "text": "Hayes counts these as doublets: two sets of animal instructions, two lengths for the flood, and twice God looking down, being displeased and deciding to destroy.",
+            "cite": [
+              {
+                "src": "yale-ot-4",
+                "at": "two-sets; two-names"
+              }
+            ]
+          },
+          {
+            "id": "twice-4",
+            "kind": "context",
+            "text": "Hayes notes that the two creation accounts sit side by side, while the two flood accounts are \"interwoven instead\". Britannica calls Noah \"A synthesis of at least three biblical source traditions\".",
+            "cite": [
+              {
+                "src": "yale-ot-4",
+                "at": "two-creation-stories"
+              },
+              {
+                "src": "brit-noah",
+                "at": "who"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "covenant",
+      "block": "Claims",
+      "props": {
+        "heading": "The first laws for everyone",
+        "claims": [
+          {
+            "id": "cov-1",
+            "kind": "text",
+            "text": "After the flood, \"Every moving thing that lives will be food for you\", but flesh is not to be eaten with its blood.",
+            "cite": [
+              {
+                "src": "web-noah",
+                "at": "9:3; 9:4"
+              }
+            ]
+          },
+          {
+            "id": "cov-2",
+            "kind": "text",
+            "text": "\"Whoever sheds man's blood, his blood will be shed by man, for God made man in his own image.\"",
+            "cite": [
+              {
+                "src": "web-noah",
+                "at": "9:6"
+              }
+            ]
+          },
+          {
+            "id": "cov-3",
+            "kind": "context",
+            "text": "Hayes calls the flood's end \"a second creation\", and the covenant with Noah humanity's first explicit laws, binding on all people, not only Israel.",
+            "cite": [
+              {
+                "src": "yale-ot-4",
+                "at": "noahide-covenant"
+              }
+            ]
+          },
+          {
+            "id": "cov-4",
+            "kind": "context",
+            "text": "Britannica sums up the two changes to the commands given at creation: people may now kill animals and eat meat, and murder is to be punished by people.",
+            "cite": [
+              {
+                "src": "brit-noah",
+                "at": "after"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "echo",
+      "block": "Sorter",
+      "props": {
+        "heading": "Older flood stories",
+        "prompt": "Genesis was not the first flood story. Sort each feature: is it in Genesis, in the older Mesopotamian stories (Ziusudra, Atrahasis, Utnapishtim in Gilgamesh), or in both?",
+        "columns": [
+          "Genesis",
+          "Mesopotamian stories",
+          "Both"
+        ],
+        "items": [
+          {
+            "id": "warned",
+            "text": "One man is warned and told to build a boat",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "echo-warned-g",
+                "kind": "text",
+                "text": "God tells Noah he will bring an end to all flesh, and to make a ship of gopher wood.",
+                "cite": [
+                  {
+                    "src": "web-noah",
+                    "at": "6:13; 6:14"
+                  }
+                ]
+              },
+              {
+                "id": "echo-warned-m",
+                "kind": "context",
+                "text": "In the Sumerian story the god Enki reveals the gods' plan to Ziusudra, who builds a huge boat.",
+                "cite": [
+                  {
+                    "src": "brit-flood",
+                    "at": "ziusudra"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "birds",
+            "text": "Birds are sent out to find dry land",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "echo-birds-g",
+                "kind": "text",
+                "text": "Noah sends out a raven, then a dove.",
+                "cite": [
+                  {
+                    "src": "web-noah",
+                    "at": "8:7; 8:8"
+                  }
+                ]
+              },
+              {
+                "id": "echo-birds-m",
+                "kind": "context",
+                "text": "Britannica says the Babylonian myths are the source of features such as \"the dispatch of the raven and dove\".",
+                "cite": [
+                  {
+                    "src": "brit-flood",
+                    "at": "source-of-features"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "noise",
+            "text": "The flood comes because people are too noisy for the gods",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "echo-noise",
+                "kind": "context",
+                "text": "In the Atrahasis epic the gods are kept awake by human noise. In Gilgamesh no motive is given at all.",
+                "cite": [
+                  {
+                    "src": "yale-ot-4",
+                    "at": "flood-motive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "violence",
+            "text": "The flood comes because the earth is filled with violence",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "echo-violence-g",
+                "kind": "text",
+                "text": "\"The earth is filled with violence through them.\"",
+                "cite": [
+                  {
+                    "src": "web-noah",
+                    "at": "6:13"
+                  }
+                ]
+              },
+              {
+                "id": "echo-violence-h",
+                "kind": "context",
+                "text": "Hayes says the Hebrew word is hamas, which means violence and bloodshed, but also injustice and oppression of every kind.",
+                "cite": [
+                  {
+                    "src": "yale-ot-4",
+                    "at": "flood-motive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cower",
+            "text": "The gods cower in fear and crowd hungrily round the offering",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "echo-cower",
+                "kind": "context",
+                "text": "In the Mesopotamian accounts the gods lose control: they cower like dogs in the flood and crowd round the sacrifice like flies. In Genesis, Hayes says, God is in control throughout and does not need the sacrifice for food.",
+                "cite": [
+                  {
+                    "src": "yale-ot-4",
+                    "at": "gods-in-control"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "immortal",
+            "text": "The survivor is made immortal afterwards",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "echo-immortal",
+                "kind": "context",
+                "text": "Utnapishtim and his wife join the immortal gods. Noah and his family are told instead to undertake \"the renewal of history\".",
+                "cite": [
+                  {
+                    "src": "brit-noah",
+                    "at": "hebraic"
+                  },
+                  {
+                    "src": "brit-flood",
+                    "at": "utnapishtim"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "altar",
+            "text": "An altar and an offering once the waters are gone",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "echo-altar-g",
+                "kind": "text",
+                "text": "Noah builds an altar to Yahweh and offers burnt offerings.",
+                "cite": [
+                  {
+                    "src": "web-noah",
+                    "at": "8:20"
+                  }
+                ]
+              },
+              {
+                "id": "echo-altar-m",
+                "kind": "context",
+                "text": "Hayes lists an altar, sacrifice and blessing at the end among the features the Sumerian story shares with Genesis.",
+                "cite": [
+                  {
+                    "src": "yale-ot-4",
+                    "at": "flood-parallels"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "echo-note",
+          "kind": "context",
+          "text": "Britannica says the polytheism of the Mesopotamian versions becomes, in Genesis, \"an affirmation of the omnipotence and benevolence of the one righteous God\". Flood myths are found across Eurasia and America.",
+          "cite": [
+            {
+              "src": "brit-noah",
+              "at": "hebraic"
+            },
+            {
+              "src": "brit-flood",
+              "at": "definition"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "extent",
+      "block": "Debate",
+      "props": {
+        "heading": "How far did the waters reach?",
+        "a": {
+          "label": "Genesis 7:19",
+          "quote": {
+            "text": "The waters rose very high on the earth. All the high mountains that were under the whole sky were covered.",
+            "src": "web-noah",
+            "at": "7:19"
+          }
+        },
+        "b": {
+          "label": "Genesis 7:22",
+          "quote": {
+            "text": "All on the dry land, in whose nostrils was the breath of the spirit of life, died.",
+            "src": "web-noah",
+            "at": "7:22"
+          }
+        },
+        "question": "How far did the flood reach?",
+        "options": [
+          "Over the whole planet, covering every mountain",
+          "Over the whole human world, but not the whole planet",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "ext-ham",
+            "kind": "debated",
+            "text": "Genesis is clear that the flood was global: chapters 6 to 8 keep saying \"all\" and \"every\", all the high mountains were covered, and a huge ark would make no sense if Noah's family could simply have moved away.",
+            "cite": [
+              {
+                "src": "ham",
+                "at": "claim; all-and-every; ark-size"
+              }
+            ],
+            "side": "Ken Ham"
+          },
+          {
+            "id": "ext-ham-bow",
+            "kind": "debated",
+            "text": "If the flood was local, God's promise never again to send a flood to destroy the earth would have been broken, because many devastating local floods have come since.",
+            "cite": [
+              {
+                "src": "ham",
+                "at": "rainbow"
+              }
+            ],
+            "side": "Ken Ham"
+          },
+          {
+            "id": "ext-ross",
+            "kind": "debated",
+            "text": "The flood was universal, killing all of humanity outside the ark, but not global. He reads 2 Peter's \"world of the ungodly\", Psalm 104's boundary for the waters, and the Hebrew word haraba for the flooded land in Genesis 7:22 as limits set by the Bible itself.",
+            "cite": [
+              {
+                "src": "ross",
+                "at": "claim; peter; boundary; haraba"
+              }
+            ],
+            "side": "Hugh Ross"
+          },
+          {
+            "id": "ext-why",
+            "kind": "context",
+            "text": "Each says the other starts from the wrong place: Ham says the local view comes from belief in \"millions of years\", and Ross says it is the Bible itself, not science, that rules out a global flood.",
+            "cite": [
+              {
+                "src": "ham",
+                "at": "origin-of-local"
+              },
+              {
+                "src": "ross",
+                "at": "bible-not-science"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dates",
+      "block": "Timeline",
+      "props": {
+        "heading": "Older than Genesis",
+        "from": -2100,
+        "to": -300,
+        "rows": [
+          {
+            "from": -2000,
+            "to": -1800,
+            "claim": {
+              "id": "tl-gilg",
+              "kind": "context",
+              "text": "The Epic of Gilgamesh, whose eleventh tablet tells the flood: probably composed between 2000 and 1800 BCE, by Hayes's dating.",
+              "cite": [
+                {
+                  "src": "yale-ot-4",
+                  "at": "gilgamesh-dates; flood-sources"
+                }
+              ]
+            }
+          },
+          {
+            "from": -1000,
+            "to": -901,
+            "claim": {
+              "id": "tl-j",
+              "kind": "context",
+              "text": "The Yahwist strand of Genesis: perhaps as early as 950 BCE, by Britannica's dating.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          },
+          {
+            "from": -700,
+            "to": -601,
+            "claim": {
+              "id": "tl-copy",
+              "kind": "context",
+              "text": "The full Gilgamesh text we have: a seventh-century copy from the library of the Assyrian king Assurbanipal.",
+              "cite": [
+                {
+                  "src": "yale-ot-4",
+                  "at": "gilgamesh-dates"
+                }
+              ]
+            }
+          },
+          {
+            "from": -500,
+            "to": -401,
+            "claim": {
+              "id": "tl-p",
+              "kind": "context",
+              "text": "The Priestly strand of Genesis: usually dated to the 5th century BCE.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          }
+        ],
+        "claims": [
+          {
+            "id": "tl-older",
+            "kind": "context",
+            "text": "Britannica adds that each strand of Genesis preserves material much older than when it was written down.",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "older"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-gen",
+        "title": "BibleProject: Genesis 1-11",
+        "length": "7:42",
+        "what": "An overview of Genesis 1 to 11, the stretch of Genesis that includes the flood."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "noah-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven beats of the story in order.",
+      "options": [
+        "The raven and the dove",
+        "Build a ship",
+        "The rainbow",
+        "Sorry he made man",
+        "The waters rise",
+        "The altar and the blessing",
+        "Into the ship"
+      ],
+      "answer": [
+        3,
+        1,
+        6,
+        4,
+        0,
+        5,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-corrupt"
+        },
+        {
+          "see": "beat-ship"
+        },
+        {
+          "see": "beat-into"
+        },
+        {
+          "see": "beat-waters"
+        },
+        {
+          "see": "beat-dove"
+        },
+        {
+          "see": "beat-altar"
+        },
+        {
+          "see": "beat-bow"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "noah-rb-birds",
+      "form": "order",
+      "prompt": "Put the birds in the order Noah sends them out, and what happens.",
+      "options": [
+        "The dove does not come back",
+        "The raven goes back and forth",
+        "The dove comes back with an olive leaf",
+        "The dove finds no place to rest and comes back"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "cast-birds"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "dove"
+      }
+    },
+    {
+      "id": "noah-rb-sons",
+      "form": "choice",
+      "prompt": "Who are Noah's three sons?",
+      "options": [
+        "Shem, Ham and Japheth",
+        "Isaac, Ishmael and Lot",
+        "Jacob, Esau and Laban",
+        "Lamech, Enoch and Seth"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "id": "rb-sons-r",
+          "kind": "text",
+          "text": "\"Noah became the father of three sons: Shem, Ham, and Japheth.\"",
+          "cite": [
+            {
+              "src": "web-noah",
+              "at": "6:10"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "cast"
+      }
+    },
+    {
+      "id": "noah-rb-rest",
+      "form": "choice",
+      "prompt": "Where does the ship come to rest?",
+      "options": [
+        "On the mountains of Sinai",
+        "On Ararat's mountains",
+        "On the banks of the Euphrates",
+        "On Mount Carmel"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-rest-r",
+          "kind": "text",
+          "text": "\"The ship rested in the seventh month, on the seventeenth day of the month, on Ararat's mountains.\"",
+          "cite": [
+            {
+              "src": "web-noah",
+              "at": "8:4"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "dove"
+      }
+    },
+    {
+      "id": "noah-rb-sign",
+      "form": "choice",
+      "prompt": "What is the sign of God's covenant with Noah?",
+      "options": [
+        "An altar",
+        "An olive leaf",
+        "A rainbow in the cloud",
+        "Circumcision"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-bow"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "bow"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "noah-q-motive",
+      "form": "choice",
+      "prompt": "Genesis and the Atrahasis epic both tell of a flood that one man survives. What does Genesis give that Atrahasis does not?",
+      "options": [
+        "A warning to one man",
+        "A moral reason for the flood",
+        "A boat",
+        "An offering at the end"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-motive-r1",
+          "kind": "text",
+          "text": "Genesis says the earth was corrupt and \"filled with violence\".",
+          "cite": [
+            {
+              "src": "web-noah",
+              "at": "6:11"
+            }
+          ]
+        },
+        {
+          "id": "q-motive-r2",
+          "kind": "context",
+          "text": "In Atrahasis the gods are kept awake by human noise, and in Gilgamesh no motive is given. Hayes says Genesis gives a moral reason, and saves Noah for his righteousness.",
+          "cite": [
+            {
+              "src": "yale-ot-4",
+              "at": "flood-motive"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "echo",
+        "item": "violence"
+      }
+    },
+    {
+      "id": "noah-q-meat",
+      "form": "choice",
+      "prompt": "In Genesis 1 God gives people plants to eat. What changes in Genesis 9?",
+      "options": [
+        "Nothing changes",
+        "They may eat meat, but not with its blood",
+        "They may eat only clean animals",
+        "They must offer every animal as a sacrifice"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-meat-r1",
+          "kind": "text",
+          "text": "\"As I gave you the green herb, I have given everything to you. But flesh with its life, that is, its blood, you shall not eat.\"",
+          "cite": [
+            {
+              "src": "web-noah",
+              "at": "9:3; 9:4"
+            }
+          ]
+        },
+        {
+          "id": "q-meat-r2",
+          "kind": "context",
+          "text": "Hayes notes that humans, vegetarian in Genesis 1, may now eat meat, but the blood, the life, must be poured out.",
+          "cite": [
+            {
+              "src": "yale-ot-4",
+              "at": "noahide-covenant"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "covenant"
+      }
+    },
+    {
+      "id": "noah-q-split",
+      "form": "choice",
+      "prompt": "Ken Ham and Hugh Ross both read Genesis as true. What do they disagree about?",
+      "options": [
+        "Whether the flood happened",
+        "Whether anyone outside the ship survived",
+        "Whether the waters covered the whole planet",
+        "Whether Noah built an altar"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "ext-ham"
+        },
+        {
+          "see": "ext-ross"
+        },
+        {
+          "id": "q-split-r",
+          "kind": "reasoning",
+          "text": "Ross agrees that all of humanity outside the ark died; what he denies is that the waters covered the whole earth. So the split is about the planet, not about the people.",
+          "cite": [],
+          "basedOn": [
+            "ext-ross",
+            "ext-ham"
+          ]
+        }
+      ],
+      "spot": {
+        "block": "extent"
+      }
+    },
+    {
+      "id": "noah-q-doublet",
+      "form": "choice",
+      "prompt": "Genesis 7:17 says the flood was forty days on the earth; 7:24 says the waters flooded the earth one hundred fifty days. How does Hayes read pairs like this?",
+      "options": [
+        "As two separate floods",
+        "As doublets: signs of more than one source woven together",
+        "As a copying mistake by a late scribe",
+        "She does not discuss them"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "twice-1"
+        },
+        {
+          "id": "q-doublet-r",
+          "kind": "context",
+          "text": "Hayes lists the forty and the one hundred fifty days among the doublets of Genesis 6 to 9, and says repetition and contradiction suggest multiple authors and revision.",
+          "cite": [
+            {
+              "src": "yale-ot-4",
+              "at": "two-sets; authorship"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "twice"
+      }
+    },
+    {
+      "id": "noah-q-bow",
+      "form": "choice",
+      "prompt": "How does Ken Ham use the rainbow promise in Genesis 9:11?",
+      "options": [
+        "As proof the flood was local",
+        "As proof the flood was global: later local floods would otherwise break the promise",
+        "As a sign that floods will end entirely",
+        "He does not mention it"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ext-ham-bow"
+        }
+      ],
+      "spot": {
+        "block": "extent"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Noah, say one way Genesis differs from the older flood stories, and say where readers disagree about it.",
+    "checklist": [
+      "I told the story: violence, the ship, the waters, the birds, the altar and the rainbow covenant",
+      "I named a difference from the Mesopotamian stories, such as the moral reason for the flood",
+      "I said readers disagree whether the flood covered the whole planet, and named a view on each side"
+    ],
+    "keyPoints": [
+      "beat-corrupt",
+      "beat-dove",
+      "beat-bow",
+      "echo-violence-h",
+      "ext-ham",
+      "ext-ross"
+    ]
+  },
+  "review": {
+    "use": [
+      "noah-rb-beats",
+      "noah-rb-birds",
+      "noah-rb-sons",
+      "noah-rb-rest",
+      "noah-rb-sign",
+      "noah-q-motive",
+      "noah-q-meat",
+      "noah-q-split",
+      "noah-q-doublet",
+      "noah-q-bow"
+    ],
+    "extra": [
+      {
+        "id": "noah-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Noah from memory, and name one way it differs from the older flood stories.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-corrupt"
+          },
+          {
+            "see": "beat-ship"
+          },
+          {
+            "see": "beat-waters"
+          },
+          {
+            "see": "beat-dove"
+          },
+          {
+            "see": "beat-bow"
+          },
+          {
+            "see": "echo-violence-h"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

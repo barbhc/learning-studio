@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "id": "expected-frequencies",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "skill",
+  "title": "Probability as Expected Frequencies",
+  "summary": "Turn a probability into people: imagine 1,000 of them and count. It makes screening tests and coin puzzles easy.",
+  "minutes": 20,
+  "goals": [
+    "Turn a percent or a \"1 in X\" into an expected number of people",
+    "Draw a frequency tree for a screening test and count the positives",
+    "Spot the swapped question behind the prosecutor's fallacy"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-mammo",
+      "prompt": "Breast screening is about 90% accurate, and about 1% of women screened have cancer. A woman tests positive. What is the chance she has cancer?",
+      "options": [
+        "About 90%",
+        "About 8%",
+        "About 50%"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-mammo-r",
+          "kind": "context",
+          "text": "Of 1,000 women, 9 with cancer and 99 without test positive: 108 positives, and only 9 of them, about 8%, have cancer.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch8-mammogram"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: 1,000 women screened",
+        "drill": "test-positives",
+        "a": 10,
+        "b": 9010,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "1% of 1,000 is 10 women with cancer, and 90% of them, 9, test positive. Of the 990 without cancer, 10% wrongly test positive: 99. That makes 108 positives in all, and only 9 of the 108 have cancer.",
+          "cite": [],
+          "basedOn": [
+            "mammo",
+            "tree"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tree",
+      "block": "Claims",
+      "props": {
+        "heading": "Think in people, not percents",
+        "claims": [
+          {
+            "id": "tree",
+            "kind": "context",
+            "text": "An expected frequency tree imagines a number of cases, say 1,000 people or four pairs of coin tosses, and counts what you'd expect to happen on each branch.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch8-tree"
+              }
+            ]
+          },
+          {
+            "id": "mammo",
+            "kind": "context",
+            "text": "Screening 1,000 women when 1% have cancer and the test is 90% accurate: 9 true positives and 99 false ones, so most positives are false.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch8-mammogram"
+              }
+            ]
+          },
+          {
+            "id": "doping",
+            "kind": "context",
+            "text": "A doping test \"95% accurate\", with 1 in 50 athletes doping: of 1,000 athletes, 19 dopers and 49 clean athletes test positive, so only 19 of 68 positives, 28%, are doping.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch11-doping"
+              }
+            ]
+          },
+          {
+            "id": "freq-help",
+            "kind": "context",
+            "text": "Asking what a risk means for 100 or 1,000 people improves understanding.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-frequencies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rules",
+      "block": "Claims",
+      "props": {
+        "heading": "The rules underneath",
+        "claims": [
+          {
+            "id": "rules",
+            "kind": "context",
+            "text": "A probability is between 0 and 1. The chance something doesn't happen is 1 minus the chance it does. Add the chances of events that can't happen together; multiply the chances of independent events: two heads is ½ × ½ = ¼.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch8-tree"
+              }
+            ]
+          },
+          {
+            "id": "mps",
+            "kind": "context",
+            "text": "In 2012, 60 of 97 UK MPs could not give the probability of two heads in two tosses.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch8-mps"
+              }
+            ]
+          },
+          {
+            "id": "chevalier",
+            "kind": "context",
+            "text": "The Chevalier de Méré thought four throws at 1/6 each gave 4 × 1/6 = 2/3 for a six; by that reasoning 12 throws would give 2. Instead, four non-sixes in a row is 0.48, so at least one six is 1 − 0.48 = 0.52.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "notes-footnotes"
+              }
+            ]
+          },
+          {
+            "id": "prosecutor",
+            "kind": "context",
+            "text": "The prosecutor's fallacy swaps the question: a 1 in a billion chance that an innocent person matches the DNA is not a 1 in a billion chance the matching person is innocent. If you're the Pope you're a Catholic, but not the other way round.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch8-prosecutor"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the tree works",
+        "claims": [
+          {
+            "id": "why",
+            "kind": "reasoning",
+            "text": "The tree keeps the rare group and the big group side by side: 10% of the 990 healthy women outnumbers 90% of the 10 who are ill, which a single percent hides.",
+            "cite": [],
+            "basedOn": [
+              "mammo"
+            ]
+          },
+          {
+            "id": "coins",
+            "kind": "context",
+            "text": "Three coins, one two-headed, one fair, one two-tailed: pick one and it lands heads. The chance the other side is heads is 2/3, because the two-headed coin has two ways to show a head.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch11-coins"
+              }
+            ]
+          },
+          {
+            "id": "homicide",
+            "kind": "context",
+            "text": "Counting works for real data too: at 1.41 homicides a day, a day with exactly 5 was expected about 12.4 times in 1,095 days, and happened 13 times.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch8-homicides"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "one-in-x",
+            "name": "1 in X",
+            "note": "Divide the people by the X."
+          },
+          {
+            "drill": "expected-pct",
+            "name": "A percent",
+            "note": "Find how many hundreds, then times the percent."
+          },
+          {
+            "drill": "test-positives",
+            "name": "A screening test",
+            "note": "Count true positives and false alarms separately, then add."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "ef-rb-1",
+      "form": "exercise",
+      "drill": "one-in-x",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "freq-help"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ef-rb-2",
+      "form": "exercise",
+      "drill": "expected-pct",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "freq-help"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ef-rb-3",
+      "form": "exercise",
+      "drill": "test-positives",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "tree"
+        },
+        {
+          "see": "mammo"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ef-q-1",
+      "form": "choice",
+      "prompt": "A test catches 95% of dopers and clears 95% of clean athletes; 1 in 50 dope. Of the athletes who test positive, roughly how many are doping?",
+      "options": [
+        "About 95%",
+        "About 28%",
+        "About 2%"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "doping"
+        }
+      ],
+      "spot": {
+        "block": "tree"
+      }
+    },
+    {
+      "id": "ef-q-2",
+      "form": "choice",
+      "prompt": "What is the chance of two heads in two tosses of a fair coin?",
+      "options": [
+        "¼",
+        "½",
+        "⅓"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "rules"
+        }
+      ],
+      "spot": {
+        "block": "rules"
+      }
+    },
+    {
+      "id": "ef-q-3",
+      "form": "choice",
+      "prompt": "\"There's a 1 in a billion chance an innocent person would match.\" What does that NOT mean?",
+      "options": [
+        "A 1 in a billion chance the suspect is innocent",
+        "Innocent people rarely match",
+        "The match is rare"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "prosecutor"
+        }
+      ],
+      "spot": {
+        "block": "rules"
+      }
+    },
+    {
+      "id": "ef-q-4",
+      "form": "choice",
+      "prompt": "Why are most positive screening results false when the disease is rare?",
+      "options": [
+        "The healthy group is so big that a small error rate still flags many people",
+        "The test is broken",
+        "Ill people never test positive"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "why"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why a positive result from a \"90% accurate\" screening test can still mean they're probably fine.",
+    "checklist": [
+      "Did I imagine 1,000 people?",
+      "Did I count true positives and false positives separately?",
+      "Did I compare the 9 true positives with all 108?"
+    ],
+    "keyPoints": [
+      "tree",
+      "mammo",
+      "why"
+    ]
+  },
+  "review": {
+    "use": [
+      "ef-rb-1",
+      "ef-rb-2",
+      "ef-rb-3",
+      "ef-q-1",
+      "ef-q-2",
+      "ef-q-3"
+    ],
+    "extra": [
+      {
+        "id": "ef-x-explain",
+        "form": "explain",
+        "prompt": "From memory: of 1,000 women screened, how many test positive, and how many of those have cancer?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "mammo"
+          }
+        ],
+        "spot": {
+          "block": "tree"
+        }
+      }
+    ]
+  }
+}

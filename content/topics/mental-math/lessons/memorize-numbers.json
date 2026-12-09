@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "id": "memorize-numbers",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Memorising Numbers with a Phonetic Code",
+  "summary": "Give each digit a consonant sound, turn numbers into words, and link the words in a story to hold long numbers or partial answers.",
+  "minutes": 20,
+  "goals": [
+    "Know the consonant sound for each digit",
+    "Turn a word back into its one number",
+    "Hold a long number as a short silly story"
+  ],
+  "sources": [
+    "benjamin-shermer"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "Without a system, about how many digits can most people hold in memory?",
+      "options": [
+        "About 4",
+        "About 7 or 8",
+        "About 15"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "Without mnemonics the average memory, Benjamin's included, holds only about seven or eight digits.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch7-memory-magic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-sound",
+      "prompt": "In this code, does the spelling or the sound of a word count?",
+      "options": [
+        "The spelling",
+        "The sound"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-sound-r",
+          "kind": "context",
+          "text": "Sounds count: chalk is 67, because its l is silent, and bomb is 93.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch7-number-words"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: a word back into a number",
+        "drill": "word-number",
+        "a": 16,
+        "b": 0,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: f is 8, s is 0, l is 5. Fossil is 805.",
+          "cite": [],
+          "basedOn": [
+            "code",
+            "oneway"
+          ]
+        }
+      }
+    },
+    {
+      "id": "code",
+      "block": "Claims",
+      "props": {
+        "heading": "The code",
+        "claims": [
+          {
+            "id": "code",
+            "kind": "context",
+            "text": "Each digit gets a consonant sound: 1 is t or d; 2 is n; 3 is m; 4 is r; 5 is l; 6 is j, ch or sh; 7 is k or hard g; 8 is f or v; 9 is p or b; 0 is z or s.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-phonetic-code"
+              }
+            ]
+          },
+          {
+            "id": "aids",
+            "kind": "context",
+            "text": "Memory aids: t has 1 downstroke, n has 2 and m has 3; 4 ends in r; four fingers up with the thumb out make an L for 5; J looks like a backward 6; a K is two 7s back to back; a cursive f looks like 8; 9 looks like a backward p; zero begins with z. It takes about ten minutes to learn.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-phonetic-code"
+              }
+            ]
+          },
+          {
+            "id": "vowels",
+            "kind": "context",
+            "text": "Put vowel sounds around the consonants to make words: 32 can be man, moon, money or menu. h, w and y sounds are free, so 32 can be woman too.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-number-words"
+              }
+            ]
+          },
+          {
+            "id": "notmint",
+            "kind": "context",
+            "text": "Every consonant sound counts: mourn, melon and mint are not 32. They are 342, 352 and 321.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-number-words"
+              }
+            ]
+          },
+          {
+            "id": "hardg",
+            "kind": "context",
+            "text": "g is hard as in grass, which is 7; a soft g, as in Ginger, sounds like j and is 6.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-word-to-number"
+              }
+            ]
+          },
+          {
+            "id": "oneway",
+            "kind": "context",
+            "text": "A number can become many words, but a word turns back into only one number, which is what lets you recall the exact number.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-word-to-number"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "use",
+      "block": "Claims",
+      "props": {
+        "heading": "Using it",
+        "claims": [
+          {
+            "id": "story",
+            "kind": "context",
+            "text": "To hold a long number, link its words in a silly story. 12 97 362 793 32 8261 become tiny, book, machine, kaboom, moon, finished: a tiny book in a machine goes kaboom and sends him to the moon, where he is finished. The more ridiculous the story, the easier it is to remember.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-memory-magic"
+              }
+            ]
+          },
+          {
+            "id": "calc",
+            "kind": "context",
+            "text": "Words can hold a partial result in the middle of a hard problem. For 342², hold 115,200 as two raised fingers for the 200 and the word title for 115, while you work out 42².",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-mnemonics-calculation"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "silent",
+            "kind": "context",
+            "text": "chalk is 67 and bomb is 93.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch7-number-words"
+              }
+            ]
+          },
+          {
+            "id": "whysound",
+            "kind": "reasoning",
+            "text": "The code reads sounds, so silent letters drop out: the l in chalk and the second b in bomb make no sound, so they add no digit.",
+            "cite": [],
+            "basedOn": [
+              "code",
+              "silent"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it",
+        "levels": [
+          {
+            "drill": "word-number",
+            "name": "Word to number",
+            "note": "Read each consonant sound as its digit."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "mem-rb-1",
+      "form": "exercise",
+      "drill": "word-number",
+      "prompt": "Type the number the word stands for.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "code"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "mem-rb-2",
+      "form": "exercise",
+      "drill": "word-number",
+      "prompt": "Type the number the word stands for.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "code"
+        },
+        {
+          "see": "notmint"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "mem-rb-3",
+      "form": "exercise",
+      "drill": "word-number",
+      "prompt": "Type the number the word stands for.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "code"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mem-q-1",
+      "form": "choice",
+      "prompt": "Why can moon only mean 32?",
+      "options": [
+        "Its consonant sounds are m and n, and vowels count for nothing",
+        "Because moons are round like 3",
+        "Because it's on the book's list"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "code"
+        },
+        {
+          "see": "oneway"
+        }
+      ],
+      "spot": {
+        "block": "code"
+      }
+    },
+    {
+      "id": "mem-q-2",
+      "form": "choice",
+      "prompt": "Is mint 32?",
+      "options": [
+        "Yes, m and n",
+        "No, its t makes it 321",
+        "Only if it's spelled without the i"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "notmint"
+        }
+      ],
+      "spot": {
+        "block": "code"
+      }
+    },
+    {
+      "id": "mem-q-3",
+      "form": "choice",
+      "prompt": "What number is cart?",
+      "options": [
+        "74",
+        "741",
+        "7041"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "code"
+        }
+      ],
+      "spot": {
+        "block": "code"
+      }
+    },
+    {
+      "id": "mem-q-4",
+      "form": "choice",
+      "prompt": "Why make the story ridiculous?",
+      "options": [
+        "The more ridiculous it is, the easier it is to remember",
+        "So nobody else can decode it",
+        "Short stories hold fewer digits"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "story"
+        }
+      ],
+      "spot": {
+        "block": "use"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd remember the number 4291 with the phonetic code.",
+    "checklist": [
+      "Did I turn each digit into its sound: r, n, p or b, t or d?",
+      "Did I make words by adding vowels, such as rain for 42?",
+      "Did I link the words in a picture or a silly story?"
+    ],
+    "keyPoints": [
+      "code",
+      "vowels",
+      "story"
+    ]
+  },
+  "review": {
+    "use": [
+      "mem-rb-1",
+      "mem-q-1",
+      "mem-rb-2",
+      "mem-q-2",
+      "mem-q-4"
+    ],
+    "extra": [
+      {
+        "id": "mem-x-explain",
+        "form": "explain",
+        "prompt": "From memory: say the consonant sound for each digit from 0 to 9.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "code"
+          },
+          {
+            "see": "aids"
+          }
+        ],
+        "spot": {
+          "block": "code"
+        }
+      }
+    ]
+  }
+}

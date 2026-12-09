@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "id": "starting-rules",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Euclid's Starting Rules",
+  "summary": "See how a whole subject is built from a handful of rules taken without proof, each new fact resting on ones proved before it.",
+  "minutes": 20,
+  "goals": [
+    "Name what Euclid takes without proof: definitions, five postulates, five common notions",
+    "Say how a proposition is proved, step by justified step",
+    "Follow one chain from the rules up to the angles of a triangle"
+  ],
+  "sources": [
+    "joyce-euclid",
+    "joyce-i29",
+    "joyce-i4"
+  ],
+  "predict": [
+    {
+      "id": "p-count",
+      "prompt": "Euclid proves 48 facts in Book I of the Elements. How many rules about drawing and space does he take without proof?",
+      "options": [
+        "Five",
+        "Twenty-three",
+        "All 48 are assumed"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-count-r",
+          "kind": "context",
+          "text": "Five postulates: draw a straight line between two points, extend a line, draw a circle, all right angles are equal, and the fifth, about when two lines meet.",
+          "cite": [
+            {
+              "src": "joyce-euclid",
+              "at": "postulates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-first",
+      "prompt": "What is the very first thing Euclid proves?",
+      "options": [
+        "The Pythagorean theorem",
+        "How to build an equilateral triangle on a given line",
+        "That a triangle's angles add to two right angles"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-first-r",
+          "kind": "context",
+          "text": "The first proposition: \"To construct an equilateral triangle on a given finite straight line.\"",
+          "cite": [
+            {
+              "src": "joyce-euclid",
+              "at": "I.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "How Book I is built",
+        "parts": [
+          {
+            "id": "defs",
+            "name": "Definitions",
+            "claim": {
+              "id": "sys-defs",
+              "kind": "context",
+              "text": "Book I opens with 23 definitions, such as \"A point is that which has no part.\"",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "definitions"
+                }
+              ]
+            }
+          },
+          {
+            "id": "posts",
+            "name": "Postulates",
+            "claim": {
+              "id": "sys-posts",
+              "kind": "context",
+              "text": "Five postulates, rules for plane geometry taken without proof. Most of them say what you may draw.",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "postulates; postulates-guide"
+                }
+              ]
+            }
+          },
+          {
+            "id": "notions",
+            "name": "Common notions",
+            "claim": {
+              "id": "sys-notions",
+              "kind": "context",
+              "text": "Five common notions, axioms about any magnitudes: \"Things which equal the same thing also equal one another.\"",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "common-notions"
+                }
+              ]
+            }
+          },
+          {
+            "id": "first",
+            "name": "First propositions",
+            "claim": {
+              "id": "sys-first",
+              "kind": "context",
+              "text": "Only two propositions, I.1 and I.4, rely on the postulates and common notions alone.",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "structure"
+                }
+              ]
+            }
+          },
+          {
+            "id": "chains",
+            "name": "Chains of proofs",
+            "claim": {
+              "id": "sys-chains",
+              "kind": "context",
+              "text": "The rest build on earlier propositions in long chains.",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "structure"
+                }
+              ]
+            }
+          },
+          {
+            "id": "top",
+            "name": "I.47, Pythagoras",
+            "claim": {
+              "id": "sys-top",
+              "kind": "context",
+              "text": "Near the end of Book I: \"In right-angled triangles the square on the side opposite the right angle equals the sum of the squares on the sides containing the right angle.\"",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "I.47-statement"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rules",
+      "block": "Claims",
+      "props": {
+        "heading": "The five postulates",
+        "claims": [
+          {
+            "id": "post-1",
+            "kind": "context",
+            "text": "You may draw a straight line between any two points, and extend a straight line.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "postulates"
+              }
+            ]
+          },
+          {
+            "id": "post-2",
+            "kind": "context",
+            "text": "You may draw a circle with any center and radius.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "postulates"
+              }
+            ]
+          },
+          {
+            "id": "post-3",
+            "kind": "context",
+            "text": "All right angles are equal. Unlike the others, this one is not a construction.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "postulates; postulates-guide"
+              }
+            ]
+          },
+          {
+            "id": "post-5",
+            "kind": "context",
+            "text": "The fifth: if a line crossing two lines makes the two inside angles on one side less than two right angles, those two lines meet on that side.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "postulates"
+              }
+            ]
+          },
+          {
+            "id": "post-def",
+            "kind": "context",
+            "text": "A postulate is an axiom, \"a statement which is accepted without proof\".",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "postulates-guide"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "notions",
+      "block": "Claims",
+      "props": {
+        "heading": "The common notions",
+        "claims": [
+          {
+            "id": "cn-list",
+            "kind": "context",
+            "text": "Equals added to equals give equals; equals taken from equals leave equals; things that coincide are equal; \"The whole is greater than the part.\"",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "common-notions"
+              }
+            ]
+          },
+          {
+            "id": "cn-general",
+            "kind": "context",
+            "text": "They are about magnitudes in general, not only shapes: lengths, angles and areas alike.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "common-notions"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "proofs",
+      "block": "Claims",
+      "props": {
+        "heading": "How a proof works",
+        "claims": [
+          {
+            "id": "prop-shape",
+            "kind": "context",
+            "text": "Each of Book I's 48 propositions is a statement and a proof, and each step of a proof is justified by a definition, postulate, common notion or earlier proposition.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "propositions-guide"
+              }
+            ]
+          },
+          {
+            "id": "gaps",
+            "kind": "context",
+            "text": "Joyce notes that some proofs have gaps, which he discusses in his commentary.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "propositions-guide"
+              }
+            ]
+          },
+          {
+            "id": "i4-sas",
+            "kind": "context",
+            "text": "I.4, one of the two first-rank propositions: two triangles with two sides and the angle between them equal are equal in every part.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "I.4"
+              }
+            ]
+          },
+          {
+            "id": "why-chain",
+            "kind": "reasoning",
+            "text": "So nothing in Book I is simply asserted: every fact can be traced back, step by step, to the starting rules.",
+            "cite": [],
+            "basedOn": [
+              "prop-shape",
+              "sys-chains"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chain",
+      "block": "Sequence",
+      "props": {
+        "heading": "One chain: from the rules to a triangle's angles",
+        "columns": [
+          {
+            "label": "Proved in this order",
+            "steps": [
+              {
+                "id": "ch-1",
+                "kind": "context",
+                "text": "I.13: a straight line standing on a straight line makes two right angles, or angles adding to two right angles.",
+                "cite": [
+                  {
+                    "src": "joyce-euclid",
+                    "at": "I.13"
+                  }
+                ]
+              },
+              {
+                "id": "ch-2",
+                "kind": "context",
+                "text": "I.29: a line falling on parallel lines makes the alternate angles equal.",
+                "cite": [
+                  {
+                    "src": "joyce-euclid",
+                    "at": "I.29"
+                  }
+                ]
+              },
+              {
+                "id": "ch-3",
+                "kind": "context",
+                "text": "I.32: in any triangle the three interior angles together equal two right angles. The dependency table shows it rests on I.13, I.29 and I.31.",
+                "cite": [
+                  {
+                    "src": "joyce-euclid",
+                    "at": "I.32-statement; structure"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "wi-fifth",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if you threw out the fifth postulate?",
+        "options": [
+          "Nothing in Book I would change",
+          "I.29 about parallels could no longer be proved, nor anything that rests on it",
+          "You could no longer draw circles"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-fifth-r",
+            "kind": "context",
+            "text": "I.29 is the first proposition that depends on the parallel postulate, and so the first that fails in hyperbolic geometry.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "guide"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-super",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "In I.4 Euclid picks one triangle up and lays it on the other. Which postulate allows that move?",
+        "options": [
+          "The fourth",
+          "None of them",
+          "The first"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-super-r",
+            "kind": "context",
+            "text": "This method, superposition, is rarely used by Euclid, and no postulate justifies it. Hilbert later took part of I.4 as given instead.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "superposition"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "facts",
+      "block": "Facts",
+      "props": {
+        "heading": "Book I in numbers",
+        "facts": [
+          {
+            "big": "23",
+            "claim": {
+              "id": "f-defs",
+              "kind": "context",
+              "text": "23 definitions.",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "definitions"
+                }
+              ]
+            }
+          },
+          {
+            "big": "5",
+            "claim": {
+              "id": "f-posts",
+              "kind": "context",
+              "text": "5 postulates and 5 common notions.",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "postulates; common-notions"
+                }
+              ]
+            }
+          },
+          {
+            "big": "48",
+            "claim": {
+              "id": "f-props",
+              "kind": "context",
+              "text": "48 propositions, each with its proof.",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "propositions-guide"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "sr-rb-chain",
+      "form": "order",
+      "prompt": "Put these in the order Euclid proves them.",
+      "options": [
+        "I.32: a triangle's angles add to two right angles",
+        "I.13: angles on a straight line",
+        "I.29: a line crossing parallels"
+      ],
+      "answer": [
+        1,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "ch-1"
+        },
+        {
+          "see": "ch-2"
+        },
+        {
+          "see": "ch-3"
+        }
+      ],
+      "spot": {
+        "block": "chain"
+      }
+    },
+    {
+      "id": "sr-rb-build",
+      "form": "order",
+      "prompt": "Put the layers of Book I in order, from what is taken without proof to what is proved last.",
+      "options": [
+        "Long chains of propositions",
+        "Definitions, postulates and common notions",
+        "I.47, the square on the hypotenuse",
+        "I.1 and I.4"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "sys-first"
+        },
+        {
+          "see": "sys-chains"
+        },
+        {
+          "see": "sys-top"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "defs"
+      }
+    },
+    {
+      "id": "sr-rb-notion",
+      "form": "choice",
+      "prompt": "Which of these is a common notion rather than a postulate?",
+      "options": [
+        "You may draw a circle with any center and radius",
+        "Things which equal the same thing also equal one another",
+        "All right angles are equal"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-notions"
+        },
+        {
+          "see": "post-2"
+        },
+        {
+          "see": "post-3"
+        }
+      ],
+      "spot": {
+        "block": "notions"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sr-q-step",
+      "form": "choice",
+      "prompt": "In a proof, what may justify a step?",
+      "options": [
+        "Anything that looks true in the drawing",
+        "A definition, postulate, common notion or earlier proposition",
+        "A later proposition, as long as it is proved somewhere"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "prop-shape"
+        }
+      ],
+      "spot": {
+        "block": "proofs"
+      }
+    },
+    {
+      "id": "sr-q-fifth",
+      "form": "what-if",
+      "prompt": "Which proposition would be the first to fail if the fifth postulate were false?",
+      "options": [
+        "I.1",
+        "I.4",
+        "I.29"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "wi-fifth-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-fifth"
+      }
+    },
+    {
+      "id": "sr-q-first",
+      "form": "choice",
+      "prompt": "Which two propositions rely only on the postulates and common notions?",
+      "options": [
+        "I.1 and I.4",
+        "I.13 and I.15",
+        "I.32 and I.47"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-first"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "first"
+      }
+    },
+    {
+      "id": "sr-q-fourth",
+      "form": "choice",
+      "prompt": "Most postulates are constructions. Which one is not?",
+      "options": [
+        "Extend a straight line",
+        "All right angles are equal",
+        "Draw a circle"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "post-3"
+        }
+      ],
+      "spot": {
+        "block": "rules"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how Euclid can prove 48 facts about shapes while taking only a few things for granted.",
+    "checklist": [
+      "Did I name the definitions, five postulates and five common notions?",
+      "Did I say each step of a proof is justified by one of these or an earlier proposition?",
+      "Did I give a chain, such as I.13 and I.29 leading to I.32?"
+    ],
+    "keyPoints": [
+      "sys-posts",
+      "prop-shape",
+      "ch-3"
+    ]
+  },
+  "review": {
+    "use": [
+      "sr-rb-chain",
+      "sr-rb-build",
+      "sr-rb-notion",
+      "sr-q-step",
+      "sr-q-fifth",
+      "sr-q-fourth"
+    ],
+    "extra": [
+      {
+        "id": "sr-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what does Euclid take without proof, and how does each proof use it?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-posts"
+          },
+          {
+            "see": "sys-notions"
+          },
+          {
+            "see": "prop-shape"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

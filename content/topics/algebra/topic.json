@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "id": "algebra",
+  "title": "Algebra as a Tool",
+  "summary": "Letters for unknown numbers, solving equations, rearranging formulas, graphs of lines, and two equations at once.",
+  "origin": {
+    "words": "Complete all of the math topics.",
+    "askedOn": "2026-12-09"
+  },
+  "planRev": 1,
+  "decisions": [
+    {
+      "id": "math-path",
+      "question": "Where does this topic sit in the math path?",
+      "choice": "Fourth, after Statistics and risk",
+      "decidedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "id": "elwes-algebra",
+      "title": "The Math Handbook, \"Algebra\"",
+      "usedFor": "Letters for numbers, substitution, collecting like terms, expanding brackets",
+      "publisher": "Quercus",
+      "author": "Richard Elwes",
+      "published": "2011 (US edition)",
+      "url": "https://richardelwes.co.uk/my-book-the-maths-handbook/",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Barb's own copy; the page linked is the author's page for the book.",
+      "notesFile": "notes/elwes-algebra.md",
+      "notesHash": "0f979df772ad4271"
+    },
+    {
+      "id": "elwes-equations",
+      "title": "The Math Handbook, \"Equations\"",
+      "usedFor": "Solving equations by keeping them balanced, checking answers, and inequalities",
+      "publisher": "Quercus",
+      "author": "Richard Elwes",
+      "published": "2011 (US edition)",
+      "url": "https://richardelwes.co.uk/my-book-the-maths-handbook/",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Barb's own copy; the page linked is the author's page for the book.",
+      "notesFile": "notes/elwes-equations.md",
+      "notesHash": "1a2f894bdac1fff4"
+    },
+    {
+      "id": "elwes-graphs",
+      "title": "The Math Handbook, \"Coordinates\" and \"Graphs\"",
+      "usedFor": "Coordinates, plotting lines, gradient and y = mx + c",
+      "publisher": "Quercus",
+      "author": "Richard Elwes",
+      "published": "2011 (US edition)",
+      "url": "https://richardelwes.co.uk/my-book-the-maths-handbook/",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Barb's own copy; the page linked is the author's page for the book.",
+      "notesFile": "notes/elwes-graphs.md",
+      "notesHash": "255a076fd2312585"
+    },
+    {
+      "id": "openstax-51",
+      "title": "Contemporary Mathematics, 5.1 Algebraic Expressions",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-1-algebraic-expressions",
+      "usedFor": "Expressions and equations, order of operations, like terms, the distributive property",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-51.md",
+      "notesHash": "b8dcc72bc83b9ebc"
+    },
+    {
+      "id": "openstax-52",
+      "title": "Contemporary Mathematics, 5.2 Linear Equations in One Variable with Applications",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-2-linear-equations-in-one-variable-with-applications",
+      "usedFor": "Solving linear equations, word problems, and solving a formula for one variable",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-52.md",
+      "notesHash": "9b2cdaca8704c83b"
+    },
+    {
+      "id": "openstax-53",
+      "title": "Contemporary Mathematics, 5.3 Linear Inequalities in One Variable with Applications",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-3-linear-inequalities-in-one-variable-with-applications",
+      "usedFor": "Inequality symbols, when the sign reverses, and budget problems",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-53.md",
+      "notesHash": "0686720f0b90d5e0"
+    },
+    {
+      "id": "openstax-55",
+      "title": "Contemporary Mathematics, 5.5 Graphing Linear Equations and Inequalities",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-5-graphing-linear-equations-and-inequalities",
+      "usedFor": "The coordinate plane, graphs as all the solutions, plotting three points",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-55.md",
+      "notesHash": "a584068db80af88f"
+    },
+    {
+      "id": "openstax-56",
+      "title": "Contemporary Mathematics, 5.6 Quadratic Equations in One Variable with Applications",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-6-quadratic-equations-in-one-variable-with-applications",
+      "usedFor": "Multiplying and factoring, the zero product property, square roots, al-Khwarizmi",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-56.md",
+      "notesHash": "2eb8cef94f69478e"
+    },
+    {
+      "id": "openstax-57",
+      "title": "Contemporary Mathematics, 5.7 Functions",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-7-functions",
+      "usedFor": "Relations and functions, f(x) notation, the vertical line test",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-57.md",
+      "notesHash": "c296bbb60f9238ae"
+    },
+    {
+      "id": "openstax-58",
+      "title": "Contemporary Mathematics, 5.8 Graphing Functions",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-8-graphing-functions",
+      "usedFor": "Intercepts, slope as rise over run, slope-intercept form, reading graphs",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-58.md",
+      "notesHash": "e01d5343769adb95"
+    },
+    {
+      "id": "openstax-59",
+      "title": "Contemporary Mathematics, 5.9 Systems of Linear Equations in Two Variables",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-9-systems-of-linear-equations-in-two-variables",
+      "usedFor": "Two equations at once: graphing, substitution, elimination, the three cases",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read; graphs are images and were not read.",
+      "notesFile": "notes/openstax-59.md",
+      "notesHash": "229774a17d724eb1"
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "letters-for-numbers",
+      "title": "Letters for Numbers: Expressions",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "solving-equations",
+      "title": "Solving Linear Equations",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "rearranging-formulas",
+      "title": "Rearranging Formulas",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "inequalities",
+      "title": "Inequalities",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "graphing-lines",
+      "title": "Graphs of Lines: Slope and Intercept",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see what slope and intercept do, so you change them and watch one line move.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "two-equations",
+      "title": "Two Equations, Two Unknowns",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "quadratics",
+      "title": "Quadratic Equations",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "functions",
+      "title": "Functions and Their Graphs",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see a function as a rule from input to output, with its graph kept on screen.",
+      "onPath": false,
+      "stage": "ready"
+    }
+  ]
+}

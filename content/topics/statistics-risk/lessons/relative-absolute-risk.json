@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "relative-absolute-risk",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "skill",
+  "title": "Relative and Absolute Risk",
+  "summary": "\"18% more risk\" and \"1 more person in 100\" can be the same fact. Learn to turn one into the other, and to ask how many people need treating.",
+  "minutes": 25,
+  "goals": [
+    "Turn a relative risk into extra people per 100 or 1,000",
+    "Work out a relative change from two absolute risks",
+    "Work out how many people need treating for one to benefit"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-bacon",
+      "prompt": "Eating a bacon sandwich every day raises the risk of bowel cancer by 18%. About 6 in 100 people who don't eat bacon daily get bowel cancer. How many in 100 daily bacon eaters would you expect to?",
+      "options": [
+        "About 24",
+        "About 7",
+        "About 18"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-bacon-r",
+          "kind": "context",
+          "text": "18% more than 6 in 100 is about 7 in 100: one extra case for every 100 people eating bacon daily.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch1-absolute"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: a 50% higher risk",
+        "drill": "risk-new",
+        "a": 60,
+        "b": 50,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "50% of 60 is 30, so 30 more people in every 1,000. The risk goes from 60 to 90 in 1,000. A headline would call that a 50% higher risk; plainly, it's 30 more people in 1,000.",
+          "cite": [],
+          "basedOn": [
+            "relative",
+            "absolute"
+          ]
+        }
+      }
+    },
+    {
+      "id": "two",
+      "block": "Claims",
+      "props": {
+        "heading": "Two ways to say one fact",
+        "claims": [
+          {
+            "id": "relative",
+            "kind": "context",
+            "text": "A relative risk compares two groups: 18% higher risk of bowel cancer for 50 g of processed meat a day.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-bacon"
+              }
+            ]
+          },
+          {
+            "id": "absolute",
+            "kind": "context",
+            "text": "An absolute risk is how many people out of a group: about 6 in 100 non-bacon eaters get bowel cancer, and about 7 in 100 daily bacon eaters, one extra case per 100.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-absolute"
+              }
+            ]
+          },
+          {
+            "id": "frightening",
+            "kind": "context",
+            "text": "\"We need to distinguish what is actually dangerous from what sounds frightening.\"",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-absolute"
+              }
+            ]
+          },
+          {
+            "id": "summary",
+            "kind": "context",
+            "text": "Relative risks tend to exaggerate importance; give absolute risks for clarity.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-summary"
+              }
+            ]
+          },
+          {
+            "id": "one-in-x",
+            "kind": "context",
+            "text": "\"1 in X\" figures confuse: about a quarter of people misjudge which of 1 in 100, 1 in 10 and 1 in 1,000 is biggest. Saying how many out of 100 or 1,000 is clearer.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-one-in-x"
+              },
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-frequencies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "treat",
+      "block": "Claims",
+      "props": {
+        "heading": "How many need treating?",
+        "claims": [
+          {
+            "id": "hps",
+            "kind": "context",
+            "text": "In the Heart Protection Study, heart attacks fell from 11.8% to 8.7% with a statin: about 31 fewer per 1,000, so about 30 people took a statin for five years to prevent one heart attack.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-hps"
+              }
+            ]
+          },
+          {
+            "id": "nnt-bacon",
+            "kind": "context",
+            "text": "For bacon the absolute difference is 1 in 100, so 100 people would need to eat it daily for one extra case: a \"number needed to treat\" of 100.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "notes-footnotes"
+              }
+            ]
+          },
+          {
+            "id": "courts",
+            "kind": "context",
+            "text": "Some courts accept that an exposure caused a case if the relative risk is above two: then more than half the cases among the exposed would be due to it.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-courts"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "watch",
+      "block": "Claims",
+      "props": {
+        "heading": "Spotting the scary headline",
+        "claims": [
+          {
+            "id": "media",
+            "kind": "context",
+            "text": "Giving only relative and not absolute risks is almost universal in media coverage.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch12-media"
+              }
+            ]
+          },
+          {
+            "id": "tv",
+            "kind": "context",
+            "text": "Watching TV for over 5 hours a night came with a relative risk of 2.5 for a fatal blood clot, but the absolute rate was 13 in 158,000 person-years: about 12,000 years of such nights before the event.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch12-tv"
+              }
+            ]
+          },
+          {
+            "id": "brain",
+            "kind": "context",
+            "text": "A 19% higher brain tumour risk among the most educated men meant about 6 tumours per 3,000 men instead of 5.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-brain-tumour"
+              }
+            ]
+          },
+          {
+            "id": "odds",
+            "kind": "context",
+            "text": "Odds ratios are close to relative risks for rare events but can be very different for common ones. A statin study's odds ratio of 1.18 for muscle pain was reported as \"up to 20 per cent\" more risk; the absolute difference was 87% against 85%.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-odds"
+              },
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-statins"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "risk-new",
+            "name": "Relative to absolute",
+            "note": "Find the percent of the starting risk, then add it on."
+          },
+          {
+            "drill": "risk-relative",
+            "name": "Absolute to relative",
+            "note": "Find the change, then divide by the old risk."
+          },
+          {
+            "drill": "number-needed",
+            "name": "Number needed to treat",
+            "note": "Find the difference in 1,000, then 1,000 divided by it."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "ra-rb-1",
+      "form": "exercise",
+      "drill": "risk-new",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "relative"
+        },
+        {
+          "see": "absolute"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ra-rb-2",
+      "form": "exercise",
+      "drill": "risk-relative",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "relative"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ra-rb-3",
+      "form": "exercise",
+      "drill": "number-needed",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "hps"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ra-q-1",
+      "form": "choice",
+      "prompt": "A headline says a habit \"raises risk by 18%\". What should you ask first?",
+      "options": [
+        "18% of what: how many people out of 100 is that?",
+        "Who paid for the study?",
+        "Is 18% a lot?"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "absolute"
+        },
+        {
+          "see": "summary"
+        }
+      ],
+      "spot": {
+        "block": "two"
+      }
+    },
+    {
+      "id": "ra-q-2",
+      "form": "choice",
+      "prompt": "Heart attacks fell from 118 to 87 in 1,000 with a statin. About how many people need to take it for one to avoid a heart attack?",
+      "options": [
+        "About 30",
+        "About 3",
+        "About 300"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "hps"
+        }
+      ],
+      "spot": {
+        "block": "treat"
+      }
+    },
+    {
+      "id": "ra-q-3",
+      "form": "choice",
+      "prompt": "TV over 5 hours a night had a relative risk of 2.5 for a fatal clot. What did the absolute rate show?",
+      "options": [
+        "The risk was tiny: about 12,000 years of such nights",
+        "Two in five viewers die",
+        "Nothing; relative risk is enough"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "tv"
+        }
+      ],
+      "spot": {
+        "block": "watch"
+      }
+    },
+    {
+      "id": "ra-q-4",
+      "form": "choice",
+      "prompt": "Which is clearest to most people?",
+      "options": [
+        "7 out of 100 people",
+        "1 in 14",
+        "An odds ratio of 1.18"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "one-in-x"
+        }
+      ],
+      "spot": {
+        "block": "two"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what \"bacon raises bowel cancer risk by 18%\" means for 100 people.",
+    "checklist": [
+      "Did I start from about 6 in 100?",
+      "Did I say 18% more is about 7 in 100?",
+      "Did I say that's 1 extra person in 100?"
+    ],
+    "keyPoints": [
+      "relative",
+      "absolute"
+    ]
+  },
+  "review": {
+    "use": [
+      "ra-rb-1",
+      "ra-rb-2",
+      "ra-rb-3",
+      "ra-q-1",
+      "ra-q-2",
+      "ra-q-3"
+    ],
+    "extra": [
+      {
+        "id": "ra-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what's the difference between a relative risk and an absolute risk?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "relative"
+          },
+          {
+            "see": "absolute"
+          }
+        ],
+        "spot": {
+          "block": "two"
+        }
+      }
+    ]
+  }
+}

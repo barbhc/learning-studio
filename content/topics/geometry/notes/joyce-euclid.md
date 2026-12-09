@@ -1,17 +1,14 @@
-# Euclid's Elements, edited by David E. Joyce
+# Euclid's Elements, Book I (Joyce): definitions, postulates, common notions, propositions
 
-David E. Joyce, Euclid's Elements, Department of Mathematics and Computer Science, Clark
-University, 1996–1998. Text similar to Heath's translation (1908) from Heiberg's Greek, "slightly
-less literal to make it more readable", with Joyce's guide after each proposition.
-https://mathcs.clarku.edu/~djoyce/java/elements/elements.html
-Read on 4 December 2026: the introduction, About the Text, Book I (all definitions, postulates,
-common notions and proposition statements, and the guide to the definitions and postulates), and
-the full proofs and guides of I.32 and I.47. Other proofs not read yet. Joyce's text is under
-copyright, so quotations are short; Euclid's statements are quoted, the rest paraphrased.
-
-## about-text
-Joyce's text follows Heath's English edition of 1908, translated from Heiberg's Greek edition,
-made a little less literal so it reads more easily.
+David E. Joyce, Euclid's Elements, Book I, Department of Mathematics and Computer Science, Clark
+University, 1996. Text similar to Heath's translation (1908) from Heiberg's Greek, made a little
+less literal so it reads more easily, with Joyce's guide to Book I.
+https://mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html
+Read in full on 4 December 2026 and again on 9 December 2026 in a browser: the whole Book I page
+(23 definitions, 5 postulates, 5 common notions, the statements of all 48 propositions, and the
+guide with the dependency table). The proofs are on their own pages, kept as separate sources.
+Joyce's text is under copyright, so quotations are short; Euclid's statements are quoted, the
+rest paraphrased.
 
 ## definitions
 Book I opens with 23 definitions. "A point is that which has no part." "A line is breadthless
@@ -72,42 +69,26 @@ ASA and AAS: two triangles with two angles and one corresponding side equal are 
 A line falling on parallel lines makes the alternate angles equal, and the inside angles on one
 side add to two right angles.
 
-## I.32
-In any triangle the exterior angle equals the two opposite interior angles together, and the three
-interior angles add to two right angles. Proof: extend side BC to D and draw CE through C parallel
-to AB (I.31). By I.29, angle ACE equals angle BAC and angle ECD equals angle ABC. So the exterior
-angle ACD equals BAC plus ABC. Add ACB to both; ACD and ACB together make two right angles (I.13).
-
-## I.32-proclus
-Proclus gives a corollary: the interior angles of a convex figure add to twice as many right angles
-as it has sides, less four. Another: its exterior angles add to four right angles.
-
 ## I.35-41
 Parallelograms on the same base and between the same parallels are equal (I.35); so are triangles
 (I.37). A parallelogram on the same base as a triangle and between the same parallels is double
 the triangle (I.41).
 
-## I.47
-"In right-angled triangles the square on the side opposite the right angle equals the sum of the
-squares on the sides containing the right angle." Proof outline: build squares on all three
-sides. A line from the right angle, parallel to the side of the big square, cuts the big square
-into two rectangles. Each rectangle is shown (by I.4 and I.41) to equal the square on one leg.
-
-## I.47-history
-The name "Pythagorean theorem" came centuries later (Proclus and others). The Old Babylonians
-(about 1900–1600 B.C.E.) used the relation more than a millennium before Pythagoras, and the
-tablet Plimpton 322 shows they could construct Pythagorean triples such as 3, 4, 5.
-
-## I.47-zhoubi
-The Chinese Zhou bi suan jing has the "hypotenuse diagram": four 3 by 4 rectangles around a 1 by 1
-square make a 7 by 7 square. The rectangles' diagonals bound a tilted square of area 49 − 4 × 6 =
-25, so the diagonal of a 3 by 4 rectangle is 5.
-
-## I.47-other-proofs
-According to Proclus, the proof in I.47 is Euclid's own. Older proofs probably used similar
-triangles: drop a perpendicular from the right angle; the two small triangles are similar to the
-whole, and the proportions give the same two rectangles.
-
 ## I.48
 The converse: if the square on one side equals the squares on the other two, the angle between
 those two is right.
+
+## I.47-statement
+"In right-angled triangles the square on the side opposite the right angle equals the sum of the
+squares on the sides containing the right angle."
+
+## I.32-statement
+In any triangle, if one side is extended, the exterior angle equals the two interior and opposite
+angles together, and the three interior angles together equal two right angles.
+
+## structure
+Joyce's guide: only two propositions, I.1 and I.4, rely solely on the postulates and common
+notions; the rest build on earlier propositions in long chains. Some propositions are
+constructions, resting on the postulates about drawing lines and circles. The dependency table
+shows, for example, that I.32 rests on I.13, I.29 and I.31, and I.47 on I.4, I.14, I.31, I.41 and
+I.46.

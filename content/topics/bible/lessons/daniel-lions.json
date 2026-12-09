@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 1,
+  "id": "daniel-lions",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Daniel in the Lions' Den",
+  "summary": "Read how Daniel kept praying when it was against the law, and how he came out of the lions' den, then weigh the debate over when the book of Daniel was written, and why it matters.",
+  "minutes": 25,
+  "goals": [
+    "Retell the six beats of the lions' den story in order",
+    "Say what the court stories of Daniel 1 to 6 taught Jews living among other peoples",
+    "Name the two main views on when Daniel was written, with a reason for each"
+  ],
+  "sources": [
+    "web-daniel",
+    "yale-ot-23",
+    "yale-ot-24",
+    "finley-daniel",
+    "bp-daniel"
+  ],
+  "predict": [
+    {
+      "id": "p-why",
+      "prompt": "Why is Daniel thrown to the lions?",
+      "options": [
+        "He insults the king",
+        "He steals from the treasury",
+        "He tries to escape",
+        "He keeps praying to his God against the king's decree"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-why-r",
+          "kind": "text",
+          "text": "He \"kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before.\"",
+          "cite": [
+            {
+              "src": "web-daniel",
+              "at": "6:10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-king",
+      "prompt": "How does King Darius feel about throwing Daniel to the lions?",
+      "options": [
+        "Distressed: he tries all day to save him",
+        "Pleased",
+        "Indifferent",
+        "He doesn't know about it"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-king-r",
+          "kind": "text",
+          "text": "The king \"was very displeased, and set his heart on Daniel to deliver him; and he labored until the going down of the sun to rescue him.\"",
+          "cite": [
+            {
+              "src": "web-daniel",
+              "at": "6:14"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "The book of Daniel has two parts: chapters 1 to 6 are stories of a Jew at a foreign court, and chapters 7 to 12 are visions of the end.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "daniel-two-parts"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "In the stories Daniel is a loyal Jew in exile who will not bow to any other god, keeps the food laws and prays facing Jerusalem.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "daniel-loyal"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-daniel",
+        "textLabel": "World English Bible, Daniel 6",
+        "beats": [
+          {
+            "id": "rise",
+            "name": "Above the rest",
+            "range": "6:1 to 6:5",
+            "verses": [
+              {
+                "at": "6:1",
+                "text": "6:1 It pleased Darius to set over the kingdom one hundred twenty satraps, who should be throughout the whole kingdom;"
+              },
+              {
+                "at": "6:2",
+                "text": "6:2 and over them three presidents, of whom Daniel was one; that these satraps might give account to them, and that the king should suffer no loss."
+              },
+              {
+                "at": "6:3",
+                "text": "6:3 Then this Daniel was distinguished above the presidents and the satraps, because an excellent spirit was in him; and the king thought to set him over the whole realm."
+              },
+              {
+                "at": "6:4",
+                "text": "6:4 Then the presidents and the satraps sought to find occasion against Daniel as touching the kingdom; but they could find no occasion or fault, because he was faithful. There wasn’t any error or fault found in him."
+              },
+              {
+                "at": "6:5",
+                "text": "6:5 Then these men said, “We won’t find any occasion against this Daniel, unless we find it against him concerning the law of his God.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-rise",
+              "kind": "text",
+              "text": "King Darius sets Daniel over his officials, and plans to set him over the whole realm. His rivals can find no fault in him, except \"concerning the law of his God\".",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:3; 6:4; 6:5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "decree",
+            "name": "The thirty-day decree",
+            "range": "6:6 to 6:9",
+            "verses": [
+              {
+                "at": "6:6",
+                "text": "6:6 Then these presidents and satraps assembled together to the king, and said thus to him, “King Darius, live forever!"
+              },
+              {
+                "at": "6:7",
+                "text": "6:7 All the presidents of the kingdom, the deputies and the satraps, the counselors and the governors, have consulted together to establish a royal statute, and to make a strong decree, that whoever asks a petition of any god or man for thirty days, except of you, O king, he shall be cast into the den of lions."
+              },
+              {
+                "at": "6:8",
+                "text": "6:8 Now, O king, establish the decree, and sign the writing, that it not be changed, according to the law of the Medes and Persians, which doesn’t alter.”"
+              },
+              {
+                "at": "6:9",
+                "text": "6:9 Therefore king Darius signed the writing and the decree."
+              }
+            ],
+            "summary": {
+              "id": "beat-decree",
+              "kind": "text",
+              "text": "The officials persuade Darius to sign a decree that cannot be changed: for thirty days, anyone who prays to any god or man except the king goes to the lions.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:7; 6:8; 6:9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "prays",
+            "name": "Windows toward Jerusalem",
+            "range": "6:10 to 6:15",
+            "verses": [
+              {
+                "at": "6:10",
+                "text": "6:10 When Daniel knew that the writing was signed, he went into his house (now his windows were open in his room toward Jerusalem) and he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before."
+              },
+              {
+                "at": "6:11",
+                "text": "6:11 Then these men assembled together, and found Daniel making petition and supplication before his God."
+              },
+              {
+                "at": "6:12",
+                "text": "6:12 Then they came near, and spoke before the king concerning the king’s decree: “Haven’t you signed a decree that every man who makes a petition to any god or man within thirty days, except to you, O king, shall be cast into the den of lions?” The king answered, “This thing is true, according to the law of the Medes and Persians, which doesn’t alter.”"
+              },
+              {
+                "at": "6:13",
+                "text": "6:13 Then they answered and said before the king, “That Daniel, who is of the children of the captivity of Judah, doesn’t respect you, O king, nor the decree that you have signed, but makes his petition three times a day.”"
+              },
+              {
+                "at": "6:14",
+                "text": "6:14 Then the king, when he heard these words, was very displeased, and set his heart on Daniel to deliver him; and he labored until the going down of the sun to rescue him."
+              },
+              {
+                "at": "6:15",
+                "text": "6:15 Then these men assembled together to the king, and said to the king, “Know, O king, that it is a law of the Medes and Persians, that no decree nor statute which the king establishes may be changed.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-prays",
+              "kind": "text",
+              "text": "Daniel goes home, opens his windows toward Jerusalem and prays three times a day, as before. Caught, he is reported; the king labours till sunset to save him but cannot change the law.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:10; 6:13; 6:14; 6:15"
+                }
+              ]
+            }
+          },
+          {
+            "id": "den",
+            "name": "Into the den",
+            "range": "6:16 to 6:18",
+            "verses": [
+              {
+                "at": "6:16",
+                "text": "6:16 Then the king commanded, and they brought Daniel, and cast him into the den of lions. The king spoke and said to Daniel, “Your God whom you serve continually, he will deliver you.”"
+              },
+              {
+                "at": "6:17",
+                "text": "6:17 A stone was brought, and laid on the mouth of the den; and the king sealed it with his own signet, and with the signet of his lords; that nothing might be changed concerning Daniel."
+              },
+              {
+                "at": "6:18",
+                "text": "6:18 Then the king went to his palace, and passed the night fasting. No musical instruments were brought before him; and his sleep fled from him."
+              }
+            ],
+            "summary": {
+              "id": "beat-den",
+              "kind": "text",
+              "text": "Daniel is thrown to the lions and the den is sealed with a stone. \"Your God whom you serve continually, he will deliver you.\" The king spends the night fasting and sleepless.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:16; 6:17; 6:18"
+                }
+              ]
+            }
+          },
+          {
+            "id": "morning",
+            "name": "\"My God has sent his angel\"",
+            "range": "6:19 to 6:24",
+            "verses": [
+              {
+                "at": "6:19",
+                "text": "6:19 Then the king arose very early in the morning, and went in haste to the den of lions."
+              },
+              {
+                "at": "6:20",
+                "text": "6:20 When he came near to the den to Daniel, he cried with a troubled voice. The king spoke and said to Daniel, “Daniel, servant of the living God, is your God, whom you serve continually, able to deliver you from the lions?”"
+              },
+              {
+                "at": "6:21",
+                "text": "6:21 Then Daniel said to the king, “O king, live forever!"
+              },
+              {
+                "at": "6:22",
+                "text": "6:22 My God has sent his angel, and has shut the lions’ mouths, and they have not hurt me; because as before him innocence was found in me; and also before you, O king, I have done no harm.”"
+              },
+              {
+                "at": "6:23",
+                "text": "6:23 Then the king was exceedingly glad, and commanded that they should take Daniel up out of the den. So Daniel was taken up out of the den, and no kind of harm was found on him, because he had trusted in his God."
+              },
+              {
+                "at": "6:24",
+                "text": "6:24 The king commanded, and they brought those men who had accused Daniel, and they cast them into the den of lions, them, their children, and their wives; and the lions mauled them, and broke all their bones in pieces, before they came to the bottom of the den."
+              }
+            ],
+            "summary": {
+              "id": "beat-morning",
+              "kind": "text",
+              "text": "At dawn Daniel answers: \"My God has sent his angel, and has shut the lions' mouths.\" He is lifted out unharmed, and his accusers are thrown to the lions in his place.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:20; 6:22; 6:23; 6:24"
+                }
+              ]
+            }
+          },
+          {
+            "id": "decree2",
+            "name": "Darius's new decree",
+            "range": "6:25 to 6:28",
+            "verses": [
+              {
+                "at": "6:25",
+                "text": "6:25 Then king Darius wrote to all the peoples, nations, and languages, who dwell in all the earth: “Peace be multiplied to you."
+              },
+              {
+                "at": "6:26",
+                "text": "6:26 “I make a decree that in all the dominion of my kingdom men tremble and fear before the God of Daniel; “for he is the living God, and steadfast forever. His kingdom is that which will not be destroyed. His dominion will be even to the end."
+              },
+              {
+                "at": "6:27",
+                "text": "6:27 He delivers and rescues. He works signs and wonders in heaven and in earth, who has delivered Daniel from the power of the lions.”"
+              },
+              {
+                "at": "6:28",
+                "text": "6:28 So this Daniel prospered in the reign of Darius, and in the reign of Cyrus the Persian."
+              }
+            ],
+            "summary": {
+              "id": "beat-decree2",
+              "kind": "text",
+              "text": "Darius writes to all peoples that they must \"tremble and fear before the God of Daniel\", whose kingdom will not be destroyed.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:25; 6:26; 6:27"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Daniel",
+            "role": "The faithful official",
+            "claim": {
+              "id": "cast-daniel",
+              "kind": "text",
+              "text": "\"Of the children of the captivity of Judah\", in whom \"an excellent spirit\" was found.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:3; 6:13"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Darius",
+            "role": "The king",
+            "claim": {
+              "id": "cast-darius",
+              "kind": "text",
+              "text": "Signs the decree, then fasts all night for Daniel and ends by honouring Daniel's God.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:9; 6:18; 6:26"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The presidents and satraps",
+            "role": "The rivals",
+            "claim": {
+              "id": "cast-rivals",
+              "kind": "text",
+              "text": "They can find no fault in Daniel, so they set a trap around his prayers.",
+              "cite": [
+                {
+                  "src": "web-daniel",
+                  "at": "6:4; 6:5; 6:7"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "law",
+      "block": "Compare",
+      "props": {
+        "heading": "The king's law and Daniel's",
+        "a": {
+          "label": "Daniel 6:8",
+          "quote": {
+            "text": "Now, O king, establish the decree, and sign the writing, that it not be changed, according to the law of the Medes and Persians, which doesn’t alter.”",
+            "src": "web-daniel",
+            "at": "6:8"
+          }
+        },
+        "b": {
+          "label": "Daniel 6:10",
+          "quote": {
+            "text": "When Daniel knew that the writing was signed, he went into his house (now his windows were open in his room toward Jerusalem) and he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before.",
+            "src": "web-daniel",
+            "at": "6:10"
+          }
+        },
+        "claims": [
+          {
+            "id": "lw-1",
+            "kind": "text",
+            "text": "The decree follows \"the law of the Medes and Persians, which doesn't alter\"; even the king cannot undo it.",
+            "cite": [
+              {
+                "src": "web-daniel",
+                "at": "6:8; 6:15"
+              }
+            ]
+          },
+          {
+            "id": "lw-2",
+            "kind": "text",
+            "text": "Daniel neither hides nor protests: he prays with his windows open toward Jerusalem, \"as he did before\".",
+            "cite": [
+              {
+                "src": "web-daniel",
+                "at": "6:10"
+              }
+            ]
+          },
+          {
+            "id": "lw-3",
+            "kind": "context",
+            "text": "Hayes reads the court stories as a model for life among other peoples: Jews can live in the gentile world \"but they must never forget God and his laws\".",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "court-tales-meaning"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stories",
+      "block": "Claims",
+      "props": {
+        "heading": "A set of court stories",
+        "claims": [
+          {
+            "id": "cs-1",
+            "kind": "context",
+            "text": "In chapter 3 Daniel's three companions refuse to worship a giant gold statue, survive a fiery furnace, and the king acknowledges the God of Israel.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "furnace"
+              }
+            ]
+          },
+          {
+            "id": "cs-2",
+            "kind": "context",
+            "text": "Each story ends the same way: a foreign king recognizes the supremacy of Israel's God.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "lions-den; furnace"
+              }
+            ]
+          },
+          {
+            "id": "cs-3",
+            "kind": "context",
+            "text": "Hayes groups Daniel with Esther as stories of a Jew at a gentile king's court, but they encourage Jews in \"radically different\" ways: Daniel with divine rescue, Esther with self-reliance.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "esther-daniel"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "date",
+      "block": "Debate",
+      "props": {
+        "heading": "When was Daniel written?",
+        "a": {
+          "label": "Daniel 6:28",
+          "quote": {
+            "text": "So this Daniel prospered in the reign of Darius, and in the reign of Cyrus the Persian.",
+            "src": "web-daniel",
+            "at": "6:28"
+          }
+        },
+        "b": {
+          "label": "Daniel 6:26",
+          "quote": {
+            "text": "“I make a decree that in all the dominion of my kingdom men tremble and fear before the God of Daniel; “for he is the living God, and steadfast forever. His kingdom is that which will not be destroyed. His dominion will be even to the end.",
+            "src": "web-daniel",
+            "at": "6:26"
+          }
+        },
+        "question": "Was the book of Daniel written in the sixth century BCE, as it presents itself, or centuries later?",
+        "options": [
+          "In the sixth century, by Daniel",
+          "Much later, in the third and second centuries BCE",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "dt-late",
+            "kind": "debated",
+            "text": "The stories confuse the history: Belshazzar was never king, Babylon fell to Cyrus not Darius, and Darius the Mede is unknown to history. Chapters 1 to 6 were probably written late, and chapters 7 to 12 between 167 and 164 BCE, under Antiochus IV.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "daniel-history; daniel-late"
+              }
+            ],
+            "side": "Christine Hayes"
+          },
+          {
+            "id": "dt-early",
+            "kind": "debated",
+            "text": "The book is a unity set in the sixth century, and reasonable answers exist to the objections. Dating its second half by its references to Antiochus \"denies the possibility of predictive prophecy.\"",
+            "cite": [
+              {
+                "src": "finley-daniel",
+                "at": "position; unity"
+              }
+            ],
+            "side": "Tom Finley (Talbot School of Theology)"
+          },
+          {
+            "id": "dt-jesus",
+            "kind": "debated",
+            "text": "Jesus called Daniel a prophet and took the title \"Son of Man\" from Daniel 7; for Finley this is the most decisive point.",
+            "cite": [
+              {
+                "src": "finley-daniel",
+                "at": "jesus"
+              }
+            ],
+            "side": "Tom Finley (Talbot School of Theology)"
+          },
+          {
+            "id": "dt-scrolls",
+            "kind": "context",
+            "text": "Finley also points to eight Daniel scrolls at Qumran, the earliest copied within about fifty years of 165 BCE, and a Greek translation by about 100 BCE.",
+            "cite": [
+              {
+                "src": "finley-daniel",
+                "at": "scrolls; greek"
+              }
+            ]
+          },
+          {
+            "id": "dt-agree",
+            "kind": "context",
+            "text": "Both sides place the court stories of chapters 1 to 6 before Antiochus's persecution: Hayes perhaps at the end of the third century BCE, Finley in the sixth.",
+            "cite": [
+              {
+                "src": "finley-daniel",
+                "at": "unity"
+              },
+              {
+                "src": "yale-ot-23",
+                "at": "daniel-history"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the date matters",
+        "claims": [
+          {
+            "id": "wy-1",
+            "kind": "context",
+            "text": "On the late view, Daniel answers a new crisis: under Antiochus, Jews were dying \"precisely because they were faithful\". The message is to remain faithful and wait, for God will set things right.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "martyrdom"
+              }
+            ]
+          },
+          {
+            "id": "wy-2",
+            "kind": "context",
+            "text": "Daniel 12 imagines a resurrection of the dead, the only clear teaching of individual life after death in the Hebrew Bible, which became essential to Christianity.",
+            "cite": [
+              {
+                "src": "yale-ot-23",
+                "at": "resurrection"
+              }
+            ]
+          },
+          {
+            "id": "wy-3",
+            "kind": "context",
+            "text": "On the early view, the visions are true predictions, which Finley ties to the book's theme of God's sovereignty over history.",
+            "cite": [
+              {
+                "src": "finley-daniel",
+                "at": "unity"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-daniel",
+        "title": "BibleProject: Daniel",
+        "length": "8:54",
+        "what": "An overview of the book of Daniel."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "dan-rb-beats",
+      "form": "order",
+      "prompt": "Put the six beats in order.",
+      "options": [
+        "Into the den",
+        "Darius's new decree",
+        "Above the rest",
+        "Windows toward Jerusalem",
+        "\"My God has sent his angel\"",
+        "The thirty-day decree"
+      ],
+      "answer": [
+        2,
+        5,
+        3,
+        0,
+        4,
+        1
+      ],
+      "reason": [
+        {
+          "see": "beat-rise"
+        },
+        {
+          "see": "beat-decree"
+        },
+        {
+          "see": "beat-prays"
+        },
+        {
+          "see": "beat-den"
+        },
+        {
+          "see": "beat-morning"
+        },
+        {
+          "see": "beat-decree2"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "dan-rb-thirty",
+      "form": "choice",
+      "prompt": "How long does the king's decree last?",
+      "options": [
+        "Seven days",
+        "Thirty days",
+        "Forty days",
+        "A year"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-thirty-r",
+          "kind": "text",
+          "text": "\"Whoever asks a petition of any god or man for thirty days, except of you, O king.\"",
+          "cite": [
+            {
+              "src": "web-daniel",
+              "at": "6:7"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "decree"
+      }
+    },
+    {
+      "id": "dan-rb-times",
+      "form": "choice",
+      "prompt": "How often does Daniel pray?",
+      "options": [
+        "Once a day",
+        "Three times a day",
+        "Seven times a day",
+        "Only on the Sabbath"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-times-r",
+          "kind": "text",
+          "text": "He kneeled on his knees three times a day.",
+          "cite": [
+            {
+              "src": "web-daniel",
+              "at": "6:10"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "prays"
+      }
+    },
+    {
+      "id": "dan-rb-angel",
+      "form": "choice",
+      "prompt": "How does Daniel explain his survival?",
+      "options": [
+        "The lions were old",
+        "God sent his angel and shut the lions' mouths",
+        "The king fed the lions first",
+        "He fought them off"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-angel-r",
+          "kind": "text",
+          "text": "\"My God has sent his angel, and has shut the lions' mouths.\"",
+          "cite": [
+            {
+              "src": "web-daniel",
+              "at": "6:22"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "morning"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dan-q-lesson",
+      "form": "choice",
+      "prompt": "What do the court stories teach, on Hayes's reading?",
+      "options": [
+        "Jews should leave the gentile world",
+        "Kings are always good",
+        "Prayer should be secret",
+        "Jews can live among other peoples but must never forget God and his laws"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "lw-3"
+        }
+      ],
+      "spot": {
+        "block": "law"
+      }
+    },
+    {
+      "id": "dan-q-late",
+      "form": "choice",
+      "prompt": "Which reason does Hayes give for a late date?",
+      "options": [
+        "The book is written in Greek",
+        "It mentions Rome",
+        "It was found only in Egypt",
+        "Its history is confused, e.g. Belshazzar was never king"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "dt-late"
+        }
+      ],
+      "spot": {
+        "block": "date"
+      }
+    },
+    {
+      "id": "dan-q-early",
+      "form": "choice",
+      "prompt": "What does Finley see as the most decisive point for an early Daniel?",
+      "options": [
+        "The Greek translation",
+        "The lions' den itself",
+        "The Persian names",
+        "That Jesus called Daniel a prophet"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "dt-jesus"
+        }
+      ],
+      "spot": {
+        "block": "date"
+      }
+    },
+    {
+      "id": "dan-q-resurrection",
+      "form": "choice",
+      "prompt": "What idea appears clearly in Daniel 12 and nowhere else in the Hebrew Bible?",
+      "options": [
+        "The Messiah's birth",
+        "The Trinity",
+        "The end of the Temple",
+        "An individual resurrection of the dead"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "wy-2"
+        }
+      ],
+      "spot": {
+        "block": "why"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Daniel in the lions' den, and the two views on when the book was written.",
+    "checklist": [
+      "I told the trap, Daniel's prayer, the den and his rescue",
+      "I gave one reason for a late date and one for an early date, and whose view each is"
+    ],
+    "keyPoints": [
+      "beat-decree",
+      "beat-prays",
+      "beat-den",
+      "beat-morning",
+      "dt-late",
+      "dt-early"
+    ]
+  },
+  "review": {
+    "use": [
+      "dan-rb-beats",
+      "dan-rb-thirty",
+      "dan-rb-times",
+      "dan-rb-angel",
+      "dan-q-lesson",
+      "dan-q-late",
+      "dan-q-early",
+      "dan-q-resurrection"
+    ],
+    "extra": [
+      {
+        "id": "dan-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Daniel in the lions' den from memory.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-rise"
+          },
+          {
+            "see": "beat-decree"
+          },
+          {
+            "see": "beat-prays"
+          },
+          {
+            "see": "beat-den"
+          },
+          {
+            "see": "beat-morning"
+          },
+          {
+            "see": "beat-decree2"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}
