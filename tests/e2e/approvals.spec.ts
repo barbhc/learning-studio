@@ -53,9 +53,9 @@ test("A11 sources from one site are one group: one tap approves them all", async
   await page.goto(`${server.url}/approvals`);
   const group = page.locator('[data-source-group="Encyclopaedia Britannica"]');
   await expect(group).toBeVisible();
-  await expect(group.locator(".group-titles li")).toHaveCount(8);
-  await group.getByRole("button", { name: "Approve all 8" }).click();
+  await expect(group.locator(".group-titles li")).toHaveCount(13);
+  await group.getByRole("button", { name: "Approve all 13" }).click();
   await expect(group).toHaveCount(0); // decided, so no longer waiting
   await page.goto(`${server.url}/topics/bible`);
-  await expect(page.locator('[data-source-group="Encyclopaedia Britannica"]')).toContainText("8 approved");
+  await expect(page.locator('[data-source-group="Encyclopaedia Britannica"]')).toContainText("13 approved");
 });
