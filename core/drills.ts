@@ -1,5 +1,6 @@
-import { fnv1a } from "./fingerprint.ts";
-import { GROUPS, groupOf, isHonor, TILE_COUNT, tileName } from "./tiles.ts";
+import { MAHJONG_DRILLS } from "./mahjong-drills.ts";
+import { ri, rngOf, shuffled, type Rng } from "./rng.ts";
+import { canStartRun, GROUPS, groupOf, isHonor, rankOf, readingName, readings, TILE_COUNT, tileName } from "./tiles.ts";
 
 /**
  * The registry of drills (Skill lessons, L4). A drill makes arithmetic problems of one kind and
@@ -22,21 +23,8 @@ export type Step = { q: string; ans: number; options?: string[] };
  */
 export type Worked = { head: string; steps: Step[]; tape: TapeRow[]; answer: number; tiles?: number[]; answerText?: string };
 
-type Rng = () => number;
-type Drill = { make: (r: Rng) => [number, number]; work: (a: number, b: number) => Worked };
+export type Drill = { make: (r: Rng) => [number, number]; work: (a: number, b: number) => Worked };
 
-/** mulberry32, seeded from the FNV-1a hash of a string. The same on the server and in the browser. */
-export function rngOf(seed: string): Rng {
-  let s = parseInt(fnv1a(seed), 16) >>> 0;
-  return () => {
-    s = (s + 0x6d2b79f5) >>> 0;
-    let t = s;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-const ri = (r: Rng, lo: number, hi: number) => lo + Math.floor(r() * (hi - lo + 1));
 /** Keep drawing until the test passes. Every drill's test passes often, so this ends quickly. */
 function until(r: Rng, draw: (r: Rng) => [number, number], ok: (a: number, b: number) => boolean): [number, number] {
   for (;;) {
@@ -145,14 +133,6 @@ const noBorrow = (a: number, b: number) => {
 
 /* ------------------------------------------------------------- tile drills */
 
-function shuffled<T>(r: Rng, xs: T[]): T[] {
-  const a = [...xs];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(r() * (i + 1));
-    [a[i], a[j]] = [a[j]!, a[i]!];
-  }
-  return a;
-}
 const SEED_MAX = 999_999;
 /** The tiles learners mix up: the 1 of bamboo, the 1 of circles, and the three dragons. */
 const LOOK_ALIKES = [9, 0, 31, 32, 33];
@@ -1146,6 +1126,129 @@ function numberNeeded(a: number, b: number): Worked {
   };
 }
 
+/* ------------------------------------------------- winning-hand drills */
+
+const SET_KINDS = ["Pung", "Kong", "Run", "Pair", "Not a set"];
+const sortTiles = (ts: number[]) => [...ts].sort((x, y) => x - y);
+const suitTile = (r: Rng) => ri(r, 0, 26);
+
+/** A few tiles: are they a pung, a kong, a run, a pair, or none of these? */
+function setKind(seed: number): Worked {
+  const r = rngOf(`set-kind/${seed}`);
+  const kind = ri(r, 0, 6); // the "not a set" kinds get three draws between them, so they come up as often as the others
+  let tiles: number[];
+  let ans: number;
+  let why: string;
+  if (kind <= 3) {
+    ans = kind;
+    if (kind === 2) {
+      let t = suitTile(r);
+      while (!canStartRun(t)) t = suitTile(r);
+      tiles = [t, t + 1, t + 2];
+      why = `a run: ${tiles.map(rankOf).join(", ")} of ${GROUPS[groupOf(t)]!.toLowerCase()}, in a row in one suit`;
+    } else {
+      const t = ri(r, 0, TILE_COUNT - 1);
+      tiles = Array(kind === 0 ? 3 : kind === 1 ? 4 : 2).fill(t);
+      why = `a ${SET_KINDS[kind]!.toLowerCase()}: ${tiles.length} of the ${tileName(t)}`;
+    }
+  } else {
+    ans = 4;
+    if (kind === 4) {
+      // in a row, but across two suits
+      let t = suitTile(r);
+      while (!canStartRun(t)) t = suitTile(r);
+      const other = (groupOf(t) + ri(r, 1, 2)) % 3;
+      tiles = [t, t + 1, other * 9 + rankOf(t + 2) - 1];
+      why = "not a set: the numbers run in a row, but a run must be all one suit";
+    } else if (kind === 5) {
+      const winds = ri(r, 0, 1);
+      tiles = winds ? [27, 28, 29].map((x) => x + ri(r, 0, 1)) : [31, 32, 33];
+      tiles = [...new Set(tiles)].length === 3 ? tiles : [27, 28, 29];
+      why = `not a set: winds and dragons never make a run`;
+    } else {
+      // a gap: 1, 2, 4 of one suit
+      let t = suitTile(r);
+      while (rankOf(t) > 6) t = suitTile(r);
+      tiles = [t, t + 1, t + 3];
+      why = "not a set: a run needs three numbers in a row, with no gap";
+    }
+  }
+  return { head: "What do these tiles make?", tiles, steps: [{ q: "They make", options: [...SET_KINDS], ans }], tape: [], answer: ans, answerText: why };
+}
+
+/** Four random groups and a pair, never more than four of any tile. */
+function winningHand(r: Rng): number[] {
+  for (;;) {
+    const hand: number[] = [];
+    for (let g = 0; g < 4; g++) {
+      if (r() < 0.5) {
+        let t = suitTile(r);
+        while (!canStartRun(t)) t = suitTile(r);
+        hand.push(t, t + 1, t + 2);
+      } else {
+        const t = ri(r, 0, TILE_COUNT - 1);
+        hand.push(t, t, t);
+      }
+    }
+    const p = ri(r, 0, TILE_COUNT - 1);
+    hand.push(p, p);
+    const counts = new Map<number, number>();
+    for (const t of hand) counts.set(t, (counts.get(t) ?? 0) + 1);
+    if ([...counts.values()].every((n) => n <= 4)) return sortTiles(hand);
+  }
+}
+
+/** Fourteen sorted tiles: do they make four groups and a pair? Half of them do. */
+function handWins(seed: number): Worked {
+  const r = rngOf(`hand-win/${seed}`);
+  let hand = winningHand(r);
+  if (r() < 0.5) {
+    // swap one tile for another until the hand no longer reads as four groups and a pair
+    for (;;) {
+      const i = ri(r, 0, hand.length - 1);
+      const t = ri(r, 0, TILE_COUNT - 1);
+      const next = sortTiles(Object.assign([...hand], { [i]: t }));
+      if (next.filter((x) => x === t).length <= 4 && readings(next).length === 0) {
+        hand = next;
+        break;
+      }
+    }
+  }
+  const read = readings(hand);
+  const ans = read.length ? 0 : 1;
+  return {
+    head: "Do these 14 tiles make four groups and a pair?",
+    tiles: hand,
+    steps: [{ q: "A winning hand?", options: ["Yes, it wins", "No"], ans }],
+    tape: [],
+    answer: ans,
+    answerText: read.length ? `it wins as a ${readingName(read[0]!)}` : "it does not win; there is no way to make four groups and a pair from these tiles",
+  };
+}
+
+/** A winning hand: which tile is its pair? Only hands with one possible pair are asked. */
+function handPair(seed: number): Worked {
+  const r = rngOf(`hand-pair/${seed}`);
+  let hand = winningHand(r);
+  let read = readings(hand);
+  while (new Set(read.map((x) => x.pair)).size !== 1) {
+    hand = winningHand(r);
+    read = readings(hand);
+  }
+  const pair = read[0]!.pair;
+  const others = shuffled(r, [...new Set(hand)].filter((t) => t !== pair)).slice(0, 3);
+  const opts = shuffled(r, [pair, ...others]);
+  const ans = opts.indexOf(pair);
+  return {
+    head: "This hand wins. Which tile is its pair?",
+    tiles: hand,
+    steps: [{ q: "The pair", options: opts.map(tileName), ans }],
+    tape: [],
+    answer: ans,
+    answerText: `the ${tileName(pair)}: ${readingName(read[0]!)}`,
+  };
+}
+
 export const DRILLS: Record<string, Drill> = {
   // lesson 1, adding left to right
   "add-two": { make: (r) => [ri(r, 21, 89), ri(r, 12, 89)], work: addPlaces },
@@ -1248,8 +1351,15 @@ export const DRILLS: Record<string, Drill> = {
   "tile-find": { make: (r) => [LOOK_ALIKES[ri(r, 0, LOOK_ALIKES.length - 1)]!, ri(r, 0, SEED_MAX)], work: tileFind },
   "hand-honors": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handHonors(a) },
   "hand-odd-suit": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handOddSuit(a) },
+  // Mahjong lesson 2, four groups and a pair
+  "set-kind": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => setKind(a) },
+  "hand-win": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handWins(a) },
+  "hand-pair": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handPair(a) },
+  // Mahjong lessons 4 to 11
+  ...MAHJONG_DRILLS,
 };
 
+export { rngOf };
 export const isDrill = (name: string) => Object.hasOwn(DRILLS, name);
 
 /** The problem a drill makes from a seed. */

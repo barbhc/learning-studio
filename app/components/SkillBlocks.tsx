@@ -152,6 +152,7 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
   const [tally, setTally] = useState({ right: saved[0] || 0, tried: saved[1] || 0 });
   const boxes = useRef<(HTMLInputElement | null)[]>([]);
   const worked = work(problem);
+  const words = worked.answerText !== undefined; // a tile or table question, not a sum
   const level = levels[lv]!;
 
   const next = (to = lv) => {
@@ -184,7 +185,7 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
       <p className="small muted">{level.note}</p>
       <div className="practice">
         <div className="stack-s">
-          <p className={`problem${worked.tiles ? " words" : ""}`} aria-live="polite">
+          <p className={`problem${words ? " words" : ""}`} aria-live="polite">
             {worked.head}
           </p>
           {worked.tiles && <TileRow tiles={worked.tiles} named={checked} size={worked.tiles.length > 1 ? "m" : "l"} />}
@@ -236,17 +237,17 @@ export function Practice({ block, live }: { block: Of<"Practice">; live?: Live |
           </div>
           {checked && (
             <p className={`verdict ${allRight ? "right" : "wrong"}`} aria-live="polite">
-              {worked.tiles
+              {words
                 ? allRight
                   ? `Right: ${worked.answerText}. Try another.`
-                  : `It is ${worked.answerText}. Each tile is named above; try another.`
+                  : `The answer: ${worked.answerText}. Try another.`
                 : allRight
                   ? "Every step right. Say the running totals aloud and try another."
                   : `Compare each line with the model. The answer is ${worked.answer}.`}
             </p>
           )}
         </div>
-        {!worked.tiles && <Tape worked={worked} label={checked ? "The model, beside your answers" : "The model appears here after you check"} upTo={checked ? undefined : 1} />}
+        {!words && <Tape worked={worked} label={checked ? "The model, beside your answers" : "The model appears here after you check"} upTo={checked ? undefined : 1} />}
       </div>
     </section>
   );
@@ -277,19 +278,19 @@ export function ExerciseAnswer({
   const done = picked !== undefined;
   const mark = done && answer !== undefined ? (picked === answer ? "ok" : "no") : undefined;
   const pick = worked.steps.length === 1 ? worked.steps[0]!.options : undefined;
-  if (worked.tiles) {
-    // a tile question: the tiles, then a pick or a typed number; once marked, every tile is named
+  if (worked.answerText !== undefined) {
+    // a tile or table question: any tiles, then a pick or a typed number; once marked, the answer in words
     const named = done && answer !== undefined;
     return (
       <div className="stack-s">
         <p className="problem words">{worked.head}</p>
-        <TileRow tiles={worked.tiles} named={named} />
+        {worked.tiles && <TileRow tiles={worked.tiles} named={named} />}
         {pick ? (
           <Options label={worked.head} options={pick} picked={picked} answer={answer} two={false} onPick={(i) => (done || disabled ? undefined : onCheck(i))} />
         ) : (
           <TypedAnswer id={id} label={worked.steps[0]?.q ?? worked.head} picked={picked} mark={mark} disabled={disabled} onCheck={onCheck} />
         )}
-        {named && picked !== answer && <p className="small">It is {worked.answerText}.</p>}
+        {named && <p className="small">The answer: {worked.answerText}.</p>}
       </div>
     );
   }

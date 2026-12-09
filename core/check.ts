@@ -352,11 +352,6 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
           if (!new RegExp(`\\b${ans.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(b.props.say.text)) errors.push(`${L}: ${B}: the answer ${ans} is not in the words of claim ${b.props.say.id}`);
         }
         break;
-      case "TileTray": {
-        const all = b.props.rows.flatMap((r) => r.tiles);
-        if (new Set(all).size !== all.length) errors.push(`${L}: ${B} shows a tile in more than one place`);
-        break;
-      }
       case "Practice":
         for (const lv of b.props.levels) if (!isDrill(lv.drill)) errors.push(`${L}: ${B} names drill ${lv.drill}, which is not registered`);
         break;

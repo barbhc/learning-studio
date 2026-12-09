@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "id": "hong-kong-scoring",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Hong Kong Scoring with Faan",
+  "summary": "Score the Hong Kong way: count faan for what your hand has, and check the table's minimum.",
+  "minutes": 20,
+  "goals": [
+    "Know what a faan is and how it relates to the old doubles",
+    "Count the faan in a hand",
+    "Check whether a hand meets the table's minimum"
+  ],
+  "sources": [
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-faan",
+      "prompt": "In Hong Kong style, what does a pung of dragons earn?",
+      "options": [
+        "2 base points",
+        "1 faan",
+        "Nothing"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "one",
+          "kind": "context",
+          "text": "One faan each: a pung of dragons, of your seat wind or of the round wind; a self-picked winning tile; winning off the back of the wall; winning on a single call; no flower tiles; your seat's flower or the round's flower; robbing a kong; a peaceful hand; a fully concealed hand.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "hong-kong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-chicken",
+      "prompt": "At a table with a 3-faan minimum, can you win with a chicken hand?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "minimum",
+          "kind": "context",
+          "text": "Tables may set a minimum faan to win. Easy: no minimum, and chicken hands are allowed. Medium: 3 faan, no chicken hands. Hard: 5 faan.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "point-minimum"
+            },
+            {
+              "src": "wong",
+              "at": "hong-kong"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "faan",
+      "block": "TileTray",
+      "props": {
+        "heading": "Faan at a glance",
+        "rows": [
+          {
+            "name": "1 faan",
+            "tiles": [
+              32,
+              32,
+              32
+            ],
+            "claim": {
+              "id": "onerow",
+              "kind": "context",
+              "text": "A pung of dragons is one faan.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "hong-kong"
+                }
+              ]
+            }
+          },
+          {
+            "name": "3 faan",
+            "tiles": [
+              31,
+              31,
+              31,
+              9,
+              10,
+              11,
+              13,
+              13,
+              13,
+              15,
+              16,
+              17,
+              12,
+              12
+            ],
+            "claim": {
+              "id": "three",
+              "kind": "context",
+              "text": "Three faan: all pungs; mixed one-suit; three small dragons; kong on kong; one of each flower tile 1 to 4.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "hong-kong"
+                }
+              ]
+            }
+          },
+          {
+            "name": "6 faan",
+            "tiles": [
+              0,
+              0,
+              0,
+              1,
+              2,
+              3,
+              4,
+              4,
+              4,
+              6,
+              7,
+              8,
+              5,
+              5
+            ],
+            "claim": {
+              "id": "six",
+              "kind": "context",
+              "text": "Six faan: four small winds; three big dragons; a purity hand; all 8 flower tiles.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "hong-kong"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "what",
+      "block": "Claims",
+      "props": {
+        "heading": "What faan are",
+        "claims": [
+          {
+            "id": "hk",
+            "kind": "context",
+            "text": "Hong Kong style closely resembles traditional Chinese mahjong. The key difference is scoring.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "hong-kong"
+              }
+            ]
+          },
+          {
+            "id": "faandef",
+            "kind": "context",
+            "text": "Instead of base points for every set, certain hands and value sets are worth single points called faan. A faan is roughly like a bonus double in the old rules.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "hong-kong"
+              },
+              {
+                "src": "wong",
+                "at": "doubles"
+              }
+            ]
+          },
+          {
+            "id": "zero",
+            "kind": "context",
+            "text": "A chicken hand is worth zero faan.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "hong-kong"
+              }
+            ]
+          },
+          {
+            "id": "two",
+            "kind": "context",
+            "text": "Two faan: mahjong from a kong, or winning on the last possible tile.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "hong-kong"
+              }
+            ]
+          },
+          {
+            "id": "limit",
+            "kind": "context",
+            "text": "Eight faan or more, the limit, is for rare hands such as thirteen orphans, nine gates and seven pairs.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "hong-kong"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "table",
+      "block": "Claims",
+      "props": {
+        "heading": "At a Hong Kong table",
+        "claims": [
+          {
+            "id": "traits",
+            "kind": "context",
+            "text": "Hong Kong tables always include flower tiles, build walls 18 across, and don't settle up among the non-winners.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "hong-kong"
+              }
+            ]
+          },
+          {
+            "id": "hkflowers",
+            "kind": "context",
+            "text": "In typical Hong Kong style, a flower matching your seat is 1 point, and all four flowers or all four seasons is 3.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "flowers-play"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Count the faan",
+        "levels": [
+          {
+            "drill": "faan-count",
+            "name": "Count faan",
+            "note": "A hand's features: how many faan?"
+          },
+          {
+            "drill": "faan-min",
+            "name": "Enough to win?",
+            "note": "A hand's faan and the table's minimum: may you declare?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "faan",
+  "rebuild": [
+    {
+      "id": "hk-rb-1",
+      "form": "exercise",
+      "drill": "faan-count",
+      "prompt": "From memory: count the faan.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "one"
+        },
+        {
+          "see": "three"
+        },
+        {
+          "see": "six"
+        }
+      ],
+      "spot": {
+        "block": "faan"
+      }
+    },
+    {
+      "id": "hk-rb-2",
+      "form": "exercise",
+      "drill": "faan-count",
+      "prompt": "And this hand.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "one"
+        },
+        {
+          "see": "three"
+        },
+        {
+          "see": "six"
+        }
+      ],
+      "spot": {
+        "block": "faan"
+      }
+    },
+    {
+      "id": "hk-rb-3",
+      "form": "exercise",
+      "drill": "faan-min",
+      "prompt": "Enough to win?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "minimum"
+        }
+      ],
+      "spot": {
+        "block": "what"
+      }
+    },
+    {
+      "id": "hk-rb-4",
+      "form": "exercise",
+      "drill": "faan-min",
+      "prompt": "And here?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "minimum"
+        }
+      ],
+      "spot": {
+        "block": "what"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hk-q-1",
+      "form": "choice",
+      "prompt": "How does a faan compare with Old Style scoring?",
+      "options": [
+        "It is roughly like one bonus double",
+        "It is the same as 30 base points",
+        "It replaces rounding up"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "faandef"
+        }
+      ],
+      "spot": {
+        "block": "what"
+      }
+    },
+    {
+      "id": "hk-q-2",
+      "form": "choice",
+      "prompt": "Which is worth more in Hong Kong scoring: a purity hand or mixed one-suit?",
+      "options": [
+        "Mixed one-suit",
+        "A purity hand",
+        "They are equal"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "three"
+        },
+        {
+          "see": "six"
+        }
+      ],
+      "spot": {
+        "block": "faan"
+      }
+    },
+    {
+      "id": "hk-q-3",
+      "form": "choice",
+      "prompt": "What do Hong Kong tables skip that Old Style tables do after each hand?",
+      "options": [
+        "Rounding up",
+        "Settling up among the non-winners",
+        "Paying the winner"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "traits"
+        }
+      ],
+      "spot": {
+        "block": "table"
+      }
+    },
+    {
+      "id": "hk-q-4",
+      "form": "choice",
+      "prompt": "How many faan is a chicken hand worth?",
+      "options": [
+        "Zero",
+        "One",
+        "Three"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "zero"
+        }
+      ],
+      "spot": {
+        "block": "what"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how Hong Kong scoring works and how it differs from Old Style.",
+    "checklist": [
+      "Did I say faan replace base points and are like the old doubles?",
+      "Did I give examples of 1, 3 and 6 faan?",
+      "Did I explain the table minimum and the chicken hand?",
+      "Did I name what else is different at a Hong Kong table?"
+    ],
+    "keyPoints": [
+      "faandef",
+      "one",
+      "three",
+      "six",
+      "minimum",
+      "traits"
+    ]
+  },
+  "review": {
+    "use": [
+      "hk-rb-1",
+      "hk-rb-3",
+      "hk-q-1",
+      "hk-q-2",
+      "hk-q-4"
+    ],
+    "extra": [
+      {
+        "id": "hk-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is a faan, and what is a typical table minimum?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "faandef"
+          },
+          {
+            "see": "minimum"
+          }
+        ],
+        "spot": {
+          "block": "faan"
+        }
+      }
+    ]
+  }
+}

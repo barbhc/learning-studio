@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "id": "waiting-hands",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Waiting Hands: Which Tiles Win?",
+  "summary": "When your hand is one tile from winning, find every tile that would finish it.",
+  "minutes": 20,
+  "goals": [
+    "Recognise a waiting hand",
+    "Find every tile that would finish it",
+    "Prefer waits on two or three tiles to a single one"
+  ],
+  "sources": [
+    "harr-pung-chow",
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-better",
+      "prompt": "Late in a hand, which is better: waiting on one tile, or on three?",
+      "options": [
+        "One: it is harder to spot",
+        "Three: you are more likely to win"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "twothree",
+          "kind": "context",
+          "text": "Late in a hand it is better to be calling on two or three tiles than one; a single call still earns base points but is less likely to win.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "strategy-calling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-announce",
+      "prompt": "Must you announce that your hand is one tile from winning?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "calling",
+          "kind": "context",
+          "text": "A hand one tile from winning is calling: a waiting or ready hand. You need not announce it.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "strategy-calling"
+            },
+            {
+              "src": "wong",
+              "at": "stalemates"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "waits",
+      "block": "TileTray",
+      "props": {
+        "heading": "Kinds of wait",
+        "rows": [
+          {
+            "name": "Two-sided",
+            "tiles": [
+              12,
+              13
+            ],
+            "claim": {
+              "id": "twoside",
+              "kind": "reasoning",
+              "text": "So the 4 and 5 of bamboo wait on two tiles, the 3 or the 6: a call on two tiles.",
+              "cite": [],
+              "basedOn": [
+                "runrule"
+              ]
+            }
+          },
+          {
+            "name": "In the middle",
+            "tiles": [
+              3,
+              5
+            ],
+            "claim": {
+              "id": "middle",
+              "kind": "reasoning",
+              "text": "So the 4 and 6 of circles wait on one tile only, the 5.",
+              "cite": [],
+              "basedOn": [
+                "runrule"
+              ]
+            }
+          },
+          {
+            "name": "On the pair",
+            "tiles": [
+              22
+            ],
+            "claim": {
+              "id": "eye",
+              "kind": "context",
+              "text": "A single tile waits for its match to make the pair. Winning on the pair earns a bonus because it is harder.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "pair"
+                },
+                {
+                  "src": "wong",
+                  "at": "base-score"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "counting",
+      "block": "Claims",
+      "props": {
+        "heading": "Counting your outs",
+        "claims": [
+          {
+            "id": "runrule",
+            "kind": "context",
+            "text": "A run is three consecutive tiles of one suit.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "runs"
+              }
+            ]
+          },
+          {
+            "id": "onlyrun",
+            "kind": "context",
+            "text": "Taking the only tile that could finish a run earns the winner 2 more points.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "base-score"
+              }
+            ]
+          },
+          {
+            "id": "fourof",
+            "kind": "context",
+            "text": "There are four of every tile in the set.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p11-tiles"
+              }
+            ]
+          },
+          {
+            "id": "discards",
+            "kind": "context",
+            "text": "The discards are all laid out, so use them to judge what can still be drawn.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-counting-tiles"
+              }
+            ]
+          },
+          {
+            "id": "outs",
+            "kind": "reasoning",
+            "text": "So a tile is a real way to win only while copies of it are still unseen: if your hand or the discards already show all four, it cannot come.",
+            "cite": [],
+            "basedOn": [
+              "fourof",
+              "discards"
+            ]
+          },
+          {
+            "id": "anydiscard",
+            "kind": "context",
+            "text": "To win you may take any discard, out of turn, even for a run or your pair.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "claim-priority"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p20-rules"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tells",
+      "block": "Claims",
+      "props": {
+        "heading": "Keeping it hidden",
+        "claims": [
+          {
+            "id": "norow",
+            "kind": "context",
+            "text": "Newer players should keep their tiles in one row without gaps, so as not to give anything away.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-calling"
+              }
+            ]
+          },
+          {
+            "id": "onlyone",
+            "kind": "context",
+            "text": "One more double if you win with the only remaining tile of its kind.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "situational-bonuses"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Find the winning tiles",
+        "levels": [
+          {
+            "drill": "wait-pick",
+            "name": "Which tile wins?",
+            "note": "Thirteen tiles, one away: which of four tiles would finish it?"
+          },
+          {
+            "drill": "wait-count",
+            "name": "How many?",
+            "note": "Thirteen tiles, one away: how many different tiles would finish it?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "waits",
+  "rebuild": [
+    {
+      "id": "wt-rb-1",
+      "form": "exercise",
+      "drill": "wait-pick",
+      "prompt": "From memory: which tile wins?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "twoside"
+        },
+        {
+          "see": "middle"
+        },
+        {
+          "see": "eye"
+        },
+        {
+          "see": "onlyrun"
+        }
+      ],
+      "spot": {
+        "block": "waits"
+      }
+    },
+    {
+      "id": "wt-rb-2",
+      "form": "exercise",
+      "drill": "wait-pick",
+      "prompt": "And here?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "twoside"
+        },
+        {
+          "see": "middle"
+        },
+        {
+          "see": "eye"
+        }
+      ],
+      "spot": {
+        "block": "waits"
+      }
+    },
+    {
+      "id": "wt-rb-3",
+      "form": "exercise",
+      "drill": "wait-count",
+      "prompt": "Count every tile that wins.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "twothree"
+        },
+        {
+          "see": "outs"
+        }
+      ],
+      "spot": {
+        "block": "counting"
+      }
+    },
+    {
+      "id": "wt-rb-4",
+      "form": "exercise",
+      "drill": "wait-count",
+      "prompt": "And here.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "twothree"
+        },
+        {
+          "see": "outs"
+        }
+      ],
+      "spot": {
+        "block": "counting"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "wt-q-1",
+      "form": "choice",
+      "prompt": "You wait on the 6 of bamboo, and all four are already in the discards and your hand. What does that mean?",
+      "options": [
+        "You will win on the next draw",
+        "Your hand cannot win on that tile",
+        "You may take it from the dead wall"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "outs"
+        }
+      ],
+      "spot": {
+        "block": "counting"
+      }
+    },
+    {
+      "id": "wt-q-2",
+      "form": "choice",
+      "prompt": "Why keep your tiles in one row with no gaps?",
+      "options": [
+        "It is the rule",
+        "So you don't give away what you are waiting for",
+        "So the wall is easier to reach"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "norow"
+        }
+      ],
+      "spot": {
+        "block": "tells"
+      }
+    },
+    {
+      "id": "wt-q-3",
+      "form": "choice",
+      "prompt": "Why does winning on your pair earn a bonus?",
+      "options": [
+        "It is harder",
+        "It ends the hand sooner",
+        "It uses an honor tile"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "eye"
+        }
+      ],
+      "spot": {
+        "block": "waits"
+      }
+    },
+    {
+      "id": "wt-q-4",
+      "form": "choice",
+      "prompt": "Your hand waits on the 4 and 5 of bamboo. Which tiles win?",
+      "options": [
+        "Only the 6",
+        "The 3 or the 6",
+        "The 4 or the 5"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "twoside"
+        }
+      ],
+      "spot": {
+        "block": "waits"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what a waiting hand is, how you find every tile that would finish it, and why a wider wait is better.",
+    "checklist": [
+      "Did I say a waiting hand is one tile from winning, and you need not say so?",
+      "Did I explain two-sided, middle and pair waits?",
+      "Did I say to count the copies still unseen?",
+      "Did I say waiting on two or three tiles beats one late in a hand?"
+    ],
+    "keyPoints": [
+      "calling",
+      "twoside",
+      "middle",
+      "eye",
+      "outs",
+      "twothree"
+    ]
+  },
+  "review": {
+    "use": [
+      "wt-rb-1",
+      "wt-rb-3",
+      "wt-q-1",
+      "wt-q-3",
+      "wt-q-4"
+    ],
+    "extra": [
+      {
+        "id": "wt-x-explain",
+        "form": "explain",
+        "prompt": "From memory: the kinds of wait, and why a two-sided wait is better than a single one.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "twoside"
+          },
+          {
+            "see": "twothree"
+          }
+        ],
+        "spot": {
+          "block": "waits"
+        }
+      }
+    ]
+  }
+}

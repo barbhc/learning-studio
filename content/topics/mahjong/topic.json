@@ -65,7 +65,7 @@
       "type": "skill",
       "typeReason": "The aim is to see whether 14 tiles make a winning hand, so you sort fresh hands into sets, runs and a pair.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "setup-and-deal",
@@ -74,7 +74,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to understand one process, so one table picture shows seats, walls, the break and the deal.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "draw-discard-claim",
@@ -83,7 +83,7 @@
       "type": "skill",
       "typeReason": "The aim is to know at a glance whether you may take a discard and who gets it, so you judge fresh table positions.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "kongs-and-dead-wall",
@@ -92,7 +92,7 @@
       "type": "skill",
       "typeReason": "The aim is to handle the rare moves correctly, so you decide what happens in fresh kong and end-of-wall cases.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "winds",
@@ -101,7 +101,7 @@
       "type": "skill",
       "typeReason": "The aim is to know which winds are worth keeping, so you work out round and seat for fresh hands.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "scoring",
@@ -110,7 +110,7 @@
       "type": "skill",
       "typeReason": "The aim is to score a hand yourself, so you add points, apply doubles and round up on fresh hands.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "common-hands",
@@ -119,7 +119,7 @@
       "type": "skill",
       "typeReason": "The aim is to recognise the hand you are building and what it is worth, so you name fresh hands.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "waiting-hands",
@@ -128,7 +128,7 @@
       "type": "skill",
       "typeReason": "The aim is to see every tile that would finish your hand, so you find the winning tiles in fresh waiting hands.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "choosing-a-discard",
@@ -137,7 +137,7 @@
       "type": "skill",
       "typeReason": "The aim is a flexible, safe hand, so you choose discards in fresh positions and compare the reasoning.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "hong-kong-scoring",
@@ -146,7 +146,7 @@
       "type": "skill",
       "typeReason": "The aim is to score the way most tables in Hong Kong style do, so you count faan on fresh hands.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "special-hands",

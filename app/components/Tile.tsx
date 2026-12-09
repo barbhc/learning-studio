@@ -113,12 +113,13 @@ export function Tile({ t, size = "m", label, style }: { t: number; size?: "s" | 
  */
 export function TileRow({ tiles, named, size = "m" }: { tiles: number[]; named: boolean; size?: "s" | "m" | "l" }) {
   const many = tiles.length > 1;
+  const words = named && tiles.length <= 6; // a long hand is read in the answer below it, not under each tile
   return (
     <ol className="tile-row" aria-label={named ? "The tiles" : "The tiles in the question"}>
       {tiles.map((t, i) => (
         <li key={i}>
           <Tile t={t} size={size} label={named ? tileName(t) : many ? `Tile ${i + 1}` : "The tile in the question"} />
-          {(many || named) && <span className="tile-cap">{named ? (many ? `${i + 1}. ${tileName(t)}` : tileName(t)) : `${i + 1}`}</span>}
+          {(many || named) && <span className="tile-cap">{words ? (many ? `${i + 1}. ${tileName(t)}` : tileName(t)) : `${i + 1}`}</span>}
         </li>
       ))}
     </ol>

@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "id": "draw-discard-claim",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "A Turn: Draw, Discard, Chow and Pung",
+  "summary": "Know at a glance whether you may take a discard, and who gets it when two players want it.",
+  "minutes": 20,
+  "goals": [
+    "Take a turn: draw or claim, then discard",
+    "Know when you may chow, pung or kong a discard",
+    "Settle who gets a discard two players want"
+  ],
+  "sources": [
+    "harr-pung-chow",
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-across",
+      "prompt": "The player across from you discards a tile that would finish a run in your hand. May you take it?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "chowleft",
+          "kind": "context",
+          "text": "You may take a discard for a run, a chow, only from the player on your left, in your own turn.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "runs"
+            },
+            {
+              "src": "harr-pung-chow",
+              "at": "p18-chow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-two",
+      "prompt": "Two players want the same discard: one for a pung, one to win. Who gets it?",
+      "options": [
+        "The one making a pung",
+        "The one who wins with it"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "winbeats",
+          "kind": "context",
+          "text": "A player who wants a discard to win beats a player who wants it for a set or a run.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "claim-priority"
+            },
+            {
+              "src": "harr-pung-chow",
+              "at": "p20-rules"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "claims",
+      "block": "TileTray",
+      "props": {
+        "heading": "Taking a discard",
+        "rows": [
+          {
+            "name": "Chow",
+            "tiles": [
+              11,
+              12,
+              13
+            ],
+            "claim": {
+              "id": "chowtray",
+              "kind": "context",
+              "text": "A chow takes the discard of the player on your left to finish a run, here the 3, 4 and 5 of bamboo.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "runs"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p18-chow"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pung",
+            "tiles": [
+              24,
+              24,
+              24
+            ],
+            "claim": {
+              "id": "pungany",
+              "kind": "context",
+              "text": "You may take anyone's discard out of turn for a pung or a kong: call it, show the set, then discard.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "out-of-turn"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p19-pung"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Win",
+            "tiles": [
+              5,
+              5
+            ],
+            "claim": {
+              "id": "winany",
+              "kind": "context",
+              "text": "To win, you may take any discard out of turn, even one that finishes a run or your pair.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "claim-priority"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p20-rules"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "turn",
+      "block": "Claims",
+      "props": {
+        "heading": "Your turn",
+        "claims": [
+          {
+            "id": "first",
+            "kind": "context",
+            "text": "The banker discards first, face up in the centre. Then play goes to the right, counterclockwise.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "order-of-play"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p17-playing"
+              }
+            ]
+          },
+          {
+            "id": "yourturn",
+            "kind": "context",
+            "text": "On your turn, take the last discard if it completes a set or run and show that set at once, or draw from the wall. Then discard one tile.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "order-of-play"
+              }
+            ]
+          },
+          {
+            "id": "drawnhidden",
+            "kind": "context",
+            "text": "A drawn tile that completes a set or run may stay concealed. Sets and runs are not locked in until revealed.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "order-of-play"
+              }
+            ]
+          },
+          {
+            "id": "whydiscards",
+            "kind": "context",
+            "text": "Players may use discards because completing a hand only by drawing from the wall would be a difficult task.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p17-playing"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "out-of-turn",
+      "block": "Claims",
+      "props": {
+        "heading": "Out of turn",
+        "claims": [
+          {
+            "id": "skip",
+            "kind": "context",
+            "text": "After a pung out of turn, play goes on to your right, so the players in between lose their turn.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "out-of-turn"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p19-pung"
+              }
+            ]
+          },
+          {
+            "id": "callfirst",
+            "kind": "context",
+            "text": "A pung or kong must be called before the next person takes their turn.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "out-of-turn"
+              }
+            ]
+          },
+          {
+            "id": "dead",
+            "kind": "context",
+            "text": "A discard nobody takes is dead for the rest of the hand.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "discarding"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p20-rules"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "who-gets-it",
+      "block": "Claims",
+      "props": {
+        "heading": "When two players want it",
+        "claims": [
+          {
+            "id": "pungbeats",
+            "kind": "context",
+            "text": "A pung or kong beats a run, even though the player wanting the run goes next.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "claim-priority"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p20-rules"
+              }
+            ]
+          },
+          {
+            "id": "twowins",
+            "kind": "context",
+            "text": "When two players want it to win, Harr gives it to the one nearest the discarder counter-clockwise. Wong's family first ranks the winning hands, then goes by turn order.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p20-rules"
+              },
+              {
+                "src": "wong",
+                "at": "claim-priority"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Take it or leave it",
+        "levels": [
+          {
+            "drill": "claim-take",
+            "name": "Chow, pung or neither?",
+            "note": "A discard and two of your tiles: what may you do?"
+          },
+          {
+            "drill": "claim-who",
+            "name": "Who gets it?",
+            "note": "Two players want the same discard: who takes it?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "claims",
+  "rebuild": [
+    {
+      "id": "dc-rb-1",
+      "form": "exercise",
+      "drill": "claim-take",
+      "prompt": "From memory: what may you do with this discard?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "chowleft"
+        },
+        {
+          "see": "pungany"
+        }
+      ],
+      "spot": {
+        "block": "claims"
+      }
+    },
+    {
+      "id": "dc-rb-2",
+      "form": "exercise",
+      "drill": "claim-take",
+      "prompt": "And this one?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "chowleft"
+        },
+        {
+          "see": "pungany"
+        }
+      ],
+      "spot": {
+        "block": "claims"
+      }
+    },
+    {
+      "id": "dc-rb-3",
+      "form": "exercise",
+      "drill": "claim-who",
+      "prompt": "Settle the claim.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "winbeats"
+        },
+        {
+          "see": "pungbeats"
+        },
+        {
+          "see": "twowins"
+        }
+      ],
+      "spot": {
+        "block": "who-gets-it"
+      }
+    },
+    {
+      "id": "dc-rb-4",
+      "form": "exercise",
+      "drill": "claim-who",
+      "prompt": "And this one.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "winbeats"
+        },
+        {
+          "see": "pungbeats"
+        },
+        {
+          "see": "twowins"
+        }
+      ],
+      "spot": {
+        "block": "who-gets-it"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dc-q-1",
+      "form": "choice",
+      "prompt": "Why are players allowed to use discards at all?",
+      "options": [
+        "To speed up scoring",
+        "Finishing a hand only by drawing from the wall would be too hard",
+        "So the banker can win more"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "whydiscards"
+        }
+      ],
+      "spot": {
+        "block": "turn"
+      }
+    },
+    {
+      "id": "dc-q-2",
+      "form": "choice",
+      "prompt": "A discard sits until the next player discards. Can anyone take it later?",
+      "options": [
+        "Yes, on their next turn",
+        "No, it is dead for the rest of the hand",
+        "Only to win"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "dead"
+        }
+      ],
+      "spot": {
+        "block": "out-of-turn"
+      }
+    },
+    {
+      "id": "dc-q-3",
+      "form": "choice",
+      "prompt": "You pung a discard out of turn and discard. Who plays next?",
+      "options": [
+        "The player to your right",
+        "The player who would have gone next",
+        "The discarder"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "skip"
+        }
+      ],
+      "spot": {
+        "block": "out-of-turn"
+      }
+    },
+    {
+      "id": "dc-q-4",
+      "form": "choice",
+      "prompt": "When must you call pung?",
+      "options": [
+        "Any time before your own turn",
+        "Before the next person takes their turn",
+        "Only after you draw"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "callfirst"
+        }
+      ],
+      "spot": {
+        "block": "out-of-turn"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what you may do on a turn, and when you may take another player's discard.",
+    "checklist": [
+      "Did I say draw or claim, then discard?",
+      "Did I say a chow only from the player on your left?",
+      "Did I say a pung, kong or win from anyone, and what that does to the turn order?",
+      "Did I say who wins when two players want the same tile?"
+    ],
+    "keyPoints": [
+      "yourturn",
+      "chowleft",
+      "pungany",
+      "skip",
+      "winbeats",
+      "pungbeats"
+    ]
+  },
+  "review": {
+    "use": [
+      "dc-rb-1",
+      "dc-rb-3",
+      "dc-q-2",
+      "dc-q-3",
+      "dc-q-4"
+    ],
+    "extra": [
+      {
+        "id": "dc-x-explain",
+        "form": "explain",
+        "prompt": "From memory: from whom may you chow, from whom may you pung, and who gets a tile two players want?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "chowleft"
+          },
+          {
+            "see": "pungany"
+          },
+          {
+            "see": "winbeats"
+          }
+        ],
+        "spot": {
+          "block": "claims"
+        }
+      }
+    ]
+  }
+}

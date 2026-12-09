@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "winning-hand",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Four Groups and a Pair",
+  "summary": "See at a glance whether 14 tiles make a winning hand: four pungs, kongs or runs, and one pair.",
+  "minutes": 20,
+  "goals": [
+    "Tell a pung, a kong, a run and a pair apart",
+    "Know what cannot be a run: honors, mixed suits, gaps, four in a row",
+    "Check whether a hand of 14 tiles makes four groups and a pair"
+  ],
+  "sources": [
+    "wong",
+    "harr-pung-chow"
+  ],
+  "predict": [
+    {
+      "id": "p-groups",
+      "prompt": "Besides the pair, how many groups of tiles does a winning hand need?",
+      "options": [
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "completed",
+          "kind": "context",
+          "text": "The first player to arrange all their tiles into four groups, sets or runs, plus a pair wins the hand: mahjong!",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "completed-hand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-four",
+      "prompt": "You hold the 3, 4, 5 and 6 of bamboo. Can all four be one run?",
+      "options": [
+        "Yes, a run can be any length",
+        "No, a run is always three tiles"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "three",
+          "kind": "context",
+          "text": "A run is only ever three tiles, never four.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "runs"
+            },
+            {
+              "src": "harr-pung-chow",
+              "at": "p18-chow"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "hand",
+      "block": "TileTray",
+      "props": {
+        "heading": "Wong's example of a winning hand",
+        "rows": [
+          {
+            "name": "Pung",
+            "tiles": [
+              2,
+              2,
+              2
+            ],
+            "claim": {
+              "id": "pung",
+              "kind": "context",
+              "text": "A pung is three identical tiles, here the 3 of circles.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "pung"
+                },
+                {
+                  "src": "wong",
+                  "at": "completed-hand"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Run",
+            "tiles": [
+              18,
+              19,
+              20
+            ],
+            "claim": {
+              "id": "run",
+              "kind": "context",
+              "text": "A run is three tiles in a row of one suit, here the 1, 2 and 3 of characters.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "runs"
+                },
+                {
+                  "src": "wong",
+                  "at": "completed-hand"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Run",
+            "tiles": [
+              11,
+              12,
+              13
+            ],
+            "claim": {
+              "id": "run2",
+              "kind": "context",
+              "text": "A run may be in any of the three suits, here the 3, 4 and 5 of bamboo.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "runs"
+                },
+                {
+                  "src": "wong",
+                  "at": "completed-hand"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pung",
+            "tiles": [
+              30,
+              30,
+              30
+            ],
+            "claim": {
+              "id": "nohonorrun",
+              "kind": "context",
+              "text": "Winds and dragons make pungs and kongs, but there is no such thing as a run of winds or a run of dragons.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "value-sets"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pair",
+            "tiles": [
+              1,
+              1
+            ],
+            "claim": {
+              "id": "pair",
+              "kind": "context",
+              "text": "Every winning hand needs one pair of identical tiles, here the 2 of circles. The pair is also called the eyes.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "pair"
+                },
+                {
+                  "src": "wong",
+                  "at": "completed-hand"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-aim",
+      "block": "Claims",
+      "props": {
+        "heading": "The aim",
+        "claims": [
+          {
+            "id": "aim",
+            "kind": "context",
+            "text": "The goal of a hand is to be first to put all your tiles into matched sets or runs of one suit, plus a matched pair.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "object-of-the-game"
+              }
+            ]
+          },
+          {
+            "id": "harrfour",
+            "kind": "context",
+            "text": "Harr's 1923 rules give the same aim: four sets and a pair, where a set is three of a kind, four of a kind, or three in a sequence.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p9-summary"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-groups",
+      "block": "Claims",
+      "props": {
+        "heading": "The groups",
+        "claims": [
+          {
+            "id": "kong",
+            "kind": "context",
+            "text": "A kong is four of a kind.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "kong"
+              }
+            ]
+          },
+          {
+            "id": "loose",
+            "kind": "context",
+            "text": "A kong leaves the rest of your hand one tile short, so after showing it you draw a loose tile at once.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p22-four-of-a-kind"
+              },
+              {
+                "src": "wong",
+                "at": "kong"
+              }
+            ]
+          },
+          {
+            "id": "hidden",
+            "kind": "context",
+            "text": "A group may be concealed in your hand, or revealed: made by taking a discard and showing it at once.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "pung"
+              }
+            ]
+          },
+          {
+            "id": "concealedscore",
+            "kind": "context",
+            "text": "In Old Style Chinese mahjong, concealed sets score more points than revealed ones.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "pung"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-count",
+      "block": "Claims",
+      "props": {
+        "heading": "Counting tiles",
+        "claims": [
+          {
+            "id": "thirteen",
+            "kind": "context",
+            "text": "You always hold 13 tiles. Your draw makes 14 for a moment, and your discard brings you back to 13.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p24-mah-jongg"
+              }
+            ]
+          },
+          {
+            "id": "dead",
+            "kind": "context",
+            "text": "Harr says a hand with the wrong number of tiles is dead.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p24-mah-jongg"
+              }
+            ]
+          },
+          {
+            "id": "fourteen",
+            "kind": "reasoning",
+            "text": "So a winning hand with no kongs is 14 tiles: four groups of three and a pair. Each kong adds one tile.",
+            "cite": [],
+            "basedOn": [
+              "completed",
+              "thirteen",
+              "loose"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Read the groups",
+        "levels": [
+          {
+            "drill": "set-kind",
+            "name": "What set?",
+            "note": "A few tiles: a pung, a kong, a run, a pair, or not a set at all?"
+          },
+          {
+            "drill": "hand-pair",
+            "name": "Find the pair",
+            "note": "A winning hand, sorted: which tile is left over as the pair?"
+          },
+          {
+            "drill": "hand-win",
+            "name": "Does it win?",
+            "note": "Fourteen sorted tiles: can you split them into four groups and a pair?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "hand",
+  "rebuild": [
+    {
+      "id": "wh-rb-1",
+      "form": "exercise",
+      "drill": "set-kind",
+      "prompt": "Name the group, or say it is not one.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "pung"
+        },
+        {
+          "see": "run"
+        },
+        {
+          "see": "kong"
+        },
+        {
+          "see": "nohonorrun"
+        }
+      ],
+      "spot": {
+        "block": "hand"
+      }
+    },
+    {
+      "id": "wh-rb-2",
+      "form": "exercise",
+      "drill": "hand-pair",
+      "prompt": "Split the hand in your head and find the pair.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "pair"
+        },
+        {
+          "see": "completed"
+        }
+      ],
+      "spot": {
+        "block": "hand"
+      }
+    },
+    {
+      "id": "wh-rb-3",
+      "form": "exercise",
+      "drill": "hand-win",
+      "prompt": "Decide whether this hand wins.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "completed"
+        },
+        {
+          "see": "fourteen"
+        }
+      ],
+      "spot": {
+        "block": "hand"
+      }
+    },
+    {
+      "id": "wh-rb-4",
+      "form": "exercise",
+      "drill": "hand-win",
+      "prompt": "And this one?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "completed"
+        },
+        {
+          "see": "run"
+        }
+      ],
+      "spot": {
+        "block": "hand"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "wh-q-1",
+      "form": "choice",
+      "prompt": "Why can't the East, South and West winds make a run?",
+      "options": [
+        "Winds only count in their own round",
+        "There is no such thing as a run of winds",
+        "They can, if all three stay concealed"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "nohonorrun"
+        }
+      ],
+      "spot": {
+        "block": "hand"
+      }
+    },
+    {
+      "id": "wh-q-2",
+      "form": "choice",
+      "prompt": "Why do you draw a loose tile after showing a kong?",
+      "options": [
+        "As a reward for the kong",
+        "Four tiles in one group leave the rest of your hand one tile short",
+        "To make the hand end sooner"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "loose"
+        }
+      ],
+      "spot": {
+        "block": "the-groups"
+      }
+    },
+    {
+      "id": "wh-q-3",
+      "form": "choice",
+      "prompt": "How many tiles are in a winning hand with no kongs?",
+      "options": [
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fourteen"
+        }
+      ],
+      "spot": {
+        "block": "the-count"
+      }
+    },
+    {
+      "id": "wh-q-4",
+      "form": "choice",
+      "prompt": "In Old Style scoring, which is worth more: a pung kept in your hand, or one made from a discard?",
+      "options": [
+        "The one kept in your hand",
+        "The one made from a discard",
+        "They score the same"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "concealedscore"
+        }
+      ],
+      "spot": {
+        "block": "the-groups"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what makes a winning mahjong hand, and the kinds of group it can use.",
+    "checklist": [
+      "Did I say four groups and a pair?",
+      "Did I name pung, kong and run, and say what each is?",
+      "Did I say what can never be a run: honors, mixed suits, gaps, four in a row?",
+      "Did I say why a winning hand has 14 tiles, and what a kong changes?"
+    ],
+    "keyPoints": [
+      "completed",
+      "pung",
+      "run",
+      "kong",
+      "nohonorrun",
+      "fourteen"
+    ]
+  },
+  "review": {
+    "use": [
+      "wh-rb-1",
+      "wh-rb-2",
+      "wh-rb-3",
+      "wh-q-1",
+      "wh-q-2"
+    ],
+    "extra": [
+      {
+        "id": "wh-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what makes a winning hand, and what can never be a run?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "completed"
+          },
+          {
+            "see": "nohonorrun"
+          }
+        ],
+        "spot": {
+          "block": "hand"
+        }
+      }
+    ]
+  }
+}
