@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "id": "setup-and-deal",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Building the Wall and the Deal",
+  "summary": "How a hand starts: wash the tiles, build the wall, pick the banker, break the wall and deal.",
+  "minutes": 15,
+  "goals": [
+    "Set up a table: walls, seats and the first banker",
+    "Find the break from a dice roll",
+    "Deal so the banker has 14 tiles and the others 13"
+  ],
+  "sources": [
+    "wong",
+    "harr-pung-chow"
+  ],
+  "predict": [
+    {
+      "id": "p-start",
+      "prompt": "How many tiles does each player start a hand with?",
+      "options": [
+        "13 each",
+        "14 each",
+        "14 for the banker, 13 for the others"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "why14",
+          "kind": "context",
+          "text": "East draws an extra tile because East must make the first discard.",
+          "cite": [
+            {
+              "src": "harr-pung-chow",
+              "at": "p16-drawing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-ways",
+      "prompt": "Tiles leave the wall going one way round the table. Which way do the turns go?",
+      "options": [
+        "The same way",
+        "The opposite way"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "dirs",
+          "kind": "context",
+          "text": "The walls are taken apart clockwise, while players take turns counterclockwise.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "taking-tiles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "From a pile of tiles to the first discard",
+        "parts": [
+          {
+            "id": "wash",
+            "name": "Wash",
+            "claim": {
+              "id": "s-wash",
+              "kind": "context",
+              "text": "Mix all 136 tiles face down in the middle of the table. This is called washing the tiles.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "building-walls"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p9-summary"
+                }
+              ]
+            }
+          },
+          {
+            "id": "walls",
+            "name": "Walls",
+            "claim": {
+              "id": "s-walls",
+              "kind": "context",
+              "text": "Build four walls of 17 tiles, stacked two high, and push them together into a square.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "building-walls"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p14-wall"
+                }
+              ]
+            }
+          },
+          {
+            "id": "seats",
+            "name": "Seats",
+            "claim": {
+              "id": "s-seats",
+              "kind": "context",
+              "text": "To pick seats, mix one of each wind face down and draw. East sits first; South sits to East's right, West across, North to East's left.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "assigning-seats"
+                }
+              ]
+            }
+          },
+          {
+            "id": "banker",
+            "name": "Banker",
+            "claim": {
+              "id": "s-banker",
+              "kind": "context",
+              "text": "The player who drew East throws two dice and counts round the table counterclockwise, starting with themselves. That player is the first banker, who always sits in the East seat.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "starting-banker"
+                }
+              ]
+            }
+          },
+          {
+            "id": "gate",
+            "name": "Break",
+            "claim": {
+              "id": "s-gate",
+              "kind": "context",
+              "text": "The banker rolls the dice, counts the walls counterclockwise starting with their own, then counts that many stacks in from the right-hand end of that wall and opens the gate there.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "opening-the-gate"
+                }
+              ]
+            }
+          },
+          {
+            "id": "deal",
+            "name": "Deal",
+            "claim": {
+              "id": "s-deal",
+              "kind": "context",
+              "text": "From the break, the banker takes four tiles (two stacks), then South, West and North do the same, three times round, until each player has 12 tiles.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "taking-tiles"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p16-drawing"
+                }
+              ]
+            }
+          },
+          {
+            "id": "jump",
+            "name": "Jump",
+            "claim": {
+              "id": "s-jump",
+              "kind": "context",
+              "text": "The banker then takes two more tiles in the jump, and the others take one each. The banker has 14 tiles and everyone else has 13.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "the-jump"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p16-drawing"
+                }
+              ]
+            }
+          },
+          {
+            "id": "discard",
+            "name": "First discard",
+            "claim": {
+              "id": "s-discard",
+              "kind": "context",
+              "text": "The banker discards one tile to finish the first turn.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "the-jump"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p17-playing"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "dice",
+      "block": "Claims",
+      "props": {
+        "heading": "The dice",
+        "claims": [
+          {
+            "id": "twodice",
+            "kind": "context",
+            "text": "Two dice are thrown at the start of the game to set the seats and the first banker, and at the start of every hand to set where taking tiles begins.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "accessories"
+              }
+            ]
+          },
+          {
+            "id": "seven",
+            "kind": "context",
+            "text": "Wong's example: a roll of seven lands on the West wall, and the gate opens seven stacks in.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "opening-the-gate"
+              }
+            ]
+          },
+          {
+            "id": "shortcut",
+            "kind": "context",
+            "text": "A shortcut: the banker's own wall is counts 1, 5 and 9.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "opening-the-gate"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "banker",
+      "block": "Claims",
+      "props": {
+        "heading": "The banker",
+        "claims": [
+          {
+            "id": "bankereast",
+            "kind": "context",
+            "text": "The banker is always in the East seat. The starting banker is chosen once a game.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "starting-banker"
+              }
+            ]
+          },
+          {
+            "id": "stays",
+            "kind": "context",
+            "text": "If East wins, or the hand is a draw, East stays East. If East loses, the player to the right becomes East.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p13-east-wind"
+              }
+            ]
+          },
+          {
+            "id": "double",
+            "kind": "context",
+            "text": "Harr says East is called the banker because East pays double when losing and wins double when winning.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p13-east-wind"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "wi-roll",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "The banker rolls 10. Whose wall is broken?",
+        "options": [
+          "East's, the banker's own",
+          "South's",
+          "West's",
+          "North's"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "roll10",
+            "kind": "reasoning",
+            "text": "Counting counterclockwise from the banker's own wall, East is 1, 5 and 9, so 10 lands on the next wall round: South's.",
+            "cite": [],
+            "basedOn": [
+              "s-gate",
+              "shortcut"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-lose",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "The banker loses the hand. Who deals the next one?",
+        "options": [
+          "The banker again",
+          "The player to the banker's right",
+          "The winner"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "lose-r",
+            "kind": "context",
+            "text": "If East loses, the player to East's right becomes East, and the banker is always in the East seat.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p13-east-wind"
+              },
+              {
+                "src": "wong",
+                "at": "starting-banker"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "counts",
+      "block": "Facts",
+      "props": {
+        "heading": "The numbers",
+        "facts": [
+          {
+            "big": "136",
+            "claim": {
+              "id": "f136",
+              "kind": "context",
+              "text": "A set without flowers has 136 tiles.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "tiles"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p11-tiles"
+                }
+              ]
+            }
+          },
+          {
+            "big": "17",
+            "claim": {
+              "id": "f17",
+              "kind": "context",
+              "text": "Each wall is 17 tiles long and two tiles high: 34 tiles.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "building-walls"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p14-wall"
+                }
+              ]
+            }
+          },
+          {
+            "big": "12",
+            "claim": {
+              "id": "f12",
+              "kind": "context",
+              "text": "Three rounds of four tiles give each player 12.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "taking-tiles"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p16-drawing"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "sd-rb-1",
+      "form": "order",
+      "prompt": "Put the steps of starting a hand in order.",
+      "options": [
+        "Deal four tiles at a time, three times round",
+        "Wash the tiles",
+        "Open the gate where the dice say",
+        "Build four walls two high",
+        "The jump: banker two more, others one"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0,
+        4
+      ],
+      "reason": [
+        {
+          "see": "s-wash"
+        },
+        {
+          "see": "s-walls"
+        },
+        {
+          "see": "s-gate"
+        },
+        {
+          "see": "s-deal"
+        },
+        {
+          "see": "s-jump"
+        }
+      ],
+      "spot": {
+        "block": "system"
+      }
+    },
+    {
+      "id": "sd-rb-2",
+      "form": "choice",
+      "prompt": "How is each wall built?",
+      "options": [
+        "13 stacks, three high",
+        "17 stacks, two high",
+        "34 tiles in one row"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s-walls"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "walls"
+      }
+    },
+    {
+      "id": "sd-rb-3",
+      "form": "choice",
+      "prompt": "Which seat does the banker always sit in?",
+      "options": [
+        "East",
+        "South",
+        "Whichever seat they drew"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "bankereast"
+        }
+      ],
+      "spot": {
+        "block": "banker"
+      }
+    },
+    {
+      "id": "sd-rb-4",
+      "form": "choice",
+      "prompt": "After the jump, how many tiles does South hold?",
+      "options": [
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s-jump"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "jump"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sd-q-1",
+      "form": "choice",
+      "prompt": "Why does the banker start with 14 tiles when everyone else has 13?",
+      "options": [
+        "The banker is the best player",
+        "The banker makes the first discard",
+        "The banker pays double"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "why14"
+        },
+        {
+          "see": "s-discard"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "discard"
+      }
+    },
+    {
+      "id": "sd-q-2",
+      "form": "what-if",
+      "prompt": "The banker rolls 5. Where is the gate?",
+      "options": [
+        "In the banker's own wall",
+        "In South's wall",
+        "In North's wall"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "shortcut"
+        }
+      ],
+      "spot": {
+        "block": "dice"
+      }
+    },
+    {
+      "id": "sd-q-3",
+      "form": "what-if",
+      "prompt": "The hand ends in a draw. Who is banker next?",
+      "options": [
+        "The same banker",
+        "The player to the banker's right",
+        "The player across"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "stays"
+        }
+      ],
+      "spot": {
+        "block": "banker"
+      }
+    },
+    {
+      "id": "sd-q-4",
+      "form": "choice",
+      "prompt": "What are the dice used for at the start of every hand?",
+      "options": [
+        "To pick the banker again",
+        "To set where taking tiles begins",
+        "To decide who discards first"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "twodice"
+        }
+      ],
+      "spot": {
+        "block": "dice"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain how a hand of mahjong is set up, from washing the tiles to the banker's first discard.",
+    "checklist": [
+      "Did I say four walls of 17, two high?",
+      "Did I say how the dice find the banker and then the break?",
+      "Did I say four tiles at a time, three times round, then the jump?",
+      "Did I say why the banker has 14 and discards first?"
+    ],
+    "keyPoints": [
+      "s-walls",
+      "s-gate",
+      "s-deal",
+      "s-jump",
+      "why14",
+      "dirs"
+    ]
+  },
+  "review": {
+    "use": [
+      "sd-rb-1",
+      "sd-rb-2",
+      "sd-q-1",
+      "sd-q-2",
+      "sd-q-3"
+    ],
+    "extra": [
+      {
+        "id": "sd-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how is the wall built and broken, and how are the tiles dealt?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "s-walls"
+          },
+          {
+            "see": "s-gate"
+          },
+          {
+            "see": "s-deal"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

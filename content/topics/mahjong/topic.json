@@ -65,7 +65,7 @@
       "type": "skill",
       "typeReason": "The aim is to see whether 14 tiles make a winning hand, so you sort fresh hands into sets, runs and a pair.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "setup-and-deal",
@@ -74,7 +74,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to understand one process, so one table picture shows seats, walls, the break and the deal.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "draw-discard-claim",
