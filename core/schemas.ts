@@ -90,6 +90,8 @@ export const Topic = z.object({
   decisions: z.array(z.object({ id: id(), question: question(), choice: label(), decidedOn: day() })), // A5
   sources: z.array(Source),
   path: z.array(PathEntry),
+  // A7: she chose to open every lesson as soon as it is written, instead of two ahead of her
+  openAll: z.boolean().optional(),
   // B1: a Book topic. The book is one of the topic's sources, read in full; its chapters are lessons.
   book: z
     .object({

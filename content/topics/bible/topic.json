@@ -28,6 +28,12 @@
       "question": "Which videos should lessons offer?",
       "choice": "BibleProject",
       "decidedOn": "2026-12-02"
+    },
+    {
+      "id": "open-all",
+      "question": "Open all the new Bible lessons at once, or keep two ahead of you?",
+      "choice": "Open them all as they're written",
+      "decidedOn": "2026-12-08"
     }
   ],
   "sources": [
@@ -1086,7 +1092,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "jacob-and-esau",
@@ -1095,7 +1101,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "joseph",
@@ -1104,7 +1110,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "moses-exodus",
@@ -1113,7 +1119,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "sinai",
@@ -1122,7 +1128,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "ruth",
@@ -1131,7 +1137,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "david-goliath",
@@ -1140,7 +1146,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "six-proverbs",
@@ -1158,7 +1164,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "jonah",
@@ -1167,7 +1173,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "daniel-lions",
@@ -1176,7 +1182,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "esther",
@@ -1185,7 +1191,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "birth-of-jesus",
@@ -1194,7 +1200,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "baptism-of-jesus",
@@ -1203,7 +1209,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "sermon-on-the-mount",
@@ -1212,7 +1218,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "good-samaritan",
@@ -1221,7 +1227,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "prodigal-son",
@@ -1230,7 +1236,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "feeding-5000",
@@ -1239,7 +1245,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "last-supper",
@@ -1248,7 +1254,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "crucifixion-empty-tomb",
@@ -1257,7 +1263,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "pentecost",
@@ -1266,7 +1272,7 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     },
     {
       "lessonId": "damascus-road",
@@ -1275,7 +1281,8 @@
       "type": "story",
       "typeReason": "It is a story told in beats, so your place on the story path stays in view while you read.",
       "onPath": true,
-      "stage": "drafted"
+      "stage": "ready"
     }
-  ]
+  ],
+  "openAll": true
 }
