@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "id": "kongs-and-dead-wall",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Kongs, Replacement Tiles and the End of the Wall",
+  "summary": "Make a kong the right way, draw its loose tile, and know when the wall runs out.",
+  "minutes": 15,
+  "goals": [
+    "Know the three ways to make a kong, and the one that is not allowed",
+    "Draw a loose tile after a kong",
+    "Know the dead wall and what happens when a hand is a draw"
+  ],
+  "sources": [
+    "harr-pung-chow",
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-loose",
+      "prompt": "You have just shown a kong. What happens next?",
+      "options": [
+        "You discard as usual",
+        "You draw an extra tile from the back of the wall, then discard",
+        "Your turn ends"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "loose",
+          "kind": "context",
+          "text": "After showing a kong, draw an extra tile from the very back of the wall, then discard.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "kong"
+            },
+            {
+              "src": "harr-pung-chow",
+              "at": "p22-four-of-a-kind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-dead",
+      "prompt": "How many tiles at the end of the wall are never drawn?",
+      "options": [
+        "None",
+        "7",
+        "14"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "deadwall",
+          "kind": "context",
+          "text": "The last 14 tiles of the wall are the dead wall, and they are never drawn.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "stalemates"
+            },
+            {
+              "src": "harr-pung-chow",
+              "at": "p60-dead-wall"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "kongs",
+      "block": "TileTray",
+      "props": {
+        "heading": "Three ways to a kong",
+        "rows": [
+          {
+            "name": "Open kong",
+            "tiles": [
+              6,
+              6,
+              6,
+              6
+            ],
+            "claim": {
+              "id": "openkong",
+              "kind": "context",
+              "text": "Holding a concealed pung, you may take another player's discard as the fourth tile: an open kong.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "kong"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Concealed kong",
+            "tiles": [
+              29,
+              29,
+              29,
+              29
+            ],
+            "claim": {
+              "id": "concealedkong",
+              "kind": "context",
+              "text": "Drawing all four yourself makes a concealed kong. Wong shows it with the two middle tiles face down; Harr turns the two end tiles face down.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "kong"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p22-four-of-a-kind"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Upgraded pung",
+            "tiles": [
+              15,
+              15,
+              15,
+              15
+            ],
+            "claim": {
+              "id": "upgrade",
+              "kind": "context",
+              "text": "A revealed pung can become a kong only with a fourth tile you draw from the wall, never with another player's discard.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "kong"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p24-exposed-pung-rule"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "kong-rules",
+      "block": "Claims",
+      "props": {
+        "heading": "Kong rules",
+        "claims": [
+          {
+            "id": "kong",
+            "kind": "context",
+            "text": "A kong is four of a kind.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "kong"
+              }
+            ]
+          },
+          {
+            "id": "showit",
+            "kind": "context",
+            "text": "Either way, a kong must be shown in the same turn to claim it.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "kong"
+              }
+            ]
+          },
+          {
+            "id": "short",
+            "kind": "context",
+            "text": "Every kong leaves the rest of your hand one tile short, which is why you draw a loose tile.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p22-four-of-a-kind"
+              }
+            ]
+          },
+          {
+            "id": "notrequired",
+            "kind": "context",
+            "text": "You need not show four of a kind as a kong: you could use three as a pung and one in a run, but a kong almost always scores more.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "kong"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "counting",
+      "block": "Claims",
+      "props": {
+        "heading": "Counting tiles",
+        "claims": [
+          {
+            "id": "thirteen",
+            "kind": "context",
+            "text": "You hold 13 tiles; your draw makes 14 for a moment, and each kong adds one more tile to your hand.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p24-mah-jongg"
+              }
+            ]
+          },
+          {
+            "id": "sizes",
+            "kind": "reasoning",
+            "text": "So a winning hand holds 14 tiles, plus one for each kong.",
+            "cite": [],
+            "basedOn": [
+              "thirteen",
+              "short"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wall-end",
+      "block": "Claims",
+      "props": {
+        "heading": "The end of the wall",
+        "claims": [
+          {
+            "id": "lasttile",
+            "kind": "context",
+            "text": "The player who takes the last tile that may be drawn, the 15th from the end, need not discard.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "stalemates"
+              }
+            ]
+          },
+          {
+            "id": "draw",
+            "kind": "context",
+            "text": "If nobody has won when the wall reaches the dead wall, the hand is a draw: no points, reshuffle and deal again.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "stalemates"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p60-dead-wall"
+              }
+            ]
+          },
+          {
+            "id": "drawbanker",
+            "kind": "context",
+            "text": "After a draw the banker does not change, unless someone revealed a kong; then the player to the banker's right becomes banker.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "stalemates"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Kongs and the wall",
+        "levels": [
+          {
+            "drill": "kong-ok",
+            "name": "Kong or not?",
+            "note": "Three of a kind and a fourth tile: may you make a kong?"
+          },
+          {
+            "drill": "wall-left",
+            "name": "Draws left",
+            "note": "How many tiles are left before the dead wall?"
+          },
+          {
+            "drill": "hand-size",
+            "name": "Hand size",
+            "note": "How many tiles in a winning hand with kongs?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "kongs",
+  "rebuild": [
+    {
+      "id": "kw-rb-1",
+      "form": "exercise",
+      "drill": "kong-ok",
+      "prompt": "From memory: may you make this kong?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "openkong"
+        },
+        {
+          "see": "upgrade"
+        },
+        {
+          "see": "concealedkong"
+        }
+      ],
+      "spot": {
+        "block": "kongs"
+      }
+    },
+    {
+      "id": "kw-rb-2",
+      "form": "exercise",
+      "drill": "kong-ok",
+      "prompt": "And this one?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "openkong"
+        },
+        {
+          "see": "upgrade"
+        },
+        {
+          "see": "concealedkong"
+        }
+      ],
+      "spot": {
+        "block": "kongs"
+      }
+    },
+    {
+      "id": "kw-rb-3",
+      "form": "exercise",
+      "drill": "wall-left",
+      "prompt": "Count the draws left.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "deadwall"
+        }
+      ],
+      "spot": {
+        "block": "wall-end"
+      }
+    },
+    {
+      "id": "kw-rb-4",
+      "form": "exercise",
+      "drill": "hand-size",
+      "prompt": "Count the tiles.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "sizes"
+        }
+      ],
+      "spot": {
+        "block": "counting"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "kw-q-1",
+      "form": "choice",
+      "prompt": "Why do you draw a loose tile after a kong?",
+      "options": [
+        "As a bonus",
+        "A kong leaves the rest of your hand one tile short",
+        "To shorten the wall"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "short"
+        }
+      ],
+      "spot": {
+        "block": "kong-rules"
+      }
+    },
+    {
+      "id": "kw-q-2",
+      "form": "choice",
+      "prompt": "Must you show four of a kind as a kong?",
+      "options": [
+        "Yes, always",
+        "No, but a kong almost always scores more",
+        "Only if it is concealed"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "notrequired"
+        }
+      ],
+      "spot": {
+        "block": "kong-rules"
+      }
+    },
+    {
+      "id": "kw-q-3",
+      "form": "choice",
+      "prompt": "The wall reaches the dead wall and nobody has won. What happens?",
+      "options": [
+        "The last player to discard wins",
+        "The hand is a draw: no points, deal again",
+        "Players draw from the dead wall"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "draw"
+        }
+      ],
+      "spot": {
+        "block": "wall-end"
+      }
+    },
+    {
+      "id": "kw-q-4",
+      "form": "choice",
+      "prompt": "Why can't you pung another player's discard onto your revealed pung?",
+      "options": [
+        "A revealed pung becomes a kong only with a tile you draw yourself",
+        "Kongs are not allowed in Chinese mahjong",
+        "Only the banker may"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "upgrade"
+        }
+      ],
+      "spot": {
+        "block": "kongs"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend the ways to make a kong, what happens after you show one, and how a hand ends when nobody wins.",
+    "checklist": [
+      "Did I give the open kong, the concealed kong and the upgraded pung?",
+      "Did I say a revealed pung cannot take a discard?",
+      "Did I say you draw a loose tile from the back of the wall?",
+      "Did I say the last 14 tiles are never drawn, and a hand with no winner is a draw?"
+    ],
+    "keyPoints": [
+      "openkong",
+      "concealedkong",
+      "upgrade",
+      "loose",
+      "deadwall",
+      "draw"
+    ]
+  },
+  "review": {
+    "use": [
+      "kw-rb-1",
+      "kw-rb-3",
+      "kw-q-1",
+      "kw-q-3",
+      "kw-q-4"
+    ],
+    "extra": [
+      {
+        "id": "kw-x-explain",
+        "form": "explain",
+        "prompt": "From memory: three ways to make a kong, the one move that is not allowed, and what the dead wall is.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "openkong"
+          },
+          {
+            "see": "upgrade"
+          },
+          {
+            "see": "deadwall"
+          }
+        ],
+        "spot": {
+          "block": "kongs"
+        }
+      }
+    ]
+  }
+}

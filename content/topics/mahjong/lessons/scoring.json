@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "id": "scoring",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Scoring a Hand",
+  "summary": "Score a hand the Old Style way: base points for each set, doubles for bonuses, then round up.",
+  "minutes": 25,
+  "goals": [
+    "Give the base points for any pung or kong",
+    "Apply doubles and round up",
+    "Score a winner's hand, and know who pays"
+  ],
+  "sources": [
+    "harr-pung-chow",
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-nines",
+      "prompt": "Which earns more base points: a pung of 5s or a pung of 9s?",
+      "options": [
+        "The 5s",
+        "The 9s",
+        "The same"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "heavy",
+          "kind": "context",
+          "text": "Sets of 1s, 9s, winds or dragons are worth double, because they are harder to complete.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "base-score"
+            },
+            {
+              "src": "harr-pung-chow",
+              "at": "p29-score-card-explained"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-losers",
+      "prompt": "Does a player who did not win score anything?",
+      "options": [
+        "Yes, for their sets",
+        "No, only the winner scores"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "everyone",
+          "kind": "context",
+          "text": "In Old Style scoring every set earns points, even for players who did not win.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "scoring-old-style"
+            },
+            {
+              "src": "harr-pung-chow",
+              "at": "p29-score-card-explained"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "points",
+      "block": "TileTray",
+      "props": {
+        "heading": "Base points for sets",
+        "rows": [
+          {
+            "name": "Pung of 2 to 8",
+            "tiles": [
+              4,
+              4,
+              4
+            ],
+            "claim": {
+              "id": "setpts",
+              "kind": "context",
+              "text": "A revealed pung is worth 2, a concealed pung 4, a revealed kong 8, and a concealed kong 16.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "base-score"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p6-score-card"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pung of 1s",
+            "tiles": [
+              0,
+              0,
+              0
+            ],
+            "claim": {
+              "id": "heavyrow",
+              "kind": "context",
+              "text": "A pung of 1s, 9s, winds or dragons scores double: 4 revealed, 8 concealed.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "base-score"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Dragon pung",
+            "tiles": [
+              31,
+              31,
+              31
+            ],
+            "claim": {
+              "id": "valuedouble",
+              "kind": "context",
+              "text": "Every player also doubles their score for each dragon set, and for a wind set matching the round or their seat wind.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "doubles"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p6-score-card"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Run",
+            "tiles": [
+              10,
+              11,
+              12
+            ],
+            "claim": {
+              "id": "runzero",
+              "kind": "context",
+              "text": "Runs add nothing to the base score.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "strategy-runs-vs-sets"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p29-score-card-explained"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "steps",
+      "block": "Claims",
+      "props": {
+        "heading": "Three steps",
+        "claims": [
+          {
+            "id": "threesteps",
+            "kind": "context",
+            "text": "Old Style scoring has three steps: a base score, doubles for bonuses, then rounding up.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "scoring-old-style"
+              }
+            ]
+          },
+          {
+            "id": "terminalsrare",
+            "kind": "context",
+            "text": "1s and 9s are harder to combine into runs, so they are discarded more often, which makes sets of them harder to complete.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-probability"
+              }
+            ]
+          },
+          {
+            "id": "pairpts",
+            "kind": "context",
+            "text": "Every player adds 2 for each pair of dragons, or of a wind that counts for them.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "base-score"
+              }
+            ]
+          },
+          {
+            "id": "winner30",
+            "kind": "context",
+            "text": "The winner adds 30, and 2 more for each of: winning on the pair, taking the only tile that could finish a run, or drawing the winning tile from the wall.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "base-score"
+              }
+            ]
+          },
+          {
+            "id": "winnerdoubles",
+            "kind": "context",
+            "text": "The winner also doubles for each of: all runs or all sets; one suit plus winds or dragons; winning on a tile from the back of the wall; a fully concealed hand.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "doubles"
+              }
+            ]
+          },
+          {
+            "id": "doubling",
+            "kind": "context",
+            "text": "One double doubles the score; two make it four times, three eight times. Harr's example turns 50 with five doubles into 1,600.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "doubles"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p29-score-card-explained"
+              }
+            ]
+          },
+          {
+            "id": "roundup",
+            "kind": "context",
+            "text": "Everyone rounds their score up to the next 10, because chips are in tens: 2 becomes 10, 32 becomes 40, 58 becomes 60.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "round-up"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "examples",
+      "block": "Claims",
+      "props": {
+        "heading": "Wong's examples",
+        "claims": [
+          {
+            "id": "peacefulex",
+            "kind": "context",
+            "text": "A peaceful hand of four runs: 30 with no set points, doubled for all runs, scores 60.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "peaceful-hand"
+              }
+            ]
+          },
+          {
+            "id": "allsetsex",
+            "kind": "context",
+            "text": "An all-sets hand with revealed pungs worth 2, 2 and 4 and a concealed pung worth 4: 30 + 2 + 2 + 4 + 4 = 42, doubled to 84, rounded up to 90.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "all-sets"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "paying",
+      "block": "Claims",
+      "props": {
+        "heading": "Paying up",
+        "claims": [
+          {
+            "id": "payout",
+            "kind": "context",
+            "text": "The winner collects from the other three. The player who discarded the winning tile pays double, and on a self-pick everyone pays double. The winner never pays.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "payouts"
+              }
+            ]
+          },
+          {
+            "id": "settle",
+            "kind": "context",
+            "text": "The other three then settle the differences among themselves, and the banker pays or receives double.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "payouts"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p25-settling"
+              }
+            ]
+          },
+          {
+            "id": "minset",
+            "kind": "context",
+            "text": "If you can't win, completing at least one set ensures a minimum score of 10, which cuts what you pay the other non-winners.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-runs-vs-sets"
+              }
+            ]
+          },
+          {
+            "id": "cap",
+            "kind": "context",
+            "text": "Many groups cap the payout for one hand, usually at 500 points.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "stakes"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Score it",
+        "levels": [
+          {
+            "drill": "set-points",
+            "name": "Set points",
+            "note": "One pung or kong: how many base points?"
+          },
+          {
+            "drill": "double-up",
+            "name": "Doubles",
+            "note": "A base score and some doubles: the final score."
+          },
+          {
+            "drill": "score-hand",
+            "name": "Whole hand",
+            "note": "A winner's hand, won on a discard: what does it score?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "points",
+  "rebuild": [
+    {
+      "id": "sc-rb-1",
+      "form": "exercise",
+      "drill": "set-points",
+      "prompt": "From memory: the base points.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "setpts"
+        },
+        {
+          "see": "heavyrow"
+        }
+      ],
+      "spot": {
+        "block": "points"
+      }
+    },
+    {
+      "id": "sc-rb-2",
+      "form": "exercise",
+      "drill": "set-points",
+      "prompt": "And this set.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "setpts"
+        },
+        {
+          "see": "heavyrow"
+        }
+      ],
+      "spot": {
+        "block": "points"
+      }
+    },
+    {
+      "id": "sc-rb-3",
+      "form": "exercise",
+      "drill": "double-up",
+      "prompt": "Apply the doubles and round up.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "doubling"
+        },
+        {
+          "see": "roundup"
+        }
+      ],
+      "spot": {
+        "block": "steps"
+      }
+    },
+    {
+      "id": "sc-rb-4",
+      "form": "exercise",
+      "drill": "score-hand",
+      "prompt": "Score the whole hand.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "winner30"
+        },
+        {
+          "see": "setpts"
+        },
+        {
+          "see": "winnerdoubles"
+        },
+        {
+          "see": "roundup"
+        }
+      ],
+      "spot": {
+        "block": "steps"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sc-q-1",
+      "form": "choice",
+      "prompt": "Why do sets of 1s and 9s score more than sets of 2 to 8?",
+      "options": [
+        "They are rarer in the set",
+        "They are harder to complete",
+        "They are worth more as money"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "heavy"
+        },
+        {
+          "see": "terminalsrare"
+        }
+      ],
+      "spot": {
+        "block": "points"
+      }
+    },
+    {
+      "id": "sc-q-2",
+      "form": "choice",
+      "prompt": "You discard the tile another player wins on. What do you pay?",
+      "options": [
+        "Nothing extra",
+        "Double",
+        "Only the difference"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "payout"
+        }
+      ],
+      "spot": {
+        "block": "paying"
+      }
+    },
+    {
+      "id": "sc-q-3",
+      "form": "choice",
+      "prompt": "You can't win this hand. Why still try to finish one set?",
+      "options": [
+        "Sets let you discard twice",
+        "A minimum score of 10 cuts what you pay the other non-winners",
+        "The winner pays you"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "minset"
+        }
+      ],
+      "spot": {
+        "block": "paying"
+      }
+    },
+    {
+      "id": "sc-q-4",
+      "form": "choice",
+      "prompt": "A base score of 36 with no doubles. What is the final score?",
+      "options": [
+        "36",
+        "40",
+        "50"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "roundup"
+        }
+      ],
+      "spot": {
+        "block": "steps"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how an Old Style hand is scored, from base points to who pays whom.",
+    "checklist": [
+      "Did I give the base points for pungs and kongs, and why 1s, 9s and honors score double?",
+      "Did I say runs score nothing?",
+      "Did I give the winner's 30 and the doubles?",
+      "Did I say round up to 10, and who pays double?"
+    ],
+    "keyPoints": [
+      "threesteps",
+      "setpts",
+      "heavy",
+      "winner30",
+      "doubling",
+      "roundup",
+      "payout"
+    ]
+  },
+  "review": {
+    "use": [
+      "sc-rb-1",
+      "sc-rb-3",
+      "sc-rb-4",
+      "sc-q-2",
+      "sc-q-4"
+    ],
+    "extra": [
+      {
+        "id": "sc-x-explain",
+        "form": "explain",
+        "prompt": "From memory: the three steps of Old Style scoring, and the base points for a pung and a kong.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "threesteps"
+          },
+          {
+            "see": "setpts"
+          }
+        ],
+        "spot": {
+          "block": "points"
+        }
+      }
+    ]
+  }
+}
