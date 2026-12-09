@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "id": "kingdom-of-god",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "The Kingdom of God",
+  "summary": "Hear what Jesus said about God's kingdom, sort sayings that place it now or soon, and weigh whether he meant revolution, God's coming, or something else.",
+  "minutes": 30,
+  "goals": [
+    "Say why the Kingdom of God was central to Jesus's message",
+    "Tell sayings that place the kingdom now from those that place it soon",
+    "Give three scholars' readings of what kind of kingdom he meant"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-theme",
+      "prompt": "In Mark, Matthew and Luke, what does Jesus talk about most?",
+      "options": [
+        "Himself as the Messiah",
+        "The Kingdom of God",
+        "The church",
+        "Life after death"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-theme-r",
+          "kind": "context",
+          "text": "The Kingdom of God. Martin: the historical Jesus did not preach about himself as the Christ; the topic he speaks of most in these gospels is the kingdom.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l26-teaching-to-gospel"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "ch10-kingdom-central"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-gentiles",
+      "prompt": "In Matthew, when Jesus first sends out the Twelve, where does he send them?",
+      "options": [
+        "To all nations",
+        "Only to Israel: \"Go nowhere near the gentiles\"",
+        "To Rome",
+        "To the Temple priests"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-gentiles-r",
+          "kind": "context",
+          "text": "Matthew 10:5-6: \"Go nowhere near the gentiles\". Aslan: \"Jesus was not a Christian. Jesus was a Jew preaching Judaism to other Jews.\"",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch10-jewish-mission"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "The heart of his message",
+        "claims": [
+          {
+            "id": "kg-central",
+            "kind": "context",
+            "text": "Aslan calls the Kingdom of God \"the central theme and unifying message\" of Jesus's work: his first preaching, the Lord's Prayer, \"Seek first the Kingdom of God\". Joachim Jeremias called it the \"central theme\" too.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-kingdom-central"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch10"
+              }
+            ]
+          },
+          {
+            "id": "kg-rare",
+            "kind": "context",
+            "text": "The phrase is rare outside the gospels; in the Hebrew scriptures and Apocrypha the exact phrase appears only once, in the Wisdom of Solomon. Matthew says \"Kingdom of Heaven\" for the same thing.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-kingdom-central"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch7"
+              }
+            ]
+          },
+          {
+            "id": "kg-god-king",
+            "kind": "context",
+            "text": "The idea of God as Israel's only king runs through the Hebrew Bible and the prophets, and through Jewish resistance from the Maccabees to Bar Kochba.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-sovereignty"
+              }
+            ]
+          },
+          {
+            "id": "kg-kaddish",
+            "kind": "context",
+            "text": "Norman Perrin links the Lord's Prayer to the Aramaic Kaddish: \"May he establish his kingdom in your lifetime.\"",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch10"
+              }
+            ]
+          },
+          {
+            "id": "kg-israel",
+            "kind": "context",
+            "text": "Jesus aimed his message at Israel. The Twelve would \"sit on twelve thrones judging the twelve tribes of Israel\", signalling Israel restored.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-jewish-mission"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-twelve-tribes"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          },
+          {
+            "id": "kg-law",
+            "kind": "context",
+            "text": "Martin: Jesus never taught an end to the Jewish law, but a more liberal reading of it that put ethics above details like kosher food, hand-washing and the Sabbath.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "reversal",
+      "block": "Claims",
+      "props": {
+        "heading": "The great reversal",
+        "claims": [
+          {
+            "id": "rv-blessed",
+            "kind": "context",
+            "text": "Luke's Beatitudes bless the poor, the hungry and those who mourn, and add woes to the rich and full.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-reversal"
+              }
+            ]
+          },
+          {
+            "id": "rv-first",
+            "kind": "context",
+            "text": "\"The first shall be last\", and \"How hard it will be for the wealthy to enter the Kingdom of God!\" (Mark 10:23).",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-reversal"
+              }
+            ]
+          },
+          {
+            "id": "rv-parables",
+            "kind": "context",
+            "text": "He spoke of the kingdom in parables: treasure hidden in a field, a pearl, a mustard seed, a net, wheat and weeds. He gave no programme for how God's reign would work.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-parables"
+              }
+            ]
+          },
+          {
+            "id": "rv-veil",
+            "kind": "debated",
+            "text": "Aslan argues the parables veiled a dangerous message: Mark 4:11-12 says the secret of the kingdom is for the disciples, and outsiders get parables.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-parables"
+              }
+            ],
+            "side": "Reza Aslan"
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "when",
+      "block": "Sorter",
+      "props": {
+        "heading": "Here now, or coming soon?",
+        "prompt": "Sort each saying: does it speak of the kingdom as already here, or as still to come?",
+        "columns": [
+          "Already here",
+          "Still to come"
+        ],
+        "items": [
+          {
+            "id": "wn-midst",
+            "text": "\"is in your midst\" (Luke 17:21)",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "wn-midst-n",
+                "kind": "context",
+                "text": "Aslan cites Luke 17:21 for a kingdom already present.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch10-kingdom-now"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "wn-finger",
+            "text": "\"If by the finger of God I cast out demons\"",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "wn-finger-n",
+                "kind": "context",
+                "text": "The saying ends: \"then surely the Kingdom of God has come upon you\".",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch9-kingdom-sign"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "wn-taste",
+            "text": "Some here \"will not taste death\" before it comes (Mark 9:1)",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "wn-taste-n",
+                "kind": "context",
+                "text": "The kingdom is still to come, within some listeners' lifetimes.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch10-kingdom-now"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "wn-prayer",
+            "text": "\"May your kingdom come\" (the Lord's Prayer)",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "wn-prayer-n",
+                "kind": "context",
+                "text": "The Lord's Prayer asks for the kingdom to come.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch10-kingdom-central"
+                  },
+                  {
+                    "src": "aslan-zealot",
+                    "at": "n-ch10"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "wn-split",
+          "kind": "context",
+          "text": "Scholars divide: John Meier reads the kingdom as future; John Dominic Crossan, Marcus Borg and Aslan read it as present.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "n-ch10"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sword",
+      "block": "Compare",
+      "props": {
+        "heading": "Peacemaker or sword?",
+        "a": {
+          "label": "Matthew 5:9",
+          "quote": {
+            "text": "Blessed are the peacemakers",
+            "src": "aslan-zealot",
+            "at": "intro-contradictions"
+          }
+        },
+        "b": {
+          "label": "Luke 22:36",
+          "quote": {
+            "text": "If you do not have a sword, go sell your cloak and buy one",
+            "src": "aslan-zealot",
+            "at": "intro-contradictions"
+          }
+        },
+        "claims": [
+          {
+            "id": "sw-aslan",
+            "kind": "debated",
+            "text": "Aslan: \"There is no evidence that Jesus himself openly advocated violent actions. But he was certainly no pacifist.\" He argues Jesus expected God, not his followers, to defeat Rome.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-violence"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "sw-translate",
+            "kind": "context",
+            "text": "Aslan's reading of Matthew 11:12, the kingdom \"coming violently\", rests on one way of reading a Greek verb; the usual translation is that it \"suffers violence\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch10"
+              }
+            ]
+          },
+          {
+            "id": "sw-enemies",
+            "kind": "debated",
+            "text": "Aslan reads \"love your enemies\" as meant for relations among Jews, since \"love your neighbour\" comes from Leviticus 19:18, about \"any of your people\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-love-neighbor"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "sw-world",
+            "kind": "context",
+            "text": "\"My kingdom is not of this world\" (John 18:36) is the only such saying in the gospels, and Aslan says few scholars take it as historical.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-not-of-this-world"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-kingdom",
+      "block": "Debate",
+      "props": {
+        "heading": "What kind of kingdom?",
+        "a": {
+          "label": "Aslan, Zealot",
+          "quote": {
+            "text": "a call to revolution, plain and simple",
+            "src": "aslan-zealot",
+            "at": "ch10-kingdom-now"
+          }
+        },
+        "b": {
+          "label": "Martin, Yale lecture 4",
+          "quote": {
+            "text": "Early Christianity starts off as an apocalyptic Jewish sect",
+            "src": "yale-nt-martin",
+            "at": "l4-apocalyptic-thesis"
+          }
+        },
+        "question": "When Jesus announced the Kingdom of God, what was he expecting?",
+        "options": [
+          "A real kingdom replacing Rome's rule",
+          "God breaking in to end the present age",
+          "A change of heart, here and now"
+        ],
+        "notes": [
+          {
+            "id": "wk-aslan",
+            "kind": "debated",
+            "text": "Aslan reads the kingdom as present and earthly: a real kingdom replacing Rome, which he calls \"a call to revolution, plain and simple\". Many scholars dispute this.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch10-kingdom-now"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "wk-martin",
+            "kind": "debated",
+            "text": "Martin reads Jesus as an apocalyptic prophet preparing Israel for God's coming kingdom; apocalyptic thinking expects God to break in and win, rather than armed revolt.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-daniel"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "wk-meier",
+            "kind": "debated",
+            "text": "John Meier reads the kingdom as future, and thinks Jesus expected gentiles to come in at the end of Israel's history.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch10"
+              }
+            ],
+            "side": "John Meier"
+          },
+          {
+            "id": "wk-crossan",
+            "kind": "debated",
+            "text": "John Dominic Crossan and Marcus Borg read it as present.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch10"
+              }
+            ],
+            "side": "John Dominic Crossan and Marcus Borg"
+          },
+          {
+            "id": "wk-horsley",
+            "kind": "debated",
+            "text": "Richard Horsley says the debate fades once \"the End\" is set aside.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch10"
+              }
+            ],
+            "side": "Richard Horsley"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-thrones",
+      "form": "choice",
+      "prompt": "Why would the Twelve \"sit on twelve thrones\"?",
+      "options": [
+        "To rule Rome",
+        "To judge the restored twelve tribes of Israel",
+        "To replace the priests",
+        "To lead the gentile churches"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "kg-israel"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "rb-midst",
+      "form": "choice",
+      "prompt": "Which saying treats the kingdom as already here?",
+      "options": [
+        "\"May your kingdom come\"",
+        "Some \"will not taste death\" before it comes",
+        "\"is in your midst\"",
+        "\"Seek first the Kingdom of God\""
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "wn-midst-n"
+        }
+      ],
+      "spot": {
+        "block": "when",
+        "item": "wn-midst"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-heaven",
+      "form": "choice",
+      "prompt": "What is Matthew's \"Kingdom of Heaven\"?",
+      "options": [
+        "A different idea from the Kingdom of God",
+        "Matthew's way of saying the Kingdom of God",
+        "Life after death",
+        "The Temple"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "kg-rare"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-neighbour",
+      "form": "choice",
+      "prompt": "Where does \"Love your neighbour as yourself\" come from?",
+      "options": [
+        "Paul",
+        "Leviticus 19:18",
+        "The Dead Sea Scrolls",
+        "Josephus"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sw-enemies"
+        }
+      ],
+      "spot": {
+        "block": "sword"
+      }
+    },
+    {
+      "id": "q-rich",
+      "form": "choice",
+      "prompt": "What does Jesus say about the wealthy and the kingdom in Mark 10:23?",
+      "options": [
+        "They enter first",
+        "It will be hard for them to enter",
+        "They must pay the Temple",
+        "Nothing"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "rv-first"
+        }
+      ],
+      "spot": {
+        "block": "reversal"
+      }
+    },
+    {
+      "id": "q-law",
+      "form": "choice",
+      "prompt": "What does Martin say Jesus taught about the Jewish law?",
+      "options": [
+        "Its end",
+        "A more liberal reading that put ethics first",
+        "Strict keeping of every rule",
+        "That only gentiles should keep it"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "kg-law"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-world",
+      "form": "choice",
+      "prompt": "\"My kingdom is not of this world\" comes from which gospel, and how do scholars rate it?",
+      "options": [
+        "Mark; secure",
+        "John; few take it as historical",
+        "Luke; widely accepted",
+        "Matthew; it is in Q"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sw-world"
+        }
+      ],
+      "spot": {
+        "block": "sword"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what Jesus meant by the Kingdom of God, and why scholars disagree.",
+    "checklist": [
+      "I said it was the centre of his preaching, aimed at Israel",
+      "I gave examples of the reversal: the poor blessed, the rich warned",
+      "I said some sayings treat it as here and others as still to come",
+      "I gave Aslan's view and Martin's view"
+    ],
+    "keyPoints": [
+      "kg-central",
+      "kg-israel",
+      "rv-blessed",
+      "wn-split",
+      "wk-aslan",
+      "wk-martin"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-thrones",
+      "rb-midst",
+      "q-heaven",
+      "q-neighbour",
+      "q-rich",
+      "q-law",
+      "q-world"
+    ],
+    "extra": [
+      {
+        "id": "x-kingdom",
+        "form": "explain",
+        "prompt": "From memory: what did Jesus say about the Kingdom of God, and what are two scholars' readings of it?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "kg-central"
+          },
+          {
+            "see": "rv-blessed"
+          },
+          {
+            "see": "wk-aslan"
+          },
+          {
+            "see": "wk-martin"
+          }
+        ],
+        "spot": {
+          "block": "what-kingdom"
+        }
+      }
+    ]
+  }
+}

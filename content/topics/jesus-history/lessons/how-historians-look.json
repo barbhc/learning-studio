@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 1,
+  "id": "how-historians-look",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "How Historians Look for Jesus",
+  "summary": "See what sources survive and when they were written, try the tests historians use on them, and meet the question this topic keeps asking.",
+  "minutes": 25,
+  "goals": [
+    "Put the main sources for Jesus in the order they were written",
+    "Use two of the historians' tests on an example",
+    "Say what Aslan and Martin agree on, and the one place they part ways"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-facts",
+      "prompt": "How many 'hard historical facts' about Jesus does Reza Aslan say we can confidently rely on?",
+      "options": [
+        "Two",
+        "About a dozen",
+        "Dozens",
+        "None at all"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-facts-r",
+          "kind": "debated",
+          "text": "Aslan names only two: Jesus was a Jew who led a popular Jewish movement in Palestine early in the first century, and Rome crucified him for it.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "intro-two-facts"
+            }
+          ],
+          "side": "Reza Aslan"
+        }
+      ]
+    },
+    {
+      "id": "p-oldest",
+      "prompt": "Which is the oldest Christian writing that survives?",
+      "options": [
+        "The Gospel of Mark",
+        "Paul's letters",
+        "The Gospel of Matthew",
+        "The Gospel of John"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-oldest-r",
+          "kind": "context",
+          "text": "Paul's letters were written 20 or 30 years before the gospels; the oldest is probably 1 Thessalonians, around the year 50.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l2-paul-first"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "The past and history are not the same",
+        "claims": [
+          {
+            "id": "past-1",
+            "kind": "context",
+            "text": "Martin separates the past, what happened, from history, an account of it that historians build. The past itself is gone.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-past-vs-history"
+              }
+            ]
+          },
+          {
+            "id": "past-2",
+            "kind": "context",
+            "text": "So the historical Jesus is a construction made with a historian's ordinary tools. It is not the Jesus of faith, and not \"the real Jesus\" either.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-past-vs-history"
+              }
+            ]
+          },
+          {
+            "id": "past-3",
+            "kind": "context",
+            "text": "Reputable historians agree that Jesus of Nazareth existed. Whether God was in Christ is a question history cannot test either way.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-so-what"
+              }
+            ]
+          },
+          {
+            "id": "past-4",
+            "kind": "context",
+            "text": "Aslan cites Rudolf Bultmann's warning that scholars tend to find the Jesus they want, often their own reflection.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-bultmann"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "facts",
+      "block": "Facts",
+      "props": {
+        "heading": "The evidence in four numbers",
+        "facts": [
+          {
+            "big": "2",
+            "claim": {
+              "id": "f-two",
+              "kind": "debated",
+              "text": "Aslan says there are only 2 hard facts: Jesus led a Jewish movement in Palestine, and Rome crucified him for it.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "intro-two-facts"
+                }
+              ],
+              "side": "Reza Aslan"
+            }
+          },
+          {
+            "big": "94",
+            "claim": {
+              "id": "f-94",
+              "kind": "context",
+              "text": "The earliest reliable mention of Jesus outside the New Testament is in Josephus's Antiquities, written about 94 CE.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "intro-josephus"
+                }
+              ]
+            }
+          },
+          {
+            "big": "40",
+            "claim": {
+              "id": "f-40",
+              "kind": "context",
+              "text": "About 40 years passed between the crucifixion (around 30) and Mark, the earliest surviving gospel (around 70).",
+              "cite": [
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l2-oral-tradition"
+                }
+              ]
+            }
+          },
+          {
+            "big": "27",
+            "claim": {
+              "id": "f-27",
+              "kind": "context",
+              "text": "The New Testament's 27 books were written between about the year 50 and the year 150.",
+              "cite": [
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l1-books"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "sources",
+      "block": "Claims",
+      "props": {
+        "heading": "What there is to read",
+        "claims": [
+          {
+            "id": "src-josephus",
+            "kind": "context",
+            "text": "Josephus reports that the high priest Ananus had \"James, the brother of Jesus, the one they call messiah\" stoned. Aslan reads this as a sign that Jesus was known as a movement's founder by 94 CE.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-josephus"
+              }
+            ]
+          },
+          {
+            "id": "src-testimonium",
+            "kind": "context",
+            "text": "A second passage in Josephus, the Testimonium Flavianum, was so reworked by later Christian copyists that Aslan calls its authenticity dubious.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-intro"
+              }
+            ]
+          },
+          {
+            "id": "src-romans",
+            "kind": "context",
+            "text": "Tacitus and Pliny the Younger mention Jesus but tell little beyond his arrest and execution.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-josephus"
+              }
+            ]
+          },
+          {
+            "id": "src-paul",
+            "kind": "context",
+            "text": "Paul never met Jesus in life. His letters mention only three scenes: the Last Supper, the crucifixion and the resurrection.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-paul"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-oral-tradition"
+              }
+            ]
+          },
+          {
+            "id": "src-oral",
+            "kind": "context",
+            "text": "Before anything was written, sayings and stories about Jesus passed from person to person by word of mouth.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-oral-tradition"
+              }
+            ]
+          },
+          {
+            "id": "src-anon",
+            "kind": "context",
+            "text": "Scholars think all four gospels were published anonymously; the names Matthew, Mark, Luke and John were attached later.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-gospel-names"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "authors-note-names"
+              }
+            ]
+          },
+          {
+            "id": "src-faith",
+            "kind": "context",
+            "text": "Aslan calls the gospels \"testimonies of faith composed by communities of faith\", written years after the events.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-gospels"
+              }
+            ]
+          },
+          {
+            "id": "src-q",
+            "kind": "context",
+            "text": "Matthew and Luke each used Mark, plus a shared collection of sayings that scholars call Q, from the German Quelle, \"source\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-two-source"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dates",
+      "block": "Timeline",
+      "props": {
+        "heading": "When the sources were written, by Aslan's dating",
+        "from": 20,
+        "to": 130,
+        "rows": [
+          {
+            "from": 28,
+            "to": 33,
+            "claim": {
+              "id": "tl-jesus",
+              "kind": "context",
+              "text": "Jesus's public work (28 to 30) and death (30 to 33)",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                }
+              ]
+            }
+          },
+          {
+            "from": 48,
+            "to": 56,
+            "claim": {
+              "id": "tl-paul",
+              "kind": "context",
+              "text": "Paul's letters, from 1 Thessalonians (48) to Romans (56)",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                }
+              ]
+            }
+          },
+          {
+            "from": 70,
+            "to": 71,
+            "claim": {
+              "id": "tl-mark",
+              "kind": "context",
+              "text": "Mark, just after Jerusalem was destroyed in 70",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                }
+              ]
+            }
+          },
+          {
+            "from": 90,
+            "to": 100,
+            "claim": {
+              "id": "tl-mt-lk",
+              "kind": "context",
+              "text": "Matthew and Luke, each working from Mark and Q",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "intro-two-source"
+                }
+              ]
+            }
+          },
+          {
+            "from": 94,
+            "to": 94,
+            "claim": {
+              "id": "tl-josephus",
+              "kind": "context",
+              "text": "Josephus's Antiquities mentions James, \"the brother of Jesus\"",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "intro-josephus"
+                }
+              ]
+            }
+          },
+          {
+            "from": 100,
+            "to": 120,
+            "claim": {
+              "id": "tl-john",
+              "kind": "context",
+              "text": "John, very different from the other three",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "intro-two-source"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "criteria-intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How historians weigh a saying or story",
+        "claims": [
+          {
+            "id": "cr-multiple",
+            "kind": "context",
+            "text": "Multiple attestation: a saying or event found in more than one independent source gets more weight. Matthew and Luke copying Mark count only once.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-criteria"
+              }
+            ]
+          },
+          {
+            "id": "cr-dissimilar",
+            "kind": "context",
+            "text": "Dissimilarity: something that cuts against what early Christians wanted to say is more likely historical, because they would not have invented it.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-criteria"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "authors-note-method"
+              }
+            ]
+          },
+          {
+            "id": "cr-coherence",
+            "kind": "context",
+            "text": "Social coherence: it fits Jesus's own setting in first-century Palestine.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-criteria"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "authors-note-method"
+              }
+            ]
+          },
+          {
+            "id": "cr-strongest",
+            "kind": "context",
+            "text": "Martin calls multiple attestation and dissimilarity the strongest of these tests.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-criteria"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "criteria",
+      "block": "Sorter",
+      "props": {
+        "heading": "Try the tests",
+        "prompt": "Martin uses each example below. Which test does it mainly pass, or fail?",
+        "columns": [
+          "Multiple attestation",
+          "Dissimilarity",
+          "Social coherence"
+        ],
+        "items": [
+          {
+            "id": "s-divorce",
+            "text": "Jesus forbids divorce in Mark, in Q and in Paul's letters",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "s-divorce-n",
+                "kind": "context",
+                "text": "The teaching against divorce appears in Mark 10, in Q (Matthew 5:32 and Luke 16:18) and in 1 Corinthians 7:10-11.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-examples"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "s-baptism",
+            "text": "John baptises Jesus",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "s-baptism-n",
+                "kind": "context",
+                "text": "The gospels play the baptism down because it makes Jesus look like John's disciple, so Christians are unlikely to have invented it.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-examples"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "s-good",
+            "text": "\"Why do you call me good? No one is good but God alone\"",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "s-good-n",
+                "kind": "context",
+                "text": "People who believed Jesus was God are unlikely to have made up a saying in which he denies being good.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-examples"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "s-church",
+            "text": "Rules for settling disputes in the church (Matthew 18)",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "s-church-n",
+                "kind": "context",
+                "text": "These fail the test: there was no church in Jesus's lifetime, so the rules do not fit his setting.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-criteria"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "s-sign",
+            "text": "The sign on the cross, \"King of the Jews\"",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "s-sign-n",
+                "kind": "context",
+                "text": "The sign is in Mark and John, two independent sources, and it was not a title Christians used for Jesus, so it passes dissimilarity too.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-examples"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-orders",
+      "block": "Compare",
+      "props": {
+        "heading": "One Jesus, two instructions",
+        "a": {
+          "label": "Matthew 15:24",
+          "quote": {
+            "text": "I was sent solely to the lost sheep of Israel",
+            "src": "aslan-zealot",
+            "at": "intro-contradictions"
+          }
+        },
+        "b": {
+          "label": "Matthew 28:19",
+          "quote": {
+            "text": "Go and make disciples of all nations",
+            "src": "aslan-zealot",
+            "at": "intro-contradictions"
+          }
+        },
+        "claims": [
+          {
+            "id": "cmp-1",
+            "kind": "context",
+            "text": "Aslan uses pairs like this to show how hard Jesus is to pin down from the gospels alone.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-contradictions"
+              }
+            ]
+          },
+          {
+            "id": "cmp-2",
+            "kind": "context",
+            "text": "A historian's rule of thumb: a saying that cuts against later church teaching, such as Jesus stressing that his message is for Israel only, is more likely to go back to Jesus.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "authors-note-method"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "big-question",
+      "block": "Debate",
+      "props": {
+        "heading": "The question this topic keeps asking",
+        "a": {
+          "label": "Aslan, Zealot",
+          "quote": {
+            "text": "from a revolutionary Jewish nationalist into a pacifistic spiritual leader",
+            "src": "aslan-zealot",
+            "at": "intro-thesis"
+          }
+        },
+        "b": {
+          "label": "Martin, Yale lecture 13",
+          "quote": {
+            "text": "an apocalyptic Jewish prophet",
+            "src": "yale-nt-martin",
+            "at": "l13-portrait"
+          }
+        },
+        "question": "Rome crucified Jesus as \"King of the Jews\". From what you know now, which reading sounds more likely?",
+        "options": [
+          "A would-be revolutionary against Rome",
+          "A prophet announcing God's coming kingdom",
+          "I can't tell yet"
+        ],
+        "notes": [
+          {
+            "id": "deb-aslan",
+            "kind": "debated",
+            "text": "Aslan argues Rome kept crucifixion almost entirely for sedition, so Jesus was a political rebel, and that the gospel writers later softened him into a peaceful spiritual teacher. Many scholars dispute this.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-thesis"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "deb-martin",
+            "kind": "debated",
+            "text": "Martin sees an apocalyptic Jewish prophet preparing Israel for God's coming kingdom, executed for sedition as \"King of the Jews\" because \"Only the Roman senate got to make kings.\"",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "deb-agree",
+            "kind": "context",
+            "text": "Both agree on the frame: Jesus was a Jew who led a movement, and Rome executed him as a threat.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-two-facts"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-oldest",
+      "form": "order",
+      "prompt": "Put these writings in the order they were written, oldest first.",
+      "options": [
+        "The Gospel of John",
+        "Paul's first letter to the Thessalonians",
+        "The Gospels of Matthew and Luke",
+        "The Gospel of Mark"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "tl-paul"
+        },
+        {
+          "see": "tl-mark"
+        },
+        {
+          "see": "tl-mt-lk"
+        },
+        {
+          "see": "tl-john"
+        }
+      ],
+      "spot": {
+        "block": "dates"
+      }
+    },
+    {
+      "id": "rb-test",
+      "form": "choice",
+      "prompt": "A saying turns up in Mark, in Q and in Paul's letters. Which test does that help it pass?",
+      "options": [
+        "Multiple attestation",
+        "Dissimilarity",
+        "Social coherence",
+        "None; three sources prove nothing"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "cr-multiple"
+        },
+        {
+          "see": "s-divorce-n"
+        }
+      ],
+      "spot": {
+        "block": "criteria",
+        "item": "s-divorce"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-josephus",
+      "form": "choice",
+      "prompt": "Josephus's most reliable mention of Jesus comes in a report about whom?",
+      "options": [
+        "James, called the brother of Jesus",
+        "Pontius Pilate",
+        "John the Baptist",
+        "Peter"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "src-josephus"
+        }
+      ],
+      "spot": {
+        "block": "sources"
+      }
+    },
+    {
+      "id": "q-paul",
+      "form": "choice",
+      "prompt": "Which of these does Paul NOT mention from Jesus's life?",
+      "options": [
+        "The Last Supper",
+        "The crucifixion",
+        "The resurrection",
+        "His birth in Bethlehem"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "src-paul"
+        }
+      ],
+      "spot": {
+        "block": "sources"
+      }
+    },
+    {
+      "id": "q-names",
+      "form": "choice",
+      "prompt": "How do scholars think the four gospels were first published?",
+      "options": [
+        "Under their authors' real names",
+        "Anonymously, with names attached later",
+        "Under false names, as forgeries",
+        "As one book"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "src-anon"
+        }
+      ],
+      "spot": {
+        "block": "sources"
+      }
+    },
+    {
+      "id": "q-baptism",
+      "form": "choice",
+      "prompt": "Why do historians trust that John baptised Jesus?",
+      "options": [
+        "Josephus describes it",
+        "All four gospels tell it the same way",
+        "It makes Jesus look like John's follower, so Christians would not invent it",
+        "Paul was there"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s-baptism-n"
+        },
+        {
+          "see": "cr-dissimilar"
+        }
+      ],
+      "spot": {
+        "block": "criteria",
+        "item": "s-baptism"
+      }
+    },
+    {
+      "id": "q-gap",
+      "form": "choice",
+      "prompt": "About how long after the crucifixion was Mark written?",
+      "options": [
+        "About 5 years",
+        "About 40 years",
+        "About 100 years",
+        "About 300 years"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "f-40"
+        }
+      ],
+      "spot": {
+        "block": "facts"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how a historian can say anything about Jesus at all.",
+    "checklist": [
+      "I said the oldest sources are Paul's letters, then the gospels, written decades later from oral tradition",
+      "I named a source outside the Bible (Josephus) and what it says",
+      "I described at least two of the tests historians use, with an example",
+      "I said what Aslan and Martin agree on, and where they part ways"
+    ],
+    "keyPoints": [
+      "p-oldest-r",
+      "f-40",
+      "src-josephus",
+      "cr-multiple",
+      "cr-dissimilar",
+      "deb-aslan",
+      "deb-martin"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-oldest",
+      "rb-test",
+      "q-josephus",
+      "q-paul",
+      "q-names",
+      "q-baptism"
+    ],
+    "extra": [
+      {
+        "id": "x-hist",
+        "form": "explain",
+        "prompt": "From memory: what are the sources for Jesus's life, in date order, and which tests do historians use to weigh them?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "tl-paul"
+          },
+          {
+            "see": "tl-mark"
+          },
+          {
+            "see": "src-josephus"
+          },
+          {
+            "see": "cr-multiple"
+          },
+          {
+            "see": "cr-dissimilar"
+          }
+        ],
+        "spot": {
+          "block": "dates"
+        }
+      }
+    ]
+  }
+}
