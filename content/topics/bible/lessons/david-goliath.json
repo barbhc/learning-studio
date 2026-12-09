@@ -1,0 +1,995 @@
+{
+  "schemaVersion": 1,
+  "id": "david-goliath",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "David and Goliath",
+  "summary": "Read the shepherd boy's fight with the Philistine champion, then see how 1 Samuel introduces David three different ways, and what historians think of David himself.",
+  "minutes": 25,
+  "goals": [
+    "Retell the six beats from David's anointing to Goliath's fall",
+    "Name the three ways 1 Samuel introduces David",
+    "Say what evidence suggests David was a real king, and what remains uncertain"
+  ],
+  "sources": [
+    "web-goliath",
+    "web-2sam21",
+    "yale-ot-13",
+    "bp-1sam"
+  ],
+  "predict": [
+    {
+      "id": "p-stones",
+      "prompt": "How many stones does David pick up from the brook?",
+      "options": [
+        "One",
+        "Three",
+        "Five",
+        "Twelve"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-stones-r",
+          "kind": "text",
+          "text": "He \"chose for himself five smooth stones out of the brook\".",
+          "cite": [
+            {
+              "src": "web-goliath",
+              "at": "17:40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-armour",
+      "prompt": "Why does David take off Saul's armour?",
+      "options": [
+        "It is too heavy to lift",
+        "He has not tested it and can't move in it",
+        "Goliath laughs at it",
+        "Samuel forbids it"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-armour-r",
+          "kind": "text",
+          "text": "\"I can't go with these; for I have not tested them.\"",
+          "cite": [
+            {
+              "src": "web-goliath",
+              "at": "17:39"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "text",
+            "text": "God has rejected Saul, Israel's first king, and sends Samuel to find another among the sons of Jesse.",
+            "cite": [
+              {
+                "src": "web-goliath",
+                "at": "16:1"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Hayes notes the anointing of the youngest son is \"another reversal of primogeniture, the exaltation of the lowly\".",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "three-introductions"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-goliath",
+        "textLabel": "World English Bible, 1 Samuel 16 and 17, selected verses",
+        "beats": [
+          {
+            "id": "anointed",
+            "name": "The youngest son",
+            "range": "16:1 to 16:13",
+            "verses": [
+              {
+                "at": "16:1",
+                "text": "16:1 Yahweh said to Samuel, “How long will you mourn for Saul, since I have rejected him from being king over Israel? Fill your horn with oil, and go. I will send you to Jesse the Bethlehemite; for I have provided a king for myself among his sons.”"
+              },
+              {
+                "at": "16:10",
+                "text": "16:10 Jesse made seven of his sons to pass before Samuel. Samuel said to Jesse, “Yahweh has not chosen these.”"
+              },
+              {
+                "at": "16:11",
+                "text": "16:11 Samuel said to Jesse, “Are all your children here?” He said, “There remains yet the youngest. Behold, he is keeping the sheep.” Samuel said to Jesse, “Send and get him, for we will not sit down until he comes here.”"
+              },
+              {
+                "at": "16:12",
+                "text": "16:12 He sent, and brought him in. Now he was ruddy, with a handsome face and good appearance. Yahweh said, “Arise! Anoint him, for this is he.”"
+              },
+              {
+                "at": "16:13",
+                "text": "16:13 Then Samuel took the horn of oil, and anointed him in the middle of his brothers. Then Yahweh’s Spirit came mightily on David from that day forward. So Samuel rose up and went to Ramah."
+              }
+            ],
+            "summary": {
+              "id": "beat-anointed",
+              "kind": "text",
+              "text": "God sends Samuel to Jesse of Bethlehem to anoint a new king. Seven sons pass by; the youngest, out keeping the sheep, is the one, and Yahweh's Spirit comes on David.",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "16:1; 16:10; 16:11; 16:12; 16:13"
+                }
+              ]
+            }
+          },
+          {
+            "id": "champion",
+            "name": "The champion of Gath",
+            "range": "17:4 to 17:11",
+            "verses": [
+              {
+                "at": "17:4",
+                "text": "17:4 A champion out of the camp of the Philistines named Goliath, of Gath, whose height was six cubits and a span went out."
+              },
+              {
+                "at": "17:5",
+                "text": "17:5 He had a helmet of brass on his head, and he wore a coat of mail; and the weight of the coat was five thousand shekels of brass."
+              },
+              {
+                "at": "17:6",
+                "text": "17:6 He had brass shin armor on his legs, and a brass javelin between his shoulders."
+              },
+              {
+                "at": "17:7",
+                "text": "17:7 The staff of his spear was like a weaver’s beam; and his spear’s head weighed six hundred shekels of iron. His shield bearer went before him."
+              },
+              {
+                "at": "17:8",
+                "text": "17:8 He stood and cried to the armies of Israel, and said to them, “Why have you come out to set your battle in array? Am I not a Philistine, and you servants to Saul? Choose a man for yourselves, and let him come down to me."
+              },
+              {
+                "at": "17:9",
+                "text": "17:9 If he is able to fight with me and kill me, then will we be your servants; but if I prevail against him and kill him, then you will be our servants and serve us.”"
+              },
+              {
+                "at": "17:10",
+                "text": "17:10 The Philistine said, “I defy the armies of Israel today! Give me a man, that we may fight together!”"
+              },
+              {
+                "at": "17:11",
+                "text": "17:11 When Saul and all Israel heard those words of the Philistine, they were dismayed, and greatly afraid."
+              }
+            ],
+            "summary": {
+              "id": "beat-champion",
+              "kind": "text",
+              "text": "Goliath of Gath, six cubits and a span tall in bronze armour, challenges Israel to send one man to fight him. Saul and all Israel are terrified.",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "17:4; 17:5; 17:8; 17:10; 17:11"
+                }
+              ]
+            }
+          },
+          {
+            "id": "hears",
+            "name": "David hears the challenge",
+            "range": "17:23 to 17:26",
+            "verses": [
+              {
+                "at": "17:23",
+                "text": "17:23 As he talked with them, behold, the champion, the Philistine of Gath, Goliath by name, came up out of the ranks of the Philistines, and said the same words; and David heard them."
+              },
+              {
+                "at": "17:24",
+                "text": "17:24 All the men of Israel, when they saw the man, fled from him, and were terrified."
+              },
+              {
+                "at": "17:25",
+                "text": "17:25 The men of Israel said, “Have you seen this man who has come up? He has surely come up to defy Israel. The king will give great riches to the man who kills him, and will give him his daughter, and make his father’s house free in Israel.”"
+              },
+              {
+                "at": "17:26",
+                "text": "17:26 David spoke to the men who stood by him, saying, “What shall be done to the man who kills this Philistine, and takes away the reproach from Israel? For who is this uncircumcised Philistine, that he should defy the armies of the living God?”"
+              }
+            ],
+            "summary": {
+              "id": "beat-hears",
+              "kind": "text",
+              "text": "David hears Goliath and asks, \"who is this uncircumcised Philistine, that he should defy the armies of the living God?\"",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "17:23; 17:26"
+                }
+              ]
+            }
+          },
+          {
+            "id": "lion",
+            "name": "The lion and the bear",
+            "range": "17:32 to 17:37",
+            "verses": [
+              {
+                "at": "17:32",
+                "text": "17:32 David said to Saul, “Let no man’s heart fail because of him. Your servant will go and fight with this Philistine.”"
+              },
+              {
+                "at": "17:33",
+                "text": "17:33 Saul said to David, “You are not able to go against this Philistine to fight with him; for you are but a youth, and he a man of war from his youth.”"
+              },
+              {
+                "at": "17:34",
+                "text": "17:34 David said to Saul, “Your servant was keeping his father’s sheep; and when a lion or a bear came, and took a lamb out of the flock,"
+              },
+              {
+                "at": "17:35",
+                "text": "17:35 I went out after him, and struck him, and rescued it out of his mouth. When he arose against me, I caught him by his beard, and struck him, and killed him."
+              },
+              {
+                "at": "17:36",
+                "text": "17:36 Your servant struck both the lion and the bear. This uncircumcised Philistine shall be as one of them, since he has defied the armies of the living God.”"
+              },
+              {
+                "at": "17:37",
+                "text": "17:37 David said, “Yahweh who delivered me out of the paw of the lion, and out of the paw of the bear, he will deliver me out of the hand of this Philistine.” Saul said to David, “Go! Yahweh will be with you.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-lion",
+              "kind": "text",
+              "text": "Saul says David is only a youth. David answers that he has killed a lion and a bear to save his father's sheep, and the same God will save him now.",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "17:33; 17:34; 17:36; 17:37"
+                }
+              ]
+            }
+          },
+          {
+            "id": "stones",
+            "name": "Five smooth stones",
+            "range": "17:38 to 17:40",
+            "verses": [
+              {
+                "at": "17:38",
+                "text": "17:38 Saul dressed David with his clothing. He put a helmet of brass on his head, and he clad him with a coat of mail."
+              },
+              {
+                "at": "17:39",
+                "text": "17:39 David strapped his sword on his clothing, and he tried to move; for he had not tested it. David said to Saul, “I can’t go with these; for I have not tested them.” Then David took them off."
+              },
+              {
+                "at": "17:40",
+                "text": "17:40 He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine."
+              }
+            ],
+            "summary": {
+              "id": "beat-stones",
+              "kind": "text",
+              "text": "David can't move in Saul's armour, takes it off, and goes out with his staff, his sling and five smooth stones from the brook.",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "17:39; 17:40"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fight",
+            "name": "\"The battle is Yahweh's\"",
+            "range": "17:41 to 17:51",
+            "verses": [
+              {
+                "at": "17:41",
+                "text": "17:41 The Philistine walked and came near to David; and the man who bore the shield went before him."
+              },
+              {
+                "at": "17:42",
+                "text": "17:42 When the Philistine looked around, and saw David, he disdained him; for he was but a youth, and ruddy, and had a good looking face."
+              },
+              {
+                "at": "17:43",
+                "text": "17:43 The Philistine said to David, “Am I a dog, that you come to me with sticks?” The Philistine cursed David by his gods."
+              },
+              {
+                "at": "17:44",
+                "text": "17:44 The Philistine said to David, “Come to me, and I will give your flesh to the birds of the sky, and to the animals of the field.”"
+              },
+              {
+                "at": "17:45",
+                "text": "17:45 Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied."
+              },
+              {
+                "at": "17:46",
+                "text": "17:46 Today, Yahweh will deliver you into my hand. I will strike you, and take your head from off you. I will give the dead bodies of the army of the Philistines today to the birds of the sky, and to the wild animals of the earth; that all the earth may know that there is a God in Israel,"
+              },
+              {
+                "at": "17:47",
+                "text": "17:47 and that all this assembly may know that Yahweh doesn’t save with sword and spear; for the battle is Yahweh’s, and he will give you into our hand.”"
+              },
+              {
+                "at": "17:48",
+                "text": "17:48 When the Philistine arose, and walked and came near to meet David, David hurried, and ran toward the army to meet the Philistine."
+              },
+              {
+                "at": "17:49",
+                "text": "17:49 David put his hand in his bag, took a stone, and slung it, and struck the Philistine in his forehead. The stone sank into his forehead, and he fell on his face to the earth."
+              },
+              {
+                "at": "17:50",
+                "text": "17:50 So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine, and killed him; but there was no sword in the hand of David."
+              },
+              {
+                "at": "17:51",
+                "text": "17:51 Then David ran, stood over the Philistine, took his sword, drew it out of its sheath, killed him, and cut off his head with it. When the Philistines saw that their champion was dead, they fled."
+              }
+            ],
+            "summary": {
+              "id": "beat-fight",
+              "kind": "text",
+              "text": "Goliath mocks him: \"Am I a dog?\" David answers that he comes in the name of Yahweh. One stone strikes Goliath's forehead; David cuts off his head with the giant's own sword, and the Philistines flee.",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "17:43; 17:45; 17:47; 17:49; 17:51"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "David",
+            "role": "The shepherd",
+            "claim": {
+              "id": "cast-david",
+              "kind": "text",
+              "text": "The youngest son of Jesse, \"ruddy, with a handsome face\", who has kept his father's sheep from lions and bears.",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "16:11; 16:12; 17:34"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Goliath",
+            "role": "The Philistine champion",
+            "claim": {
+              "id": "cast-goliath",
+              "kind": "text",
+              "text": "From Gath, six cubits and a span tall, his spear shaft \"like a weaver's beam\".",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "17:4; 17:7"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Saul",
+            "role": "The king",
+            "claim": {
+              "id": "cast-saul",
+              "kind": "text",
+              "text": "Rejected by God as king, he is dismayed by Goliath, doubts David, then sends him: \"Go! Yahweh will be with you.\"",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "16:1; 17:11; 17:37"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Samuel",
+            "role": "The prophet",
+            "claim": {
+              "id": "cast-samuel",
+              "kind": "text",
+              "text": "Anoints David with a horn of oil in the middle of his brothers.",
+              "cite": [
+                {
+                  "src": "web-goliath",
+                  "at": "16:13"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "words",
+      "block": "Compare",
+      "props": {
+        "heading": "Sword against a name",
+        "a": {
+          "label": "1 Samuel 17:43",
+          "quote": {
+            "text": "The Philistine said to David, “Am I a dog, that you come to me with sticks?” The Philistine cursed David by his gods.",
+            "src": "web-goliath",
+            "at": "17:43"
+          }
+        },
+        "b": {
+          "label": "1 Samuel 17:45",
+          "quote": {
+            "text": "Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied.",
+            "src": "web-goliath",
+            "at": "17:45"
+          }
+        },
+        "claims": [
+          {
+            "id": "wd-1",
+            "kind": "text",
+            "text": "Goliath trusts his size and weapons; David says he comes \"in the name of Yahweh of Armies\".",
+            "cite": [
+              {
+                "src": "web-goliath",
+                "at": "17:45"
+              }
+            ]
+          },
+          {
+            "id": "wd-2",
+            "kind": "text",
+            "text": "David's point is in 17:47: \"Yahweh doesn't save with sword and spear; for the battle is Yahweh's.\"",
+            "cite": [
+              {
+                "src": "web-goliath",
+                "at": "17:47"
+              }
+            ]
+          },
+          {
+            "id": "wd-3",
+            "kind": "text",
+            "text": "The narrator stresses it: \"there was no sword in the hand of David.\"",
+            "cite": [
+              {
+                "src": "web-goliath",
+                "at": "17:50"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "intros",
+      "block": "Claims",
+      "props": {
+        "heading": "Three ways to meet David",
+        "claims": [
+          {
+            "id": "in-1",
+            "kind": "context",
+            "text": "1 Samuel introduces David three times: Samuel secretly anoints him; he is called to play music for the troubled Saul; and he appears as \"the 98-pound weakling who takes on the legendary Goliath\".",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "three-introductions"
+              }
+            ]
+          },
+          {
+            "id": "in-2",
+            "kind": "context",
+            "text": "Scholars take such duplicates as signs of several sources joined together. There are also three accounts of Saul being chosen king.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "doublets"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "twice",
+      "block": "Compare",
+      "props": {
+        "heading": "Who killed Goliath?",
+        "a": {
+          "label": "1 Samuel 17:50",
+          "quote": {
+            "text": "So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine, and killed him; but there was no sword in the hand of David.",
+            "src": "web-goliath",
+            "at": "17:50"
+          }
+        },
+        "b": {
+          "label": "2 Samuel 21:19 (WEB)",
+          "quote": {
+            "text": "There was again war with the Philistines at Gob; and Elhanan the son of Jaare-Oregim the Bethlehemite killed Goliath the Gittite’s brother, the staff of whose spear was like a weaver’s beam.",
+            "src": "web-2sam21",
+            "at": "21:19"
+          }
+        },
+        "claims": [
+          {
+            "id": "tw-1",
+            "kind": "context",
+            "text": "Hayes: \"Goliath is killed twice. Only one of those occasions is by David.\" In the other, a different hero kills him.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "doublets"
+              }
+            ]
+          },
+          {
+            "id": "tw-2",
+            "kind": "text",
+            "text": "In 2 Samuel 21:19 the hero is Elhanan the Bethlehemite. The World English Bible reads that he killed \"Goliath the Gittite's brother\", with the same weaver's-beam spear.",
+            "cite": [
+              {
+                "src": "web-2sam21",
+                "at": "21:19"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "real",
+      "block": "Debate",
+      "props": {
+        "heading": "Was David a real king?",
+        "a": {
+          "label": "1 Samuel 16:13",
+          "quote": {
+            "text": "Then Samuel took the horn of oil, and anointed him in the middle of his brothers. Then Yahweh’s Spirit came mightily on David from that day forward. So Samuel rose up and went to Ramah.",
+            "src": "web-goliath",
+            "at": "16:13"
+          }
+        },
+        "b": {
+          "label": "1 Samuel 17:50",
+          "quote": {
+            "text": "So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine, and killed him; but there was no sword in the hand of David.",
+            "src": "web-goliath",
+            "at": "17:50"
+          }
+        },
+        "question": "Was there a real King David behind these stories?",
+        "options": [
+          "Yes, a real person, though the details can't be checked",
+          "No, he is a later invention",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "re-real",
+            "kind": "debated",
+            "text": "David was a real person: Judah's ruling family was called the House of David for centuries, and a ninth-century Syrian inscription refers to the House of David.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "real-david"
+              }
+            ],
+            "side": "Most scholars, as Hayes reports"
+          },
+          {
+            "id": "re-later",
+            "kind": "debated",
+            "text": "Some do not accept this and see David as \"a much later retrojection\".",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "real-david"
+              }
+            ],
+            "side": "A minority of scholars, as Hayes reports"
+          },
+          {
+            "id": "re-details",
+            "kind": "context",
+            "text": "Even on the majority view, \"None of the details of the biblical account can really be confirmed.\"",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "real-david"
+              }
+            ]
+          },
+          {
+            "id": "re-empire",
+            "kind": "context",
+            "text": "The Bible gives David an empire \"from the desert to the sea\"; Hayes finds little evidence of lasting control, but thinks David used a power vacuum to build an independent state.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "empire"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "portrait",
+      "block": "Claims",
+      "props": {
+        "heading": "A hero, but not a flattering portrait",
+        "claims": [
+          {
+            "id": "po-1",
+            "kind": "context",
+            "text": "The story of David's rise \"has the feel of a historical novel\", full of dialogue.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "historical-novel"
+              }
+            ]
+          },
+          {
+            "id": "po-2",
+            "kind": "context",
+            "text": "It favours David but is subtly critical: between the lines he is an opportunist, an outlaw, and for a time a mercenary for the Philistines.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "historical-novel"
+              }
+            ]
+          },
+          {
+            "id": "po-3",
+            "kind": "context",
+            "text": "Saul's decline into an \"evil spirit\" and obsession with David probably reflects writers loyal to the House of David.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "saul-decline"
+              }
+            ]
+          },
+          {
+            "id": "po-4",
+            "kind": "context",
+            "text": "Later, through the prophet Nathan, God promises David an eternal dynasty, the root of the hope for a messiah, an \"anointed\" king of David's line.",
+            "cite": [
+              {
+                "src": "yale-ot-13",
+                "at": "davidic-covenant"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-1sam",
+        "title": "BibleProject: 1 Samuel",
+        "length": "7:19",
+        "what": "An overview of 1 Samuel, from Samuel to Saul and David."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "dav-rb-beats",
+      "form": "order",
+      "prompt": "Put the six beats in order.",
+      "options": [
+        "Five smooth stones",
+        "The champion of Gath",
+        "\"The battle is Yahweh's\"",
+        "The youngest son",
+        "The lion and the bear",
+        "David hears the challenge"
+      ],
+      "answer": [
+        3,
+        1,
+        5,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-anointed"
+        },
+        {
+          "see": "beat-champion"
+        },
+        {
+          "see": "beat-hears"
+        },
+        {
+          "see": "beat-lion"
+        },
+        {
+          "see": "beat-stones"
+        },
+        {
+          "see": "beat-fight"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "dav-rb-where",
+      "form": "choice",
+      "prompt": "Where is David when Samuel asks for him?",
+      "options": [
+        "In Saul's army",
+        "At the temple",
+        "In Gath",
+        "Keeping the sheep"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "id": "rb-where-r",
+          "kind": "text",
+          "text": "\"There remains yet the youngest. Behold, he is keeping the sheep.\"",
+          "cite": [
+            {
+              "src": "web-goliath",
+              "at": "16:11"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "anointed"
+      }
+    },
+    {
+      "id": "dav-rb-lion",
+      "form": "choice",
+      "prompt": "What does David tell Saul to show he can fight Goliath?",
+      "options": [
+        "He has trained with the army",
+        "He has a magic sling",
+        "Samuel anointed him",
+        "He killed a lion and a bear guarding his father's sheep"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "beat-lion"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "lion"
+      }
+    },
+    {
+      "id": "dav-rb-sword",
+      "form": "choice",
+      "prompt": "What does David use to cut off Goliath's head?",
+      "options": [
+        "His own sword",
+        "Saul's sword",
+        "Goliath's own sword",
+        "A stone"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-sword-r",
+          "kind": "text",
+          "text": "David took the Philistine's sword, drew it out of its sheath, killed him, and cut off his head with it.",
+          "cite": [
+            {
+              "src": "web-goliath",
+              "at": "17:51"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "fight"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dav-q-battle",
+      "form": "choice",
+      "prompt": "What is David's main point to Goliath?",
+      "options": [
+        "The battle is Yahweh's, who doesn't save by sword and spear",
+        "He is stronger than he looks",
+        "Saul will reward him",
+        "The Philistines are cowards"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wd-2"
+        }
+      ],
+      "spot": {
+        "block": "words"
+      }
+    },
+    {
+      "id": "dav-q-intros",
+      "form": "choice",
+      "prompt": "Which is NOT one of the three ways 1 Samuel introduces David?",
+      "options": [
+        "Secretly anointed by Samuel",
+        "Musician for the troubled Saul",
+        "Chosen by lot at Mizpah",
+        "Defeating Goliath"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "in-1"
+        }
+      ],
+      "spot": {
+        "block": "intros"
+      }
+    },
+    {
+      "id": "dav-q-twice",
+      "form": "choice",
+      "prompt": "Why do scholars think 1 Samuel combines several sources?",
+      "options": [
+        "It is written in two languages",
+        "It names its sources",
+        "It was found in two scrolls",
+        "It tells some events twice, such as Goliath being killed twice"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "in-2"
+        },
+        {
+          "see": "tw-1"
+        }
+      ],
+      "spot": {
+        "block": "intros"
+      }
+    },
+    {
+      "id": "dav-q-house",
+      "form": "choice",
+      "prompt": "What outside evidence suggests a real King David?",
+      "options": [
+        "His tomb in Bethlehem",
+        "A ninth-century Syrian inscription mentioning the House of David",
+        "Goliath's armour",
+        "An Egyptian record of the battle"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "re-real"
+        }
+      ],
+      "spot": {
+        "block": "real"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of David and Goliath, and say what historians think of David.",
+    "checklist": [
+      "I told the anointing, Goliath's challenge, the lion and bear, the stones and the fight",
+      "I gave the evidence most scholars point to for a real David, and that the details can't be confirmed"
+    ],
+    "keyPoints": [
+      "beat-anointed",
+      "beat-champion",
+      "beat-lion",
+      "beat-fight",
+      "re-real",
+      "re-details"
+    ]
+  },
+  "review": {
+    "use": [
+      "dav-rb-beats",
+      "dav-rb-where",
+      "dav-rb-lion",
+      "dav-rb-sword",
+      "dav-q-battle",
+      "dav-q-intros",
+      "dav-q-twice",
+      "dav-q-house"
+    ],
+    "extra": [
+      {
+        "id": "dav-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of David and Goliath from memory, from the anointing to the Philistines' flight.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-anointed"
+          },
+          {
+            "see": "beat-champion"
+          },
+          {
+            "see": "beat-hears"
+          },
+          {
+            "see": "beat-lion"
+          },
+          {
+            "see": "beat-stones"
+          },
+          {
+            "see": "beat-fight"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

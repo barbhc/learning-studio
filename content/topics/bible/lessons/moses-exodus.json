@@ -1,0 +1,1388 @@
+{
+  "schemaVersion": 1,
+  "id": "moses-exodus",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Moses and the Exodus",
+  "summary": "Follow Moses from the basket in the reeds to the far side of the sea, then weigh what history can say about the Exodus, and how the oldest telling of the sea crossing differs from the one most people know.",
+  "minutes": 30,
+  "goals": [
+    "Retell the seven beats of the Exodus story in order",
+    "Say what evidence there is, and is not, for an exodus from Egypt",
+    "Explain how the Song of the Sea and the prose account of the crossing differ"
+  ],
+  "sources": [
+    "web-exodus",
+    "yale-ot-7",
+    "yale-ot-8",
+    "bp-exodus1"
+  ],
+  "predict": [
+    {
+      "id": "p-sea",
+      "prompt": "In the Hebrew text, what is the name of the sea the Israelites cross?",
+      "options": [
+        "The Reed Sea (Yam Suph)",
+        "The Red Sea",
+        "The Dead Sea",
+        "The Great Sea"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-sea-r",
+          "kind": "context",
+          "text": "Hayes: the Hebrew is Yam Suph, \"Reed Sea. It isn't the Red Sea\", which is a very early mistranslation.",
+          "cite": [
+            {
+              "src": "yale-ot-8",
+              "at": "reed-sea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-evidence",
+      "prompt": "Is there an Egyptian record of Moses or the plagues?",
+      "options": [
+        "Yes, in Pharaoh's palace annals",
+        "Yes, on the Merneptah stele",
+        "Only of the plagues",
+        "No, there is none"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-evidence-r",
+          "kind": "context",
+          "text": "\"There's no Egyptian record of the biblical Moses, no record of plagues, no record of a defeat of Pharaoh's army.\"",
+          "cite": [
+            {
+              "src": "yale-ot-7",
+              "at": "no-record"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "text",
+            "text": "Exodus opens where Genesis left off: Jacob's family is in Egypt, and \"a new king over Egypt, who didn't know Joseph\" comes to power.",
+            "cite": [
+              {
+                "src": "web-exodus",
+                "at": "1:8"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Hayes calls the Exodus \"sacred history\": an embellished story of origins, in which what matters most is Israel's conviction that God once rescued them.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "why-invent"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-exodus",
+        "textLabel": "World English Bible, Exodus 1 to 15, selected verses",
+        "beats": [
+          {
+            "id": "slavery",
+            "name": "A king who did not know Joseph",
+            "range": "1:8 to 1:22",
+            "verses": [
+              {
+                "at": "1:8",
+                "text": "1:8 Now there arose a new king over Egypt, who didn’t know Joseph."
+              },
+              {
+                "at": "1:11",
+                "text": "1:11 Therefore they set taskmasters over them to afflict them with their burdens. They built storage cities for Pharaoh: Pithom and Raamses."
+              },
+              {
+                "at": "1:13",
+                "text": "1:13 The Egyptians ruthlessly made the children of Israel serve,"
+              },
+              {
+                "at": "1:14",
+                "text": "1:14 and they made their lives bitter with hard service, in mortar and in brick, and in all kinds of service in the field, all their service, in which they ruthlessly made them serve."
+              },
+              {
+                "at": "1:22",
+                "text": "1:22 Pharaoh commanded all his people, saying, “You shall cast every son who is born into the river, and every daughter you shall save alive.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-slavery",
+              "kind": "text",
+              "text": "A new king who did not know Joseph puts the Israelites to hard labour building Pithom and Raamses, then orders every newborn Hebrew boy thrown into the river.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "1:8; 1:11; 1:14; 1:22"
+                }
+              ]
+            }
+          },
+          {
+            "id": "basket",
+            "name": "The baby in the reeds",
+            "range": "2:1 to 2:10",
+            "verses": [
+              {
+                "at": "2:1",
+                "text": "2:1 A man of the house of Levi went and took a daughter of Levi as his wife."
+              },
+              {
+                "at": "2:2",
+                "text": "2:2 The woman conceived, and bore a son. When she saw that he was a fine child, she hid him three months."
+              },
+              {
+                "at": "2:3",
+                "text": "2:3 When she could no longer hide him, she took a papyrus basket for him, and coated it with tar and with pitch. She put the child in it, and laid it in the reeds by the river’s bank."
+              },
+              {
+                "at": "2:4",
+                "text": "2:4 His sister stood far off, to see what would be done to him."
+              },
+              {
+                "at": "2:5",
+                "text": "2:5 Pharaoh’s daughter came down to bathe at the river. Her maidens walked along by the riverside. She saw the basket among the reeds, and sent her servant to get it."
+              },
+              {
+                "at": "2:6",
+                "text": "2:6 She opened it, and saw the child, and behold, the baby cried. She had compassion on him, and said, “This is one of the Hebrews’ children.”"
+              },
+              {
+                "at": "2:7",
+                "text": "2:7 Then his sister said to Pharaoh’s daughter, “Should I go and call a nurse for you from the Hebrew women, that she may nurse the child for you?”"
+              },
+              {
+                "at": "2:8",
+                "text": "2:8 Pharaoh’s daughter said to her, “Go.” The young woman went and called the child’s mother."
+              },
+              {
+                "at": "2:9",
+                "text": "2:9 Pharaoh’s daughter said to her, “Take this child away, and nurse him for me, and I will give you your wages.” The woman took the child, and nursed it."
+              },
+              {
+                "at": "2:10",
+                "text": "2:10 The child grew, and she brought him to Pharaoh’s daughter, and he became her son. She named him Moses, and said, “Because I drew him out of the water.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-basket",
+              "kind": "text",
+              "text": "A Levite mother hides her son three months, then lays him in a basket among the reeds. Pharaoh's daughter finds him, pays his own mother to nurse him, and names him Moses.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "2:2; 2:3; 2:5; 2:9; 2:10"
+                }
+              ]
+            }
+          },
+          {
+            "id": "flight",
+            "name": "Flight to Midian",
+            "range": "2:11 to 2:24",
+            "verses": [
+              {
+                "at": "2:11",
+                "text": "2:11 In those days, when Moses had grown up, he went out to his brothers, and looked at their burdens. He saw an Egyptian striking a Hebrew, one of his brothers."
+              },
+              {
+                "at": "2:12",
+                "text": "2:12 He looked this way and that way, and when he saw that there was no one, he killed the Egyptian, and hid him in the sand."
+              },
+              {
+                "at": "2:15",
+                "text": "2:15 Now when Pharaoh heard this thing, he sought to kill Moses. But Moses fled from the face of Pharaoh, and lived in the land of Midian, and he sat down by a well."
+              },
+              {
+                "at": "2:23",
+                "text": "2:23 In the course of those many days, the king of Egypt died, and the children of Israel sighed because of the bondage, and they cried, and their cry came up to God because of the bondage."
+              },
+              {
+                "at": "2:24",
+                "text": "2:24 God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob."
+              }
+            ],
+            "summary": {
+              "id": "beat-flight",
+              "kind": "text",
+              "text": "Grown up, Moses kills an Egyptian who is beating a Hebrew and flees to Midian. In Egypt the Israelites cry out, and God remembers his covenant with Abraham, Isaac and Jacob.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "2:11; 2:12; 2:15; 2:23; 2:24"
+                }
+              ]
+            }
+          },
+          {
+            "id": "bush",
+            "name": "The burning bush",
+            "range": "3:1 to 3:14",
+            "verses": [
+              {
+                "at": "3:1",
+                "text": "3:1 Now Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb."
+              },
+              {
+                "at": "3:2",
+                "text": "3:2 Yahweh’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed."
+              },
+              {
+                "at": "3:3",
+                "text": "3:3 Moses said, “I will go now, and see this great sight, why the bush is not burned.”"
+              },
+              {
+                "at": "3:4",
+                "text": "3:4 When Yahweh saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!” He said, “Here I am.”"
+              },
+              {
+                "at": "3:5",
+                "text": "3:5 He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”"
+              },
+              {
+                "at": "3:6",
+                "text": "3:6 Moreover he said, “I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” Moses hid his face; for he was afraid to look at God."
+              },
+              {
+                "at": "3:7",
+                "text": "3:7 Yahweh said, “I have surely seen the affliction of my people who are in Egypt, and have heard their cry because of their taskmasters, for I know their sorrows."
+              },
+              {
+                "at": "3:8",
+                "text": "3:8 I have come down to deliver them out of the hand of the Egyptians, and to bring them up out of that land to a good and large land, to a land flowing with milk and honey; to the place of the Canaanite, the Hittite, the Amorite, the Perizzite, the Hivite, and the Jebusite."
+              },
+              {
+                "at": "3:10",
+                "text": "3:10 Come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt.”"
+              },
+              {
+                "at": "3:11",
+                "text": "3:11 Moses said to God, “Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?”"
+              },
+              {
+                "at": "3:12",
+                "text": "3:12 He said, “Certainly I will be with you. This will be the token to you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”"
+              },
+              {
+                "at": "3:13",
+                "text": "3:13 Moses said to God, “Behold, when I come to the children of Israel, and tell them, ‘The God of your fathers has sent me to you;’ and they ask me, ‘What is his name?’ What should I tell them?”"
+              },
+              {
+                "at": "3:14",
+                "text": "3:14 God said to Moses, “I AM WHO I AM,” and he said, “You shall tell the children of Israel this: ‘I AM has sent me to you.’”"
+              }
+            ],
+            "summary": {
+              "id": "beat-bush",
+              "kind": "text",
+              "text": "At Horeb, God's mountain, a bush burns without burning up. God sends Moses to Pharaoh and gives his name: \"I AM WHO I AM\".",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "3:1; 3:2; 3:10; 3:14"
+                }
+              ]
+            }
+          },
+          {
+            "id": "plagues",
+            "name": "\"Let my people go\"",
+            "range": "5:1 to 7:22",
+            "verses": [
+              {
+                "at": "5:1",
+                "text": "5:1 Afterward Moses and Aaron came, and said to Pharaoh, “This is what Yahweh, the God of Israel, says, ‘Let my people go, that they may hold a feast to me in the wilderness.’”"
+              },
+              {
+                "at": "5:2",
+                "text": "5:2 Pharaoh said, “Who is Yahweh, that I should listen to his voice to let Israel go? I don’t know Yahweh, and moreover I will not let Israel go.”"
+              },
+              {
+                "at": "7:10",
+                "text": "7:10 Moses and Aaron went in to Pharaoh, and they did so, as Yahweh had commanded: and Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent."
+              },
+              {
+                "at": "7:11",
+                "text": "7:11 Then Pharaoh also called for the wise men and the sorcerers. They also, the magicians of Egypt, did the same thing with their enchantments."
+              },
+              {
+                "at": "7:12",
+                "text": "7:12 For they each cast down their rods, and they became serpents: but Aaron’s rod swallowed up their rods."
+              },
+              {
+                "at": "7:20",
+                "text": "7:20 Moses and Aaron did so, as Yahweh commanded; and he lifted up the rod, and struck the waters that were in the river, in the sight of Pharaoh, and in the sight of his servants; and all the waters that were in the river were turned to blood."
+              },
+              {
+                "at": "7:21",
+                "text": "7:21 The fish that were in the river died; and the river became foul, and the Egyptians couldn’t drink water from the river; and the blood was throughout all the land of Egypt."
+              },
+              {
+                "at": "7:22",
+                "text": "7:22 The magicians of Egypt did the same thing with their enchantments; and Pharaoh’s heart was hardened, and he didn’t listen to them; as Yahweh had spoken."
+              }
+            ],
+            "summary": {
+              "id": "beat-plagues",
+              "kind": "text",
+              "text": "Pharaoh answers, \"Who is Yahweh?\" Aaron's rod swallows the magicians' rods; the Nile turns to blood; Pharaoh's heart is hardened.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "5:1; 5:2; 7:12; 7:20; 7:22"
+                }
+              ]
+            }
+          },
+          {
+            "id": "passover",
+            "name": "The last plague",
+            "range": "11:1 to 12:31",
+            "verses": [
+              {
+                "at": "11:1",
+                "text": "11:1 Yahweh said to Moses, “Yet one plague more will I bring on Pharaoh, and on Egypt; afterwards he will let you go. When he lets you go, he will surely thrust you out altogether."
+              },
+              {
+                "at": "11:5",
+                "text": "11:5 and all the firstborn in the land of Egypt shall die, from the firstborn of Pharaoh who sits on his throne, even to the firstborn of the female servant who is behind the mill; and all the firstborn of livestock."
+              },
+              {
+                "at": "12:12",
+                "text": "12:12 For I will go through the land of Egypt in that night, and will strike all the firstborn in the land of Egypt, both man and animal. Against all the gods of Egypt I will execute judgments: I am Yahweh."
+              },
+              {
+                "at": "12:13",
+                "text": "12:13 The blood shall be to you for a token on the houses where you are: and when I see the blood, I will pass over you, and there shall no plague be on you to destroy you, when I strike the land of Egypt."
+              },
+              {
+                "at": "12:29",
+                "text": "12:29 At midnight, Yahweh struck all the firstborn in the land of Egypt, from the firstborn of Pharaoh who sat on his throne to the firstborn of the captive who was in the dungeon; and all the firstborn of livestock."
+              },
+              {
+                "at": "12:30",
+                "text": "12:30 Pharaoh rose up in the night, he, and all his servants, and all the Egyptians; and there was a great cry in Egypt, for there was not a house where there was not one dead."
+              },
+              {
+                "at": "12:31",
+                "text": "12:31 He called for Moses and Aaron by night, and said, “Rise up, get out from among my people, both you and the children of Israel; and go, serve Yahweh, as you have said!"
+              }
+            ],
+            "summary": {
+              "id": "beat-passover",
+              "kind": "text",
+              "text": "At midnight every firstborn in Egypt dies, but Yahweh passes over the houses marked with blood. Pharaoh tells Moses, \"Rise up, get out.\"",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "11:5; 12:13; 12:29; 12:31"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sea",
+            "name": "Through the sea",
+            "range": "14:10 to 15:21",
+            "verses": [
+              {
+                "at": "14:10",
+                "text": "14:10 When Pharaoh came near, the children of Israel lifted up their eyes, and behold, the Egyptians were marching after them; and they were very afraid. The children of Israel cried out to Yahweh."
+              },
+              {
+                "at": "14:11",
+                "text": "14:11 They said to Moses, “Because there were no graves in Egypt, have you taken us away to die in the wilderness? Why have you treated us this way, to bring us out of Egypt?"
+              },
+              {
+                "at": "14:12",
+                "text": "14:12 Isn’t this the word that we spoke to you in Egypt, saying, ‘Leave us alone, that we may serve the Egyptians?’ For it would have been better for us to serve the Egyptians than to die in the wilderness.”"
+              },
+              {
+                "at": "14:13",
+                "text": "14:13 Moses said to the people, “Don’t be afraid. Stand still, and see the salvation of Yahweh, which he will work for you today: for the Egyptians whom you have seen today, you shall never see them again."
+              },
+              {
+                "at": "14:14",
+                "text": "14:14 Yahweh will fight for you, and you shall be still.”"
+              },
+              {
+                "at": "14:21",
+                "text": "14:21 Moses stretched out his hand over the sea, and Yahweh caused the sea to go back by a strong east wind all night, and made the sea dry land, and the waters were divided."
+              },
+              {
+                "at": "14:22",
+                "text": "14:22 The children of Israel went into the middle of the sea on the dry ground, and the waters were a wall to them on their right hand, and on their left."
+              },
+              {
+                "at": "14:24",
+                "text": "14:24 In the morning watch, Yahweh looked out on the Egyptian army through the pillar of fire and of cloud, and confused the Egyptian army."
+              },
+              {
+                "at": "14:25",
+                "text": "14:25 He took off their chariot wheels, and they drove them heavily; so that the Egyptians said, “Let’s flee from the face of Israel, for Yahweh fights for them against the Egyptians!”"
+              },
+              {
+                "at": "14:27",
+                "text": "14:27 Moses stretched out his hand over the sea, and the sea returned to its strength when the morning appeared; and the Egyptians fled against it. Yahweh overthrew the Egyptians in the middle of the sea."
+              },
+              {
+                "at": "14:28",
+                "text": "14:28 The waters returned, and covered the chariots and the horsemen, even all Pharaoh’s army that went in after them into the sea. There remained not so much as one of them."
+              },
+              {
+                "at": "14:31",
+                "text": "14:31 Israel saw the great work which Yahweh did to the Egyptians, and the people feared Yahweh; and they believed in Yahweh, and in his servant Moses."
+              },
+              {
+                "at": "15:1",
+                "text": "15:1 Then Moses and the children of Israel sang this song to Yahweh, and said, “I will sing to Yahweh, for he has triumphed gloriously. The horse and his rider he has thrown into the sea."
+              },
+              {
+                "at": "15:8",
+                "text": "15:8 With the blast of your nostrils, the waters were piled up. The floods stood upright as a heap. The deeps were congealed in the heart of the sea."
+              },
+              {
+                "at": "15:10",
+                "text": "15:10 You blew with your wind. The sea covered them. They sank like lead in the mighty waters."
+              },
+              {
+                "at": "15:20",
+                "text": "15:20 Miriam the prophetess, the sister of Aaron, took a tambourine in her hand; and all the women went out after her with tambourines and with dances."
+              },
+              {
+                "at": "15:21",
+                "text": "15:21 Miriam answered them, “Sing to Yahweh, for he has triumphed gloriously. The horse and his rider he has thrown into the sea.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-sea",
+              "kind": "text",
+              "text": "Trapped between the army and the sea, the people panic. A strong east wind divides the waters, Israel crosses on dry ground, and the sea returns over Pharaoh's army. Miriam leads the women in song.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "14:11; 14:21; 14:22; 14:28; 15:20; 15:21"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Moses",
+            "role": "The reluctant leader",
+            "claim": {
+              "id": "cast-moses",
+              "kind": "text",
+              "text": "Raised in Pharaoh's household, he asks God, \"Who am I, that I should go to Pharaoh?\"",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "2:10; 3:11"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pharaoh",
+            "role": "King of Egypt",
+            "claim": {
+              "id": "cast-pharaoh",
+              "kind": "text",
+              "text": "\"I don't know Yahweh, and moreover I will not let Israel go.\"",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "5:2"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Aaron",
+            "role": "Moses' brother and spokesman",
+            "claim": {
+              "id": "cast-aaron",
+              "kind": "text",
+              "text": "Goes with Moses to Pharaoh; his rod swallows the magicians' rods.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "5:1; 7:12"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Miriam",
+            "role": "The prophetess",
+            "claim": {
+              "id": "cast-miriam",
+              "kind": "text",
+              "text": "Moses' sister, who watches over the basket and later leads the women's song at the sea.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "2:4; 15:20"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pharaoh's daughter",
+            "role": "The rescuer",
+            "claim": {
+              "id": "cast-daughter",
+              "kind": "text",
+              "text": "She has compassion on the crying baby and raises him as her son.",
+              "cite": [
+                {
+                  "src": "web-exodus",
+                  "at": "2:6; 2:10"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The magicians of Egypt",
+            "role": "The rivals",
+            "claim": {
+              "id": "cast-magicians",
+              "kind": "context",
+              "text": "They copy the first wonders but are quickly bested, which Hayes reads as the defeat of Egypt's gods.",
+              "cite": [
+                {
+                  "src": "yale-ot-8",
+                  "at": "contest"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "birth",
+      "block": "Claims",
+      "props": {
+        "heading": "A birth story with echoes",
+        "claims": [
+          {
+            "id": "birth-1",
+            "kind": "context",
+            "text": "The Hebrew word for Moses' basket, tevah, is used only one other time in the Bible: for Noah's ark. Each is \"the instrument of salvation through perilous waters\".",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "tevah"
+              }
+            ]
+          },
+          {
+            "id": "birth-2",
+            "kind": "context",
+            "text": "The reeds (suph) hint at the sea he will later lead Israel through, Yam Suph.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "tevah"
+              }
+            ]
+          },
+          {
+            "id": "birth-3",
+            "kind": "context",
+            "text": "A similar story is told of the Akkadian king Sargon, about 2300 BCE, also set in a tar-lined basket in a river: a known kind of birth story for great leaders.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "sargon"
+              }
+            ]
+          },
+          {
+            "id": "birth-4",
+            "kind": "context",
+            "text": "The name Moses is Egyptian, as in Ramses, meaning \"born of\".",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "circumstantial; birth"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "plagues",
+      "block": "Claims",
+      "props": {
+        "heading": "How the plagues are built",
+        "claims": [
+          {
+            "id": "pl-1",
+            "kind": "context",
+            "text": "In the final text the ten plagues come in three sets of three, with a warning before the first two of each set and none before the third, building to the tenth.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "plague-sets"
+              }
+            ]
+          },
+          {
+            "id": "pl-2",
+            "kind": "context",
+            "text": "Source critics think several older accounts were woven together: \"no source contains ten plagues. J has eight and E has three, and P has five.\"",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "plague-sources"
+              }
+            ]
+          },
+          {
+            "id": "pl-3",
+            "kind": "context",
+            "text": "The last plague is told as retaliation: Yahweh had called Israel his own firstborn son.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "firstborn"
+              }
+            ]
+          },
+          {
+            "id": "pl-4",
+            "kind": "context",
+            "text": "Scholars see Passover as two older spring rites joined to the story: shepherds offering the first lamb, and farmers offering the first barley as unleavened bread.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "passover"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sea",
+      "block": "Compare",
+      "props": {
+        "heading": "Two tellings of the sea",
+        "a": {
+          "label": "Exodus 15:10 (the Song of the Sea)",
+          "quote": {
+            "text": "You blew with your wind. The sea covered them. They sank like lead in the mighty waters.",
+            "src": "web-exodus",
+            "at": "15:10"
+          }
+        },
+        "b": {
+          "label": "Exodus 14:22 (the prose account)",
+          "quote": {
+            "text": "The children of Israel went into the middle of the sea on the dry ground, and the waters were a wall to them on their right hand, and on their left.",
+            "src": "web-exodus",
+            "at": "14:22"
+          }
+        },
+        "claims": [
+          {
+            "id": "sea-1",
+            "kind": "context",
+            "text": "Most scholars agree the oldest telling is the poem in Exodus 15. It \"doesn't anywhere refer to people crossing over on dry land\"; it reads like a storm at sea.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "song-of-sea"
+              }
+            ]
+          },
+          {
+            "id": "sea-2",
+            "kind": "context",
+            "text": "The prose in Exodus 14 has the waters standing as walls while Israel walks through on dry ground.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "prose-versions"
+              },
+              {
+                "src": "web-exodus",
+                "at": "14:22"
+              }
+            ]
+          },
+          {
+            "id": "sea-3",
+            "kind": "text",
+            "text": "Exodus 14 also says Yahweh took off the Egyptians' chariot wheels, so they drove heavily and turned to flee.",
+            "cite": [
+              {
+                "src": "web-exodus",
+                "at": "14:25"
+              }
+            ]
+          },
+          {
+            "id": "sea-4",
+            "kind": "context",
+            "text": "Some scholars read 14:24-25 as an older picture: chariots bogged in a marsh while Israel escapes on foot.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "prose-versions"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "history",
+      "block": "Debate",
+      "props": {
+        "heading": "Did it happen?",
+        "a": {
+          "label": "Exodus 1:11",
+          "quote": {
+            "text": "Therefore they set taskmasters over them to afflict them with their burdens. They built storage cities for Pharaoh: Pithom and Raamses.",
+            "src": "web-exodus",
+            "at": "1:11"
+          }
+        },
+        "b": {
+          "label": "Exodus 14:28",
+          "quote": {
+            "text": "The waters returned, and covered the chariots and the horsemen, even all Pharaoh’s army that went in after them into the sea. There remained not so much as one of them.",
+            "src": "web-exodus",
+            "at": "14:28"
+          }
+        },
+        "question": "What can history say about the Exodus?",
+        "options": [
+          "It preserves a memory of a real escape from Egypt",
+          "It is a story of origins, not a record of events",
+          "We can't tell either way",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "hi-memory",
+            "kind": "debated",
+            "text": "Why would a people invent an Egyptian-named hero, or a past in which their ancestors were slaves?",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "why-invent"
+              }
+            ],
+            "side": "Scholars who assume a historical memory, as Hayes reports"
+          },
+          {
+            "id": "hi-silence",
+            "kind": "debated",
+            "text": "There is no direct evidence outside the Bible: \"no Egyptian record of the biblical Moses, no record of plagues\". If there is a historical basis, the most plausible time is the 13th century BCE.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "no-record"
+              }
+            ],
+            "side": "Christine Hayes"
+          },
+          {
+            "id": "hi-collins",
+            "kind": "debated",
+            "text": "The Song of the Sea keeps a memory of an escape from, or defeat of, Pharaoh, told with drowning as a metaphor for distress, as in Psalm 69.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "collins-metaphor"
+              }
+            ],
+            "side": "John Collins, as Hayes reports"
+          },
+          {
+            "id": "hi-merneptah",
+            "kind": "context",
+            "text": "The earliest mention of Israel outside the Bible, the Merneptah stele of 1204 BCE, places Israel in Canaan and says nothing of an exodus.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "merneptah"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clues",
+      "block": "Sorter",
+      "props": {
+        "heading": "Sorting the clues",
+        "prompt": "Sort each clue: does it fit a real setting in Egypt, does it count against a historical exodus, or does it show how the story was shaped?",
+        "columns": [
+          "Fits a real Egyptian setting",
+          "Counts against",
+          "Shows how the story was shaped"
+        ],
+        "items": [
+          {
+            "id": "names",
+            "text": "Moses, Aaron and Pinhas are Egyptian names",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "cl-names",
+                "kind": "context",
+                "text": "Moses, Aaron and Pinhas are Egyptian names; Moses is the \"-mses\" of Ramses.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "circumstantial"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ramses",
+            "text": "The city of Pi-Ramses was rebuilt in the 13th century BCE",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "cl-ramses",
+                "kind": "context",
+                "text": "Pi-Ramses was rebuilt in the 13th century, and the Bible has the Hebrews build Raamses.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "circumstantial"
+                  },
+                  {
+                    "src": "web-exodus",
+                    "at": "1:11"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "silence",
+            "text": "No Egyptian record of plagues or a lost army",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "cl-silence",
+                "kind": "context",
+                "text": "No Egyptian record mentions Moses, the plagues or a defeat of Pharaoh's army.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "no-record"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sargon",
+            "text": "A baby-in-a-basket story also told of King Sargon",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "cl-sargon",
+                "kind": "context",
+                "text": "The Sargon parallel shows the birth story belongs to a known type of story about great leaders.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "sargon"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sets",
+            "text": "Ten plagues arranged in three sets of three",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "cl-sets",
+                "kind": "context",
+                "text": "The three-by-three pattern shows the artistic hand of the final editor.",
+                "cite": [
+                  {
+                    "src": "yale-ot-8",
+                    "at": "plague-sets"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "cl-note",
+          "kind": "context",
+          "text": "Hayes's view is that the story is \"sacred history\": what mattered most to Israel was the conviction that God had rescued them.",
+          "cite": [
+            {
+              "src": "yale-ot-7",
+              "at": "why-invent"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "storm",
+      "block": "Claims",
+      "props": {
+        "heading": "A storm god at the sea",
+        "claims": [
+          {
+            "id": "st-1",
+            "kind": "context",
+            "text": "In the Song of the Sea, Yahweh heaps up the waters with a blast of wind, like the Canaanite storm god Baal, who defeats Prince Sea.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "storm-god"
+              }
+            ]
+          },
+          {
+            "id": "st-2",
+            "kind": "text",
+            "text": "\"With the blast of your nostrils, the waters were piled up.\"",
+            "cite": [
+              {
+                "src": "web-exodus",
+                "at": "15:8"
+              }
+            ]
+          },
+          {
+            "id": "st-3",
+            "kind": "context",
+            "text": "The difference, Hayes says: \"Yahweh's battle is a historic battle, rather than a mythic battle.\" The sea is not his enemy but his weapon against Pharaoh.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "historic-battle"
+              }
+            ]
+          },
+          {
+            "id": "st-4",
+            "kind": "context",
+            "text": "Salvation here means a whole people freed from oppression, not the later idea of personal salvation from sin.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "salvation"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-exodus1",
+        "title": "BibleProject: Exodus 1-18",
+        "length": "6:33",
+        "what": "An overview of the first half of Exodus, from slavery in Egypt to the road to Sinai."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "mos-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven beats in order.",
+      "options": [
+        "The burning bush",
+        "Through the sea",
+        "A king who did not know Joseph",
+        "The last plague",
+        "Flight to Midian",
+        "\"Let my people go\"",
+        "The baby in the reeds"
+      ],
+      "answer": [
+        2,
+        6,
+        4,
+        0,
+        5,
+        3,
+        1
+      ],
+      "reason": [
+        {
+          "see": "beat-slavery"
+        },
+        {
+          "see": "beat-basket"
+        },
+        {
+          "see": "beat-flight"
+        },
+        {
+          "see": "beat-bush"
+        },
+        {
+          "see": "beat-plagues"
+        },
+        {
+          "see": "beat-passover"
+        },
+        {
+          "see": "beat-sea"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "mos-rb-nurse",
+      "form": "choice",
+      "prompt": "Who does Pharaoh's daughter pay to nurse the baby?",
+      "options": [
+        "Miriam",
+        "A palace servant",
+        "The baby's own mother",
+        "An Egyptian midwife"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-nurse-r",
+          "kind": "text",
+          "text": "His sister fetches \"the child's mother\", and Pharaoh's daughter pays her wages to nurse him.",
+          "cite": [
+            {
+              "src": "web-exodus",
+              "at": "2:8; 2:9"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "basket"
+      }
+    },
+    {
+      "id": "mos-rb-name",
+      "form": "choice",
+      "prompt": "What name does God give from the bush?",
+      "options": [
+        "The Most High",
+        "The God of Egypt",
+        "I AM WHO I AM",
+        "The Lord of Hosts"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-name-r",
+          "kind": "text",
+          "text": "God said to Moses, \"I AM WHO I AM.\"",
+          "cite": [
+            {
+              "src": "web-exodus",
+              "at": "3:14"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "bush"
+      }
+    },
+    {
+      "id": "mos-rb-blood",
+      "form": "choice",
+      "prompt": "Why does the last plague pass over the Israelites' houses?",
+      "options": [
+        "They leave Egypt first",
+        "Moses prays all night",
+        "The houses are marked with blood",
+        "They live in Goshen"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-blood-r",
+          "kind": "text",
+          "text": "\"When I see the blood, I will pass over you.\"",
+          "cite": [
+            {
+              "src": "web-exodus",
+              "at": "12:13"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "passover"
+      }
+    },
+    {
+      "id": "mos-rb-wind",
+      "form": "choice",
+      "prompt": "In Exodus 14, what drives the sea back?",
+      "options": [
+        "An earthquake",
+        "A low tide",
+        "A strong east wind all night",
+        "Moses' staff alone"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-wind-r",
+          "kind": "text",
+          "text": "Yahweh caused the sea to go back \"by a strong east wind all night\".",
+          "cite": [
+            {
+              "src": "web-exodus",
+              "at": "14:21"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "sea"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mos-q-song",
+      "form": "choice",
+      "prompt": "What is missing from the oldest telling of the sea, the Song in Exodus 15?",
+      "options": [
+        "Pharaoh's army",
+        "Wind",
+        "The sea",
+        "Any mention of crossing on dry land"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "sea-1"
+        }
+      ],
+      "spot": {
+        "block": "sea"
+      }
+    },
+    {
+      "id": "mos-q-tevah",
+      "form": "choice",
+      "prompt": "Moses' basket and Noah's ark share a rare Hebrew word. What do they have in common?",
+      "options": [
+        "Both are made of cedar",
+        "Each carries someone to safety through dangerous waters",
+        "Both are built by God",
+        "Both float on the Nile"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "birth-1"
+        }
+      ],
+      "spot": {
+        "block": "birth"
+      }
+    },
+    {
+      "id": "mos-q-evidence",
+      "form": "choice",
+      "prompt": "Which is true of the evidence for the Exodus outside the Bible?",
+      "options": [
+        "Egyptian records describe the plagues",
+        "There is no Egyptian record of Moses, the plagues or a lost army",
+        "The Merneptah stele describes the Exodus",
+        "Archaeology shows a large group entering Canaan"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "hi-silence"
+        },
+        {
+          "see": "hi-merneptah"
+        }
+      ],
+      "spot": {
+        "block": "history"
+      }
+    },
+    {
+      "id": "mos-q-plagues",
+      "form": "choice",
+      "prompt": "How does the final text arrange the ten plagues?",
+      "options": [
+        "In two sets of five",
+        "In three sets of three, then the tenth",
+        "At random",
+        "In order of size, smallest first"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "pl-1"
+        }
+      ],
+      "spot": {
+        "block": "plagues"
+      }
+    },
+    {
+      "id": "mos-q-salvation",
+      "form": "choice",
+      "prompt": "In the Hebrew Bible, what does \"salvation\" at the sea mean?",
+      "options": [
+        "Forgiveness of an individual's sins",
+        "A whole people's rescue from oppression",
+        "Eternal life",
+        "Escape from nature"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "st-4"
+        }
+      ],
+      "spot": {
+        "block": "storm"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the Exodus story, and say what historians can and cannot say about it.",
+    "checklist": [
+      "I told the slavery, the baby in the basket, the bush, the plagues, Passover and the sea",
+      "I said there is no Egyptian record of the events, and named a view on what the story preserves"
+    ],
+    "keyPoints": [
+      "beat-slavery",
+      "beat-basket",
+      "beat-bush",
+      "beat-passover",
+      "beat-sea",
+      "hi-silence",
+      "hi-memory"
+    ]
+  },
+  "review": {
+    "use": [
+      "mos-rb-beats",
+      "mos-rb-nurse",
+      "mos-rb-name",
+      "mos-rb-blood",
+      "mos-rb-wind",
+      "mos-q-song",
+      "mos-q-tevah",
+      "mos-q-evidence",
+      "mos-q-plagues",
+      "mos-q-salvation"
+    ],
+    "extra": [
+      {
+        "id": "mos-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Moses and the Exodus from memory, from the slavery to the sea.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-slavery"
+          },
+          {
+            "see": "beat-basket"
+          },
+          {
+            "see": "beat-flight"
+          },
+          {
+            "see": "beat-bush"
+          },
+          {
+            "see": "beat-plagues"
+          },
+          {
+            "see": "beat-passover"
+          },
+          {
+            "see": "beat-sea"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

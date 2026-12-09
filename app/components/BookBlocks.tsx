@@ -262,6 +262,7 @@ export function partsOf(claims: Claim[], book: string): string {
             if (!parts.includes(p)) parts.push(p);
           }
   if (!parts.length) return "";
+  if (parts.every((p) => /^\d+$/.test(p))) parts.sort((a, b) => Number(a) - Number(b));
   const list = (xs: string[]) => (xs.length === 1 ? xs[0] : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
   if (parts.every((p) => /^\d+$/.test(p))) return `${parts.length === 1 ? "Part" : "Parts"} ${list(parts)}`;
   if (parts.every((p) => /^P\d+$/.test(p))) {
@@ -378,7 +379,7 @@ export function ChapterNotes({
                   ))}
                 </ul>
               )}
-              {s.figure && <ScaleFig fig={s.figure} id={`${s.id}-fig`} />}
+              {s.figure && <FigureView fig={s.figure} id={`${s.id}-fig`} />}
               {checks
                 .filter(
                   (r) => r.verdict === "updated" || r.verdict === "disputed",
@@ -445,7 +446,127 @@ export function ChapterNotes({
 }
 
 type Row = Of<"FactCheck">["props"]["rows"][number];
-type Fig = NonNullable<Of<"ArgumentMap">["props"]["steps"][number]["figure"]>;
+type AnyFig = NonNullable<
+  Of<"ArgumentMap">["props"]["steps"][number]["figure"]
+>;
+type Fig = Extract<AnyFig, { kind: "scale" }>;
+type CurvesFig = Extract<AnyFig, { kind: "curves" }>;
+
+/** A move's figure, whichever kind it is. */
+function FigureView({ fig, id }: { fig: AnyFig; id: string }) {
+  return fig.kind === "scale" ? (
+    <ScaleFig fig={fig} id={id} />
+  ) : (
+    <CurvesView fig={fig} id={id} />
+  );
+}
+
+const DASH = { solid: undefined, dashed: "8 6", dotted: "2 5" } as const;
+
+/** A schematic chart, drawn in our own plain style: axes, a few labelled curves, a reference line. */
+function CurvesView({ fig, id }: { fig: CurvesFig; id: string }) {
+  // lines are drawn in a stretched SVG; every label is HTML, so text keeps its real size on any screen
+  const fx = (x: number) => ((x - fig.x.min) / (fig.x.max - fig.x.min)) * 100;
+  const fy = (y: number) =>
+    (1 - (y - fig.y.min) / (fig.y.max - fig.y.min)) * 100;
+  const said = fig.series
+    .map(
+      (se) =>
+        `${se.label}: ${se.points.map(([x, y]) => `${y} at ${x}`).join(", ")}`,
+    )
+    .join("; ");
+  return (
+    <figure className="scale-fig curves-fig" id={id}>
+      <figcaption>
+        <strong>{fig.title}</strong>
+        {fig.notice && <span className="muted"> {fig.notice}</span>}
+      </figcaption>
+      <div className="plot-wrap">
+        <span className="y-label" aria-hidden="true">
+          {fig.y.label}
+        </span>
+        <div
+          className="plot"
+          role="img"
+          aria-label={`${fig.title}. ${fig.x.label} against ${fig.y.label}. ${said}.`}
+        >
+          {/* design-rules: allow inline-svg (chart art, not an icon) */}
+          <svg
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            {fig.guide && (
+              <line
+                className="guide"
+                x1="0"
+                x2="100"
+                y1={fy(fig.guide.y)}
+                y2={fy(fig.guide.y)}
+                vectorEffect="non-scaling-stroke"
+              />
+            )}
+            {fig.series.map((se, i) => (
+              <polyline
+                key={se.label}
+                className={`curve c${i}`}
+                points={se.points
+                  .map(([x, y]) => `${fx(x)},${fy(y)}`)
+                  .join(" ")}
+                strokeDasharray={DASH[se.line]}
+                vectorEffect="non-scaling-stroke"
+              />
+            ))}
+          </svg>
+          {fig.guide && (
+            <span
+              className="guide-label"
+              style={{ top: `${fy(fig.guide.y)}%` }}
+              aria-hidden="true"
+            >
+              {fig.guide.label}
+            </span>
+          )}
+        </div>
+        <div className="x-ticks" aria-hidden="true">
+          {fig.x.ticks.map((t) => (
+            <span key={t} style={{ left: `${fx(t)}%` }}>
+              {t}
+            </span>
+          ))}
+        </div>
+        <span className="x-label" aria-hidden="true">
+          {fig.x.label}
+        </span>
+      </div>
+      <ul className="curve-key">
+        {fig.series.map((se, i) => (
+          <li key={se.label}>
+            {/* design-rules: allow inline-svg (chart art, not an icon) */}
+            <svg width="36" height="10" aria-hidden="true">
+              <line
+                className={`curve c${i}`}
+                x1="0"
+                x2="36"
+                y1="5"
+                y2="5"
+                strokeDasharray={DASH[se.line]}
+              />
+            </svg>
+            {se.label}
+          </li>
+        ))}
+      </ul>
+      <ul className="bullets small">
+        {fig.claims.map((c) => (
+          <li key={c.id}>
+            <ClaimView claim={c} inline />
+          </li>
+        ))}
+      </ul>
+    </figure>
+  );
+}
 
 /** A scale drawn from sourced numbers, with its bands, the line that matters, and its sources. */
 function ScaleFig({ fig, id }: { fig: Fig; id: string }) {
