@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "id": "john-the-baptist",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "John the Baptist and the Start in Galilee",
+  "summary": "Meet John the Baptist, watch his part shrink from gospel to gospel, and see who followed Jesus in Galilee and why there were twelve.",
+  "minutes": 30,
+  "goals": [
+    "Say who John the Baptist was and what happened to him",
+    "Explain why historians think Jesus began as John's follower",
+    "Describe Galilee and the people who followed Jesus there"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-baptizer",
+      "prompt": "In which gospel does John the Baptist not baptise Jesus at all?",
+      "options": [
+        "Mark",
+        "Matthew",
+        "Luke",
+        "John"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-baptizer-r",
+          "kind": "context",
+          "text": "In John's gospel he is never even called the Baptist and does not baptise Jesus. Luke says only that Jesus \"was baptized\", without naming who did it.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch7-gospels-shrink-john"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-women",
+      "prompt": "Did women travel with Jesus as followers?",
+      "options": [
+        "No, only men",
+        "Only his mother",
+        "Yes; all four gospels say so",
+        "Only in later legends"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-women-r",
+          "kind": "context",
+          "text": "All four gospels show women travelling with him; Luke names Joanna, Susanna and Mary of Magdala among others.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch8-disciples"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "The voice in the wilderness",
+        "claims": [
+          {
+            "id": "john-who",
+            "kind": "context",
+            "text": "John the Baptist, dressed in camel hair and eating locusts and wild honey, preached by the Jordan that God's judgement was near.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch7-baptist"
+              }
+            ]
+          },
+          {
+            "id": "john-ethics",
+            "kind": "context",
+            "text": "He told people with two tunics to share, tax collectors to take no more than they were owed, and soldiers not to extort.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch7-baptist"
+              }
+            ]
+          },
+          {
+            "id": "john-baptism",
+            "kind": "context",
+            "text": "Mark calls his rite \"a baptism of repentance for the forgiveness of sins\"; Josephus says it was for purifying the body, not for forgiving sins.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch7-baptism-meaning"
+              }
+            ]
+          },
+          {
+            "id": "john-follower",
+            "kind": "context",
+            "text": "Martin holds that Jesus began as a follower of John, an apocalyptic prophet; the baptism is one of the things historians are surest of, because the gospels would rather play it down.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-examples"
+              }
+            ]
+          },
+          {
+            "id": "john-death",
+            "kind": "context",
+            "text": "Josephus says Herod Antipas feared John's popularity might lead to revolt, and had him killed at the fortress of Machaerus, sometime between 28 and 30 CE by Aslan's dating.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch7-death-of-john"
+              }
+            ]
+          },
+          {
+            "id": "john-galilee",
+            "kind": "context",
+            "text": "After John's arrest, Jesus went back to Galilee and began preaching there.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch7-disciple-of-john"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shrink",
+      "block": "Sequence",
+      "props": {
+        "heading": "John shrinks, gospel by gospel",
+        "intro": "Aslan traces John's part getting smaller in each later gospel.",
+        "columns": [
+          {
+            "label": "From earliest to latest",
+            "steps": [
+              {
+                "id": "sh-mark",
+                "kind": "context",
+                "text": "Mark: John baptises Jesus as one of many and never names him as the one to come",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch7-gospels-shrink-john"
+                  }
+                ]
+              },
+              {
+                "id": "sh-matt",
+                "kind": "context",
+                "text": "Matthew: John recognises Jesus and at first refuses to baptise him",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch7-gospels-shrink-john"
+                  }
+                ]
+              },
+              {
+                "id": "sh-luke",
+                "kind": "context",
+                "text": "Luke: Jesus \"was baptized\", and no baptiser is named",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch7-gospels-shrink-john"
+                  }
+                ]
+              },
+              {
+                "id": "sh-john",
+                "kind": "context",
+                "text": "John: John does not baptise Jesus, and says \"He must increase, as I must decrease\"",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch7-gospels-shrink-john"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "galilee",
+      "block": "Claims",
+      "props": {
+        "heading": "Galilee",
+        "claims": [
+          {
+            "id": "gal-apart",
+            "kind": "context",
+            "text": "Josephus treats Galileans almost as a separate people; Peter is recognised by his accent. Judean elites looked down on them.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-galilee"
+              }
+            ]
+          },
+          {
+            "id": "gal-far",
+            "kind": "context",
+            "text": "Galilee was three days from Jerusalem. Galileans were less observant of Temple rites and resented the Judean priests.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-galilee"
+              }
+            ]
+          },
+          {
+            "id": "gal-antipas",
+            "kind": "context",
+            "text": "Galilee was Herod Antipas's own territory, with no Roman troops stationed in it. His Greek-style cities, Sepphoris and Tiberias, were \"the first real cities that Galilee had ever seen\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-antipas-cities"
+              }
+            ]
+          },
+          {
+            "id": "gal-debt",
+            "kind": "debated",
+            "text": "Aslan argues the new cities pulled farming toward feeding them, and that taxes rose, land prices doubled and debts soared.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-antipas-cities"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "gal-capernaum",
+            "kind": "context",
+            "text": "Jesus based himself in Capernaum, a fishing village on the north shore of the Sea of Galilee, of about fifteen hundred people by Aslan's estimate.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-capernaum"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Those who followed",
+        "people": [
+          {
+            "name": "Simon (Peter) and Andrew",
+            "role": "Fishermen, brothers",
+            "claim": {
+              "id": "cast-simon",
+              "kind": "context",
+              "text": "In Mark the first called, leaving their nets. In John's gospel Andrew had first been a disciple of John the Baptist.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch8-disciples"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch7-disciple-of-john"
+                }
+              ]
+            }
+          },
+          {
+            "name": "James and John",
+            "role": "Sons of Zebedee, \"sons of thunder\"",
+            "claim": {
+              "id": "cast-zebedee",
+              "kind": "context",
+              "text": "Fishermen called right after Simon and Andrew.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch8-disciples"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch8-twelve"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Simon \"the Zealot\"",
+            "role": "One of the Twelve",
+            "claim": {
+              "id": "cast-zealot",
+              "kind": "context",
+              "text": "Aslan reads the name as \"committed to zeal\", not membership of the later Zealot Party.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch8-twelve"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Mary of Magdala",
+            "role": "Follower",
+            "claim": {
+              "id": "cast-mary",
+              "kind": "context",
+              "text": "Named among the women who travelled with Jesus. Martin counts her in his inner circle.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch8-disciples"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l13-portrait"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Levi",
+            "role": "Toll collector",
+            "claim": {
+              "id": "cast-levi",
+              "kind": "context",
+              "text": "One of several better-off supporters, with Zacchaeus and Jairus.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch8-capernaum"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "twelve",
+      "block": "Claims",
+      "props": {
+        "heading": "Why twelve?",
+        "claims": [
+          {
+            "id": "tw-tribes",
+            "kind": "context",
+            "text": "Jesus chose twelve as an inner core, standing for the twelve tribes of Israel to be restored at the end.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-twelve"
+              }
+            ]
+          },
+          {
+            "id": "tw-apostoloi",
+            "kind": "context",
+            "text": "They were apostoloi, \"ambassadors\", sent out to preach.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-twelve"
+              }
+            ]
+          },
+          {
+            "id": "tw-meier",
+            "kind": "context",
+            "text": "John P. Meier argues the Twelve were real, not a later church invention: why else include Judas, who betrayed him?",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch8"
+              }
+            ]
+          },
+          {
+            "id": "tw-family",
+            "kind": "context",
+            "text": "Mark says his family tried to restrain him; he answers that whoever does the will of God is his brother, sister and mother. Aslan sees no lasting rift: his brother James later led the Jerusalem community.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-family"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "pharisees",
+      "block": "Claims",
+      "props": {
+        "heading": "Friends and opponents",
+        "claims": [
+          {
+            "id": "ph-civil",
+            "kind": "debated",
+            "text": "Aslan reads Jesus's relations with the Pharisees as \"fairly civil and even friendly at times\": a Pharisee warns him about Antipas, and one helps bury him.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-pharisees"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "ph-priests",
+            "kind": "debated",
+            "text": "His real quarrel, Aslan argues, was with the priestly nobility and the scribes; his chief antagonist in the gospels is the high priest Caiaphas.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch8-pharisees"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "ph-meier",
+            "kind": "context",
+            "text": "Meier notes that when the gospels were written the priests were gone and the Pharisees' heirs, the rabbis, were the church's main rivals, which may explain why the gospels cast Pharisees as Jesus's enemies.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch8"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "essene",
+      "block": "Debate",
+      "props": {
+        "heading": "Was John an Essene?",
+        "a": {
+          "label": "Aslan, Zealot",
+          "quote": {
+            "text": "may have been an Essene",
+            "src": "aslan-zealot",
+            "at": "ch7-essenes"
+          }
+        },
+        "b": {
+          "label": "The Essenes' own hope (via Aslan)",
+          "quote": {
+            "text": "the Sons of Light",
+            "src": "aslan-zealot",
+            "at": "ch7-essenes"
+          }
+        },
+        "question": "John lived in the wilderness, baptised, and used Isaiah 40:3, as the Essenes did. Was he one of them?",
+        "options": [
+          "Probably yes",
+          "Probably not",
+          "Can't tell"
+        ],
+        "notes": [
+          {
+            "id": "es-aslan",
+            "kind": "debated",
+            "text": "Aslan says John \"may have been an Essene\", but notes differences: John was a loner, open to all Jews, and baptised only once, while Essenes bathed repeatedly.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch7-essenes"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "es-split",
+            "kind": "context",
+            "text": "Scholars are split on whether John was an Essene.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch7"
+              }
+            ]
+          },
+          {
+            "id": "es-golb",
+            "kind": "debated",
+            "text": "Norman Golb argues the Qumran community was not Essene at all.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch7"
+              }
+            ],
+            "side": "Norman Golb"
+          },
+          {
+            "id": "es-cross",
+            "kind": "debated",
+            "text": "Frank Moore Cross holds that Qumran was Essene.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch7"
+              }
+            ],
+            "side": "Frank Moore Cross"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-shrink",
+      "form": "order",
+      "prompt": "Put the gospels in order by how big John the Baptist's part is, biggest first.",
+      "options": [
+        "John: he does not baptise Jesus",
+        "Matthew: he recognises Jesus and hesitates",
+        "Mark: he baptises Jesus as one of many",
+        "Luke: no baptiser is named"
+      ],
+      "answer": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "reason": [
+        {
+          "see": "sh-mark"
+        },
+        {
+          "see": "sh-matt"
+        },
+        {
+          "see": "sh-luke"
+        },
+        {
+          "see": "sh-john"
+        }
+      ],
+      "spot": {
+        "block": "shrink"
+      }
+    },
+    {
+      "id": "rb-why-john",
+      "form": "choice",
+      "prompt": "Why, according to Josephus, did Herod Antipas kill John?",
+      "options": [
+        "John criticised his marriage",
+        "He feared John's popularity could lead to revolt",
+        "Pilate ordered it",
+        "John attacked the Temple"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "john-death"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-twelve",
+      "form": "choice",
+      "prompt": "What did the number twelve stand for?",
+      "options": [
+        "The months of the year",
+        "The tribes of Israel, to be restored",
+        "The gates of Jerusalem",
+        "Nothing in particular"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "tw-tribes"
+        }
+      ],
+      "spot": {
+        "block": "twelve"
+      }
+    },
+    {
+      "id": "q-capernaum",
+      "form": "choice",
+      "prompt": "Where did Jesus base himself in Galilee?",
+      "options": [
+        "Sepphoris",
+        "Tiberias",
+        "Capernaum",
+        "Nazareth"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "gal-capernaum"
+        }
+      ],
+      "spot": {
+        "block": "galilee"
+      }
+    },
+    {
+      "id": "q-troops",
+      "form": "choice",
+      "prompt": "What was different about Galilee under Antipas?",
+      "options": [
+        "It had no Jews",
+        "No Roman troops were stationed there",
+        "It was ruled by the high priest",
+        "It paid no taxes"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "gal-antipas"
+        }
+      ],
+      "spot": {
+        "block": "galilee"
+      }
+    },
+    {
+      "id": "q-why-baptism",
+      "form": "choice",
+      "prompt": "Why do historians trust that Jesus was baptised by John?",
+      "options": [
+        "Josephus records it",
+        "The gospels would rather play it down",
+        "Paul describes it",
+        "It is only in John's gospel"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "john-follower"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-pharisees",
+      "form": "choice",
+      "prompt": "Why might the gospels cast the Pharisees as Jesus's enemies, according to Meier?",
+      "options": [
+        "They killed him",
+        "By then the rabbis, the Pharisees' heirs, were the church's main rivals",
+        "They ran the Temple",
+        "They served Rome"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ph-meier"
+        }
+      ],
+      "spot": {
+        "block": "pharisees"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how Jesus's public life began.",
+    "checklist": [
+      "I described John the Baptist's message",
+      "I said Jesus probably began as John's follower, and why historians trust the baptism",
+      "I said Jesus went to Galilee after John's arrest and gathered followers, including women and the Twelve",
+      "I said what the Twelve stood for"
+    ],
+    "keyPoints": [
+      "john-who",
+      "john-follower",
+      "john-galilee",
+      "tw-tribes",
+      "p-women-r"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-shrink",
+      "rb-why-john",
+      "q-twelve",
+      "q-capernaum",
+      "q-troops",
+      "q-why-baptism",
+      "q-pharisees"
+    ],
+    "extra": [
+      {
+        "id": "x-john",
+        "form": "explain",
+        "prompt": "From memory: who was John the Baptist, what happened to him, and how did the gospels treat him?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "john-who"
+          },
+          {
+            "see": "john-death"
+          },
+          {
+            "see": "sh-mark"
+          },
+          {
+            "see": "sh-john"
+          }
+        ],
+        "spot": {
+          "block": "shrink"
+        }
+      }
+    ]
+  }
+}
