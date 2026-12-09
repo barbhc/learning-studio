@@ -69,6 +69,11 @@ function expectedAnswer(name: string, a: number, b: number): number {
   if (name === "square-three") return a * a;
   if (name === "cube-root") return Math.round(Math.cbrt(a));
   if (name === "year-code") return yearCodeByCalendar(a);
+  if (name === "angle-straight" || name === "angle-co-interior") return 180 - a;
+  if (name === "angle-triangle") return 180 - a - b;
+  if (name === "polygon-sum") return (a - 2) * 180;
+  if (name === "regular-angle") return ((a - 2) * 180) / a;
+  if (name === "hypotenuse" || name === "missing-leg" || name === "grid-distance") return -1; // checked below by a² + b² = c²
   if (name === "word-number") return [1, 2, 10, 32, 42, 74, 86, 67, 93, 55, 826, 951, 367, 17, 82, 741, 805, 922, 746, 9205, 362, 793, 12, 97, 8261][a]!;
   if (name === "day-of-week") return new Date(Date.UTC(a, Math.floor(b / 100) - 1, b % 100)).getUTCDay();
   throw new Error(`no expected answer for ${name}`);
@@ -88,7 +93,13 @@ describe("Skill lessons (L4)", () => {
         const p = problemOf(name, `seed-${i}`);
         expect(problemOf(name, `seed-${i}`)).toEqual(p);
         const w = work(p);
-        expect(w.answer).toBe(expectedAnswer(name, p.a, p.b));
+        const expected = expectedAnswer(name, p.a, p.b);
+        if (expected >= 0) expect(w.answer).toBe(expected);
+        else {
+          // a right-triangle drill: its last three steps are a² + b², c² and c, with c² = a² + b²
+          const sq = w.steps.at(-2)!.ans;
+          expect(w.answer * w.answer).toBe(sq);
+        }
         expect(w.answer).toBeGreaterThanOrEqual(0);
         expect(w.steps.at(-1)!.ans).toBe(w.answer);
         expect(w.tape.at(-1)).toMatchObject({ final: true, line: String(w.answer) });

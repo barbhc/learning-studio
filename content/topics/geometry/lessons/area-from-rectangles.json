@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "id": "area-from-rectangles",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Area: From Rectangles to Triangles",
+  "summary": "Start from counting squares in a rectangle, then cut and move pieces to get the area of a parallelogram, a triangle and a trapezoid.",
+  "minutes": 20,
+  "goals": [
+    "Say why a rectangle's area is length times width",
+    "Turn a parallelogram into a rectangle with the same base and height",
+    "Say why a triangle is half a parallelogram, and use it for a trapezoid"
+  ],
+  "sources": [
+    "openstax-106",
+    "joyce-i35",
+    "joyce-i41"
+  ],
+  "predict": [
+    {
+      "id": "p-par",
+      "prompt": "A parallelogram leans over, with base 10 inches and height 5 inches. Its area is:",
+      "options": [
+        "50 square inches",
+        "More than 50, because the slanted sides are longer than 5",
+        "Less than 50"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-par-r",
+          "kind": "context",
+          "text": "A parallelogram's area is base times height, A = bh: base 10 in and height 5 in give 50 in².",
+          "cite": [
+            {
+              "src": "openstax-106",
+              "at": "area-parallelogram"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "One idea, four shapes",
+        "parts": [
+          {
+            "id": "rect",
+            "name": "Rectangle",
+            "claim": {
+              "id": "sys-rect",
+              "kind": "context",
+              "text": "A rectangle's area is length times width, A = lw: 5 in by 12 in is 60 in².",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-rectangle"
+                }
+              ]
+            }
+          },
+          {
+            "id": "par",
+            "name": "Parallelogram",
+            "claim": {
+              "id": "sys-par",
+              "kind": "context",
+              "text": "A parallelogram's area is base times height, A = bh.",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-parallelogram"
+                }
+              ]
+            }
+          },
+          {
+            "id": "tri",
+            "name": "Triangle",
+            "claim": {
+              "id": "sys-tri",
+              "kind": "context",
+              "text": "A triangle's area is half base times height, A = ½bh; the height is found by dropping a perpendicular to the base.",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-triangle"
+                }
+              ]
+            }
+          },
+          {
+            "id": "trap",
+            "name": "Trapezoid",
+            "claim": {
+              "id": "sys-trap",
+              "kind": "context",
+              "text": "A trapezoid has one pair of parallel sides a and b. With height h its area is ½h(a + b).",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-trapezoid"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "squares",
+      "block": "Claims",
+      "props": {
+        "heading": "Area counts squares",
+        "claims": [
+          {
+            "id": "units",
+            "kind": "context",
+            "text": "Area is measured in square units, like tile by the square foot; perimeter is measured in linear units, like fencing by the foot.",
+            "cite": [
+              {
+                "src": "openstax-106",
+                "at": "area-units"
+              }
+            ]
+          },
+          {
+            "id": "count",
+            "kind": "context",
+            "text": "A 12 in by 12 in square holds 144 one-inch squares; the formula saves counting them.",
+            "cite": [
+              {
+                "src": "openstax-106",
+                "at": "area-rectangle"
+              }
+            ]
+          },
+          {
+            "id": "calc",
+            "kind": "context",
+            "text": "The areas of many irregular shapes need calculus.",
+            "cite": [
+              {
+                "src": "openstax-106",
+                "at": "area-units"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "euclid",
+      "block": "Claims",
+      "props": {
+        "heading": "Euclid's cut and paste",
+        "claims": [
+          {
+            "id": "i35",
+            "kind": "context",
+            "text": "\"Parallelograms which are on the same base and in the same parallels equal one another.\" Equal here means equal in area.",
+            "cite": [
+              {
+                "src": "joyce-i35",
+                "at": "statement"
+              }
+            ]
+          },
+          {
+            "id": "i35-proof",
+            "kind": "context",
+            "text": "In the proof, a triangle is taken away from one end and an equal triangle added at the other: the pieces left over are not congruent, but have the same area.",
+            "cite": [
+              {
+                "src": "joyce-i35",
+                "at": "proof; cut-and-paste"
+              }
+            ]
+          },
+          {
+            "id": "magnitudes",
+            "kind": "context",
+            "text": "Euclid treats figures as magnitudes, adding and subtracting them, the same moves he used on lines and angles.",
+            "cite": [
+              {
+                "src": "joyce-i35",
+                "at": "cut-and-paste"
+              }
+            ]
+          },
+          {
+            "id": "i41",
+            "kind": "context",
+            "text": "\"If a parallelogram has the same base with a triangle and is in the same parallels, then the parallelogram is double the triangle.\"",
+            "cite": [
+              {
+                "src": "joyce-i41",
+                "at": "statement"
+              }
+            ]
+          },
+          {
+            "id": "diag",
+            "kind": "context",
+            "text": "The diagonal cuts a parallelogram into two equal halves.",
+            "cite": [
+              {
+                "src": "joyce-i41",
+                "at": "proof"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "parallelogram-area",
+        "heading": "See it work: cut and move",
+        "controls": [
+          {
+            "id": "step",
+            "label": "Step",
+            "states": [
+              {
+                "id": "whole",
+                "label": "The parallelogram",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-whole",
+                    "kind": "context",
+                    "text": "Base 10 in, height 5 in: the area is 50 in², whatever the lean.",
+                    "cite": [
+                      {
+                        "src": "openstax-106",
+                        "at": "area-parallelogram"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cut",
+                "label": "Cut off a triangle",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-cut",
+                    "kind": "reasoning",
+                    "text": "Drop a perpendicular from a top corner and cut off the triangle it makes. Taking it away from one end is Euclid's first move.",
+                    "cite": [],
+                    "basedOn": [
+                      "i35-proof",
+                      "sys-tri"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "moved",
+                "label": "Move it across",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-moved",
+                    "kind": "reasoning",
+                    "text": "Add it back at the other end and the pieces make a rectangle with the same base and height, so the area is still base times height.",
+                    "cite": [],
+                    "basedOn": [
+                      "i35-proof",
+                      "sys-rect"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-lean",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Push the top of the parallelogram further along, keeping the base and the height. What happens to the area?",
+        "options": [
+          "It grows, because the sides get longer",
+          "It stays the same",
+          "It shrinks"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-lean-r",
+            "kind": "context",
+            "text": "Parallelograms on the same base and between the same parallels are equal in area.",
+            "cite": [
+              {
+                "src": "joyce-i35",
+                "at": "statement"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-trap",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "How could you get a trapezoid's area from a triangle's?",
+        "options": [
+          "A diagonal cuts it into two triangles, one on each parallel side, both with the same height",
+          "You can't; it needs calculus",
+          "Take the longer side times the height"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-trap-r",
+            "kind": "reasoning",
+            "text": "Each triangle is half its base times h, so the two together are ½h(a + b): sides 8 cm and 6 cm with height 6 cm give 42 cm².",
+            "cite": [],
+            "basedOn": [
+              "sys-tri",
+              "trap-ex"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "facts",
+      "block": "Facts",
+      "props": {
+        "heading": "Worked areas",
+        "facts": [
+          {
+            "big": "60 in²",
+            "claim": {
+              "id": "f-rect",
+              "kind": "context",
+              "text": "Rectangle 5 in by 12 in: 60 in².",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-rectangle"
+                }
+              ]
+            }
+          },
+          {
+            "big": "10 cm²",
+            "claim": {
+              "id": "f-tri",
+              "kind": "context",
+              "text": "Triangle with base 4 cm and height 5 cm: 10 cm².",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-triangle"
+                }
+              ]
+            }
+          },
+          {
+            "big": "42 cm²",
+            "claim": {
+              "id": "trap-ex",
+              "kind": "context",
+              "text": "Trapezoid with parallel sides 8 cm and 6 cm and height 6 cm: 42 cm².",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-trapezoid"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "more",
+      "block": "Claims",
+      "props": {
+        "heading": "Other shapes",
+        "claims": [
+          {
+            "id": "rhombus",
+            "kind": "context",
+            "text": "A rhombus's area is half the product of its diagonals.",
+            "cite": [
+              {
+                "src": "openstax-106",
+                "at": "area-rhombus"
+              }
+            ]
+          },
+          {
+            "id": "regpoly",
+            "kind": "context",
+            "text": "A regular polygon's area is ½ × apothem × perimeter, where the apothem runs from the center perpendicular to a side.",
+            "cite": [
+              {
+                "src": "openstax-106",
+                "at": "area-regular-polygon"
+              }
+            ]
+          },
+          {
+            "id": "heron",
+            "kind": "context",
+            "text": "Heron of Alexandria's formula gives a triangle's area from its three sides alone.",
+            "cite": [
+              {
+                "src": "openstax-106",
+                "at": "heron"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "ar-rb-move",
+      "form": "order",
+      "prompt": "Put the steps that turn a parallelogram into a rectangle in order.",
+      "options": [
+        "Move the triangle to the other end",
+        "Drop a perpendicular from a top corner",
+        "Cut off the triangle it makes",
+        "Read the area: base times height"
+      ],
+      "answer": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "reason": [
+        {
+          "see": "wm-cut"
+        },
+        {
+          "see": "wm-moved"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "ar-rb-half",
+      "form": "choice",
+      "prompt": "Why is a triangle's area half base times height?",
+      "options": [
+        "Two copies make a parallelogram with that base and height",
+        "Triangles have three sides",
+        "The height is half the side"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "i41"
+        },
+        {
+          "see": "diag"
+        }
+      ],
+      "spot": {
+        "block": "euclid"
+      }
+    },
+    {
+      "id": "ar-rb-units",
+      "form": "choice",
+      "prompt": "You are buying carpet for a floor. What do you need?",
+      "options": [
+        "The area, in square units",
+        "The perimeter, in feet",
+        "Just the longest wall"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "units"
+        }
+      ],
+      "spot": {
+        "block": "squares"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ar-q-lean",
+      "form": "what-if",
+      "prompt": "What if a parallelogram leans more but keeps its base and height?",
+      "options": [
+        "Same area",
+        "More area",
+        "Less area"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-lean-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-lean"
+      }
+    },
+    {
+      "id": "ar-q-tri",
+      "form": "choice",
+      "prompt": "A triangle has base 8 cm and height 6 cm. Its area?",
+      "options": [
+        "48 cm²",
+        "24 cm²",
+        "14 cm²"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-tri"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "tri"
+      }
+    },
+    {
+      "id": "ar-q-height",
+      "form": "choice",
+      "prompt": "In A = bh, what is the height of a parallelogram?",
+      "options": [
+        "The slanted side",
+        "The perpendicular distance between the parallel sides",
+        "The longest diagonal"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-tri"
+        },
+        {
+          "see": "wm-cut"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "ar-q-cong",
+      "form": "choice",
+      "prompt": "In Euclid's proof the leftover pieces are not congruent. What do they share?",
+      "options": [
+        "Their area",
+        "Their angles",
+        "Their perimeter"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "i35-proof"
+        }
+      ],
+      "spot": {
+        "block": "euclid"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why a parallelogram's area is base times height, even though it leans.",
+    "checklist": [
+      "Did I cut a triangle off one end?",
+      "Did I move it to the other end to make a rectangle?",
+      "Did I say the rectangle has the same base and height, so the same area?"
+    ],
+    "keyPoints": [
+      "wm-cut",
+      "wm-moved",
+      "sys-rect"
+    ]
+  },
+  "review": {
+    "use": [
+      "ar-rb-move",
+      "ar-rb-half",
+      "ar-rb-units",
+      "ar-q-lean",
+      "ar-q-tri",
+      "ar-q-height"
+    ],
+    "extra": [
+      {
+        "id": "ar-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you get a triangle's area from a rectangle's?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-tri"
+          },
+          {
+            "see": "i41"
+          },
+          {
+            "see": "diag"
+          }
+        ],
+        "spot": {
+          "block": "euclid"
+        }
+      }
+    ]
+  }
+}

@@ -7,4 +7,16 @@
 export const INTERACTIVES: Record<string, { controls: Record<string, string[]> }> = {
   // a sewer pipe on a slope: how fast the flow runs, and how deep the pipe ends up
   "slope-and-depth": { controls: { flow: ["slow", "ok", "fast"], depth: ["shallow", "mid", "deep"] } },
+  // geometry: a line crossing a line, or crossing two parallels; how steeply it crosses
+  "crossing-lines": { controls: { view: ["cross", "parallels"], tilt: ["shallow", "mid", "steep"] } },
+  // a triangle with a parallel through its top corner
+  "triangle-sum": { controls: { shape: ["acute", "right", "obtuse"] } },
+  // a parallelogram cut and rearranged into a rectangle
+  "parallelogram-area": { controls: { step: ["whole", "cut", "moved"] } },
+  // squares on the sides of a right triangle
+  "pythagoras-squares": { controls: { triangle: ["t345", "t6810", "t51213"] } },
+  // a circle sliced and laid out flat
+  "circle-slices": { controls: { slices: ["s8", "s16", "s32"] } },
+  // a post and a tower casting shadows in the same sun
+  "similar-shadows": { controls: { sun: ["low", "mid", "high"] } },
 };

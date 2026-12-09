@@ -583,6 +583,108 @@ function wordToNumber(a: number, _b: number): Worked {
   };
 }
 
+
+/* ------------------------------------------------------------- geometry */
+
+/** An angle on a straight line: the other angle makes 180° with it. a is the angle; b unused. */
+function angleStraight(a: number, _b: number): Worked {
+  return {
+    head: `One angle on a straight line is ${a}°. What is the other?`,
+    steps: [{ q: `180 − ${a} =`, ans: 180 - a }],
+    tape: [{ line: `${a}° + ? = 180°`, note: "a straight line" }, { line: `${180 - a}`, final: true }],
+    answer: 180 - a,
+  };
+}
+
+/** A triangle with two angles known: the third makes 180° with them. */
+function angleTriangle(a: number, b: number): Worked {
+  return {
+    head: `A triangle has angles of ${a}° and ${b}°. What is the third?`,
+    steps: [{ q: `${a} + ${b} =`, ans: a + b }, { q: `180 − ${a + b} =`, ans: 180 - a - b }],
+    tape: [{ line: `${a}° + ${b}° + ? = 180°` }, { line: `180 − ${a + b}`, note: "the two you know" }, { line: `${180 - a - b}`, final: true }],
+    answer: 180 - a - b,
+  };
+}
+
+/** A line crossing parallels: the inside angle on the same side makes 180° with the one given. */
+function angleCoInterior(a: number, _b: number): Worked {
+  return {
+    head: `A line crosses two parallel lines. One inside angle is ${a}°. What is the inside angle on the same side at the other line?`,
+    steps: [{ q: `180 − ${a} =`, ans: 180 - a }],
+    tape: [{ line: `${a}° + ? = 180°`, note: "same-side inside angles" }, { line: `${180 - a}`, final: true }],
+    answer: 180 - a,
+  };
+}
+
+/** The angles of an n-sided polygon add to (n − 2) × 180°. a is n. */
+function polygonSum(a: number, _b: number): Worked {
+  return {
+    head: `What do the angles of a ${a}-sided polygon add to, in degrees?`,
+    steps: [{ q: `${a} − 2 =`, ans: a - 2 }, { q: `${a - 2} × 180 =`, ans: (a - 2) * 180 }],
+    tape: [{ line: `(${a} − 2) × 180°` }, { line: `${a - 2} × 180°`, note: `${a - 2} triangles` }, { line: `${(a - 2) * 180}`, final: true }],
+    answer: (a - 2) * 180,
+  };
+}
+
+/** Each angle of a regular n-sided polygon: the sum, shared equally. a is n. */
+function regularAngle(a: number, _b: number): Worked {
+  const sum = (a - 2) * 180;
+  return {
+    head: `Each angle of a regular ${a}-sided polygon, in degrees?`,
+    steps: [{ q: `(${a} − 2) × 180 =`, ans: sum }, { q: `${sum} ÷ ${a} =`, ans: sum / a }],
+    tape: [{ line: `(${a} − 2) × 180° ÷ ${a}` }, { line: `${sum}° ÷ ${a}`, note: "all angles equal" }, { line: `${sum / a}`, final: true }],
+    answer: sum / a,
+  };
+}
+
+/** Right triangles with whole-number sides: 3-4-5, 5-12-13, 8-15-17, 7-24-25, scaled. */
+const TRIPLES: [number, number, number][] = [[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25], [20, 21, 29]];
+const tripleOf = (a: number): [number, number, number] => {
+  const [x, y, z] = TRIPLES[a % TRIPLES.length]!;
+  const k = Math.floor(a / TRIPLES.length) + 1;
+  return [x * k, y * k, z * k];
+};
+const isqrt = (n: number) => Math.round(Math.sqrt(n));
+
+/** The hypotenuse from the two legs. a picks the triangle. */
+function hypotenuse(a: number, _b: number): Worked {
+  const [x, y, z] = tripleOf(a);
+  return {
+    head: `A right triangle has legs ${x} and ${y}. How long is the hypotenuse?`,
+    steps: [{ q: `${x}² =`, ans: x * x }, { q: `${y}² =`, ans: y * y }, { q: `${x * x} + ${y * y} =`, ans: z * z }, { q: `√${z * z} =`, ans: z }],
+    tape: [{ line: `${x}² + ${y}² = c²` }, { line: `${x * x} + ${y * y} = ${z * z}` }, { line: `c = √${z * z}` }, { line: `${z}`, final: true }],
+    answer: z,
+  };
+}
+
+/** A leg from the hypotenuse and the other leg. a picks the triangle. */
+function missingLeg(a: number, _b: number): Worked {
+  const [x, y, z] = tripleOf(a);
+  return {
+    head: `A right triangle has hypotenuse ${z} and one leg ${y}. How long is the other leg?`,
+    steps: [{ q: `${z}² =`, ans: z * z }, { q: `${y}² =`, ans: y * y }, { q: `${z * z} − ${y * y} =`, ans: x * x }, { q: `√${x * x} =`, ans: x }],
+    tape: [{ line: `a² = ${z}² − ${y}²` }, { line: `${z * z} − ${y * y} = ${x * x}` }, { line: `a = √${x * x}` }, { line: `${x}`, final: true }],
+    answer: x,
+  };
+}
+
+/** Distance between two grid points whose gaps make a whole-number right triangle. a is a seed. */
+function gridDistance(a: number, _b: number): Worked {
+  const r = rngOf(`grid-distance/${a}`);
+  const [x, y, z] = tripleOf(ri(r, 0, 9));
+  const [dx, dy] = r() < 0.5 ? [x, y] : [y, x];
+  const x1 = ri(r, -9, 9);
+  const y1 = ri(r, -9, 9);
+  const x2 = x1 + dx;
+  const y2 = y1 + dy;
+  return {
+    head: `How far is it from (${x1}, ${y1}) to (${x2}, ${y2})?`,
+    steps: [{ q: `Across: ${x2} − ${x1 < 0 ? `(${x1})` : x1} =`, ans: dx }, { q: `Up: ${y2} − ${y1 < 0 ? `(${y1})` : y1} =`, ans: dy }, { q: `${dx}² + ${dy}² =`, ans: z * z }, { q: `√${z * z} =`, ans: z }],
+    tape: [{ line: `across ${dx}, up ${dy}` }, { line: `${dx * dx} + ${dy * dy} = ${z * z}` }, { line: `${z}`, final: true }],
+    answer: z,
+  };
+}
+
 /** Exact multiples for division drills: draw the answer, multiply up. */
 const exact = (r: Rng, qlo: number, qhi: number, blo: number, bhi: number): [number, number] => {
   const b = ri(r, blo, bhi);
@@ -637,6 +739,16 @@ export const DRILLS: Record<string, Drill> = {
   "year-code": { make: (r) => [ri(r, 2001, 2099), 0], work: yearCode },
   "word-number": { make: (r) => [ri(r, 0, PHONETIC_WORDS.length - 1), 0], work: wordToNumber },
   "day-of-week": { make: (r) => { const m = ri(r, 1, 12); const y = ri(r, 2001, 2099); return [y, m * 100 + ri(r, 1, MONTH_DAYS[m - 1]!)]; }, work: dayOfWeek },
+  // geometry: missing angles
+  "angle-straight": { make: (r) => [ri(r, 3, 33) * 5, 0], work: angleStraight },
+  "angle-triangle": { make: (r) => until(r, (r) => [ri(r, 4, 30) * 5, ri(r, 4, 30) * 5], (a, b) => a + b <= 170), work: angleTriangle },
+  "angle-co-interior": { make: (r) => [ri(r, 7, 29) * 5, 0], work: angleCoInterior },
+  "polygon-sum": { make: (r) => [ri(r, 4, 12), 0], work: polygonSum },
+  "regular-angle": { make: (r) => [[3, 4, 5, 6, 8, 9, 10, 12][ri(r, 0, 7)]!, 0], work: regularAngle },
+  // geometry: using Pythagoras
+  "hypotenuse": { make: (r) => [ri(r, 0, 14), 0], work: hypotenuse },
+  "missing-leg": { make: (r) => [ri(r, 0, 14), 0], work: missingLeg },
+  "grid-distance": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: gridDistance },
   // Mahjong lesson 1, know the tiles
   "tile-group": { make: (r) => [ri(r, 0, TILE_COUNT - 1), 0], work: tileGroup },
   "tile-name": { make: (r) => [ri(r, 0, TILE_COUNT - 1), ri(r, 0, SEED_MAX)], work: tileNameOf },

@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import { CircleSlices, CrossingLines, ParallelogramArea, PythagorasSquares, SimilarShadows, TriangleSum } from "./geometry.tsx";
 
 /**
  * Drawings for the registered interactives (core/interactives.ts). A drawing shows the state she
@@ -42,4 +43,12 @@ function SlopeAndDepth({ state }: { state: Record<string, string> }) {
   );
 }
 
-export const INTERACTIVE_DRAWINGS: Record<string, Drawing> = { "slope-and-depth": SlopeAndDepth };
+export const INTERACTIVE_DRAWINGS: Record<string, Drawing> = {
+  "slope-and-depth": SlopeAndDepth,
+  "crossing-lines": CrossingLines,
+  "triangle-sum": TriangleSum,
+  "parallelogram-area": ParallelogramArea,
+  "pythagoras-squares": PythagorasSquares,
+  "circle-slices": CircleSlices,
+  "similar-shadows": SimilarShadows,
+};

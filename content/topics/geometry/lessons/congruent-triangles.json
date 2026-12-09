@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "id": "congruent-triangles",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "When Two Triangles Must Match",
+  "summary": "Which three facts about a triangle are enough to fix it completely, which are not, and how Euclid proved it.",
+  "minutes": 20,
+  "goals": [
+    "Name the four tests that make two triangles congruent: SSS, SAS, ASA, AAS",
+    "Say why side-side-angle is not enough",
+    "Describe how Euclid proved them, by laying one triangle on another"
+  ],
+  "sources": [
+    "joyce-i4",
+    "joyce-i8",
+    "joyce-i26",
+    "openstax-103"
+  ],
+  "predict": [
+    {
+      "id": "p-sss",
+      "prompt": "Two triangles have the same three side lengths. Must they have the same angles too?",
+      "options": [
+        "Yes, always",
+        "Only if they are right triangles",
+        "No, the angles can differ"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-sss-r",
+          "kind": "context",
+          "text": "If two triangles have all three sides equal, then the angles contained by the equal sides are equal (side-side-side).",
+          "cite": [
+            {
+              "src": "joyce-i8",
+              "at": "statement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-aaa",
+      "prompt": "Two triangles have the same three angles. Must they be the same size?",
+      "options": [
+        "Yes",
+        "No, one can be a larger copy of the other",
+        "Only if they are equilateral"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-aaa-r",
+          "kind": "context",
+          "text": "Similar triangles have the same angles and the same shape but differ in size.",
+          "cite": [
+            {
+              "src": "openstax-103",
+              "at": "similarity"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "Four ways to fix a triangle",
+        "parts": [
+          {
+            "id": "sss",
+            "name": "Side-Side-Side",
+            "claim": {
+              "id": "sys-sss",
+              "kind": "context",
+              "text": "All three sides equal: the angles are equal too (Euclid's I.8).",
+              "cite": [
+                {
+                  "src": "joyce-i8",
+                  "at": "statement; guide"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sas",
+            "name": "Side-Angle-Side",
+            "claim": {
+              "id": "sys-sas",
+              "kind": "context",
+              "text": "Two sides and the angle between them equal: the third sides, the triangles and the remaining angles are equal (I.4).",
+              "cite": [
+                {
+                  "src": "joyce-i4",
+                  "at": "statement"
+                }
+              ]
+            }
+          },
+          {
+            "id": "asa",
+            "name": "Angle-Side-Angle",
+            "claim": {
+              "id": "sys-asa",
+              "kind": "context",
+              "text": "Two angles and the side between them equal: the remaining sides and angle are equal (I.26).",
+              "cite": [
+                {
+                  "src": "joyce-i26",
+                  "at": "statement"
+                }
+              ]
+            }
+          },
+          {
+            "id": "aas",
+            "name": "Angle-Angle-Side",
+            "claim": {
+              "id": "sys-aas",
+              "kind": "context",
+              "text": "Two angles and a side opposite one of them equal: the same conclusion, the second case of I.26.",
+              "cite": [
+                {
+                  "src": "joyce-i26",
+                  "at": "statement"
+                }
+              ]
+            }
+          },
+          {
+            "id": "ssa",
+            "name": "Side-Side-Angle",
+            "claim": {
+              "id": "sys-ssa",
+              "kind": "context",
+              "text": "Two sides and an angle not between them: the triangles need not be congruent.",
+              "cite": [
+                {
+                  "src": "joyce-i26",
+                  "at": "congruence-theorems"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "meaning",
+      "block": "Claims",
+      "props": {
+        "heading": "What congruent means",
+        "claims": [
+          {
+            "id": "cong",
+            "kind": "context",
+            "text": "Two triangles are congruent if their angles and sides are equal: if one can be picked up and placed on the other so that they coincide, even if it has to be rotated.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "congruence"
+              }
+            ]
+          },
+          {
+            "id": "tests",
+            "kind": "context",
+            "text": "There are four tests: SSS, SAS (the angle between the two sides), ASA (the side between the two angles) and AAS (a side not between the angles).",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "congruence"
+              }
+            ]
+          },
+          {
+            "id": "word",
+            "kind": "context",
+            "text": "Euclid did not use the word congruence; calling his three theorems congruence theorems is anachronistic.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "congruence"
+              },
+              {
+                "src": "joyce-i26",
+                "at": "congruence-theorems"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof",
+      "block": "Claims",
+      "props": {
+        "heading": "How Euclid proves SAS",
+        "claims": [
+          {
+            "id": "sup-1",
+            "kind": "context",
+            "text": "Lay triangle ABC on DEF: put A on D and AB along DE. B lands on E because AB equals DE.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "sup-2",
+            "kind": "context",
+            "text": "AC lies along DF because the angle at A equals the angle at D, and C lands on F because AC equals DF.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "sup-3",
+            "kind": "context",
+            "text": "So BC coincides with EF, and things which coincide equal one another.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "sup-name",
+            "kind": "context",
+            "text": "This method is called superposition. Euclid rarely uses it, and no postulate justifies it.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "superposition"
+              }
+            ]
+          },
+          {
+            "id": "most-used",
+            "kind": "context",
+            "text": "Of the congruence theorems SAS is the most used, in Book I and in many later books.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "use"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "wi-ssa",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Two triangles share two sides and an angle that is NOT between them. Must they match?",
+        "options": [
+          "Yes, like SAS",
+          "Not necessarily: two different triangles can fit",
+          "Only if the angle is obtuse"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-ssa-r",
+            "kind": "context",
+            "text": "Side-side-angle has ambiguous cases: the triangles need not be congruent. They are if the side next to the angle is not longer than the other given side.",
+            "cite": [
+              {
+                "src": "joyce-i26",
+                "at": "congruence-theorems"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-two",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Why does Euclid need both ASA and AAS, when two angles already fix the third?",
+        "options": [
+          "Because I.26 comes before I.32, the angle sum, which needs the parallel postulate",
+          "Because AAS is false",
+          "Because he forgot"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-two-r",
+            "kind": "context",
+            "text": "I.26 has two cases only because it comes before I.32: after I.32, knowing two angles means knowing the third. But I.32 depends on the parallel postulate, which Euclid apparently did not want to use unless necessary.",
+            "cite": [
+              {
+                "src": "joyce-i26",
+                "at": "two-cases"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sss-proof",
+      "block": "Claims",
+      "props": {
+        "heading": "How SSS is proved",
+        "claims": [
+          {
+            "id": "i8-proof",
+            "kind": "context",
+            "text": "Lay ABC on DEF with BC along EF. If the other two sides fell beside ED and DF rather than on them, two pairs of equal lines from the same ends would meet at two different points on one side, which I.7 rules out.",
+            "cite": [
+              {
+                "src": "joyce-i8",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "hazy",
+            "kind": "context",
+            "text": "Like I.4 it uses superposition, which Joyce calls \"hazy\".",
+            "cite": [
+              {
+                "src": "joyce-i8",
+                "at": "guide"
+              }
+            ]
+          },
+          {
+            "id": "hilbert",
+            "kind": "context",
+            "text": "Hilbert's Foundations of Geometry instead takes part of SAS as given rather than proving it.",
+            "cite": [
+              {
+                "src": "joyce-i4",
+                "at": "superposition"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "ct-rb-sas",
+      "form": "order",
+      "prompt": "Put the steps of Euclid's SAS proof in order.",
+      "options": [
+        "C lands on F, so BC coincides with EF",
+        "Put A on D with AB along DE; B lands on E",
+        "AC lies along DF, because the angles at A and D are equal"
+      ],
+      "answer": [
+        1,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "sup-1"
+        },
+        {
+          "see": "sup-2"
+        },
+        {
+          "see": "sup-3"
+        }
+      ],
+      "spot": {
+        "block": "proof"
+      }
+    },
+    {
+      "id": "ct-rb-which",
+      "form": "choice",
+      "prompt": "Two sides and the angle between them are equal. Which test is that?",
+      "options": [
+        "SSS",
+        "SAS",
+        "AAS"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-sas"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "sas"
+      }
+    },
+    {
+      "id": "ct-rb-ssa",
+      "form": "choice",
+      "prompt": "Which of these is NOT a test for congruent triangles?",
+      "options": [
+        "Angle-Side-Angle",
+        "Side-Side-Angle",
+        "Side-Side-Side"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-ssa"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "ssa"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ct-q-aaa",
+      "form": "what-if",
+      "prompt": "What if two triangles have all three angles equal but you know nothing about the sides?",
+      "options": [
+        "They are congruent",
+        "They have the same shape but may differ in size",
+        "They cannot exist"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "p-aaa-r"
+        }
+      ],
+      "spot": {
+        "block": "meaning"
+      }
+    },
+    {
+      "id": "ct-q-rotate",
+      "form": "choice",
+      "prompt": "One triangle is the other turned around. Are they congruent?",
+      "options": [
+        "Yes, if one can be placed on the other so they coincide",
+        "No, they face different ways",
+        "Only if they are isosceles"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "cong"
+        }
+      ],
+      "spot": {
+        "block": "meaning"
+      }
+    },
+    {
+      "id": "ct-q-two",
+      "form": "what-if",
+      "prompt": "If Euclid had proved the angle sum first, what would happen to the second case of I.26?",
+      "options": [
+        "It would follow from the first, since two angles fix the third",
+        "It would become false",
+        "Nothing"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-two-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-two"
+      }
+    },
+    {
+      "id": "ct-q-super",
+      "form": "choice",
+      "prompt": "What does superposition mean?",
+      "options": [
+        "Laying one figure on another to see that they coincide",
+        "Drawing a parallel line",
+        "Adding two angles"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sup-name"
+        },
+        {
+          "see": "sup-1"
+        }
+      ],
+      "spot": {
+        "block": "proof"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend which facts about two triangles are enough to say they match exactly, and which are not.",
+    "checklist": [
+      "Did I name SSS, SAS, ASA and AAS?",
+      "Did I say side-side-angle is not enough?",
+      "Did I say three equal angles give the same shape but not the same size?"
+    ],
+    "keyPoints": [
+      "tests",
+      "sys-ssa",
+      "p-aaa-r"
+    ]
+  },
+  "review": {
+    "use": [
+      "ct-rb-sas",
+      "ct-rb-which",
+      "ct-rb-ssa",
+      "ct-q-aaa",
+      "ct-q-rotate",
+      "ct-q-two"
+    ],
+    "extra": [
+      {
+        "id": "ct-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how did Euclid prove side-angle-side, and what is shaky about it?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sup-1"
+          },
+          {
+            "see": "sup-3"
+          },
+          {
+            "see": "sup-name"
+          }
+        ],
+        "spot": {
+          "block": "proof"
+        }
+      }
+    ]
+  }
+}
