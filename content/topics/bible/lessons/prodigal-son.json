@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "id": "prodigal-son",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "The Prodigal Son",
+  "summary": "Follow the son who wasted everything and the father who ran to meet him, then notice the older brother left standing outside.",
+  "minutes": 20,
+  "goals": [
+    "Retell the parable in its five beats",
+    "Say who Jesus is answering when he tells it",
+    "Explain why the story ends with the elder brother"
+  ],
+  "sources": [
+    "web-luke15",
+    "yale-nt-martin",
+    "bp-luke2"
+  ],
+  "predict": [
+    {
+      "id": "p-father",
+      "prompt": "What does the father do when he sees his son coming home?",
+      "options": [
+        "Waits for him to apologize",
+        "Sends a servant",
+        "Runs to him and kisses him",
+        "Takes him on as a hired hand"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-father-r",
+          "kind": "text",
+          "text": "\"His father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.\"",
+          "cite": [
+            {
+              "src": "web-luke15",
+              "at": "15:20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-end",
+      "prompt": "How does the story end?",
+      "options": [
+        "With a feast everyone joins",
+        "With the younger son leaving again",
+        "With the father pleading with an angry elder son",
+        "With the elder son leaving home"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-end-r",
+          "kind": "text",
+          "text": "The elder son \"was angry, and would not go in. Therefore his father came out, and begged him.\"",
+          "cite": [
+            {
+              "src": "web-luke15",
+              "at": "15:28"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Like the Good Samaritan, this parable comes in the part of Luke where Jesus travels toward Jerusalem, a section found only in Luke.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-geography"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Luke's themes include good news to the poor and a reversal of who is up and who is down.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-nazareth-sermon"
+              }
+            ]
+          },
+          {
+            "id": "where-3",
+            "kind": "text",
+            "text": "The parable answers a complaint: \"This man welcomes sinners, and eats with them.\"",
+            "cite": [
+              {
+                "src": "web-luke15",
+                "at": "15:2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-luke15",
+        "textLabel": "World English Bible, Luke 15, selected verses",
+        "beats": [
+          {
+            "id": "grumble",
+            "name": "Who Jesus eats with",
+            "range": "15:1 to 15:3",
+            "verses": [
+              {
+                "at": "15:1",
+                "text": "15:1 Now all the tax collectors and sinners were coming close to him to hear him."
+              },
+              {
+                "at": "15:2",
+                "text": "15:2 The Pharisees and the scribes murmured, saying, “This man welcomes sinners, and eats with them.”"
+              },
+              {
+                "at": "15:3",
+                "text": "15:3 He told them this parable."
+              }
+            ],
+            "summary": {
+              "id": "beat-grumble",
+              "kind": "text",
+              "text": "Tax collectors and sinners come to hear Jesus. The Pharisees and scribes grumble: \"This man welcomes sinners, and eats with them.\" So he tells a parable.",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:1; 15:2; 15:3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "leave",
+            "name": "The younger son leaves",
+            "range": "15:11 to 15:16",
+            "verses": [
+              {
+                "at": "15:11",
+                "text": "15:11 He said, “A certain man had two sons."
+              },
+              {
+                "at": "15:12",
+                "text": "15:12 The younger of them said to his father, ‘Father, give me my share of your property.’ He divided his livelihood between them."
+              },
+              {
+                "at": "15:13",
+                "text": "15:13 Not many days after, the younger son gathered all of this together and traveled into a far country. There he wasted his property with riotous living."
+              },
+              {
+                "at": "15:14",
+                "text": "15:14 When he had spent all of it, there arose a severe famine in that country, and he began to be in need."
+              },
+              {
+                "at": "15:15",
+                "text": "15:15 He went and joined himself to one of the citizens of that country, and he sent him into his fields to feed pigs."
+              },
+              {
+                "at": "15:16",
+                "text": "15:16 He wanted to fill his belly with the husks that the pigs ate, but no one gave him any."
+              }
+            ],
+            "summary": {
+              "id": "beat-leave",
+              "kind": "text",
+              "text": "A man has two sons. The younger asks for his share, goes to a far country and wastes it. In a famine he feeds pigs and longs to eat their husks.",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:11; 15:12; 15:13; 15:14; 15:15; 15:16"
+                }
+              ]
+            }
+          },
+          {
+            "id": "himself",
+            "name": "He comes to himself",
+            "range": "15:17 to 15:19",
+            "verses": [
+              {
+                "at": "15:17",
+                "text": "15:17 But when he came to himself he said, ‘How many hired servants of my father’s have bread enough to spare, and I’m dying with hunger!"
+              },
+              {
+                "at": "15:18",
+                "text": "15:18 I will get up and go to my father, and will tell him, “Father, I have sinned against heaven, and in your sight."
+              },
+              {
+                "at": "15:19",
+                "text": "15:19 I am no more worthy to be called your son. Make me as one of your hired servants.”’"
+              }
+            ],
+            "summary": {
+              "id": "beat-himself",
+              "kind": "text",
+              "text": "He comes to himself: his father's hired servants have bread to spare. He will go home and say, \"I am no more worthy to be called your son. Make me as one of your hired servants.\"",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:17; 15:18; 15:19"
+                }
+              ]
+            }
+          },
+          {
+            "id": "run",
+            "name": "The father runs",
+            "range": "15:20 to 15:24",
+            "verses": [
+              {
+                "at": "15:20",
+                "text": "15:20 “He arose, and came to his father. But while he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him."
+              },
+              {
+                "at": "15:21",
+                "text": "15:21 The son said to him, ‘Father, I have sinned against heaven, and in your sight. I am no longer worthy to be called your son.’"
+              },
+              {
+                "at": "15:22",
+                "text": "15:22 “But the father said to his servants, ‘Bring out the best robe, and put it on him. Put a ring on his hand, and shoes on his feet."
+              },
+              {
+                "at": "15:23",
+                "text": "15:23 Bring the fattened calf, kill it, and let us eat, and celebrate;"
+              },
+              {
+                "at": "15:24",
+                "text": "15:24 for this, my son, was dead, and is alive again. He was lost, and is found.’ They began to celebrate."
+              }
+            ],
+            "summary": {
+              "id": "beat-run",
+              "kind": "text",
+              "text": "While he is still far off, his father sees him, runs, and kisses him. Before the son finishes his speech the father calls for the best robe, a ring, shoes and the fattened calf: \"He was lost, and is found.\"",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:20; 15:21; 15:22; 15:23; 15:24"
+                }
+              ]
+            }
+          },
+          {
+            "id": "elder",
+            "name": "The elder brother",
+            "range": "15:25 to 15:32",
+            "verses": [
+              {
+                "at": "15:25",
+                "text": "15:25 “Now his elder son was in the field. As he came near to the house, he heard music and dancing."
+              },
+              {
+                "at": "15:26",
+                "text": "15:26 He called one of the servants to him, and asked what was going on."
+              },
+              {
+                "at": "15:27",
+                "text": "15:27 He said to him, ‘Your brother has come, and your father has killed the fattened calf, because he has received him back safe and healthy.’"
+              },
+              {
+                "at": "15:28",
+                "text": "15:28 But he was angry, and would not go in. Therefore his father came out, and begged him."
+              },
+              {
+                "at": "15:29",
+                "text": "15:29 But he answered his father, ‘Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with my friends."
+              },
+              {
+                "at": "15:30",
+                "text": "15:30 But when this your son came, who has devoured your living with prostitutes, you killed the fattened calf for him.’"
+              },
+              {
+                "at": "15:31",
+                "text": "15:31 “He said to him, ‘Son, you are always with me, and all that is mine is yours."
+              },
+              {
+                "at": "15:32",
+                "text": "15:32 But it was appropriate to celebrate and be glad, for this, your brother, was dead, and is alive again. He was lost, and is found.’”"
+              }
+            ],
+            "summary": {
+              "id": "beat-elder",
+              "kind": "text",
+              "text": "The elder son, back from the field, is angry and will not go in: he never disobeyed, yet never got a goat. The father pleads: \"Son, you are always with me ... this, your brother, was dead, and is alive again.\"",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:25; 15:28; 15:29; 15:31; 15:32"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "The younger son",
+            "role": "The one who was lost",
+            "claim": {
+              "id": "cast-younger",
+              "kind": "text",
+              "text": "Takes his share, wastes it, and comes home hoping to be a hired servant.",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:13; 15:19"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The father",
+            "role": "The one who runs",
+            "claim": {
+              "id": "cast-father",
+              "kind": "text",
+              "text": "Runs to meet the younger son and pleads with the elder.",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:20; 15:28"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The elder son",
+            "role": "The one who stayed",
+            "claim": {
+              "id": "cast-elder",
+              "kind": "text",
+              "text": "Has served for years and never disobeyed, and is angry at the feast.",
+              "cite": [
+                {
+                  "src": "web-luke15",
+                  "at": "15:28; 15:29"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "mirror",
+      "block": "Sorter",
+      "props": {
+        "heading": "Who mirrors whom?",
+        "prompt": "The parable answers the grumbling of 15:2. Sort each line to the brother it describes.",
+        "columns": [
+          "Younger son",
+          "Elder son"
+        ],
+        "items": [
+          {
+            "id": "far",
+            "text": "Went to a far country and wasted everything",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "mi-far",
+                "kind": "text",
+                "text": "He \"wasted his property with riotous living.\"",
+                "cite": [
+                  {
+                    "src": "web-luke15",
+                    "at": "15:13"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obey",
+            "text": "Never disobeyed a command",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "mi-obey",
+                "kind": "text",
+                "text": "\"These many years I have served you, and I never disobeyed a commandment of yours.\"",
+                "cite": [
+                  {
+                    "src": "web-luke15",
+                    "at": "15:29"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "outside",
+            "text": "Stands outside, refusing to join the feast",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "mi-outside",
+                "kind": "text",
+                "text": "He was angry, and would not go in.",
+                "cite": [
+                  {
+                    "src": "web-luke15",
+                    "at": "15:28"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "found",
+            "text": "\"Was lost, and is found\"",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "mi-found",
+                "kind": "text",
+                "text": "\"This, my son, was dead, and is alive again. He was lost, and is found.\"",
+                "cite": [
+                  {
+                    "src": "web-luke15",
+                    "at": "15:24"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "mi-note",
+          "kind": "reasoning",
+          "text": "The grumblers of 15:2 sound like the elder son, upset that the father welcomes the one who wandered; the story leaves open whether he goes in.",
+          "cite": [],
+          "basedOn": [
+            "beat-grumble",
+            "beat-elder"
+          ]
+        }
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-luke2",
+        "title": "BibleProject: Luke 10-24",
+        "length": "7:48",
+        "what": "An overview of the second half of Luke's gospel."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "pro-rb-beats",
+      "form": "order",
+      "prompt": "Put the five beats in order.",
+      "options": [
+        "The father runs",
+        "He comes to himself",
+        "The elder brother",
+        "Who Jesus eats with",
+        "The younger son leaves"
+      ],
+      "answer": [
+        3,
+        4,
+        1,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-grumble"
+        },
+        {
+          "see": "beat-leave"
+        },
+        {
+          "see": "beat-himself"
+        },
+        {
+          "see": "beat-run"
+        },
+        {
+          "see": "beat-elder"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "pro-rb-pigs",
+      "form": "choice",
+      "prompt": "What job does the younger son end up doing?",
+      "options": [
+        "Fishing",
+        "Feeding pigs",
+        "Gleaning barley",
+        "Carrying water"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-leave"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "leave"
+      }
+    },
+    {
+      "id": "pro-rb-gifts",
+      "form": "choice",
+      "prompt": "What does the father call for when his son returns?",
+      "options": [
+        "A whip and chains",
+        "A contract for a hired servant",
+        "The best robe, a ring, shoes and the fattened calf",
+        "A priest"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-run"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "run"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pro-q-why",
+      "form": "choice",
+      "prompt": "What complaint is Jesus answering with this parable?",
+      "options": [
+        "That he heals on the Sabbath",
+        "That he does not fast",
+        "That he claims to be king",
+        "That he welcomes sinners and eats with them"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "where-3"
+        }
+      ],
+      "spot": {
+        "block": "where"
+      }
+    },
+    {
+      "id": "pro-q-elder",
+      "form": "choice",
+      "prompt": "Why is the elder brother angry?",
+      "options": [
+        "His brother stole from him",
+        "He was never given a feast though he always obeyed",
+        "His father is leaving",
+        "He was not told about the famine"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-elder"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "elder"
+      }
+    },
+    {
+      "id": "pro-q-mirror",
+      "form": "choice",
+      "prompt": "Which brother sounds like the grumbling Pharisees and scribes?",
+      "options": [
+        "The younger",
+        "The elder",
+        "Neither",
+        "Both equally"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "mi-note"
+        }
+      ],
+      "spot": {
+        "block": "mirror"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the parable of the Prodigal Son, including the ending people often forget.",
+    "checklist": [
+      "I told the son leaving, coming to himself and the father running",
+      "I told the elder brother's anger and the father's plea"
+    ],
+    "keyPoints": [
+      "beat-leave",
+      "beat-himself",
+      "beat-run",
+      "beat-elder"
+    ]
+  },
+  "review": {
+    "use": [
+      "pro-rb-beats",
+      "pro-rb-pigs",
+      "pro-rb-gifts",
+      "pro-q-why",
+      "pro-q-elder",
+      "pro-q-mirror"
+    ],
+    "extra": [
+      {
+        "id": "pro-x-explain",
+        "form": "explain",
+        "prompt": "Tell the parable of the Prodigal Son from memory, from the grumbling to the elder brother.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-grumble"
+          },
+          {
+            "see": "beat-leave"
+          },
+          {
+            "see": "beat-himself"
+          },
+          {
+            "see": "beat-run"
+          },
+          {
+            "see": "beat-elder"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

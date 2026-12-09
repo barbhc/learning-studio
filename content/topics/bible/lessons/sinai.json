@@ -1,0 +1,1231 @@
+{
+  "schemaVersion": 1,
+  "id": "sinai",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Sinai and the Ten Commandments",
+  "summary": "Stand at the foot of Sinai as Israel hears the Ten Commandments and agrees to the covenant, then see why scholars compare it to an ancient treaty, and why the golden calf follows so quickly.",
+  "minutes": 30,
+  "goals": [
+    "Retell the seven beats from the arrival at Sinai to the golden calf",
+    "Name the Ten Commandments in outline",
+    "Explain how the Sinai covenant resembles an ancient treaty, and what that suggests"
+  ],
+  "sources": [
+    "web-sinai",
+    "web-exodus",
+    "yale-ot-8",
+    "bp-exodus2"
+  ],
+  "predict": [
+    {
+      "id": "p-first",
+      "prompt": "How does God begin, before the first commandment?",
+      "options": [
+        "\"Hear, O Israel\"",
+        "\"In the beginning\"",
+        "\"Thou shalt\"",
+        "\"I am Yahweh your God, who brought you out of the land of Egypt\""
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-first-r",
+          "kind": "text",
+          "text": "\"I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.\"",
+          "cite": [
+            {
+              "src": "web-sinai",
+              "at": "20:2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-calf",
+      "prompt": "Who makes the golden calf?",
+      "options": [
+        "Moses",
+        "Pharaoh's magicians",
+        "Miriam",
+        "Aaron"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-calf-r",
+          "kind": "text",
+          "text": "Aaron takes their gold rings and makes a molten calf.",
+          "cite": [
+            {
+              "src": "web-sinai",
+              "at": "32:2; 32:4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Hayes: \"the road from Egypt leads not to the other side of the Reed Sea, but on to Sinai.\" The rescue had a purpose: at Sinai Israel becomes God's people, bound by a covenant.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "to-sinai"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Unlike God's covenants with Noah and Abraham, this one sets terms: it asks for obedience.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "to-sinai"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-sinai",
+        "textLabel": "World English Bible, Exodus 19, 20 and 32, selected verses",
+        "beats": [
+          {
+            "id": "arrive",
+            "name": "Camp at the mountain",
+            "range": "19:1 to 19:2",
+            "verses": [
+              {
+                "at": "19:1",
+                "text": "19:1 In the third month after the children of Israel had gone out of the land of Egypt, on that same day they came into the wilderness of Sinai."
+              },
+              {
+                "at": "19:2",
+                "text": "19:2 When they had departed from Rephidim, and had come to the wilderness of Sinai, they encamped in the wilderness; and there Israel encamped before the mountain."
+              }
+            ],
+            "summary": {
+              "id": "beat-arrive",
+              "kind": "text",
+              "text": "In the third month after leaving Egypt, Israel reaches the wilderness of Sinai and camps before the mountain.",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "19:1; 19:2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "offer",
+            "name": "The offer: \"if you will indeed obey\"",
+            "range": "19:3 to 19:8",
+            "verses": [
+              {
+                "at": "19:3",
+                "text": "19:3 Moses went up to God, and Yahweh called to him out of the mountain, saying, “This is what you shall tell the house of Jacob, and tell the children of Israel:"
+              },
+              {
+                "at": "19:4",
+                "text": "19:4 ‘You have seen what I did to the Egyptians, and how I bore you on eagles’ wings, and brought you to myself."
+              },
+              {
+                "at": "19:5",
+                "text": "19:5 Now therefore, if you will indeed obey my voice, and keep my covenant, then you shall be my own possession from among all peoples; for all the earth is mine;"
+              },
+              {
+                "at": "19:6",
+                "text": "19:6 and you shall be to me a kingdom of priests, and a holy nation.’ These are the words which you shall speak to the children of Israel.”"
+              },
+              {
+                "at": "19:7",
+                "text": "19:7 Moses came and called for the elders of the people, and set before them all these words which Yahweh commanded him."
+              },
+              {
+                "at": "19:8",
+                "text": "19:8 All the people answered together, and said, “All that Yahweh has spoken we will do.” Moses reported the words of the people to Yahweh."
+              }
+            ],
+            "summary": {
+              "id": "beat-offer",
+              "kind": "text",
+              "text": "God reminds them how he bore them on eagles' wings. If they obey and keep his covenant, they will be his own possession, \"a kingdom of priests, and a holy nation\". The people answer, \"All that Yahweh has spoken we will do.\"",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "19:4; 19:5; 19:6; 19:8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fire",
+            "name": "Fire on the mountain",
+            "range": "19:16 to 19:20",
+            "verses": [
+              {
+                "at": "19:16",
+                "text": "19:16 On the third day, when it was morning, there were thunders and lightnings, and a thick cloud on the mountain, and the sound of an exceedingly loud trumpet; and all the people who were in the camp trembled."
+              },
+              {
+                "at": "19:17",
+                "text": "19:17 Moses led the people out of the camp to meet God; and they stood at the lower part of the mountain."
+              },
+              {
+                "at": "19:18",
+                "text": "19:18 All of Mount Sinai smoked, because Yahweh descended on it in fire; and its smoke ascended like the smoke of a furnace, and the whole mountain quaked greatly."
+              },
+              {
+                "at": "19:19",
+                "text": "19:19 When the sound of the trumpet grew louder and louder, Moses spoke, and God answered him by a voice."
+              },
+              {
+                "at": "19:20",
+                "text": "19:20 Yahweh came down on Mount Sinai, to the top of the mountain. Yahweh called Moses to the top of the mountain, and Moses went up."
+              }
+            ],
+            "summary": {
+              "id": "beat-fire",
+              "kind": "text",
+              "text": "On the third day: thunder, lightning, a thick cloud and a loud trumpet. Yahweh descends on Sinai in fire, the mountain quakes, and Moses goes up.",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "19:16; 19:18; 19:20"
+                }
+              ]
+            }
+          },
+          {
+            "id": "words",
+            "name": "The ten words",
+            "range": "20:1 to 20:17",
+            "verses": [
+              {
+                "at": "20:1",
+                "text": "20:1 God spoke all these words, saying,"
+              },
+              {
+                "at": "20:2",
+                "text": "20:2 “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage."
+              },
+              {
+                "at": "20:3",
+                "text": "20:3 “You shall have no other gods before me."
+              },
+              {
+                "at": "20:4",
+                "text": "20:4 “You shall not make for yourselves an idol, nor any image of anything that is in the heavens above, or that is in the earth beneath, or that is in the water under the earth:"
+              },
+              {
+                "at": "20:5",
+                "text": "20:5 you shall not bow yourself down to them, nor serve them, for I, Yahweh your God, am a jealous God, visiting the iniquity of the fathers on the children, on the third and on the fourth generation of those who hate me,"
+              },
+              {
+                "at": "20:6",
+                "text": "20:6 and showing loving kindness to thousands of those who love me and keep my commandments."
+              },
+              {
+                "at": "20:7",
+                "text": "20:7 “You shall not take the name of Yahweh your God in vain, for Yahweh will not hold him guiltless who takes his name in vain."
+              },
+              {
+                "at": "20:8",
+                "text": "20:8 “Remember the Sabbath day, to keep it holy."
+              },
+              {
+                "at": "20:9",
+                "text": "20:9 You shall labor six days, and do all your work,"
+              },
+              {
+                "at": "20:10",
+                "text": "20:10 but the seventh day is a Sabbath to Yahweh your God. You shall not do any work in it, you, nor your son, nor your daughter, your male servant, nor your female servant, nor your livestock, nor your stranger who is within your gates;"
+              },
+              {
+                "at": "20:11",
+                "text": "20:11 for in six days Yahweh made heaven and earth, the sea, and all that is in them, and rested the seventh day; therefore Yahweh blessed the Sabbath day, and made it holy."
+              },
+              {
+                "at": "20:12",
+                "text": "20:12 “Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you."
+              },
+              {
+                "at": "20:13",
+                "text": "20:13 “You shall not murder."
+              },
+              {
+                "at": "20:14",
+                "text": "20:14 “You shall not commit adultery."
+              },
+              {
+                "at": "20:15",
+                "text": "20:15 “You shall not steal."
+              },
+              {
+                "at": "20:16",
+                "text": "20:16 “You shall not give false testimony against your neighbor."
+              },
+              {
+                "at": "20:17",
+                "text": "20:17 “You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that is your neighbor’s.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-words",
+              "kind": "text",
+              "text": "God speaks: \"I am Yahweh your God, who brought you out of the land of Egypt\", then the commandments, from no other gods to no coveting.",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "20:2; 20:3; 20:17"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fear",
+            "name": "\"Speak with us yourself\"",
+            "range": "20:18 to 20:21",
+            "verses": [
+              {
+                "at": "20:18",
+                "text": "20:18 All the people perceived the thunderings, the lightnings, the sound of the trumpet, and the mountain smoking. When the people saw it, they trembled, and stayed at a distance."
+              },
+              {
+                "at": "20:19",
+                "text": "20:19 They said to Moses, “Speak with us yourself, and we will listen; but don’t let God speak with us, lest we die.”"
+              },
+              {
+                "at": "20:20",
+                "text": "20:20 Moses said to the people, “Don’t be afraid, for God has come to test you, and that his fear may be before you, that you won’t sin.”"
+              },
+              {
+                "at": "20:21",
+                "text": "20:21 The people stayed at a distance, and Moses came near to the thick darkness where God was."
+              }
+            ],
+            "summary": {
+              "id": "beat-fear",
+              "kind": "text",
+              "text": "The people tremble and stand at a distance and ask Moses to speak to them instead of God; Moses goes near the thick darkness where God is.",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "20:18; 20:19; 20:21"
+                }
+              ]
+            }
+          },
+          {
+            "id": "calf",
+            "name": "The golden calf",
+            "range": "32:1 to 32:8",
+            "verses": [
+              {
+                "at": "32:1",
+                "text": "32:1 When the people saw that Moses delayed to come down from the mountain, the people gathered themselves together to Aaron, and said to him, “Come, make us gods, which shall go before us; for as for this Moses, the man who brought us up out of the land of Egypt, we don’t know what has become of him.”"
+              },
+              {
+                "at": "32:2",
+                "text": "32:2 Aaron said to them, “Take off the golden rings, which are in the ears of your wives, of your sons, and of your daughters, and bring them to me.”"
+              },
+              {
+                "at": "32:3",
+                "text": "32:3 All the people took off the golden rings which were in their ears, and brought them to Aaron."
+              },
+              {
+                "at": "32:4",
+                "text": "32:4 He received what they handed him, fashioned it with an engraving tool, and made it a molten calf. Then they said, “These are your gods, Israel, which brought you up out of the land of Egypt.”"
+              },
+              {
+                "at": "32:5",
+                "text": "32:5 When Aaron saw this, he built an altar before it; and Aaron made a proclamation, and said, “Tomorrow shall be a feast to Yahweh.”"
+              },
+              {
+                "at": "32:6",
+                "text": "32:6 They rose up early on the next day, and offered burnt offerings, and brought peace offerings; and the people sat down to eat and to drink, and rose up to play."
+              },
+              {
+                "at": "32:7",
+                "text": "32:7 Yahweh spoke to Moses, “Go, get down; for your people, who you brought up out of the land of Egypt, have corrupted themselves!"
+              },
+              {
+                "at": "32:8",
+                "text": "32:8 They have turned away quickly out of the way which I commanded them. They have made themselves a molten calf, and have worshiped it, and have sacrificed to it, and said, ‘These are your gods, Israel, which brought you up out of the land of Egypt.’”"
+              }
+            ],
+            "summary": {
+              "id": "beat-calf",
+              "kind": "text",
+              "text": "Moses is slow to come down. The people ask Aaron for gods; he makes a molten calf from their gold, and they say, \"These are your gods, Israel.\"",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "32:1; 32:4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "broken",
+            "name": "Broken tablets, and a plea",
+            "range": "32:15 to 32:32",
+            "verses": [
+              {
+                "at": "32:15",
+                "text": "32:15 Moses turned, and went down from the mountain, with the two tablets of the testimony in his hand; tablets that were written on both their sides; on the one side and on the other they were written."
+              },
+              {
+                "at": "32:16",
+                "text": "32:16 The tablets were the work of God, and the writing was the writing of God, engraved on the tablets."
+              },
+              {
+                "at": "32:19",
+                "text": "32:19 As soon as he came near to the camp, he saw the calf and the dancing. Then Moses’ anger grew hot, and he threw the tablets out of his hands, and broke them beneath the mountain."
+              },
+              {
+                "at": "32:20",
+                "text": "32:20 He took the calf which they had made, and burned it with fire, ground it to powder, and scattered it on the water, and made the children of Israel drink it."
+              },
+              {
+                "at": "32:30",
+                "text": "32:30 On the next day, Moses said to the people, “You have sinned a great sin. Now I will go up to Yahweh. Perhaps I shall make atonement for your sin.”"
+              },
+              {
+                "at": "32:31",
+                "text": "32:31 Moses returned to Yahweh, and said, “Oh, this people have sinned a great sin, and have made themselves gods of gold."
+              },
+              {
+                "at": "32:32",
+                "text": "32:32 Yet now, if you will, forgive their sin—and if not, please blot me out of your book which you have written.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-broken",
+              "kind": "text",
+              "text": "Moses sees the calf and the dancing and breaks the tablets written by God. Then he goes back up to plead: forgive their sin, \"and if not, please blot me out of your book\".",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "32:16; 32:19; 32:32"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Moses",
+            "role": "The go-between",
+            "claim": {
+              "id": "cast-moses",
+              "kind": "text",
+              "text": "Carries God's words down to the elders and the people's answer back up.",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "19:7; 19:8"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The people of Israel",
+            "role": "The other party",
+            "claim": {
+              "id": "cast-people",
+              "kind": "text",
+              "text": "They promise, \"All that Yahweh has spoken we will do\", but soon ask for other gods.",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "19:8; 32:1"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Aaron",
+            "role": "The one left in charge",
+            "claim": {
+              "id": "cast-aaron",
+              "kind": "text",
+              "text": "Makes the calf, builds an altar before it, and calls a feast to Yahweh.",
+              "cite": [
+                {
+                  "src": "web-sinai",
+                  "at": "32:4; 32:5"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ten",
+      "block": "Claims",
+      "props": {
+        "heading": "The ten words, in outline",
+        "claims": [
+          {
+            "id": "ten-1",
+            "kind": "text",
+            "text": "No other gods before me; no idols, nor bowing down to them.",
+            "cite": [
+              {
+                "src": "web-sinai",
+                "at": "20:3; 20:4; 20:5"
+              }
+            ]
+          },
+          {
+            "id": "ten-2",
+            "kind": "text",
+            "text": "Do not take Yahweh's name in vain.",
+            "cite": [
+              {
+                "src": "web-sinai",
+                "at": "20:7"
+              }
+            ]
+          },
+          {
+            "id": "ten-3",
+            "kind": "text",
+            "text": "Remember the Sabbath: six days of work, a seventh day of rest, for servants, strangers and animals too.",
+            "cite": [
+              {
+                "src": "web-sinai",
+                "at": "20:8; 20:9; 20:10"
+              }
+            ]
+          },
+          {
+            "id": "ten-4",
+            "kind": "text",
+            "text": "Honour your father and your mother.",
+            "cite": [
+              {
+                "src": "web-sinai",
+                "at": "20:12"
+              }
+            ]
+          },
+          {
+            "id": "ten-5",
+            "kind": "text",
+            "text": "Do not murder, commit adultery, steal, or give false testimony against your neighbour.",
+            "cite": [
+              {
+                "src": "web-sinai",
+                "at": "20:13; 20:14; 20:15; 20:16"
+              }
+            ]
+          },
+          {
+            "id": "ten-6",
+            "kind": "text",
+            "text": "Do not covet anything that is your neighbour's.",
+            "cite": [
+              {
+                "src": "web-sinai",
+                "at": "20:17"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "treaty",
+      "block": "Compare",
+      "props": {
+        "heading": "A covenant shaped like a treaty",
+        "a": {
+          "label": "Exodus 19:4",
+          "quote": {
+            "text": "‘You have seen what I did to the Egyptians, and how I bore you on eagles’ wings, and brought you to myself.",
+            "src": "web-sinai",
+            "at": "19:4"
+          }
+        },
+        "b": {
+          "label": "Exodus 19:5",
+          "quote": {
+            "text": "Now therefore, if you will indeed obey my voice, and keep my covenant, then you shall be my own possession from among all peoples; for all the earth is mine;",
+            "src": "web-sinai",
+            "at": "19:5"
+          }
+        },
+        "claims": [
+          {
+            "id": "tr-1",
+            "kind": "context",
+            "text": "Jon Levenson compares the covenant to Hittite treaties between a great king and a vassal (1500 to 1200 BCE), which have six parts: preamble, history, terms, safe-keeping, witnesses, and blessings and curses.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "treaty"
+              }
+            ]
+          },
+          {
+            "id": "tr-2",
+            "kind": "context",
+            "text": "In Exodus 19, \"how I bore you on eagles' wings\" is the history, \"if you will indeed obey\" is the terms, and \"a kingdom of priests\" is the reward. The people then agree.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "treaty-in-text"
+              }
+            ]
+          },
+          {
+            "id": "tr-3",
+            "kind": "context",
+            "text": "\"I am Yahweh who brought you out\" is the preamble and history in one line; the terms follow in Exodus 20 to 23, and heaven and earth are called as witnesses.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "treaty-in-text"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "climax",
+      "block": "Debate",
+      "props": {
+        "heading": "What is the high point of Exodus?",
+        "a": {
+          "label": "Exodus 14:22 (from lesson 6)",
+          "quote": {
+            "text": "The children of Israel went into the middle of the sea on the dry ground, and the waters were a wall to them on their right hand, and on their left.",
+            "src": "web-exodus",
+            "at": "14:22"
+          }
+        },
+        "b": {
+          "label": "Exodus 19:8",
+          "quote": {
+            "text": "All the people answered together, and said, “All that Yahweh has spoken we will do.” Moses reported the words of the people to Yahweh.",
+            "src": "web-sinai",
+            "at": "19:8"
+          }
+        },
+        "question": "Which is the high point of the Exodus story: the escape through the sea, or the covenant at Sinai?",
+        "options": [
+          "The escape through the sea",
+          "The covenant at Sinai",
+          "Both equally",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "cl-sea",
+            "kind": "debated",
+            "text": "The deliverance from Egypt is the high point of the story.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "levenson-bias"
+              }
+            ],
+            "side": "Many scholars, as Levenson describes them"
+          },
+          {
+            "id": "cl-sinai",
+            "kind": "debated",
+            "text": "The natural climax is the covenant at Sinai and the giving of the Torah. Scholars play it down because of old biases against law and Temple, from Paul's view of the law and a Protestant distaste for priestly ritual.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "levenson-bias"
+              }
+            ],
+            "side": "Jon Levenson"
+          },
+          {
+            "id": "cl-hayes",
+            "kind": "context",
+            "text": "Hayes agrees the rescue \"is a redemption for a purpose\" that only becomes clear at Sinai.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "to-sinai"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "parts",
+      "block": "Sorter",
+      "props": {
+        "heading": "Find the treaty parts",
+        "prompt": "Sort each line into the part of a treaty it plays.",
+        "columns": [
+          "Who the king is and what he did",
+          "The terms",
+          "The reward, and the people agreeing"
+        ],
+        "items": [
+          {
+            "id": "eagles",
+            "text": "\"how I bore you on eagles' wings\"",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "pa-eagles",
+                "kind": "text",
+                "text": "\"You have seen what I did to the Egyptians, and how I bore you on eagles' wings.\"",
+                "cite": [
+                  {
+                    "src": "web-sinai",
+                    "at": "19:4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "iam",
+            "text": "\"I am Yahweh your God, who brought you out of the land of Egypt\"",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "pa-iam",
+                "kind": "context",
+                "text": "Preamble and history in one line.",
+                "cite": [
+                  {
+                    "src": "yale-ot-8",
+                    "at": "treaty-in-text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "obey",
+            "text": "\"if you will indeed obey my voice, and keep my covenant\"",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "pa-obey",
+                "kind": "context",
+                "text": "The general condition, filled out in the laws of Exodus 20 to 23.",
+                "cite": [
+                  {
+                    "src": "yale-ot-8",
+                    "at": "treaty-in-text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "nogods",
+            "text": "\"You shall have no other gods before me\"",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "pa-nogods",
+                "kind": "context",
+                "text": "A vassal owes exclusive service to one lord: \"The assertion is not that there is no other god, but that Israel will have no other god before Yahweh.\"",
+                "cite": [
+                  {
+                    "src": "yale-ot-8",
+                    "at": "treaty-meaning"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "priests",
+            "text": "\"a kingdom of priests, and a holy nation\"",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "pa-priests",
+                "kind": "text",
+                "text": "\"You shall be to me a kingdom of priests, and a holy nation.\"",
+                "cite": [
+                  {
+                    "src": "web-sinai",
+                    "at": "19:6"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "we-will",
+            "text": "\"All that Yahweh has spoken we will do\"",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "pa-we",
+                "kind": "text",
+                "text": "All the people answered together.",
+                "cite": [
+                  {
+                    "src": "web-sinai",
+                    "at": "19:8"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "pa-note",
+          "kind": "context",
+          "text": "For Levenson the treaty shape matters: Israel's duties rest on what God has done, they bind every generation, and fellow vassals of one lord must treat each other well, which grounds a social ethic.",
+          "cite": [
+            {
+              "src": "yale-ot-8",
+              "at": "treaty-meaning"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "calfwhy",
+      "block": "Claims",
+      "props": {
+        "heading": "Glory, then shame",
+        "claims": [
+          {
+            "id": "cf-1",
+            "kind": "context",
+            "text": "Hayes: \"The moment of Israel's greatest glory is to be the moment of her greatest shame.\"",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "calf"
+              }
+            ]
+          },
+          {
+            "id": "cf-2",
+            "kind": "text",
+            "text": "The people's words over the calf repeat God's own opening line, now given to an idol: \"These are your gods, Israel, which brought you up out of the land of Egypt.\"",
+            "cite": [
+              {
+                "src": "web-sinai",
+                "at": "20:2; 32:4"
+              }
+            ]
+          },
+          {
+            "id": "cf-3",
+            "kind": "context",
+            "text": "God threatens to destroy the nation and start again with Moses; the breach is repaired through Moses' prayer.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "calf"
+              }
+            ]
+          },
+          {
+            "id": "cf-4",
+            "kind": "context",
+            "text": "The same pattern runs through Numbers: rebellion, God's anger, Moses pleading. None of the adults who left Egypt, except Joshua and Caleb, will enter the land.",
+            "cite": [
+              {
+                "src": "yale-ot-8",
+                "at": "wilderness"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-exodus2",
+        "title": "BibleProject: Exodus 19-40",
+        "length": "6:27",
+        "what": "An overview of the second half of Exodus: the covenant, the golden calf and the tabernacle."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "sin-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven beats in order.",
+      "options": [
+        "The golden calf",
+        "Fire on the mountain",
+        "The ten words",
+        "Camp at the mountain",
+        "Broken tablets, and a plea",
+        "\"Speak with us yourself\"",
+        "The offer: \"if you will indeed obey\""
+      ],
+      "answer": [
+        3,
+        6,
+        1,
+        2,
+        5,
+        0,
+        4
+      ],
+      "reason": [
+        {
+          "see": "beat-arrive"
+        },
+        {
+          "see": "beat-offer"
+        },
+        {
+          "see": "beat-fire"
+        },
+        {
+          "see": "beat-words"
+        },
+        {
+          "see": "beat-fear"
+        },
+        {
+          "see": "beat-calf"
+        },
+        {
+          "see": "beat-broken"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "sin-rb-month",
+      "form": "choice",
+      "prompt": "When does Israel reach Sinai?",
+      "options": [
+        "Forty days after leaving Egypt",
+        "After forty years",
+        "On the night of Passover",
+        "In the third month after leaving Egypt"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "id": "rb-month-r",
+          "kind": "text",
+          "text": "\"In the third month after the children of Israel had gone out of the land of Egypt.\"",
+          "cite": [
+            {
+              "src": "web-sinai",
+              "at": "19:1"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "arrive"
+      }
+    },
+    {
+      "id": "sin-rb-sabbath",
+      "form": "choice",
+      "prompt": "What reason does the commandment give for keeping the Sabbath?",
+      "options": [
+        "Egypt kept it",
+        "In six days Yahweh made heaven and earth and rested the seventh day",
+        "It is the day of Passover",
+        "Moses rested on it"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-sabbath-r",
+          "kind": "text",
+          "text": "\"For in six days Yahweh made heaven and earth ... and rested the seventh day.\"",
+          "cite": [
+            {
+              "src": "web-sinai",
+              "at": "20:11"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "ten"
+      }
+    },
+    {
+      "id": "sin-rb-ask",
+      "form": "choice",
+      "prompt": "Afraid of the thunder and the trumpet, what do the people ask?",
+      "options": [
+        "To go back to Egypt",
+        "That Moses speak to them, not God",
+        "That Aaron lead them",
+        "To climb the mountain"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-ask-r",
+          "kind": "text",
+          "text": "\"Speak with us yourself, and we will listen; but don't let God speak with us, lest we die.\"",
+          "cite": [
+            {
+              "src": "web-sinai",
+              "at": "20:19"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "fear"
+      }
+    },
+    {
+      "id": "sin-rb-blot",
+      "form": "choice",
+      "prompt": "What does Moses offer when he pleads for the people?",
+      "options": [
+        "To lead them back to Egypt",
+        "To be blotted out of God's book if God will not forgive them",
+        "To build a new altar",
+        "To make new tablets"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-blot-r",
+          "kind": "text",
+          "text": "\"Forgive their sin—and if not, please blot me out of your book.\"",
+          "cite": [
+            {
+              "src": "web-sinai",
+              "at": "32:32"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "broken"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sin-q-diff",
+      "form": "choice",
+      "prompt": "How does the Sinai covenant differ from the covenants with Noah and Abraham?",
+      "options": [
+        "It has no promises at all",
+        "It sets terms that require obedience",
+        "It is made with one man only",
+        "It is made after the flood"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "where-2"
+        }
+      ],
+      "spot": {
+        "block": "where"
+      }
+    },
+    {
+      "id": "sin-q-treaty",
+      "form": "choice",
+      "prompt": "What kind of ancient document does Levenson compare the covenant to?",
+      "options": [
+        "A marriage contract",
+        "A royal birth record",
+        "A trade agreement between equals",
+        "A treaty between a great king and a vassal"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "tr-1"
+        }
+      ],
+      "spot": {
+        "block": "treaty"
+      }
+    },
+    {
+      "id": "sin-q-nogods",
+      "form": "choice",
+      "prompt": "Read as a treaty term, what does \"no other gods before me\" ask of Israel?",
+      "options": [
+        "To believe no other god exists",
+        "To destroy other temples",
+        "To stop all sacrifices",
+        "To serve Yahweh alone, as a vassal serves one lord"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "pa-nogods"
+        }
+      ],
+      "spot": {
+        "block": "parts",
+        "item": "nogods"
+      }
+    },
+    {
+      "id": "sin-q-calf",
+      "form": "choice",
+      "prompt": "What do the people say over the golden calf?",
+      "options": [
+        "\"This is Baal\"",
+        "\"Let us return to Egypt\"",
+        "\"These are your gods, Israel, which brought you up out of the land of Egypt\"",
+        "\"Moses is dead\""
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "cf-2"
+        }
+      ],
+      "spot": {
+        "block": "calfwhy"
+      }
+    },
+    {
+      "id": "sin-q-levenson",
+      "form": "choice",
+      "prompt": "Why does Levenson think scholars treat the sea, not Sinai, as the high point?",
+      "options": [
+        "Sinai is not in the oldest sources",
+        "Old biases against law and Temple",
+        "The sea story is longer",
+        "Sinai cannot be located"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "cl-sinai"
+        }
+      ],
+      "spot": {
+        "block": "climax"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend what happened at Sinai, and why scholars compare it to a treaty.",
+    "checklist": [
+      "I told the arrival, the offer and the people's answer, the commandments and the golden calf",
+      "I gave one way the covenant is like a treaty between a great king and a vassal"
+    ],
+    "keyPoints": [
+      "beat-offer",
+      "beat-words",
+      "beat-calf",
+      "beat-broken",
+      "tr-1",
+      "tr-2"
+    ]
+  },
+  "review": {
+    "use": [
+      "sin-rb-beats",
+      "sin-rb-month",
+      "sin-rb-sabbath",
+      "sin-rb-ask",
+      "sin-rb-blot",
+      "sin-q-diff",
+      "sin-q-treaty",
+      "sin-q-nogods",
+      "sin-q-calf",
+      "sin-q-levenson"
+    ],
+    "extra": [
+      {
+        "id": "sin-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Sinai from memory, from the camp at the mountain to the broken tablets.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-arrive"
+          },
+          {
+            "see": "beat-offer"
+          },
+          {
+            "see": "beat-fire"
+          },
+          {
+            "see": "beat-words"
+          },
+          {
+            "see": "beat-fear"
+          },
+          {
+            "see": "beat-calf"
+          },
+          {
+            "see": "beat-broken"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

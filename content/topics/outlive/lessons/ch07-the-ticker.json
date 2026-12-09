@@ -1,0 +1,1186 @@
+{
+  "schemaVersion": 1,
+  "id": "ch07-the-ticker",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 7: The Ticker",
+  "summary": "How plaque forms, why apoB and Lp(a) matter more than “good” and “bad” cholesterol, and why the clock starts decades earlier than guidelines assume.",
+  "minutes": 30,
+  "goals": [
+    "Explain why apoB particle count, not cholesterol, drives risk.",
+    "Name the three prerequisites for heart disease.",
+    "Say why Attia treats early and aims low."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "aha-2026"
+  ],
+  "chapter": {
+    "n": 7,
+    "title": "The Ticker"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Particles, not cholesterol",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch the trucks-versus-scooters picture of apoB.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 7, part 4"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Lp(a)",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch the inherited risk that standard tests miss.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 7, part 6"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Time",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch why a ten-year horizon is too short.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 7, part 8"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "ApoB",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "The protein on every particle that can cause atherosclerosis, one per particle, so it counts them.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 7, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Lp(a)",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "An LDL particle with an extra protein, apolipoprotein(a); levels are mostly inherited.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 7, part 6"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Calcium score",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "A CT scan's count of calcified plaque in the heart's arteries; it misses soft plaque.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 7, part 1; Chapter 7, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: do you know your own apoB and Lp(a)?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "What share of major cardiac events in men happen before age sixty-five?",
+      "options": [
+        "About a tenth",
+        "About half",
+        "Almost all"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "About half; for women, about a third.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 7, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Which drives plaque: the cholesterol in your particles, or the number of particles?",
+      "options": [
+        "The cholesterol",
+        "The number of particles",
+        "Neither, only inflammation"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "The number: a ton of cholesterol on 500 scooters does more damage than on four trucks.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 7, part 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How much does exercise lower Lp(a)?",
+      "options": [
+        "A lot",
+        "Somewhat",
+        "Not at all"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Not at all: it doesn't respond to diet or exercise.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 7, part 6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 7 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "Attia expects to die of heart disease: two uncles died of heart attacks in their forties.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 7, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Heart disease is the most preventable Horseman, yet it kills the most, because Medicine 2.0 counts the wrong thing and waits too long; risk is lifelong exposure to apoB particles, so lower apoB early and far, and test once for Lp(a).",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 7, part 1; Chapter 7, part 8"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "The deadliest Horseman, and the most preventable",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Heart disease and stroke (ASCVD) are the leading cause of death worldwide, about 2,300 deaths a day in the US.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "The most common first sign of heart disease is sudden death; first heart attacks are still fatal about a third of the time.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "American women are up to ten times more likely to die of atherosclerotic disease than of breast cancer.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "At thirty-six and very fit, his calcium score of 6 meant arteries like a fifty-five-year-old's; he was told to do nothing.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1e",
+                "kind": "text",
+                "text": "It is more preventable than cancer or Alzheimer's; the problem is guidelines that look too few years ahead.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Count particles, not cholesterol",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "“Good” and “bad” cholesterol are meaningless labels; cholesterol is essential for membranes, hormones and bile.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Cholesterol travels in lipoproteins, like cargo submarines: HDL wrapped in apoA, LDL in apoB.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Every particle that drives atherosclerosis carries one apoB, so apoB counts them.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Risk tracks the number of apoB particles over time, not the cholesterol they carry.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Two myths",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Cholesterol in food barely matters: most of it is excreted, and our own cells make most of what circulates.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Eating lots of saturated fat can still raise the harmful particles.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Heart disease is not just for old people: half of major cardiac events in men, a third in women, happen before sixty-five.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "The process can start in the teens, and the critical factor is time.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "How plaque builds",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "ApoB particles cross the artery's inner lining, the endothelium, and get stuck in the wall.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Stuck LDL gets oxidized, immune cells swallow it and become foam cells, and a fatty streak forms.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Smoking and high blood pressure damage the lining and make particles stick more.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Up to a third of sixteen- to twenty-year-olds in autopsy studies already had coronary lesions.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4e",
+                "kind": "text",
+                "text": "A calcium scan misses soft plaque; the soft, unstable plaques can rupture and cause a heart attack or stroke.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4f",
+                "kind": "text",
+                "text": "Raising HDL-C with drugs has not reduced risk; what HDL does matters but can't be measured.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Three prerequisites",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Heart disease needs three things, each necessary but not enough alone: high apoB, oxidized LDL, and inflammation.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Each standard-deviation rise in apoB raised heart attack risk by 38 percent in a 2021 analysis; the test costs $20 to $30.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "His own LDL-C of 110 to 120 was something no doctor would treat, and nobody tested his apoB.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Lower apoB as much as possible, as early as possible.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Lp(a), the hidden inherited risk",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Lp(a) is an LDL particle with an extra protein attached; it lodges in arteries and promotes clotting.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "It is the most common inherited heart risk: largely genetic, high enough to matter in 20 to 30 percent of Americans.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "A fit vegetarian friend with great standard lipids had a calcium score of 125 from high Lp(a).",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "Diet and exercise don't change it; he tests every patient once and lowers apoB hard if it is high.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6e",
+                "kind": "text",
+                "text": "Drugs that nearly eliminate Lp(a) were in trials; whether they prevent heart attacks wasn't known yet.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 6"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m7",
+            "name": "Lower apoB, early and far",
+            "claims": [
+              {
+                "id": "s7a",
+                "kind": "text",
+                "text": "He looks first at apoB and Lp(a), and thinks apoB can't go too low if there are no side effects.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s7b",
+                "kind": "text",
+                "text": "Atherosclerosis probably wouldn't happen at LDL-C of 10 to 20 mg/dL, the level the body needs.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s7c",
+                "kind": "text",
+                "text": "He ignores HDL-C: genetic studies found low HDL-C doesn't cause heart attacks.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s7d",
+                "kind": "text",
+                "text": "Smoking cessation and blood pressure control are non-negotiable; swapping saturated fat for olive oil, nuts and avocado helps many.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s7e",
+                "kind": "text",
+                "text": "Most people also need drugs, often two kinds; he starts with a statin and aims for apoB of 20 to 30 mg/dL.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 7; Chapter 7, part 8"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m8",
+            "name": "Time is the blind spot",
+            "claims": [
+              {
+                "id": "s8a",
+                "kind": "text",
+                "text": "Guidelines weigh ten-year risk; over a lifetime, nobody is low risk.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 8"
+                  }
+                ]
+              },
+              {
+                "id": "s8b",
+                "kind": "text",
+                "text": "Treating 33 to 130 people for five years prevents one event; over thirty years, fewer than 7.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 8"
+                  }
+                ]
+              },
+              {
+                "id": "s8c",
+                "kind": "text",
+                "text": "Since risk is apoB exposure over time, the sooner you act, the better, as with smoking and lung cancer.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 8"
+                  }
+                ]
+              },
+              {
+                "id": "s8d",
+                "kind": "text",
+                "text": "His scans in 2016 and 2022 showed no progression in thirteen years.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 7, part 8"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "Globally, heart disease and stroke (or cerebrovascular disease), which I lump together under the single heading of atherosclerotic cardiovascular disease, or ASCVD, represent the leading cause of death, killing an estimated 2,300 people every day in the United States, according to the CDC—more than any other cause, including cancer. It’s not just men who are at risk: American women are up to ten times more likely to die from atherosclerotic disease than from breast cancer (not a typo: one in three versus one in thirty).",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 1"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "Cholesterol is essential to life. It is required to produce some of the most important structures in the body, including cell membranes; hormones such as testosterone, progesterone, estrogen, and cortisol; and bile acids, which are necessary for digesting food. All cells can synthesize their own cholesterol, but some 20 percent of our body’s (large) supply is found in the liver, which acts as a sort of cholesterol repository, shipping it out to cells that need it and receiving it back via the circulation. Because cholesterol belongs to the lipid family (that is, fats), it is not water soluble and thus cannot dissolve in our plasma like glucose or sodium and travel freely through our circulation. So it must be carted around in tiny spherical particles called lipoproteins—the final “L” in LDL and HDL—which act like little cargo submarines. As their name suggests, these lipoproteins are part lipid (inside) and part protein (outside); the protein is essentially the vessel that allows them to travel in our plasma while carrying their water-insoluble cargo of lipids, including cholesterol, triglycerides, and phospholipids, plus vitamins and other proteins that need to be distributed to our distant tissues. The reason they’re called high- and low-density lipoproteins (HDL and LDL, respectively) has to do with the amount of fat relative to protein that each one carries. LDLs carry more lipids, while HDLs carry more protein in relation to fat, and are therefore more dense. Also, these particles (and other lipoproteins) frequently exchange cargo with one another,",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 2"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "Each lipoprotein particle is enwrapped by one or more large molecules, called apolipoproteins, that provide structure, stability, and, most importantly solubility to the particle. HDL particles are wrapped in a type of molecule called apolipoprotein A (or apoA), while LDL is encased in apolipoprotein B (or apoB). This distinction may seem trivial, but it goes to the very root cause of atherosclerotic disease: every single lipoprotein that contributes to atherosclerosis—not only LDL but several others—carries this apoB protein signature.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 3"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "Eating lots of saturated fat can increase levels of atherosclerosis-causing lipoproteins in blood, but most of the actual cholesterol that we consume in our food ends up being excreted out our backsides. The vast majority of the cholesterol in our circulation is actually produced by our own cells.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 4"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "Fully half of all major adverse cardiovascular events in men (and a third of those in women), such as heart attack, stroke, or any procedure involving a stent or a graft, occur before the age of sixty-five. In men, one-quarter of all events occur before age fifty-four.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 5"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "the endothelium, a delicate but critical layer of tissue that lines all our arteries and veins, as well as certain other tissues, such as the kidneys. Composed of just a single layer of cells, the endothelium acts as a semipermeable barrier between the vessel lumen (i.e., the street, where the blood flows) and the arterial wall proper, controlling the passage of materials and nutrients and white blood cells into and out of the bloodstream. It also helps maintain our electrolyte and fluid balance; endothelial problems can lead to edema and swelling. Another very important job it does is to dilate and contract to allow increased or decreased blood flow, a process modulated by nitric oxide. Last, the endothelium regulates blood-clotting mechanisms,",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 6"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "some of these cholesterol-bearing lipoprotein particles will penetrate the barrier, into an area called the subendothelial space—or in our analogy, the front porch. Normally, this is fine, like guests stopping by for a visit. They enter, and then they leave. This is what HDL particles generally do: particles tagged with apoA (HDL) can cross the endothelial barrier easily in both directions, in and out. LDL particles and other particles with the apoB protein are far more prone to getting stuck inside. This is what actually makes HDL particles potentially “good” and LDL particles potentially “bad”—not the cholesterol, but the particles that carry it. The trouble starts when LDL particles stick in the arterial wall and subsequently become oxidized, meaning the cholesterol (and phospholipid) molecules they contain come into contact with a highly reactive molecule known as a reactive oxygen species, or ROS, the cause of oxidative stress. It’s the oxidation of the lipids on the LDL that kicks off the entire atherosclerotic cascade. Now that it is lodged in the subendothelial space and oxidized, rendering it somewhat toxic, the LDL/apoB particle stops behaving like a polite guest, refusing to leave—and inviting its friends, other LDLs, to join the party. Many of these also are retained and oxidized. It is not an accident that the two biggest risk factors for heart disease, smoking and high blood pressure, cause damage to the endothelium. Smoking damages it chemically, while high blood pressure does so mechanically, but the end result is endothelial harm that, in turn, leads to greater retention of LDL. As oxidized LDL accumulates, it causes still more damage to the endothelium. I’ve been saying LDL, but the key factor here is actually exposure to apoB-tagged particles, over time. The more of these particles that you have in your circulation, not only LDL but VLDL and some others, the greater the risk that some of them will penetrate the endothelium and get stuck.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 7"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "So to gauge the true extent of your risk, we have to know how many of these apoB particles are circulating in your bloodstream. That number is much more relevant than the total quantity of cholesterol that these particles are carrying. If you take a healthy coronary artery and expose it to high enough concentrations of apoB particles, over a long enough time, a certain amount of LDL (and VLDL) will get stuck in that subendothelial space and become oxidized, which then leads to it sticking together in clumps or aggregates. In response to this incursion, the endothelium dials up the biochemical equivalent of 911, summoning specialized immune cells called monocytes to the scene to confront the intruders. Monocytes are large white blood cells that enter the subendothelial space and transform into macrophages, larger and hungrier immune cells that are sometimes compared to Pac-Man. The macrophage, whose name means “big eater,” swallows up the aggregated or oxidized LDL, trying to remove it from the artery wall. But if it consumes too much cholesterol, then it blows up into a foam cell, a term that you may have heard—so named because…",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 8"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "If an HDL particle arrives at our crime scene, with the foam cells and fatty streaks, it can suck the cholesterol back out of the macrophages in a process called delipidation. It then slips back across the endothelial layer and into the bloodstream, to deliver the excess cholesterol back to the liver and other tissues (including fat cells and hormone-producing glands) for reuse. Its role in this process of “cholesterol efflux” is one reason why HDL is considered “good,” but it does more than that. Newer research suggests that HDL has multiple other atheroprotective functions that include helping maintain the integrity of the endothelium, lowering inflammation, and neutralizing or stopping the oxidation of LDL, like a kind of arterial antioxidant. The role of HDL is far less well understood than that of LDL. The cholesterol content in your LDL particles, your “bad” cholesterol number (technically expressed as LDL-C), is actually a decent if imperfect proxy for its biologic impact; lots of studies have shown a strong correlation between LDL-C and event risk.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 9"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "If you look at the coronary arteries with a CT scan at this very early stage, you will likely miss this if you’re looking only for calcium buildup. (You have a better chance of spotting this level of damage if using a more advanced type of CT scan, called a CT angiogram, which I much prefer to a garden-variety calcium scan because it can also identify the noncalcified or “soft” plaque that precedes calcification.)",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 10"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "According to an analysis published in JAMA Cardiology in 2021, each standard-deviation increase in apoB raises the risk of myocardial infarction by 38 percent in patients without a history of cardiac events or a diagnosis of cardiovascular disease (i.e., primary prevention). That’s a powerful correlation. Yet even now, the American Heart Association guidelines still favor LDL-C testing instead of apoB. I have all my patients tested for apoB regularly, and you should ask for the same test the next time you see your doctor.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 11"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "very deadly type of particle called Lp(a) (pronounced “el-pee-little-A”). This hot mess of a lipoprotein is formed when a garden-variety LDL particle is fused with another, rarer type of protein called apolipoprotein(a), or apo(a) for short (not to be confused with apolipoprotein A or apoA, the protein that marks HDL particles). The apo(a) wraps loosely around the LDL particle, with multiple looping amino acid segments called “kringles,” so named because their structure resembles the ring-shaped Danish pastry by that name. The kringles are what make Lp(a) so dangerous: as the LDL particle passes through the bloodstream, they scoop up bits of oxidized lipid molecules and carry them along. As my lipid guru Tom Dayspring points out, this isn’t entirely bad. There is some evidence that Lp(a) may act as a sort of cleansing agent, like a street-sweeping truck that gathers up unpleasant and potentially harmful lipid junk and delivers it to the liver. But because Lp(a) is a member of the apoB particle family, it also has the potential to penetrate the endothelium and get lodged in an artery wall; because of its structure, Lp(a) may be even more likely than a normal LDL particle to get stuck, with its extra cargo of lipids gone bad. Even worse, once in there, it acts partly as a thrombotic or proclotting factor, which helps to speed the formation of arterial plaques.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 12"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "This is why, if you have a history of premature heart attacks in your family, you should definitely ask for an Lp(a) test. Tags: health, personal, tip",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 13"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "Thus, the only real treatment for elevated Lp(a) right now is aggressive management of apoB overall. Though we can’t reduce Lp(a) directly, beyond what a PCSK9 inhibitor can do, we can lower the remaining apoB concentration sufficiently that we can reduce a patient’s overall risk.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 14"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h15",
+            "quote": {
+              "text": "blind spots of Medicine 2.0 when it comes to dealing with atherosclerotic disease: first, an overly simplistic view of lipids that fails to understand the importance of total lipoprotein burden (apoB) and how much one needs to reduce it in order to truly reduce risk; second, a general lack of knowledge about other bad actors such as Lp(a); and third, a failure to fully grasp the lengthy time course of atherosclerotic disease, and the implications this carries if we seek true prevention.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 15"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h16",
+            "quote": {
+              "text": "By how much does one need to lower it (or its proxy LDL-C) to achieve meaningful risk reduction? The various treatment guidelines specify target ranges for LDL-C, typically 100 mg/dL for patients at normal risk, or 70 mg/dL for high-risk individuals. In my view, this is still far too high. Simply put, I think you can’t lower apoB and LDL-C too much,",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 16"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h17",
+            "quote": {
+              "text": "Our first order of business is to reduce the burden of apoB particles, primarily LDLs but also VLDLs, which can be dangerous in their own right. And do so dramatically, not marginally or incrementally. We want it as low as possible, sooner rather than later. We must also pay attention to other markers of risk, notably those associated with metabolic health, such as insulin, visceral fat, and homocysteine, an amino acid that in high concentrations is strongly associated with increased risk of heart attack, stroke, and dementia. Tags: tip, health, personal",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 17"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h18",
+            "quote": {
+              "text": "I don’t pay much attention to HDL-C, because while having very low HDL-C is associated with higher risk, it does not appear to be causal. This is why drugs aimed at raising HDL-C have generally failed to reduce risk and events in clinical trials. The reasons why are suggested by two elegant Mendelian randomization studies that examined both sides of the HDL-C question: Does low HDL-C causally increase the risk of myocardial infarction? No. Does raising HDL-C causally lower the risk of myocardial infarction? No.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 18"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h19",
+            "quote": {
+              "text": "In my clinical experience, about a third to half of people who consume high amounts of saturated fats (which sometimes goes hand in hand with a ketogenic diet) will experience a dramatic increase in apoB particles, which we obviously don’t want. Monounsaturated fats, found in high quantities in extra virgin olive oil, macadamia nuts, and avocados (among other foods), do not have this effect, so I tend to push my patients to consume more of these, up to about 60 percent of total fat intake. The point is not necessarily to limit fat overall but to shift to fats that promote a better lipid profile.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 19"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h20",
+            "quote": {
+              "text": "Statins are far and away the most prescribed class of drugs for lipid management, but there are several other options that might be right for a given individual, and often we need to combine classes of drugs, so it’s not uncommon for a patient to take two lipid-lowering drugs that operate via distinct mechanisms. These are typically thought of as “cholesterol-lowering” medications, but I think we are better served to think about them in terms of increasing apoB clearance, enhancing the body’s ability to get apoBs out of circulation. That’s really our goal. Mostly this is done by amplifying the activity of LDL receptors (LDLR) in the liver, which absorb cholesterol from the bloodstream.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 20"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h21",
+            "quote": {
+              "text": "Brief Overview of Lipid-Lowering Medications While there are seven statins on the market, I tend to start with rosuvastatin (Crestor) and only pivot from that if there is some negative effect from the drug (e.g., a symptom or biomarker). My goal is aggressive: as rationalized by Peter Libby, I want to knock someone’s apoB concentration down to 20 or 30 mg/dL, about where it would be for a child. For people who can’t tolerate statins, I like to use a newer drug, called bempedoic acid (Nexletol), which manipulates a different pathway to accomplish much the same end: inhibiting cholesterol synthesis as a way to force the liver to increase LDLR and therefore LDL clearance. But where statins inhibit cholesterol synthesis throughout the body, and most notably in the muscles, bempedoic acid does so only in the liver. Therefore, it does not cause the side effects associated with statins, especially muscle soreness. The main issue with this drug is cost. Another drug called ezetimibe (Zetia) blocks absorption of cholesterol in the GI tract. That in turn depletes the amount of cholesterol in the liver, leading once again to increased LDLR expression and greater clearance of apoB particles, which is what we want. Ezetimibe pairs very well with statins because statins, which block cholesterol synthesis, tend to cause the body to reflexively increase cholesterol reabsorption in the gut—exactly the thing that ezetimibe so effectively prevents. LDL receptors can be upregulated by a class of drugs that we mentioned earlier, called PCSK9 inhibitors, which attack a protein called PCSK9 that degrades LDL receptors. This increases the receptors’ half-life, thus improving the liver’s ability to clear apoB. As a monotherapy they have about the same apoB- or LDL-C-lowering potency as high-dose statins, but their most common use is in addition to statins; the combination of statins plus PCSK9 inhibitors is the most powerful pharmacological tool that we have against apoB. Alas, statins do not reduce Lp(a), but PCSK9 inhibitors do in most patients, typically to the tune of about 30 percent. Triglycerides also contribute to the apoB particle burden, because they are largely transported in VLDLs. Our dietary interventions are aimed at reducing triglycerides, but in cases where nutritional changes are insufficient, and in cases where genetics render dietary interventions useless, fibrates are the drug of choice. Ethyl eicosapentaenoic acid (Vascepa), a drug derived from fish oil and consisting of four grams of pharmaceutical-grade eicosapentaenoic acid (EPA), also has FDA approval to reduce LDL in patients with elevated triglycerides.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 21"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h22",
+            "quote": {
+              "text": "When we say LDL or HDL, we are typically referring to a type of particle; when we say LDL-C or HDL-C, we are talking about a laboratory measurement of the concentration of cholesterol within those particles.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 22"
+            },
+            "beside": "m7"
+          },
+          {
+            "id": "h23",
+            "quote": {
+              "text": "saturated fat contributes directly to the synthesis of excess cholesterol. Second, and more importantly, excess saturated fat causes the liver to reduce expression of LDL receptors, thereby reducing the amount of LDL removed from circulation.",
+              "src": "highlights",
+              "at": "Chapter 7, highlight 23"
+            },
+            "beside": "m7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Drugs that nearly eliminate Lp(a) were being tested; whether they prevent heart attacks was not yet known.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 7, part 6"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "In a 2026 trial of 8,323 heart patients, the antisense drug pelacarsen lowered Lp(a) by an average of 78 percent.",
+                "cite": [
+                  {
+                    "src": "aha-2026",
+                    "at": "findings"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "But heart attacks, strokes and cardiac deaths were no fewer than on placebo; the lead author's verdict: it didn't work.",
+                "cite": [
+                  {
+                    "src": "aha-2026",
+                    "at": "findings"
+                  }
+                ]
+              },
+              {
+                "id": "fn1c",
+                "kind": "context",
+                "text": "Lp(a) is still a risk factor worth measuring once; other drugs that lower it in different ways are still in trials.",
+                "cite": [
+                  {
+                    "src": "aha-2026",
+                    "at": "advice"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m6"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch7c1",
+      "form": "choice",
+      "prompt": "What does apoB measure?",
+      "options": [
+        "The cholesterol in LDL",
+        "The number of particles that can cause plaque",
+        "Inflammation in the arteries"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch7c2",
+      "form": "choice",
+      "prompt": "Which is NOT one of Attia's three prerequisites for heart disease?",
+      "options": [
+        "High apoB",
+        "Oxidized LDL",
+        "Inflammation",
+        "Low HDL cholesterol"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s7c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch7c3",
+      "form": "choice",
+      "prompt": "What is true of Lp(a)?",
+      "options": [
+        "Exercise lowers it",
+        "It is mostly inherited",
+        "It only matters after seventy"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s6b"
+        },
+        {
+          "see": "s6d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch7c4",
+      "form": "choice",
+      "prompt": "Why does dietary cholesterol matter little?",
+      "options": [
+        "Most is excreted and our cells make most of ours",
+        "Eggs contain almost none",
+        "Statins block it"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch7rc1",
+      "form": "recall",
+      "prompt": "How does plaque build up in an artery wall?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4a"
+        },
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch7rc2",
+      "form": "recall",
+      "prompt": "Why does Attia think the ten-year horizon is too short?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s8a"
+        },
+        {
+          "see": "s8c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m8"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch7t1",
+      "form": "choice",
+      "prompt": "Your LDL-C is “normal” at 115 and nobody has tested your apoB. What would Attia suggest?",
+      "options": [
+        "Nothing, it's normal",
+        "Test apoB (and Lp(a) once)",
+        "Raise your HDL"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5b"
+        },
+        {
+          "see": "s7a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch7t2",
+      "form": "choice",
+      "prompt": "A thirty-five-year-old with high apoB is told her ten-year risk is low. What does the chapter say?",
+      "options": [
+        "Ten-year risk is the right measure",
+        "Over a lifetime her risk is high, and earlier treatment helps more",
+        "Wait until a calcium score is positive"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s8a"
+        },
+        {
+          "see": "s8b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m8"
+      }
+    },
+    {
+      "id": "ch7t3",
+      "form": "choice",
+      "prompt": "A 2026 trial of an Lp(a)-lowering drug reported. What did it find?",
+      "options": [
+        "Lp(a) fell sharply but events did not",
+        "Events halved",
+        "The drug didn't lower Lp(a)"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "fn1"
+        },
+        {
+          "see": "fn1b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia care about apoB rather than LDL cholesterol, and why start early?",
+    "checklist": [
+      "ApoB counts the particles that get stuck in artery walls",
+      "Risk builds with exposure over decades"
+    ],
+    "keyPoints": [
+      "s2d",
+      "s8c"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch7c1",
+      "ch7c2",
+      "ch7c3",
+      "ch7c4",
+      "ch7t1",
+      "ch7t2",
+      "ch7t3"
+    ],
+    "extra": []
+  }
+}

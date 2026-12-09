@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "id": "ch04-centenarians",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 4: Centenarians",
+  "summary": "What people who reach one hundred have in common, and how Attia turns it into a strategy you can follow on purpose.",
+  "minutes": 30,
+  "goals": [
+    "Say how centenarians differ from everyone else in when they get disease.",
+    "Explain why there is no single longevity gene.",
+    "State the strategy Attia draws from them."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 4,
+    "title": "Centenarians"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Habits",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch whether healthy habits explain the centenarians. They mostly don't.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 4, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Timing",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch when centenarians get the same diseases as everyone else.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 4, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Genes",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch which genes come up: APOE, CETP, APOC3, FOXO3.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 4, part 5; Chapter 4, part 6"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Compression of morbidity",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Shrinking the period of sickness and disability at the end of life.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 4, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Antagonistic pleiotropy",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "A gene that helps early in life but harms later, which natural selection lets survive.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 4, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: what would it take for you to get the centenarians' results on purpose?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Compared with everyone else, how much later do centenarians typically get cancer?",
+      "options": [
+        "About two years",
+        "About ten years",
+        "Nearly three decades"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "The general population reaches a one-in-five cancer rate by seventy-two; centenarians only at one hundred.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 4, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Are centenarians more health-conscious than other people?",
+      "options": [
+        "Yes, much more",
+        "About the same or less",
+        "Only about diet"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "In Barzilai's study they were no more health-conscious; many smoked, drank and were overweight.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 4, part 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How much of the variation in lifespan do genes explain overall?",
+      "options": [
+        "About 20 to 30 percent",
+        "About half",
+        "About 90 percent"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Twin studies put it at about 20 to 30 percent, though genes matter more at older ages.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 4, part 2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 4 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With a parade of long-lived people with “naughty” habits: whiskey, cigars, bacon, raw eggs.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 4, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Centenarians don't live clean lives; their genes delay every chronic disease by decades. We can't choose our genes, so we must aim on purpose for the same result: delay all chronic disease, not just one.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 4, part 3; Chapter 4, part 7"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "No secret habits",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Centenarians don't owe their long lives to healthy habits; many smoked, drank and skipped exercise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 1; Chapter 4, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Jeanne Calment smoked until 117 and died at 122, the only person verified to have lived past 120.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 1; Chapter 4, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "In Nir Barzilai's study of nearly five hundred Ashkenazi Jewish centenarians, many drank and smoked, and many were overweight.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "About 0.03 percent of Americans are centenarians, roughly one in 3,333.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Genes matter more with age",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Genes explain only 20 to 30 percent of the variation in lifespan, but they matter more the older you get.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Siblings of centenarians are far more likely to reach 100: sisters eight times, brothers seventeen times.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "His question: can we copy the centenarians' traits through our behavior, without their genes? He believes we can.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Decades of extra health",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Centenarians still get the Horsemen, but decades later than everyone else.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "One in five people has a cancer diagnosis by seventy-two; centenarians reach that rate only at one hundred.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "A quarter of people have cardiovascular disease by seventy-five; centenarians at ninety-two.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Their whole curve of lifespan and healthspan is shifted a decade or more to the right: “The Older You Get, the Healthier You Have Been”.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3e",
+                "kind": "text",
+                "text": "Their period of sickness at the end is shorter: compression of morbidity.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Many genetic paths",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "There is no single centenarian gene: genome studies found they have little in common.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Natural selection loses its force after we reproduce, so genes that harm us later in life are not weeded out.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "APOE e4 multiplies Alzheimer's risk two- to twelvefold; carriers of e2 were about 30 percent more likely to reach extreme old age.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Hundreds or thousands of genes may each add a little, so longevity is a game of inches.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "FOXO3: genes respond to behavior",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Your genome is fixed, but how your genes are expressed responds to what you do.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "FOXO3, linked to longevity across many populations, acts like the cell's maintenance department.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Mild nutrient deprivation and exercise activate FOXO3.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Older people on six months of exercise shifted toward a more youthful pattern of gene expression.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 6"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "The strategy: delay all chronic disease",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "The aim is to delay the onset of all chronic disease, not to extend its duration.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "Medicine 2.0 treats each disease in its own silo, though aging underlies them all.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "Work on two fronts at once: early prevention of each disease, and early prevention aimed at their common drivers.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "The centenarians' secret, in one word, is resilience.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 4, part 7"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "You may have heard of this gene, which is called APOE, because of its known effect on Alzheimer’s disease risk. It codes for a protein called APOE (apolipoprotein E) that is involved in cholesterol transport and processing, and it has three variants: e2, e3, and e4. Of these, e3 is the most common by far, but having one or two copies of the e4 variant seems to multiply one’s risk of developing Alzheimer’s disease by a factor of between two and twelve.",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 1"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "According to a large 2019 meta-analysis of seven separate longevity studies, with a total of nearly thirty thousand participants, people who carried at least one copy of APOE e2 (and no e4) were about 30 percent more likely to reach extreme old age (defined as ninety-seven for men, one hundred for women) than people with the standard e3/e3 combination. Meanwhile, those with two copies of e4, one from each parent, were 81 percent less likely to live that long, according to the analysis.",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 2"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "Researchers have identified two other cholesterol-related genes, known as CETP and APOC3, that are also correlated with extreme longevity",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 3"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "In 2008, Bradley Willcox of the University of Hawaii and colleagues reported that a genetic analysis of participants in a long-running study of health and longevity in Hawaiian men of Japanese ancestry had identified three SNPs (or variants) in FOXO3 that were strongly associated with healthy aging and longevity.",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 4"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "FOXO3 belongs to a family of “transcription factors,” which regulate how other genes are expressed—meaning whether they are activated or “silenced.” I think of it as rather like the cellular maintenance department. Its responsibilities are vast, encompassing a variety of cellular repair tasks, regulating metabolism, caring for stem cells,",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 5"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "When FOXO3 is activated, it in turn activates genes that generally keep our cells healthier. It seems to play an important role in preventing cells from becoming cancerous as well.",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 6"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "FOXO3 can be activated or suppressed by our own behaviors. For example, when we are slightly deprived of nutrients, or when we are exercising, FOXO3 tends to be more activated, which is what we want.",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 7"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "We must focus on delaying the onset rather than extending the duration of disease—and not just one disease but all chronic diseases. Our goal is to live longer without disease.",
+              "src": "highlights",
+              "at": "Chapter 4, highlight 8"
+            },
+            "beside": "m6"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch4c1",
+      "form": "choice",
+      "prompt": "What sets centenarians apart?",
+      "options": [
+        "They never get the Horsemen",
+        "They get them decades later",
+        "They exercise far more"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch4c2",
+      "form": "choice",
+      "prompt": "What does compression of morbidity mean?",
+      "options": [
+        "A shorter period of sickness at the end of life",
+        "Fewer doctor visits",
+        "Slower aging of the brain"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch4c3",
+      "form": "choice",
+      "prompt": "Which two things activate FOXO3?",
+      "options": [
+        "Sugar and sleep",
+        "Mild nutrient deprivation and exercise",
+        "Alcohol and stress"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch4c4",
+      "form": "choice",
+      "prompt": "Why haven't genes that cause disease late in life been weeded out?",
+      "options": [
+        "They are too rare",
+        "Natural selection loses force after we reproduce",
+        "They protect the brain"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch4rc1",
+      "form": "recall",
+      "prompt": "What strategy does Attia take from the centenarians?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s6c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch4rc2",
+      "form": "recall",
+      "prompt": "Why is there no single longevity gene?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4a"
+        },
+        {
+          "see": "s4d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch4t1",
+      "form": "choice",
+      "prompt": "A 104-year-old says her secret is a daily cigarette. What does the chapter suggest?",
+      "options": [
+        "Smoking may help some people",
+        "She probably lived long despite it, thanks to protective genes",
+        "Habits explain most of longevity"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1a"
+        },
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch4t2",
+      "form": "choice",
+      "prompt": "Your parents died in their seventies. What does the chapter say you can still do?",
+      "options": [
+        "Nothing; genes decide",
+        "Copy the centenarians' results through behavior, starting early",
+        "Wait for genetic tests"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2c"
+        },
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s6a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch4t3",
+      "form": "choice",
+      "prompt": "Why does Attia want to prevent all chronic diseases at once rather than one at a time?",
+      "options": [
+        "Aging and shared drivers underlie them all",
+        "It is cheaper",
+        "One disease is always enough to kill you"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s6b"
+        },
+        {
+          "see": "s6c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what do centenarians teach us, and what is the strategy that follows?",
+    "checklist": [
+      "They get the same diseases, but decades later",
+      "Behavior can partly copy what their genes give them",
+      "Delay the onset of all chronic disease, not its duration"
+    ],
+    "keyPoints": [
+      "s3a",
+      "s2c",
+      "s6a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch4c1",
+      "ch4c2",
+      "ch4c3",
+      "ch4c4",
+      "ch4t1",
+      "ch4t2",
+      "ch4t3"
+    ],
+    "extra": []
+  }
+}

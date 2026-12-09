@@ -1,0 +1,1097 @@
+{
+  "schemaVersion": 1,
+  "id": "ch06-crisis-of-abundance",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 6: The Crisis of Abundance",
+  "summary": "Why fatty liver, insulin resistance and type 2 diabetes are one metabolic problem, and why weight alone doesn't show it.",
+  "minutes": 30,
+  "goals": [
+    "Explain the bathtub picture of fat spillover.",
+    "Say why metabolic health matters more than weight.",
+    "Name the early signs Attia watches for, especially high insulin."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "rinella-2023"
+  ],
+  "chapter": {
+    "n": 6,
+    "title": "The Crisis of Abundance"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Thin is not the same as healthy",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch how he separates obesity from metabolic dysfunction.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 6, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Where fat goes",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch the bathtub analogy for where excess energy ends up.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 6, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Insulin",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch why he thinks high insulin is the first sign of trouble.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 6, part 6"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "NAFLD and NASH",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Fatty liver disease without heavy drinking, and its inflamed, scarring stage.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 6, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Insulin resistance",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Cells stop responding to insulin, so the pancreas has to make more and more of it.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 6, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: which of the five markers of metabolic syndrome do you actually know for yourself?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Roughly how many of the obese people in the US are metabolically healthy?",
+      "options": [
+        "Almost none",
+        "About one-third",
+        "About 90 percent"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "About one-third of people who are obese by BMI are metabolically healthy.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 6, part 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Where does insulin resistance likely start, according to Gerald Shulman?",
+      "options": [
+        "In muscle",
+        "In the brain",
+        "In the kidneys"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "In muscle, as fat droplets build up inside muscle cells.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 6, part 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Why can humans turn fructose into fat so readily?",
+      "options": [
+        "We lack the enzyme uricase",
+        "We eat more fruit than other animals",
+        "Our livers are smaller"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "We lost uricase, so fructose generates uric acid, which drives fat storage.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 6, part 5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 6 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With a patient whose liver looked like an alcoholic's, though he rarely, if ever, drank.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 6, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Fatty liver, insulin resistance and type 2 diabetes are stations on one line of metabolic dysfunction, which raises the risk of every other Horseman; it shows up long before diabetes, in thin people too, and high insulin is its first sign.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 6, part 2; Chapter 6, part 6"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Fatty liver without alcohol",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "A silent epidemic of fatty liver in people who barely drink is the tip of an iceberg of metabolic disease.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 1; Chapter 6, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "As a resident he saw a nondrinker's liver mottled with fat, like an alcoholic's; it happened again and again.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "More than one in four people worldwide have some degree of NAFLD, or its inflamed form, NASH.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "It has no symptoms; the first clue is usually the liver enzyme ALT, and “normal” lab ranges are not the same as healthy.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1e",
+                "kind": "text",
+                "text": "Both stages are reversible, mostly by losing weight; about 11 percent of NASH goes on to cirrhosis.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Metabolic dysfunction, not obesity",
+            "figure": {
+              "kind": "scale",
+              "title": "Metabolic syndrome is not the same as obesity",
+              "unit": "million Americans with metabolic syndrome",
+              "min": 0,
+              "max": 100,
+              "bands": [
+                {
+                  "from": 0,
+                  "to": 67,
+                  "label": "Obese: 67 million",
+                  "tone": "watch"
+                },
+                {
+                  "from": 67,
+                  "to": 100,
+                  "label": "Not obese: 33 million",
+                  "tone": "alert"
+                }
+              ],
+              "marks": [
+                {
+                  "at": 67,
+                  "label": "One in three is not obese"
+                }
+              ],
+              "notice": "Our own redrawing of the numbers in the book's figure 3.",
+              "claims": [
+                {
+                  "id": "fg1",
+                  "kind": "text",
+                  "text": "Of about 100 million Americans with metabolic syndrome, about 67 million are obese and 33 million are not.",
+                  "cite": [
+                    {
+                      "src": "attia-outlive",
+                      "at": "Chapter 6, part 2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "The problem is metabolic dysfunction, not weight: you can be thin and sick, or heavy and metabolically healthy.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Metabolic syndrome means three or more of: high blood pressure, high triglycerides, low HDL, a large waist, high fasting glucose.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "About a third of obese people are metabolically healthy, and 20 to 40 percent of nonobese adults may be unhealthy.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Normal-weight but metabolically unhealthy people had more than triple the risk of death or cardiovascular events of healthy normal-weight people.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "The overflowing bathtub",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Fat under the skin is the safest place to store extra energy; trouble starts when it is full and fat spills elsewhere.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "The spillover goes into the blood, the liver, the muscles, and around the heart and pancreas.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Visceral fat, between the organs, releases inflammatory signals linked to cancer and heart disease.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "How much fat you can store safely varies, partly by genes; a thin person may have only a small “tub”.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3e",
+                "kind": "text",
+                "text": "He has patients get a yearly DEXA scan and watches visceral fat more than total fat.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "How insulin resistance starts",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Fat building up in muscle cells likely starts insulin resistance; inactivity speeds it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "The pancreas pumps out more insulin to force glucose in, so blood sugar looks normal for years.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Insulin acts as a one-way gate: it lets fat into cells and blocks its release.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "An ancient gene meets fructose",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Type 2 diabetes is a disease of civilization: our fat-storing metabolism meets an abundant modern diet.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "One in nine US adults has type 2 diabetes and about 38 percent meet a criterion for prediabetes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Humans lack uricase, so fructose makes uric acid, which pushes the body to store fat.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Whole fruit is fine; liquid fructose (juice, soda, smoothies) overwhelms the gut and ends up as liver fat.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Treat high insulin early",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "High insulin is the canary in the coal mine; he would treat it as a disorder in its own right, long before diabetes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "Any one marker of metabolic syndrome is a bad sign; why wait for three?",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "He watches uric acid, homocysteine, inflammation, ALT and the triglyceride-to-HDL ratio (under 2:1, better under 1:1).",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "His favorite early test is the oral glucose tolerance test with insulin measured; an early, lasting insulin spike is a warning.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6e",
+                "kind": "text",
+                "text": "Insulin resistance is linked to up to twelvefold higher cancer risk, fivefold Alzheimer's and almost sixfold cardiovascular death.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 6, part 6"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "More than one in four people on this planet have some degree of NASH or its precursor, known as nonalcoholic fatty liver disease, or NAFLD,",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 1"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "NAFLD and NASH have no obvious symptoms. The first signs would generally show up only on a blood test for the liver enzyme alanine aminotransferase (ALT for short). Rising levels of ALT are often the first clue that something is wrong with the liver,",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 2"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "With regard to ALT liver values, the American College of Gastroenterology recently revised its guidelines to recommend clinical evaluation for liver disease in men with ALT above 33 and women with ALT above 25—significantly below the current “normal” ranges. Even that may not be low enough: a 2002 study that excluded people who already had fatty liver suggested upper limits of 30 for men, and 19 for women. Tags: health, tip, personal",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 3"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "NAFLD and NASH are basically two stages of the same disease. NAFLD is the first stage, caused by (in short) more fat entering the liver or being produced there than exiting it. The next step down the metabolic gangplank is NASH, which is basically NAFLD plus inflammation, similar to hepatitis but without a viral infection. This inflammation causes scarring in the liver, but again, there are no obvious symptoms.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 4"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "According to the Centers for Disease Control (CDC), more than 40 percent of the US population is obese (defined as having a BMI greater than 30), while roughly another third is overweight (BMI of 25 to 30).",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 5"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "“metabolic syndrome” (or MetSyn), and it is defined in terms of the following five criteria: high blood pressure (>130/85) high triglycerides (>150 mg/dL) low HDL cholesterol (\\40 inches in men or >35 in women) elevated fasting glucose (>110 mg/dL) If you meet three or more of these criteria, then you have the metabolic syndrome—along",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 6"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "Metabolism is the process by which we take in nutrients and break them down for use in the body. In someone who is metabolically healthy, those nutrients are processed and sent to their proper destinations. But when someone is metabolically unhealthy, many of the calories they consume end up where they are not needed, at best—or outright harmful, at worst.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 7"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "the carbohydrate from our doughnut has two possible fates. First, it can be converted into glycogen, the storage form of glucose, suitable for use in the near term. About 75 percent of this glycogen ends up in skeletal muscle and the other 25 percent goes to the liver, although this ratio can vary. An adult male can typically store a total of about 1,600 calories worth of glycogen between these two sites, or about enough energy for two hours of vigorous endurance exercise.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 8"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "One of the liver’s many important jobs is to convert this stored glycogen back to glucose and then to release it as needed to maintain blood glucose levels at a steady state, known as glucose homeostasis. This is an incredibly delicate task: an average adult male will have about five grams of glucose circulating in his bloodstream at any given time, or about a teaspoon. That teaspoon won’t last more than a few minutes, as glucose is taken up by the muscles and especially the brain, so the liver has to continually feed in more, titrating it precisely to maintain a more or less constant level.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 9"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "We have a far greater capacity, almost unlimited, for storing energy as fat—the second possible destination for the calories in that doughnut.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 10"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "That decision—where to put the energy from the doughnut—is made via hormones, chief among them insulin, which is secreted by the pancreas when the body senses the presence of glucose, the final breakdown product of most carbohydrates (such as those in the doughnut). Insulin helps shuttle the glucose to where it’s needed, while maintaining glucose homeostasis.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 11"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "Think of fat as acting like a kind of metabolic buffer zone, absorbing excess energy and storing it safely until it is needed.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 12"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "Fat also begins to infiltrate your abdomen, accumulating in between your organs. Where subcutaneous fat is thought to be relatively harmless, this “visceral fat” is anything but. These fat cells secrete inflammatory cytokines such as TNF-alpha and IL-6, key markers and drivers of inflammation, in close proximity to your most important bodily organs. This may be why visceral fat is linked to increased risk of both cancer and cardiovascular disease.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 13"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "Even if just 4.5 pounds of that is visceral fat, you would be considered at exceptionally high risk for cardiovascular disease and type 2 diabetes, in the top 5 percent of risk for your age and sex. This is why I insist my patients undergo a DEXA scan annually—and I am far more interested in their visceral fat than their total body fat.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 14"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h15",
+            "quote": {
+              "text": "You have fat accumulating in many places where it should not be, such as in your liver, between your abdominal organs, even around your heart—regardless of your actual weight. But one of the first places where this overflowing fat will cause problems is in your muscle, as it worms its way in between your muscle fibers, like marbling on a steak. As this continues, microscopic fat droplets even appear inside your muscle cells. This is where insulin resistance likely begins,",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 15"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h16",
+            "quote": {
+              "text": "Insulin resistance is a term that we hear a lot, but what does it really mean? Technically, it means that cells, initially muscle cells, have stopped listening to insulin’s signals, but another way to visualize it is to imagine the cell as a balloon being blown up with air. Eventually, the balloon expands to the point where it gets more difficult to force more air inside. You have to blow harder and harder. This is where insulin comes in, to help facilitate the process of blowing air into the balloon. The pancreas begins to secrete even more insulin, to try to remove excess glucose from the bloodstream and cram it into cells. For the time being it works, and blood glucose levels remain normal, but eventually you reach a limit where the “balloon” (cells) cannot accept any more “air” (glucose). This is when the trouble shows up on a standard blood test, as fasting blood glucose begins to rise. This means you have high insulin levels and high blood glucose, and your cells are shutting the gates to glucose entry. If things continue in this way, then the pancreas becomes fatigued and less able to mount an insulin response. This is made worse by, you guessed it, the fat now residing in the pancreas itself.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 16"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h17",
+            "quote": {
+              "text": "There are many other hormones involved in the production and distribution of fat, including testosterone, estrogen, hormone-sensitive lipase and cortisol. Cortisol is especially potent, with a double-edged effect of depleting subcutaneous fat (which is generally beneficial) and replacing it with more harmful visceral fat. This is one reason why stress levels and sleep, both of which affect cortisol release, are pertinent to metabolism. But insulin seems to be the most potent as far as promoting fat accumulation because it acts as kind of a one-way gate, allowing fat to enter the cell while impairing the release of energy from fat cells (via a process called lipolysis). Insulin is all about fat storage, not fat utilization.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 17"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h18",
+            "quote": {
+              "text": "Today over 11 percent of the US adult population, one in nine, has clinical type 2 diabetes, according to a 2022 CDC report, including more than 29 percent of adults over age sixty-five. Another 38 percent of US adults—more than one in three—meet at least one of the criteria for prediabetes.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 18"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h19",
+            "quote": {
+              "text": "The key factor here is that fructose is metabolized in a manner different from other sugars. When we metabolize fructose, along with certain other types of foods, it produces large amounts of uric acid, which is best known as a cause of gout but which has also been associated with elevated blood pressure.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 19"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h20",
+            "quote": {
+              "text": "Fructose isn’t the only thing that creates uric acid; foods high in chemicals called purines, such as certain meats, cheeses, anchovies, and beer, also generate uric acid. This is why gout, a condition of excess uric acid, was so common among gluttonous aristocrats in the olden days (and still today). I test my patients’ levels of uric acid, not only because high levels may promote fat storage but also because it is linked to high blood pressure. High uric acid is an early warning sign that we need to address a patient’s metabolic health, their diet, or both.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 20"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h21",
+            "quote": {
+              "text": "Another issue is that glucose and fructose are metabolized very differently at the cellular level. When a brain cell, muscle cell, gut cell, or any other type of cell breaks down glucose, it will almost instantly have more ATP (adenosine triphosphate), the cellular energy “currency,” at its disposal. But this energy is not free: the cell must expend a small amount of ATP in order to make more ATP, in the same way that you sometimes have to spend money to make money. In glucose metabolism, this energy expenditure is regulated by a specific enzyme that prevents the cell from “spending” too much of its ATP on metabolism. But when we metabolize fructose in large quantities, a different enzyme takes over, and this enzyme does not put the brakes on ATP “spending.” Instead, energy (ATP) levels inside the cell drop rapidly and dramatically. This rapid drop in energy levels makes the cell think that we are still hungry.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 21"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h22",
+            "quote": {
+              "text": "In my patients, I monitor several biomarkers related to metabolism, keeping a watchful eye for things like elevated uric acid, elevated homocysteine, chronic inflammation, and even mildly elevated ALT liver enzymes. Lipoproteins, which we will discuss in detail in the next chapter, are also important, especially triglycerides; I watch the ratio of triglycerides to HDL cholesterol (it should be less than 2:1 or better yet, less than 1:1), as well as levels of VLDL, a lipoprotein that carries triglycerides—all",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 22"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h23",
+            "quote": {
+              "text": "One test that I like to give patients is the oral glucose tolerance test, or OGTT, where the patient swallows ten ounces of a sickly-sweet, almost undrinkable beverage called Glucola that contains seventy-five grams of pure glucose, or about twice as much sugar as in a regular Coca-Cola. We then measure the patient’s glucose and their insulin, every thirty minutes over the next two hours. Typically, their blood glucose levels will rise, followed by a peak in insulin, but then the glucose will steadily decrease as insulin does its job and removes it from circulation. On the surface, this is fine: insulin has done its job and brought glucose under control. But the insulin in someone at the early stages of insulin resistance will rise very dramatically in the first thirty minutes and then remain elevated, or even rise further, over the next hour. This postprandial insulin spike is one of the biggest early warning signs that all is not well.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 23"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h24",
+            "quote": {
+              "text": "Studies have found that insulin resistance itself is associated with huge increases in one’s risk of cancer (up to twelvefold), Alzheimer’s disease (fivefold), and death from cardiovascular disease (almost sixfold)—all of which underscores why addressing, and ideally preventing, metabolic dysfunction is a cornerstone of my approach to longevity.",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 24"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h25",
+            "quote": {
+              "text": "This drop in cellular ATP triggers an enzyme called AMP deaminase, or AMPD, which is sort of like the evil twin to AMPK, the reverse–fuel gauge enzyme that we discussed in the previous chapter. When AMPK is activated, it triggers all sorts of cellular survival programs, including the burning of stored fat, that help enable the organism to survive without food. When fructose triggers AMPD, on the other hand, it sends us down the path of fat storage. (This cascade also triggers hunger by blocking the satiety hormone leptin.)",
+              "src": "highlights",
+              "at": "Chapter 6, highlight 25"
+            },
+            "beside": "m6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Attia calls fatty liver without heavy drinking NAFLD, and its inflamed stage NASH.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 6, part 2"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "In 2023 liver societies renamed them: NAFLD is now MASLD, metabolic dysfunction-associated steatotic liver disease, and NASH is MASH.",
+                "cite": [
+                  {
+                    "src": "rinella-2023",
+                    "at": "abstract"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "Diagnosis now needs at least one cardiometabolic risk factor, such as a large waist, high blood sugar or high triglycerides, rather than only ruling out alcohol.",
+                "cite": [
+                  {
+                    "src": "rinella-2023",
+                    "at": "criteria"
+                  }
+                ]
+              },
+              {
+                "id": "fn1c",
+                "kind": "context",
+                "text": "In a large European registry, 98 percent of people with NAFLD met the new definition, so what Attia says still applies under the new name.",
+                "cite": [
+                  {
+                    "src": "rinella-2023",
+                    "at": "same patients"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m1"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch6c1",
+      "form": "choice",
+      "prompt": "In the bathtub analogy, what happens when fat under the skin is full?",
+      "options": [
+        "You stop gaining weight",
+        "Fat spills into the liver, muscles, blood and around organs",
+        "Fat turns into muscle"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch6c2",
+      "form": "choice",
+      "prompt": "What is the first warning sign Attia looks for?",
+      "options": [
+        "High insulin",
+        "High cholesterol",
+        "Low vitamin D"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s6a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch6c3",
+      "form": "choice",
+      "prompt": "Which is NOT one of the five markers of metabolic syndrome?",
+      "options": [
+        "High blood pressure",
+        "Large waist",
+        "High triglycerides",
+        "High LDL cholesterol"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch6c4",
+      "form": "choice",
+      "prompt": "Which form of fructose does he warn about?",
+      "options": [
+        "Whole apples",
+        "Juice, soda and smoothies",
+        "Berries"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch6rc1",
+      "form": "recall",
+      "prompt": "Why is metabolic dysfunction not the same as obesity?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch6rc2",
+      "form": "recall",
+      "prompt": "What early tests and markers does Attia watch?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s6c"
+        },
+        {
+          "see": "s6d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch6t1",
+      "form": "choice",
+      "prompt": "A slim friend has high triglycerides and a rising waistline but says she's fine because she isn't overweight. What does the chapter say?",
+      "options": [
+        "She's right: weight is what matters",
+        "She may have a small fat “tub” and be metabolically unhealthy",
+        "Triglycerides don't matter"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s3d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch6t2",
+      "form": "choice",
+      "prompt": "Your fasting glucose is normal. Can insulin resistance still be developing?",
+      "options": [
+        "No, normal glucose rules it out",
+        "Yes: insulin can rise for years while glucose stays normal",
+        "Only if you're overweight"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4b"
+        },
+        {
+          "see": "s6a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch6t3",
+      "form": "choice",
+      "prompt": "Your doctor mentions MASLD. How does it relate to the NAFLD in the book?",
+      "options": [
+        "It's the 2023 name for nearly the same condition",
+        "It's a rarer disease",
+        "It means liver damage from alcohol"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "fn1"
+        },
+        {
+          "see": "fn1c"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: how does fat spillover lead to insulin resistance, and why does Attia watch insulin first?",
+    "checklist": [
+      "When safe fat storage is full, fat spills into the liver and muscle",
+      "Fat in muscle starts insulin resistance, so the pancreas makes more insulin",
+      "Insulin rises years before blood sugar does"
+    ],
+    "keyPoints": [
+      "s3a",
+      "s4a",
+      "s6a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch6c1",
+      "ch6c2",
+      "ch6c3",
+      "ch6c4",
+      "ch6t1",
+      "ch6t2",
+      "ch6t3"
+    ],
+    "extra": []
+  }
+}

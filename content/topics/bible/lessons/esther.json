@@ -1,0 +1,961 @@
+{
+  "schemaVersion": 1,
+  "id": "esther",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Esther",
+  "summary": "Follow the Jewish queen of Persia who risks her life to save her people, then notice what the book never mentions, and why Jews still celebrate Purim.",
+  "minutes": 25,
+  "goals": [
+    "Retell the six beats of the story of Esther in order",
+    "Explain how Purim got its name, and what it celebrates",
+    "Say what is unusual about Esther among the books of the Bible"
+  ],
+  "sources": [
+    "web-esther",
+    "yale-ot-24",
+    "bp-esther"
+  ],
+  "predict": [
+    {
+      "id": "p-god",
+      "prompt": "How many times is God mentioned in the book of Esther?",
+      "options": [
+        "Once",
+        "Not once",
+        "Seven times",
+        "In every chapter"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-god-r",
+          "kind": "context",
+          "text": "Hayes: \"the Book of Esther does not mention God once.\"",
+          "cite": [
+            {
+              "src": "yale-ot-24",
+              "at": "esther-no-god"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-risk",
+      "prompt": "Why is it dangerous for Esther to go to the king?",
+      "options": [
+        "He has banished her",
+        "Haman guards the door",
+        "Going in uninvited is against the law",
+        "She is ill"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-risk-r",
+          "kind": "text",
+          "text": "\"Then I will go in to the king, which is against the law; and if I perish, I perish.\"",
+          "cite": [
+            {
+              "src": "web-esther",
+              "at": "4:16"
+            }
+          ]
+        },
+        {
+          "id": "p-risk-x",
+          "kind": "context",
+          "text": "Appearing before the king unbidden carried a penalty of death.",
+          "cite": [
+            {
+              "src": "yale-ot-24",
+              "at": "purim-lots"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Esther is \"a short novella\" set in fifth-century Persia under Ahasuerus (Xerxes, about 486 to 465 BCE), probably written in the fourth century.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "esther-setting"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "text",
+            "text": "Mordecai's family had been carried away from Jerusalem by Nebuchadnezzar of Babylon; now Jews live scattered across the Persian empire.",
+            "cite": [
+              {
+                "src": "web-esther",
+                "at": "2:6; 3:8"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-esther",
+        "textLabel": "World English Bible, Esther 2 to 9, selected verses",
+        "beats": [
+          {
+            "id": "queen",
+            "name": "An orphan becomes queen",
+            "range": "2:5 to 2:17",
+            "verses": [
+              {
+                "at": "2:5",
+                "text": "2:5 There was a certain Jew in the citadel of Susa, whose name was Mordecai, the son of Jair, the son of Shimei, the son of Kish, a Benjamite,"
+              },
+              {
+                "at": "2:6",
+                "text": "2:6 who had been carried away from Jerusalem with the captives who had been carried away with Jeconiah king of Judah, whom Nebuchadnezzar the king of Babylon had carried away."
+              },
+              {
+                "at": "2:7",
+                "text": "2:7 He brought up Hadassah, that is, Esther, his uncle’s daughter; for she had neither father nor mother. The maiden was fair and beautiful; and when her father and mother were dead, Mordecai took her for his own daughter."
+              },
+              {
+                "at": "2:10",
+                "text": "2:10 Esther had not made known her people nor her relatives, because Mordecai had instructed her that she should not make it known."
+              },
+              {
+                "at": "2:17",
+                "text": "2:17 The king loved Esther more than all the women, and she obtained favor and kindness in his sight more than all the virgins; so that he set the royal crown on her head, and made her queen instead of Vashti."
+              }
+            ],
+            "summary": {
+              "id": "beat-queen",
+              "kind": "text",
+              "text": "Mordecai, a Jew in Susa, raises his orphaned cousin Esther. The king loves her more than all the women and makes her queen in place of Vashti; on Mordecai's advice she keeps her people secret.",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "2:5; 2:7; 2:10; 2:17"
+                }
+              ]
+            }
+          },
+          {
+            "id": "haman",
+            "name": "Mordecai will not bow",
+            "range": "3:1 to 3:13",
+            "verses": [
+              {
+                "at": "3:1",
+                "text": "3:1 After these things King Ahasuerus promoted Haman the son of Hammedatha the Agagite, and advanced him, and set his seat above all the princes who were with him."
+              },
+              {
+                "at": "3:2",
+                "text": "3:2 All the king’s servants who were in the king’s gate bowed down, and paid homage to Haman; for the king had so commanded concerning him. But Mordecai didn’t bow down or pay him homage."
+              },
+              {
+                "at": "3:5",
+                "text": "3:5 When Haman saw that Mordecai didn’t bow down, nor pay him homage, Haman was full of wrath."
+              },
+              {
+                "at": "3:6",
+                "text": "3:6 But he scorned the thought of laying hands on Mordecai alone, for they had made known to him Mordecai’s people. Therefore Haman sought to destroy all the Jews who were throughout the whole kingdom of Ahasuerus, even Mordecai’s people."
+              },
+              {
+                "at": "3:7",
+                "text": "3:7 In the first month, which is the month Nisan, in the twelfth year of King Ahasuerus, they cast Pur, that is, the lot, before Haman from day to day, and from month to month, and chose the twelfth month, which is the month Adar."
+              },
+              {
+                "at": "3:8",
+                "text": "3:8 Haman said to King Ahasuerus, “There is a certain people scattered abroad and dispersed among the peoples in all the provinces of your kingdom, and their laws are different than other people’s. They don’t keep the king’s laws. Therefore it is not for the king’s profit to allow them to remain."
+              },
+              {
+                "at": "3:9",
+                "text": "3:9 If it pleases the king, let it be written that they be destroyed; and I will pay ten thousand talents of silver into the hands of those who are in charge of the king’s business, to bring it into the king’s treasuries.”"
+              },
+              {
+                "at": "3:13",
+                "text": "3:13 Letters were sent by couriers into all the king’s provinces, to destroy, to kill, and to cause to perish, all Jews, both young and old, little children and women, in one day, even on the thirteenth day of the twelfth month, which is the month Adar, and to plunder their possessions."
+              }
+            ],
+            "summary": {
+              "id": "beat-haman",
+              "kind": "text",
+              "text": "King Ahasuerus promotes Haman the Agagite. Mordecai will not bow to him, so Haman plots to destroy all the Jews. Lots, \"Pur\", set the day; letters go out to kill every Jew on the thirteenth of Adar.",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "3:1; 3:2; 3:6; 3:7; 3:13"
+                }
+              ]
+            }
+          },
+          {
+            "id": "such",
+            "name": "\"For such a time as this\"",
+            "range": "4:1 to 4:16",
+            "verses": [
+              {
+                "at": "4:1",
+                "text": "4:1 Now when Mordecai found out all that was done, Mordecai tore his clothes, and put on sackcloth with ashes, and went out into the middle of the city, and wailed loudly and bitterly."
+              },
+              {
+                "at": "4:13",
+                "text": "4:13 Then Mordecai asked them to return this answer to Esther: “Don’t think to yourself that you will escape in the king’s house any more than all the Jews."
+              },
+              {
+                "at": "4:14",
+                "text": "4:14 For if you remain silent now, then relief and deliverance will come to the Jews from another place, but you and your father’s house will perish. Who knows if you haven’t come to the kingdom for such a time as this?”"
+              },
+              {
+                "at": "4:15",
+                "text": "4:15 Then Esther asked them to answer Mordecai,"
+              },
+              {
+                "at": "4:16",
+                "text": "4:16 “Go, gather together all the Jews who are present in Shushan, and fast for me, and neither eat nor drink three days, night or day. I and my maidens will also fast the same way. Then I will go in to the king, which is against the law; and if I perish, I perish.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-such",
+              "kind": "text",
+              "text": "Mordecai mourns in sackcloth and urges Esther to plead with the king: \"Who knows if you haven't come to the kingdom for such a time as this?\" Esther asks the Jews to fast: \"if I perish, I perish.\"",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "4:1; 4:14; 4:16"
+                }
+              ]
+            }
+          },
+          {
+            "id": "scepter",
+            "name": "The golden scepter",
+            "range": "5:1 to 5:3",
+            "verses": [
+              {
+                "at": "5:1",
+                "text": "5:1 Now on the third day, Esther put on her royal clothing, and stood in the inner court of the king’s house, next to the king’s house. The king sat on his royal throne in the royal house, next to the entrance of the house."
+              },
+              {
+                "at": "5:2",
+                "text": "5:2 When the king saw Esther the queen standing in the court, she obtained favor in his sight; and the king held out to Esther the golden scepter that was in his hand. So Esther came near, and touched the top of the scepter."
+              },
+              {
+                "at": "5:3",
+                "text": "5:3 Then the king asked her, “What would you like, queen Esther? What is your request? It shall be given you even to the half of the kingdom.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-scepter",
+              "kind": "text",
+              "text": "On the third day Esther stands in the inner court uninvited. The king holds out his golden scepter and offers her up to half the kingdom.",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "5:1; 5:2; 5:3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "reveal",
+            "name": "\"I and my people\"",
+            "range": "7:3 to 7:10",
+            "verses": [
+              {
+                "at": "7:3",
+                "text": "7:3 Then Esther the queen answered, “If I have found favor in your sight, O king, and if it pleases the king, let my life be given me at my petition, and my people at my request."
+              },
+              {
+                "at": "7:4",
+                "text": "7:4 For we are sold, I and my people, to be destroyed, to be slain, and to perish. But if we had been sold for male and female slaves, I would have held my peace, although the adversary could not have compensated for the king’s loss.”"
+              },
+              {
+                "at": "7:5",
+                "text": "7:5 Then King Ahasuerus said to Esther the queen, “Who is he, and where is he who dared presume in his heart to do so?”"
+              },
+              {
+                "at": "7:6",
+                "text": "7:6 Esther said, “An adversary and an enemy, even this wicked Haman!” Then Haman was afraid before the king and the queen."
+              },
+              {
+                "at": "7:9",
+                "text": "7:9 Then Harbonah, one of the eunuchs who were with the king said, “Behold, the gallows fifty cubits high, which Haman has made for Mordecai, who spoke good for the king, is standing at Haman’s house.” The king said, “Hang him on it!”"
+              },
+              {
+                "at": "7:10",
+                "text": "7:10 So they hanged Haman on the gallows that he had prepared for Mordecai. Then was the king’s wrath pacified."
+              }
+            ],
+            "summary": {
+              "id": "beat-reveal",
+              "kind": "text",
+              "text": "At her banquet Esther asks for her life and her people's: \"we are sold, I and my people, to be destroyed.\" She names Haman, who is hanged on the gallows he built for Mordecai.",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "7:3; 7:4; 7:6; 7:10"
+                }
+              ]
+            }
+          },
+          {
+            "id": "reversal",
+            "name": "The day turned around",
+            "range": "8:11 to 9:26",
+            "verses": [
+              {
+                "at": "8:11",
+                "text": "8:11 In those letters, the king granted the Jews who were in every city to gather themselves together, and to defend their life, to destroy, to kill, and to cause to perish, all the power of the people and province that would assault them, their little ones and women, and to plunder their possessions,"
+              },
+              {
+                "at": "9:1",
+                "text": "9:1 Now in the twelfth month, which is the month Adar, on the thirteenth day of the month, when the king’s commandment and his decree came near to be put in execution, on the day that the enemies of the Jews hoped to conquer them, (but it was turned out the opposite happened, that the Jews conquered those who hated them),"
+              },
+              {
+                "at": "9:20",
+                "text": "9:20 Mordecai wrote these things, and sent letters to all the Jews who were in all the provinces of the king Ahasuerus, both near and far,"
+              },
+              {
+                "at": "9:21",
+                "text": "9:21 to enjoin them that they should keep the fourteenth and fifteenth days of the month Adar yearly,"
+              },
+              {
+                "at": "9:22",
+                "text": "9:22 as the days in which the Jews had rest from their enemies, and the month which was turned to them from sorrow to gladness, and from mourning into a good day; that they should make them days of feasting and gladness, and of sending presents of food to one another, and gifts to the needy."
+              },
+              {
+                "at": "9:26",
+                "text": "9:26 Therefore they called these days “Purim”, from the word “Pur.” Therefore because of all the words of this letter, and of that which they had seen concerning this matter, and that which had come to them,"
+              }
+            ],
+            "summary": {
+              "id": "beat-reversal",
+              "kind": "text",
+              "text": "A new decree lets the Jews defend themselves. On the day their enemies hoped to destroy them, \"the opposite happened\". Mordecai sets yearly feast days, called Purim, from \"Pur\".",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "8:11; 9:1; 9:21; 9:22; 9:26"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Esther",
+            "role": "The queen",
+            "claim": {
+              "id": "cast-esther",
+              "kind": "text",
+              "text": "Also called Hadassah, an orphan raised by her cousin, who becomes queen of Persia.",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "2:7; 2:17"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Mordecai",
+            "role": "Her guardian",
+            "claim": {
+              "id": "cast-mordecai",
+              "kind": "text",
+              "text": "A Benjamite Jew in Susa who refuses to bow to Haman.",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "2:5; 3:2"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Haman",
+            "role": "The villain",
+            "claim": {
+              "id": "cast-haman",
+              "kind": "text",
+              "text": "The Agagite, the king's chief minister, who offers ten thousand talents of silver to have the Jews destroyed.",
+              "cite": [
+                {
+                  "src": "web-esther",
+                  "at": "3:1; 3:9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "King Ahasuerus",
+            "role": "The king",
+            "claim": {
+              "id": "cast-king",
+              "kind": "context",
+              "text": "Xerxes, Persian emperor from about 486 to 465 BCE.",
+              "cite": [
+                {
+                  "src": "yale-ot-24",
+                  "at": "esther-setting"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "nogod",
+      "block": "Claims",
+      "props": {
+        "heading": "A book without God?",
+        "claims": [
+          {
+            "id": "ng-1",
+            "kind": "context",
+            "text": "The Jews are saved \"not by divine intervention but entirely through their own efforts. Indeed, the Book of Esther does not mention God once.\"",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "esther-no-god"
+              }
+            ]
+          },
+          {
+            "id": "ng-2",
+            "kind": "text",
+            "text": "Mordecai's words come closest: if Esther stays silent, \"relief and deliverance will come to the Jews from another place\".",
+            "cite": [
+              {
+                "src": "web-esther",
+                "at": "4:14"
+              }
+            ]
+          },
+          {
+            "id": "ng-3",
+            "kind": "context",
+            "text": "The book presents Jewish identity as belonging to a people rather than to a religion: Esther is fully at home at court, and unlike Daniel is never shown praying or keeping the food laws.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "esther-themes"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "turn",
+      "block": "Compare",
+      "props": {
+        "heading": "The plot turns around",
+        "a": {
+          "label": "Esther 3:13",
+          "quote": {
+            "text": "Letters were sent by couriers into all the king’s provinces, to destroy, to kill, and to cause to perish, all Jews, both young and old, little children and women, in one day, even on the thirteenth day of the twelfth month, which is the month Adar, and to plunder their possessions.",
+            "src": "web-esther",
+            "at": "3:13"
+          }
+        },
+        "b": {
+          "label": "Esther 9:1",
+          "quote": {
+            "text": "Now in the twelfth month, which is the month Adar, on the thirteenth day of the month, when the king’s commandment and his decree came near to be put in execution, on the day that the enemies of the Jews hoped to conquer them, (but it was turned out the opposite happened, that the Jews conquered those who hated them),",
+            "src": "web-esther",
+            "at": "9:1"
+          }
+        },
+        "claims": [
+          {
+            "id": "tn-1",
+            "kind": "context",
+            "text": "A king's edict cannot be revoked, so a second edict lets the Jews arm and defend themselves; the day of massacre becomes a day of triumph.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "esther-reversal"
+              }
+            ]
+          },
+          {
+            "id": "tn-2",
+            "kind": "text",
+            "text": "Haman is hanged on the very gallows he built for Mordecai.",
+            "cite": [
+              {
+                "src": "web-esther",
+                "at": "7:9; 7:10"
+              }
+            ]
+          },
+          {
+            "id": "tn-3",
+            "kind": "context",
+            "text": "Hayes calls the book full of \"comic irony\" and reversals: \"It really is a fun read.\"",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "esther-plot"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "purim",
+      "block": "Claims",
+      "props": {
+        "heading": "Purim",
+        "claims": [
+          {
+            "id": "pu-1",
+            "kind": "text",
+            "text": "The feast takes its name from the lot Haman cast: \"they called these days 'Purim', from the word 'Pur.'\"",
+            "cite": [
+              {
+                "src": "web-esther",
+                "at": "3:7; 9:26"
+              }
+            ]
+          },
+          {
+            "id": "pu-2",
+            "kind": "text",
+            "text": "Mordecai sets the fourteenth and fifteenth of Adar as days of feasting, gifts of food to one another and gifts to the needy.",
+            "cite": [
+              {
+                "src": "web-esther",
+                "at": "9:21; 9:22"
+              }
+            ]
+          },
+          {
+            "id": "pu-3",
+            "kind": "context",
+            "text": "Jews celebrate Purim \"to this day\", with lively, carnival-like retellings of the story.",
+            "cite": [
+              {
+                "src": "yale-ot-24",
+                "at": "purim"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "message",
+      "block": "Sorter",
+      "props": {
+        "heading": "Two answers to danger",
+        "prompt": "Hayes contrasts Esther with Daniel, two stories of Jews at a foreign court under threat. Sort each point to the book it describes.",
+        "columns": [
+          "Esther",
+          "Daniel"
+        ],
+        "items": [
+          {
+            "id": "self",
+            "text": "Saved through their own courage and solidarity",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ms-self",
+                "kind": "context",
+                "text": "Esther's message: solidarity and heroic resistance are needed to ensure survival.",
+                "cite": [
+                  {
+                    "src": "yale-ot-24",
+                    "at": "esther-themes"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rescue",
+            "text": "Saved by God stepping in",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "ms-rescue",
+                "kind": "context",
+                "text": "Daniel offers \"a promise of divine intervention\".",
+                "cite": [
+                  {
+                    "src": "yale-ot-24",
+                    "at": "esther-daniel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "prays",
+            "text": "The hero prays toward Jerusalem and keeps the food laws",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "ms-prays",
+                "kind": "context",
+                "text": "Unlike Daniel, who prays toward Jerusalem daily, Esther is never shown doing so.",
+                "cite": [
+                  {
+                    "src": "yale-ot-24",
+                    "at": "esther-themes"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hidden",
+            "text": "The hero at first keeps their Jewish identity hidden",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ms-hidden",
+                "kind": "text",
+                "text": "Esther had not made known her people, because Mordecai had told her not to.",
+                "cite": [
+                  {
+                    "src": "web-esther",
+                    "at": "2:10"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "ms-note",
+          "kind": "context",
+          "text": "Hayes: Esther and Daniel encourage Jews under threat in \"radically different\" ways, one a plea for self-reliance and solidarity, the other a promise that God will intervene.",
+          "cite": [
+            {
+              "src": "yale-ot-24",
+              "at": "esther-daniel"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-esther",
+        "title": "BibleProject: Esther",
+        "length": "9:13",
+        "what": "An overview of the book of Esther."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "est-rb-beats",
+      "form": "order",
+      "prompt": "Put the six beats in order.",
+      "options": [
+        "The golden scepter",
+        "Mordecai will not bow",
+        "The day turned around",
+        "An orphan becomes queen",
+        "\"I and my people\"",
+        "\"For such a time as this\""
+      ],
+      "answer": [
+        3,
+        1,
+        5,
+        0,
+        4,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-queen"
+        },
+        {
+          "see": "beat-haman"
+        },
+        {
+          "see": "beat-such"
+        },
+        {
+          "see": "beat-scepter"
+        },
+        {
+          "see": "beat-reveal"
+        },
+        {
+          "see": "beat-reversal"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "est-rb-why",
+      "form": "choice",
+      "prompt": "Why does Haman decide to destroy all the Jews?",
+      "options": [
+        "They refuse to pay taxes",
+        "Mordecai will not bow to him",
+        "Esther insults him",
+        "The king orders it"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-haman"
+        },
+        {
+          "id": "rb-why-r",
+          "kind": "text",
+          "text": "He scorned laying hands on Mordecai alone, and sought to destroy all of Mordecai's people.",
+          "cite": [
+            {
+              "src": "web-esther",
+              "at": "3:6"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "haman"
+      }
+    },
+    {
+      "id": "est-rb-fast",
+      "form": "choice",
+      "prompt": "What does Esther ask the Jews of Susa to do before she goes to the king?",
+      "options": [
+        "Fast for three days",
+        "Arm themselves",
+        "Leave the city",
+        "Pray at the temple"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "id": "rb-fast-r",
+          "kind": "text",
+          "text": "\"Fast for me, and neither eat nor drink three days, night or day.\"",
+          "cite": [
+            {
+              "src": "web-esther",
+              "at": "4:16"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "such"
+      }
+    },
+    {
+      "id": "est-rb-gallows",
+      "form": "choice",
+      "prompt": "What happens to Haman?",
+      "options": [
+        "He is banished",
+        "He escapes to Babylon",
+        "He is forgiven",
+        "He is hanged on the gallows he built for Mordecai"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "tn-2"
+        }
+      ],
+      "spot": {
+        "block": "turn"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "est-q-name",
+      "form": "choice",
+      "prompt": "Where does the name Purim come from?",
+      "options": [
+        "Pur, the lot Haman cast to choose the day",
+        "The Persian word for feast",
+        "Esther's Hebrew name",
+        "The month of Adar"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "pu-1"
+        }
+      ],
+      "spot": {
+        "block": "purim"
+      }
+    },
+    {
+      "id": "est-q-nogod",
+      "form": "choice",
+      "prompt": "What is unusual about the book of Esther?",
+      "options": [
+        "It never mentions God",
+        "It is written in Persian",
+        "It has no women in it",
+        "It ends in defeat"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "ng-1"
+        }
+      ],
+      "spot": {
+        "block": "nogod"
+      }
+    },
+    {
+      "id": "est-q-edict",
+      "form": "choice",
+      "prompt": "Why can't the king simply cancel Haman's decree?",
+      "options": [
+        "He has died",
+        "Haman has the seal",
+        "A king's edict cannot be revoked, so a second edict is needed",
+        "The Jews refuse"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "tn-1"
+        }
+      ],
+      "spot": {
+        "block": "turn"
+      }
+    },
+    {
+      "id": "est-q-contrast",
+      "form": "choice",
+      "prompt": "How does Hayes contrast Esther with Daniel?",
+      "options": [
+        "Esther is history, Daniel is fiction",
+        "Esther urges self-reliance and solidarity, Daniel promises God will intervene",
+        "They say the same thing",
+        "Daniel never faces danger"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ms-note"
+        }
+      ],
+      "spot": {
+        "block": "message"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Esther, and say what Purim remembers.",
+    "checklist": [
+      "I told Esther becoming queen, Haman's plot, her risk before the king and the reversal",
+      "I said Purim is named for the lot Haman cast, and is still celebrated"
+    ],
+    "keyPoints": [
+      "beat-queen",
+      "beat-haman",
+      "beat-such",
+      "beat-reveal",
+      "beat-reversal",
+      "pu-1"
+    ]
+  },
+  "review": {
+    "use": [
+      "est-rb-beats",
+      "est-rb-why",
+      "est-rb-fast",
+      "est-rb-gallows",
+      "est-q-name",
+      "est-q-nogod",
+      "est-q-edict",
+      "est-q-contrast"
+    ],
+    "extra": [
+      {
+        "id": "est-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Esther from memory, from the new queen to Purim.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-queen"
+          },
+          {
+            "see": "beat-haman"
+          },
+          {
+            "see": "beat-such"
+          },
+          {
+            "see": "beat-scepter"
+          },
+          {
+            "see": "beat-reveal"
+          },
+          {
+            "see": "beat-reversal"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}
