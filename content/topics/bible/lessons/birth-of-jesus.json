@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "id": "birth-of-jesus",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "The Birth of Jesus",
+  "summary": "Read Luke's Christmas story beat by beat, set it beside Matthew's very different one, and weigh the debate over Luke's census.",
+  "minutes": 25,
+  "goals": [
+    "Retell Luke's birth story in its four beats",
+    "Name what Matthew's birth story has that Luke's lacks, and the reverse",
+    "Explain the census question, and how each side answers it"
+  ],
+  "sources": [
+    "web-luke2",
+    "web-matt2",
+    "yale-nt-martin",
+    "delrosario-census",
+    "bp-luke1"
+  ],
+  "predict": [
+    {
+      "id": "p-magi",
+      "prompt": "Which gospel has the wise men (Magi) following a star?",
+      "options": [
+        "Luke",
+        "Matthew",
+        "Both",
+        "Neither"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-magi-r",
+          "kind": "text",
+          "text": "The wise men from the east appear in Matthew 2; Luke's visitors are shepherds.",
+          "cite": [
+            {
+              "src": "web-matt2",
+              "at": "2:1"
+            },
+            {
+              "src": "web-luke2",
+              "at": "2:8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-why",
+      "prompt": "In Luke, why are Mary and Joseph in Bethlehem?",
+      "options": [
+        "They live there",
+        "To flee King Herod",
+        "For a festival",
+        "To register for a census"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-why-r",
+          "kind": "text",
+          "text": "Joseph goes from Nazareth to Bethlehem \"to enroll himself with Mary\".",
+          "cite": [
+            {
+              "src": "web-luke2",
+              "at": "2:4; 2:5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Only two gospels tell of Jesus's birth, Matthew and Luke; Mark, the earliest, starts with the adult Jesus.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-birth-narratives; l6-not-biographies"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Luke writes in the style of an ancient \"life\" (bios), which often opened with a miraculous birth, and tells a story full of Jewish piety: Jesus is circumcised and presented in the temple as the law requires.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-prologue; l10-jew-first"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-luke2",
+        "textLabel": "World English Bible, Luke 2:1-20",
+        "beats": [
+          {
+            "id": "census",
+            "name": "The census",
+            "range": "2:1 to 2:5",
+            "verses": [
+              {
+                "at": "2:1",
+                "text": "2:1 Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled."
+              },
+              {
+                "at": "2:2",
+                "text": "2:2 This was the first enrollment made when Quirinius was governor of Syria."
+              },
+              {
+                "at": "2:3",
+                "text": "2:3 All went to enroll themselves, everyone to his own city."
+              },
+              {
+                "at": "2:4",
+                "text": "2:4 Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David;"
+              },
+              {
+                "at": "2:5",
+                "text": "2:5 to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant."
+              }
+            ],
+            "summary": {
+              "id": "beat-census",
+              "kind": "text",
+              "text": "Caesar Augustus orders the whole world enrolled, \"when Quirinius was governor of Syria\". Joseph goes up from Nazareth in Galilee to Bethlehem, David's city, with Mary, who is pregnant.",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:1; 2:2; 2:4; 2:5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "manger",
+            "name": "No room in the inn",
+            "range": "2:6 to 2:7",
+            "verses": [
+              {
+                "at": "2:6",
+                "text": "2:6 While they were there, the day had come for her to give birth."
+              },
+              {
+                "at": "2:7",
+                "text": "2:7 She gave birth to her firstborn son. She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn."
+              }
+            ],
+            "summary": {
+              "id": "beat-manger",
+              "kind": "text",
+              "text": "Mary gives birth to her firstborn son, wraps him in cloth and lays him in a feeding trough, \"because there was no room for them in the inn.\"",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:6; 2:7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "angels",
+            "name": "Shepherds and angels",
+            "range": "2:8 to 2:14",
+            "verses": [
+              {
+                "at": "2:8",
+                "text": "2:8 There were shepherds in the same country staying in the field, and keeping watch by night over their flock."
+              },
+              {
+                "at": "2:9",
+                "text": "2:9 Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified."
+              },
+              {
+                "at": "2:10",
+                "text": "2:10 The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people."
+              },
+              {
+                "at": "2:11",
+                "text": "2:11 For there is born to you today, in David’s city, a Savior, who is Christ the Lord."
+              },
+              {
+                "at": "2:12",
+                "text": "2:12 This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”"
+              },
+              {
+                "at": "2:13",
+                "text": "2:13 Suddenly, there was with the angel a multitude of the heavenly army praising God, and saying,"
+              },
+              {
+                "at": "2:14",
+                "text": "2:14 “Glory to God in the highest, on earth peace, good will toward men.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-angels",
+              "kind": "text",
+              "text": "An angel tells shepherds in the fields: \"there is born to you today, in David's city, a Savior, who is Christ the Lord.\" A heavenly army sings \"Glory to God in the highest\".",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:8; 2:9; 2:11; 2:13; 2:14"
+                }
+              ]
+            }
+          },
+          {
+            "id": "visit",
+            "name": "The shepherds go to see",
+            "range": "2:15 to 2:20",
+            "verses": [
+              {
+                "at": "2:15",
+                "text": "2:15 When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.”"
+              },
+              {
+                "at": "2:16",
+                "text": "2:16 They came with haste, and found both Mary and Joseph, and the baby was lying in the feeding trough."
+              },
+              {
+                "at": "2:17",
+                "text": "2:17 When they saw it, they publicized widely the saying which was spoken to them about this child."
+              },
+              {
+                "at": "2:18",
+                "text": "2:18 All who heard it wondered at the things which were spoken to them by the shepherds."
+              },
+              {
+                "at": "2:19",
+                "text": "2:19 But Mary kept all these sayings, pondering them in her heart."
+              },
+              {
+                "at": "2:20",
+                "text": "2:20 The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them."
+              }
+            ],
+            "summary": {
+              "id": "beat-visit",
+              "kind": "text",
+              "text": "The shepherds hurry to Bethlehem, find the baby in the feeding trough and spread the news; Mary keeps these things, \"pondering them in her heart.\"",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:15; 2:16; 2:17; 2:19; 2:20"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Mary",
+            "role": "The mother",
+            "claim": {
+              "id": "cast-mary",
+              "kind": "text",
+              "text": "Pledged to marry Joseph and pregnant; she ponders what the shepherds say.",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:5; 2:19"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Joseph",
+            "role": "Of the family of David",
+            "claim": {
+              "id": "cast-joseph",
+              "kind": "text",
+              "text": "Goes from Nazareth to Bethlehem \"because he was of the house and family of David\".",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:4"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The shepherds",
+            "role": "The first to hear",
+            "claim": {
+              "id": "cast-shep",
+              "kind": "text",
+              "text": "Keeping watch at night when the angel brings \"good news of great joy\".",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:8; 2:10"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Caesar Augustus",
+            "role": "The emperor",
+            "claim": {
+              "id": "cast-augustus",
+              "kind": "text",
+              "text": "His decree to enroll the world sets the story moving.",
+              "cite": [
+                {
+                  "src": "web-luke2",
+                  "at": "2:1"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "two",
+      "block": "Compare",
+      "props": {
+        "heading": "Two birth stories",
+        "a": {
+          "label": "Luke 2:7",
+          "quote": {
+            "text": "She gave birth to her firstborn son. She wrapped him in bands of cloth, and laid him in a feeding trough, because there was no room for them in the inn.",
+            "src": "web-luke2",
+            "at": "2:7"
+          }
+        },
+        "b": {
+          "label": "Matthew 2:1",
+          "quote": {
+            "text": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,",
+            "src": "web-matt2",
+            "at": "2:1"
+          }
+        },
+        "claims": [
+          {
+            "id": "tw-1",
+            "kind": "text",
+            "text": "In Matthew, wise men from the east follow a star, King Herod is troubled, and they bring gold, frankincense and myrrh to a house in Bethlehem.",
+            "cite": [
+              {
+                "src": "web-matt2",
+                "at": "2:1; 2:3; 2:9; 2:11"
+              }
+            ]
+          },
+          {
+            "id": "tw-2",
+            "kind": "context",
+            "text": "In Matthew the family simply lives in Bethlehem and later moves to Galilee; in Luke they live in Nazareth and come to Bethlehem for a census.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-birth-narratives"
+              }
+            ]
+          },
+          {
+            "id": "tw-3",
+            "kind": "context",
+            "text": "Matthew tells the birth like the story of Moses: an evil king who kills children, and a child called out of Egypt.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-new-moses"
+              }
+            ]
+          },
+          {
+            "id": "tw-4",
+            "kind": "text",
+            "text": "Both place the birth in Bethlehem, David's city; Matthew quotes a prophet that a ruler will come from Bethlehem.",
+            "cite": [
+              {
+                "src": "web-luke2",
+                "at": "2:4"
+              },
+              {
+                "src": "web-matt2",
+                "at": "2:5; 2:6"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "census",
+      "block": "Debate",
+      "props": {
+        "heading": "Did Luke get the census right?",
+        "a": {
+          "label": "Luke 2:2",
+          "quote": {
+            "text": "This was the first enrollment made when Quirinius was governor of Syria.",
+            "src": "web-luke2",
+            "at": "2:2"
+          }
+        },
+        "b": {
+          "label": "Matthew 2:1",
+          "quote": {
+            "text": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,",
+            "src": "web-matt2",
+            "at": "2:1"
+          }
+        },
+        "question": "Can Luke's census under Quirinius be fitted with a birth in the days of King Herod?",
+        "options": [
+          "Yes, the census could have begun earlier",
+          "No, the two accounts can't be fitted together",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "cn-problem",
+            "kind": "context",
+            "text": "The problem: Josephus dates Quirinius's rule to AD 6, nine years after Herod died in 4 BC, yet Matthew sets the birth in Herod's lifetime.",
+            "cite": [
+              {
+                "src": "delrosario-census",
+                "at": "problem"
+              }
+            ]
+          },
+          {
+            "id": "cn-bock",
+            "kind": "debated",
+            "text": "Augustus took censuses region by region. This one began between 6 and 4 BC and was completed under Quirinius, so it carries his name, like a freeway named for the one who finished it.",
+            "cite": [
+              {
+                "src": "delrosario-census",
+                "at": "bock-census"
+              }
+            ],
+            "side": "Darrell Bock (via Mikel Del Rosario, Biola)"
+          },
+          {
+            "id": "cn-bock2",
+            "kind": "debated",
+            "text": "\"Where we can check him, Luke is a credible historian\", so he deserves the benefit of the doubt.",
+            "cite": [
+              {
+                "src": "delrosario-census",
+                "at": "bock-luke"
+              }
+            ],
+            "side": "Darrell Bock (via Mikel Del Rosario, Biola)"
+          },
+          {
+            "id": "cn-martin",
+            "kind": "debated",
+            "text": "Matthew's and Luke's stories cannot be fitted together; most historians think we know almost nothing about the birth, that Jesus was from Nazareth, and that the Bethlehem stories grew up later to fulfil prophecy.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-birth-narratives"
+              }
+            ],
+            "side": "Dale Martin (Yale)"
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-luke1",
+        "title": "BibleProject: Luke 1-9",
+        "length": "8:16",
+        "what": "An overview of the first half of Luke's gospel."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "bir-rb-beats",
+      "form": "order",
+      "prompt": "Put Luke's four beats in order.",
+      "options": [
+        "Shepherds and angels",
+        "The census",
+        "The shepherds go to see",
+        "No room in the inn"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-census"
+        },
+        {
+          "see": "beat-manger"
+        },
+        {
+          "see": "beat-angels"
+        },
+        {
+          "see": "beat-visit"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "bir-rb-trough",
+      "form": "choice",
+      "prompt": "Where does Mary lay the baby?",
+      "options": [
+        "In a cradle in the inn",
+        "In the temple",
+        "In a house in Bethlehem",
+        "In a feeding trough"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "beat-manger"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "manger"
+      }
+    },
+    {
+      "id": "bir-rb-news",
+      "form": "choice",
+      "prompt": "What does the angel call the child?",
+      "options": [
+        "A Savior, who is Christ the Lord",
+        "A prophet like Elijah",
+        "The new Moses",
+        "King of the Jews"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "beat-angels"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "angels"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bir-q-magi",
+      "form": "choice",
+      "prompt": "Which details belong to Matthew's birth story, not Luke's?",
+      "options": [
+        "Shepherds and angels",
+        "A census and an inn",
+        "Mary pondering in her heart",
+        "Wise men, a star and King Herod"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "tw-1"
+        }
+      ],
+      "spot": {
+        "block": "two"
+      }
+    },
+    {
+      "id": "bir-q-moses",
+      "form": "choice",
+      "prompt": "Whose story does Matthew's birth story echo?",
+      "options": [
+        "Abraham's",
+        "Moses's",
+        "David's",
+        "Elijah's"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "tw-3"
+        }
+      ],
+      "spot": {
+        "block": "two"
+      }
+    },
+    {
+      "id": "bir-q-census",
+      "form": "choice",
+      "prompt": "What is the census problem?",
+      "options": [
+        "Luke never mentions a census",
+        "Augustus never ruled Rome",
+        "Josephus dates Quirinius to AD 6, after Herod's death",
+        "Bethlehem was not in Judea"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "cn-problem"
+        }
+      ],
+      "spot": {
+        "block": "census"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend Luke's Christmas story, then say how Matthew's differs.",
+    "checklist": [
+      "I told the census, the birth in Bethlehem, and the shepherds and angels",
+      "I said Matthew has wise men, a star and Herod instead"
+    ],
+    "keyPoints": [
+      "beat-census",
+      "beat-manger",
+      "beat-angels",
+      "tw-1"
+    ]
+  },
+  "review": {
+    "use": [
+      "bir-rb-beats",
+      "bir-rb-trough",
+      "bir-rb-news",
+      "bir-q-magi",
+      "bir-q-moses",
+      "bir-q-census"
+    ],
+    "extra": [
+      {
+        "id": "bir-x-explain",
+        "form": "explain",
+        "prompt": "Tell Luke's birth story from memory, from the census to the shepherds.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-census"
+          },
+          {
+            "see": "beat-manger"
+          },
+          {
+            "see": "beat-angels"
+          },
+          {
+            "see": "beat-visit"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

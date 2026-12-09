@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "id": "pentecost",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Pentecost",
+  "summary": "Be in Jerusalem when the Spirit comes like wind and fire, hear Peter's first sermon, and weigh how far Acts can be read as history.",
+  "minutes": 25,
+  "goals": [
+    "Retell the five beats of Pentecost in order",
+    "Say how Acts 1:8 maps the whole book",
+    "Lay out both views of Acts as history"
+  ],
+  "sources": [
+    "web-acts2",
+    "yale-nt-martin",
+    "delrosario-census",
+    "bp-acts1"
+  ],
+  "predict": [
+    {
+      "id": "p-drunk",
+      "prompt": "What do some onlookers say about the disciples?",
+      "options": [
+        "They are possessed",
+        "They are drunk on new wine",
+        "They are angels",
+        "They are Romans"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-drunk-r",
+          "kind": "text",
+          "text": "\"Others, mocking, said, 'They are filled with new wine.'\"",
+          "cite": [
+            {
+              "src": "web-acts2",
+              "at": "2:13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-count",
+      "prompt": "How many people join that day?",
+      "options": [
+        "Twelve",
+        "About three hundred",
+        "About three thousand",
+        "Five thousand"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-count-r",
+          "kind": "text",
+          "text": "\"There were added that day about three thousand souls.\"",
+          "cite": [
+            {
+              "src": "web-acts2",
+              "at": "2:41"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Acts is the second volume of Luke's gospel, by the same author; \"almost no scholar doubts\" it.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-prologue"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Acts 1:8 maps the book: witnesses \"in Jerusalem, in all Judea and Samaria, and to the ends of the earth\", ending with Paul in Rome. Pentecost is the Jerusalem start.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-geography"
+              }
+            ]
+          },
+          {
+            "id": "where-3",
+            "kind": "context",
+            "text": "The first followers were a small group of Jews who believed Jesus was the Messiah and were shocked by his crucifixion.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l10-not-history"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-acts2",
+        "textLabel": "World English Bible, Acts 2, selected verses",
+        "beats": [
+          {
+            "id": "wind",
+            "name": "Wind and fire",
+            "range": "2:1 to 2:4",
+            "verses": [
+              {
+                "at": "2:1",
+                "text": "2:1 Now when the day of Pentecost had come, they were all with one accord in one place."
+              },
+              {
+                "at": "2:2",
+                "text": "2:2 Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting."
+              },
+              {
+                "at": "2:3",
+                "text": "2:3 Tongues like fire appeared and were distributed to them, and one sat on each of them."
+              },
+              {
+                "at": "2:4",
+                "text": "2:4 They were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak."
+              }
+            ],
+            "summary": {
+              "id": "beat-wind",
+              "kind": "text",
+              "text": "On the day of Pentecost the followers are together. A sound like a mighty wind fills the house, tongues like fire rest on each of them, and they are filled with the Holy Spirit and speak in other languages.",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:1; 2:2; 2:3; 2:4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "languages",
+            "name": "Every nation hears",
+            "range": "2:5 to 2:13",
+            "verses": [
+              {
+                "at": "2:5",
+                "text": "2:5 Now there were dwelling in Jerusalem Jews, devout men, from every nation under the sky."
+              },
+              {
+                "at": "2:6",
+                "text": "2:6 When this sound was heard, the multitude came together, and were bewildered, because everyone heard them speaking in his own language."
+              },
+              {
+                "at": "2:7",
+                "text": "2:7 They were all amazed and marveled, saying to one another, “Behold, aren’t all these who speak Galileans?"
+              },
+              {
+                "at": "2:8",
+                "text": "2:8 How do we hear, everyone in our own native language?"
+              },
+              {
+                "at": "2:9",
+                "text": "2:9 Parthians, Medes, Elamites, and people from Mesopotamia, Judea, Cappadocia, Pontus, Asia,"
+              },
+              {
+                "at": "2:10",
+                "text": "2:10 Phrygia, Pamphylia, Egypt, the parts of Libya around Cyrene, visitors from Rome, both Jews and proselytes,"
+              },
+              {
+                "at": "2:11",
+                "text": "2:11 Cretans and Arabians: we hear them speaking in our languages the mighty works of God!”"
+              },
+              {
+                "at": "2:12",
+                "text": "2:12 They were all amazed, and were perplexed, saying to one another, “What does this mean?”"
+              },
+              {
+                "at": "2:13",
+                "text": "2:13 Others, mocking, said, “They are filled with new wine.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-languages",
+              "kind": "text",
+              "text": "Devout Jews from every nation are staying in Jerusalem, and each hears them in his own language: \"aren't all these who speak Galileans?\" Others mock: \"They are filled with new wine.\"",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:5; 2:6; 2:7; 2:8; 2:13"
+                }
+              ]
+            }
+          },
+          {
+            "id": "joel",
+            "name": "Peter explains",
+            "range": "2:14 to 2:17",
+            "verses": [
+              {
+                "at": "2:14",
+                "text": "2:14 But Peter, standing up with the eleven, lifted up his voice, and spoke out to them, “You men of Judea, and all you who dwell at Jerusalem, let this be known to you, and listen to my words."
+              },
+              {
+                "at": "2:15",
+                "text": "2:15 For these aren’t drunken, as you suppose, seeing it is only the third hour of the day."
+              },
+              {
+                "at": "2:16",
+                "text": "2:16 But this is what has been spoken through the prophet Joel:"
+              },
+              {
+                "at": "2:17",
+                "text": "2:17 ‘It will be in the last days, says God, that I will pour out my Spirit on all flesh. Your sons and your daughters will prophesy. Your young men will see visions. Your old men will dream dreams."
+              }
+            ],
+            "summary": {
+              "id": "beat-joel",
+              "kind": "text",
+              "text": "Peter stands with the eleven: they are not drunk, \"it is only the third hour of the day.\" This is what Joel foretold: \"I will pour out my Spirit on all flesh.\"",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:14; 2:15; 2:16; 2:17"
+                }
+              ]
+            }
+          },
+          {
+            "id": "raised",
+            "name": "\"God raised him up\"",
+            "range": "2:22 to 2:36",
+            "verses": [
+              {
+                "at": "2:22",
+                "text": "2:22 “Men of Israel, hear these words! Jesus of Nazareth, a man approved by God to you by mighty works and wonders and signs which God did by him among you, even as you yourselves know,"
+              },
+              {
+                "at": "2:23",
+                "text": "2:23 him, being delivered up by the determined counsel and foreknowledge of God, you have taken by the hand of lawless men, crucified and killed;"
+              },
+              {
+                "at": "2:24",
+                "text": "2:24 whom God raised up, having freed him from the agony of death, because it was not possible that he should be held by it."
+              },
+              {
+                "at": "2:32",
+                "text": "2:32 This Jesus God raised up, to which we all are witnesses."
+              },
+              {
+                "at": "2:36",
+                "text": "2:36 “Let all the house of Israel therefore know certainly that God has made him both Lord and Christ, this Jesus whom you crucified.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-raised",
+              "kind": "text",
+              "text": "Jesus of Nazareth, whom they crucified, God raised up, \"to which we all are witnesses.\" God has made him \"both Lord and Christ.\"",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:22; 2:23; 2:24; 2:32; 2:36"
+                }
+              ]
+            }
+          },
+          {
+            "id": "three",
+            "name": "Three thousand",
+            "range": "2:37 to 2:42",
+            "verses": [
+              {
+                "at": "2:37",
+                "text": "2:37 Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”"
+              },
+              {
+                "at": "2:38",
+                "text": "2:38 Peter said to them, “Repent, and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit."
+              },
+              {
+                "at": "2:39",
+                "text": "2:39 For the promise is to you, and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”"
+              },
+              {
+                "at": "2:40",
+                "text": "2:40 With many other words he testified, and exhorted them, saying, “Save yourselves from this crooked generation!”"
+              },
+              {
+                "at": "2:41",
+                "text": "2:41 Then those who gladly received his word were baptized. There were added that day about three thousand souls."
+              },
+              {
+                "at": "2:42",
+                "text": "2:42 They continued steadfastly in the apostles’ teaching and fellowship, in the breaking of bread, and prayer."
+              }
+            ],
+            "summary": {
+              "id": "beat-three",
+              "kind": "text",
+              "text": "Cut to the heart, the crowd asks what to do. \"Repent, and be baptized.\" About three thousand are added that day, and they keep to the apostles' teaching, fellowship, the breaking of bread and prayer.",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:37; 2:38; 2:41; 2:42"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Peter",
+            "role": "The preacher",
+            "claim": {
+              "id": "cast-peter",
+              "kind": "text",
+              "text": "Stands up with the eleven and explains what the crowd is seeing.",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:14"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The crowd",
+            "role": "Jews from every nation",
+            "claim": {
+              "id": "cast-crowd",
+              "kind": "text",
+              "text": "Parthians, Medes, Elamites and many more, each hearing in his own language.",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:5; 2:9; 2:11"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Joel",
+            "role": "The prophet quoted",
+            "claim": {
+              "id": "cast-joel",
+              "kind": "text",
+              "text": "Foretold that God would pour out his Spirit \"on all flesh.\"",
+              "cite": [
+                {
+                  "src": "web-acts2",
+                  "at": "2:16; 2:17"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "history",
+      "block": "Debate",
+      "props": {
+        "heading": "Is Acts history?",
+        "a": {
+          "label": "Acts 2:41",
+          "quote": {
+            "text": "Then those who gladly received his word were baptized. There were added that day about three thousand souls.",
+            "src": "web-acts2",
+            "at": "2:41"
+          }
+        },
+        "b": {
+          "label": "Acts 2:42",
+          "quote": {
+            "text": "They continued steadfastly in the apostles’ teaching and fellowship, in the breaking of bread, and prayer.",
+            "src": "web-acts2",
+            "at": "2:42"
+          }
+        },
+        "question": "How far can Acts be read as an accurate record of what happened?",
+        "options": [
+          "Mostly reliable, where it can be checked",
+          "Shaped more by theology than by chronology",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "hi-bock",
+            "kind": "debated",
+            "text": "Classical historians use Luke as a source, and \"where we can check him, Luke is a credible historian.\"",
+            "cite": [
+              {
+                "src": "delrosario-census",
+                "at": "bock-luke"
+              }
+            ],
+            "side": "Darrell Bock (via Mikel Del Rosario, Biola)"
+          },
+          {
+            "id": "hi-martin",
+            "kind": "debated",
+            "text": "\"The chronological and geographical structure of Luke-Acts is thematic and theological, not historical.\" Acts looks like history by ancient standards, but every text has a slant.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l10-not-history"
+              }
+            ],
+            "side": "Dale Martin (Yale)"
+          },
+          {
+            "id": "hi-example",
+            "kind": "context",
+            "text": "Martin's example: Acts splits an older source in two so that Peter, not anonymous believers, is the first to bring in Gentiles.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-acts-source"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-acts1",
+        "title": "BibleProject: Acts 1-12",
+        "length": "8:15",
+        "what": "An overview of the first half of Acts."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "pen-rb-beats",
+      "form": "order",
+      "prompt": "Put the five beats in order.",
+      "options": [
+        "\"God raised him up\"",
+        "Wind and fire",
+        "Three thousand",
+        "Every nation hears",
+        "Peter explains"
+      ],
+      "answer": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-wind"
+        },
+        {
+          "see": "beat-languages"
+        },
+        {
+          "see": "beat-joel"
+        },
+        {
+          "see": "beat-raised"
+        },
+        {
+          "see": "beat-three"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "pen-rb-signs",
+      "form": "choice",
+      "prompt": "What signs come with the Spirit?",
+      "options": [
+        "A sound like wind and tongues like fire",
+        "Thunder and an earthquake",
+        "A dove and a voice",
+        "Darkness and light"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "beat-wind"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "wind"
+      }
+    },
+    {
+      "id": "pen-rb-ask",
+      "form": "choice",
+      "prompt": "What does Peter tell the crowd to do?",
+      "options": [
+        "Go home and pray",
+        "Repent, and be baptized",
+        "Sell everything",
+        "Go to the temple"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-three"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "three"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pen-q-joel",
+      "form": "choice",
+      "prompt": "Which prophet does Peter quote?",
+      "options": [
+        "Isaiah",
+        "Joel",
+        "Jonah",
+        "Elijah"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-joel"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "joel"
+      }
+    },
+    {
+      "id": "pen-q-map",
+      "form": "choice",
+      "prompt": "What does Acts 1:8 lay out?",
+      "options": [
+        "The book's plan: Jerusalem, Judea and Samaria, the ends of the earth",
+        "The Ten Commandments",
+        "Paul's letters",
+        "The twelve tribes"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "where-2"
+        }
+      ],
+      "spot": {
+        "block": "where"
+      }
+    },
+    {
+      "id": "pen-q-martin",
+      "form": "choice",
+      "prompt": "What is Martin's view of Acts?",
+      "options": [
+        "Its order is thematic and theological, not historical",
+        "It is a modern novel",
+        "It was written by Peter",
+        "It is a word-for-word record"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "hi-martin"
+        }
+      ],
+      "spot": {
+        "block": "history"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend what happened at Pentecost, and how people read Acts as history.",
+    "checklist": [
+      "I told the wind and fire, the languages, Peter's sermon and the three thousand",
+      "I gave one view from each side on Acts as history"
+    ],
+    "keyPoints": [
+      "beat-wind",
+      "beat-languages",
+      "beat-raised",
+      "beat-three",
+      "hi-martin",
+      "hi-bock"
+    ]
+  },
+  "review": {
+    "use": [
+      "pen-rb-beats",
+      "pen-rb-signs",
+      "pen-rb-ask",
+      "pen-q-joel",
+      "pen-q-map",
+      "pen-q-martin"
+    ],
+    "extra": [
+      {
+        "id": "pen-x-explain",
+        "form": "explain",
+        "prompt": "Tell the Pentecost story from memory, from the wind to the three thousand.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-wind"
+          },
+          {
+            "see": "beat-languages"
+          },
+          {
+            "see": "beat-joel"
+          },
+          {
+            "see": "beat-raised"
+          },
+          {
+            "see": "beat-three"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

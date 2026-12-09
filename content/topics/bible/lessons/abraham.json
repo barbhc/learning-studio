@@ -1,0 +1,1403 @@
+{
+  "schemaVersion": 1,
+  "id": "abraham",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Abraham: the Call and the Test",
+  "summary": "Read Abram's call and journey in Genesis 12 and the binding of Isaac in Genesis 22, then weigh two open questions: whether these stories keep memories of a real age, and what the test of Abraham is about.",
+  "minutes": 30,
+  "goals": [
+    "Retell the call, the journey, Egypt and the test in order",
+    "Explain the three-fold promise and why Sarai's barrenness matters",
+    "Lay out two named views on whether the patriarchal stories are history, and two readings of Genesis 22"
+  ],
+  "sources": [
+    "web-abraham",
+    "brit-gen",
+    "brit-abraham",
+    "yale-ot-6",
+    "bp-gen2"
+  ],
+  "predict": [
+    {
+      "id": "p-age",
+      "prompt": "How old is Abram when he sets out for Canaan?",
+      "options": [
+        "Forty",
+        "Seventy-five",
+        "One hundred",
+        "He is a young man; no age is given"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-age-r",
+          "kind": "text",
+          "text": "\"Abram was seventy-five years old when he departed from Haran.\"",
+          "cite": [
+            {
+              "src": "web-abraham",
+              "at": "12:4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-lamb",
+      "prompt": "On the way up the mountain, Isaac asks where the lamb for the offering is. What does Abraham answer?",
+      "options": [
+        "\"There is no lamb\"",
+        "\"God will provide himself the lamb\"",
+        "\"You are the lamb\"",
+        "He says nothing"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-lamb-r",
+          "kind": "text",
+          "text": "\"God will provide himself the lamb for a burnt offering, my son.\" So they both went together.",
+          "cite": [
+            {
+              "src": "web-abraham",
+              "at": "22:8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Genesis turns at chapter 12 from the primeval history of the world to the history of the patriarchs, beginning with the promise to Abraham.",
+            "cite": [
+              {
+                "src": "brit-gen",
+                "at": "contents"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Abraham is the first of the Hebrew patriarchs, revered by Judaism, Christianity and Islam.",
+            "cite": [
+              {
+                "src": "brit-abraham",
+                "at": "first-patriarch"
+              }
+            ]
+          },
+          {
+            "id": "where-3",
+            "kind": "context",
+            "text": "Abram means \"The Father [or God] Is Exalted\" and Abraham \"The Father of Many Nations\"; the new names come later in his story.",
+            "cite": [
+              {
+                "src": "brit-abraham",
+                "at": "names"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-abraham",
+        "textLabel": "World English Bible, Genesis 11:27 to 12:20 and 22:1 to 19",
+        "beats": [
+          {
+            "id": "family",
+            "name": "Terah's family",
+            "range": "11:27 to 11:32",
+            "verses": [
+              {
+                "at": "11:27",
+                "text": "11:27 Now this is the history of the generations of Terah. Terah became the father of Abram, Nahor, and Haran. Haran became the father of Lot."
+              },
+              {
+                "at": "11:28",
+                "text": "11:28 Haran died before his father Terah in the land of his birth, in Ur of the Chaldees."
+              },
+              {
+                "at": "11:29",
+                "text": "11:29 Abram and Nahor married wives. The name of Abram’s wife was Sarai, and the name of Nahor’s wife was Milcah, the daughter of Haran who was also the father of Iscah."
+              },
+              {
+                "at": "11:30",
+                "text": "11:30 Sarai was barren. She had no child."
+              },
+              {
+                "at": "11:31",
+                "text": "11:31 Terah took Abram his son, Lot the son of Haran, his son’s son, and Sarai his daughter-in-law, his son Abram’s wife. They went from Ur of the Chaldees, to go into the land of Canaan. They came to Haran and lived there."
+              },
+              {
+                "at": "11:32",
+                "text": "11:32 The days of Terah were two hundred five years. Terah died in Haran."
+              }
+            ],
+            "summary": {
+              "id": "beat-family",
+              "kind": "text",
+              "text": "Terah takes his son Abram, Abram's wife Sarai and his grandson Lot from Ur of the Chaldees toward Canaan, but they settle in Haran. Sarai is barren.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "11:30; 11:31"
+                }
+              ]
+            }
+          },
+          {
+            "id": "call",
+            "name": "The call",
+            "range": "12:1 to 12:3",
+            "verses": [
+              {
+                "at": "12:1",
+                "text": "12:1 Now Yahweh said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you."
+              },
+              {
+                "at": "12:2",
+                "text": "12:2 I will make of you a great nation. I will bless you and make your name great. You will be a blessing."
+              },
+              {
+                "at": "12:3",
+                "text": "12:3 I will bless those who bless you, and I will curse him who treates you with contempt. All the families of the earth will be blessed through you.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-call",
+              "kind": "text",
+              "text": "Yahweh tells Abram to leave his country, his relatives and his father's house for a land he will be shown, and promises to make him a great nation through whom all the families of the earth will be blessed.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "12:1; 12:2; 12:3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "canaan",
+            "name": "Into Canaan",
+            "range": "12:4 to 12:9",
+            "verses": [
+              {
+                "at": "12:4",
+                "text": "12:4 So Abram went, as Yahweh had told him. Lot went with him. Abram was seventy-five years old when he departed from Haran."
+              },
+              {
+                "at": "12:5",
+                "text": "12:5 Abram took Sarai his wife, Lot his brother’s son, all their possessions that they had gathered, and the people whom they had acquired in Haran, and they went to go into the land of Canaan. They entered into the land of Canaan."
+              },
+              {
+                "at": "12:6",
+                "text": "12:6 Abram passed through the land to the place of Shechem, to the oak of Moreh. At that time, Canaanites were in the land."
+              },
+              {
+                "at": "12:7",
+                "text": "12:7 Yahweh appeared to Abram and said, “I will give this land to your offspring.” He built an altar there to Yahweh, who had appeared to him."
+              },
+              {
+                "at": "12:8",
+                "text": "12:8 He left from there to go to the mountain on the east of Bethel and pitched his tent, having Bethel on the west, and Ai on the east. There he built an altar to Yahweh and called on Yahweh’s name."
+              },
+              {
+                "at": "12:9",
+                "text": "12:9 Abram traveled, still going on toward the South."
+              }
+            ],
+            "summary": {
+              "id": "beat-canaan",
+              "kind": "text",
+              "text": "At seventy-five Abram sets out with Sarai and Lot. At Shechem Yahweh promises the land to his offspring; Abram builds altars there and near Bethel, then travels on toward the South.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "12:4; 12:6; 12:7; 12:8; 12:9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "egypt",
+            "name": "Down to Egypt",
+            "range": "12:10 to 12:20",
+            "verses": [
+              {
+                "at": "12:10",
+                "text": "12:10 There was a famine in the land. Abram went down into Egypt to live as a foreigner there, for the famine was severe in the land."
+              },
+              {
+                "at": "12:11",
+                "text": "12:11 When he had come near to enter Egypt, he said to Sarai his wife, “See now, I know that you are a beautiful woman to look at."
+              },
+              {
+                "at": "12:12",
+                "text": "12:12 It will happen, when the Egyptians see you, that they will say, ‘This is his wife.’ They will kill me, but they will save you alive."
+              },
+              {
+                "at": "12:13",
+                "text": "12:13 Please say that you are my sister, that it may be well with me for your sake, and that my soul may live because of you.”"
+              },
+              {
+                "at": "12:14",
+                "text": "12:14 When Abram had come into Egypt, Egyptians saw that the woman was very beautiful."
+              },
+              {
+                "at": "12:15",
+                "text": "12:15 The princes of Pharaoh saw her, and praised her to Pharaoh; and the woman was taken into Pharaoh’s house."
+              },
+              {
+                "at": "12:16",
+                "text": "12:16 He dealt well with Abram for her sake. He had sheep, cattle, male donkeys, male servants, female servants, female donkeys, and camels."
+              },
+              {
+                "at": "12:17",
+                "text": "12:17 Yahweh afflicted Pharaoh and his house with great plagues because of Sarai, Abram’s wife."
+              },
+              {
+                "at": "12:18",
+                "text": "12:18 Pharaoh called Abram and said, “What is this that you have done to me? Why didn’t you tell me that she was your wife?"
+              },
+              {
+                "at": "12:19",
+                "text": "12:19 Why did you say, ‘She is my sister,’ so that I took her to be my wife? Now therefore, see your wife, take her, and go your way.”"
+              },
+              {
+                "at": "12:20",
+                "text": "12:20 Pharaoh commanded men concerning him, and they escorted him away with his wife and all that he had."
+              }
+            ],
+            "summary": {
+              "id": "beat-egypt",
+              "kind": "text",
+              "text": "A famine drives Abram to Egypt. He asks Sarai to say she is his sister, she is taken into Pharaoh's house, Yahweh strikes Pharaoh with plagues, and Pharaoh sends them away.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "12:10; 12:13; 12:15; 12:17; 12:19; 12:20"
+                }
+              ]
+            }
+          },
+          {
+            "id": "test",
+            "name": "The test",
+            "range": "22:1 to 22:8",
+            "verses": [
+              {
+                "at": "22:1",
+                "text": "22:1 After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am.”"
+              },
+              {
+                "at": "22:2",
+                "text": "22:2 He said, “Now take your son, your only son, whom you love, even Isaac, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.”"
+              },
+              {
+                "at": "22:3",
+                "text": "22:3 Abraham rose early in the morning, and saddled his donkey, and took two of his young men with him, and Isaac his son. He split the wood for the burnt offering, and rose up, and went to the place of which God had told him."
+              },
+              {
+                "at": "22:4",
+                "text": "22:4 On the third day Abraham lifted up his eyes, and saw the place far off."
+              },
+              {
+                "at": "22:5",
+                "text": "22:5 Abraham said to his young men, “Stay here with the donkey. The boy and I will go yonder. We will worship, and come back to you.”"
+              },
+              {
+                "at": "22:6",
+                "text": "22:6 Abraham took the wood of the burnt offering and laid it on Isaac his son. He took in his hand the fire and the knife. They both went together."
+              },
+              {
+                "at": "22:7",
+                "text": "22:7 Isaac spoke to Abraham his father, and said, “My father?” He said, “Here I am, my son.” He said, “Here is the fire and the wood, but where is the lamb for a burnt offering?”"
+              },
+              {
+                "at": "22:8",
+                "text": "22:8 Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together."
+              }
+            ],
+            "summary": {
+              "id": "beat-test",
+              "kind": "text",
+              "text": "God tests Abraham: take Isaac, your only son, whom you love, and offer him as a burnt offering. They travel three days, and Isaac asks where the lamb is.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "22:1; 22:2; 22:4; 22:7; 22:8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mountain",
+            "name": "On the mountain",
+            "range": "22:9 to 22:19",
+            "verses": [
+              {
+                "at": "22:9",
+                "text": "22:9 They came to the place which God had told him of. Abraham built the altar there, and laid the wood in order, bound Isaac his son, and laid him on the altar, on the wood."
+              },
+              {
+                "at": "22:10",
+                "text": "22:10 Abraham stretched out his hand, and took the knife to kill his son."
+              },
+              {
+                "at": "22:11",
+                "text": "22:11 Yahweh’s angel called to him out of the sky, and said, “Abraham, Abraham!” He said, “Here I am.”"
+              },
+              {
+                "at": "22:12",
+                "text": "22:12 He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.”"
+              },
+              {
+                "at": "22:13",
+                "text": "22:13 Abraham lifted up his eyes, and looked, and saw that behind him was a ram caught in the thicket by his horns. Abraham went and took the ram, and offered him up for a burnt offering instead of his son."
+              },
+              {
+                "at": "22:14",
+                "text": "22:14 Abraham called the name of that place Yahweh Will Provide. As it is said to this day, “On Yahweh’s mountain, it will be provided.”"
+              },
+              {
+                "at": "22:15",
+                "text": "22:15 Yahweh’s angel called to Abraham a second time out of the sky,"
+              },
+              {
+                "at": "22:16",
+                "text": "22:16 and said, “I have sworn by myself, says Yahweh, because you have done this thing, and have not withheld your son, your only son,"
+              },
+              {
+                "at": "22:17",
+                "text": "22:17 that I will bless you greatly, and I will multiply your offspring greatly like the stars of the heavens, and like the sand which is on the seashore. Your offspring will possess the gate of his enemies."
+              },
+              {
+                "at": "22:18",
+                "text": "22:18 All the nations of the earth will be blessed by your offspring, because you have obeyed my voice.”"
+              },
+              {
+                "at": "22:19",
+                "text": "22:19 So Abraham returned to his young men, and they rose up and went together to Beersheba. Abraham lived at Beersheba."
+              }
+            ],
+            "summary": {
+              "id": "beat-mountain",
+              "kind": "text",
+              "text": "Abraham binds Isaac and takes the knife, but Yahweh's angel stops him. He offers a ram instead, names the place Yahweh Will Provide, and hears the promise renewed.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "22:9; 22:10; 22:11; 22:12; 22:13; 22:14; 22:17"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Abram (Abraham)",
+            "role": "Called to leave home",
+            "claim": {
+              "id": "cast-abram",
+              "kind": "text",
+              "text": "Son of Terah. He goes \"as Yahweh had told him\" and builds altars as he travels.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "11:27; 12:4; 12:7; 12:8"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Sarai (Sarah)",
+            "role": "Abram's wife",
+            "claim": {
+              "id": "cast-sarai",
+              "kind": "text",
+              "text": "Barren, with no child. In Egypt Abram passes her off as his sister.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "11:30; 12:13"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Lot",
+            "role": "Abram's nephew",
+            "claim": {
+              "id": "cast-lot",
+              "kind": "text",
+              "text": "The son of Abram's brother Haran, who died in Ur. He goes with Abram to Canaan.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "11:27; 11:28; 12:4"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pharaoh",
+            "role": "King of Egypt",
+            "claim": {
+              "id": "cast-pharaoh",
+              "kind": "text",
+              "text": "Takes Sarai into his house, is struck with plagues, and asks Abram, \"Why didn't you tell me that she was your wife?\"",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "12:15; 12:17; 12:18"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Isaac",
+            "role": "The son of the promise",
+            "claim": {
+              "id": "cast-isaac",
+              "kind": "text",
+              "text": "\"Your son, your only son, whom you love.\" He carries the wood up the mountain.",
+              "cite": [
+                {
+                  "src": "web-abraham",
+                  "at": "22:2; 22:6"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "promise",
+      "block": "Claims",
+      "props": {
+        "heading": "The promise, and the problem",
+        "claims": [
+          {
+            "id": "prom-1",
+            "kind": "text",
+            "text": "God promises Abram a great nation and blessing (12:2), and at Shechem promises the land to his offspring (12:7).",
+            "cite": [
+              {
+                "src": "web-abraham",
+                "at": "12:2; 12:7"
+              }
+            ]
+          },
+          {
+            "id": "prom-2",
+            "kind": "context",
+            "text": "Hayes calls this \"the three-fold promise\" of descendants, blessing and land, and says the stories of the patriarchs swing between episodes that threaten it and episodes that renew it.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "three-fold"
+              }
+            ]
+          },
+          {
+            "id": "prom-3",
+            "kind": "context",
+            "text": "The problem was planted in 11:30: \"Sarai was barren.\" Hayes points out that God never says the child will come through Sarai, which helps explain why Abram gives her up so easily in Egypt.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "barren"
+              },
+              {
+                "src": "web-abraham",
+                "at": "11:30"
+              }
+            ]
+          },
+          {
+            "id": "prom-4",
+            "kind": "context",
+            "text": "Isaac is born when Abraham is one hundred. Then, in Hayes's words, \"The greatest threat to the promise comes from God himself\".",
+            "cite": [
+              {
+                "src": "brit-abraham",
+                "at": "account"
+              },
+              {
+                "src": "yale-ot-6",
+                "at": "greatest-threat"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "covenant",
+      "block": "Claims",
+      "props": {
+        "heading": "Between the two chapters: the covenant",
+        "folded": true,
+        "claims": [
+          {
+            "id": "cov-1",
+            "kind": "context",
+            "text": "In Genesis 15 God and Abraham \"cut\" a covenant. Usually both parties walked between split animals; here only God passes between the halves, so only God is bound.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "covenant-15"
+              }
+            ]
+          },
+          {
+            "id": "cov-2",
+            "kind": "context",
+            "text": "Genesis 17, which scholars give to the Priestly writer, adds circumcision as the sign of the covenant: an obligation on Abraham's side.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "covenant-17"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "route",
+      "block": "Sequence",
+      "props": {
+        "heading": "The journey, stop by stop",
+        "intro": "Read down the route, from Ur in the south of Mesopotamia to Egypt.",
+        "columns": [
+          {
+            "label": "Genesis 11 and 12",
+            "steps": [
+              {
+                "id": "r-ur",
+                "kind": "context",
+                "text": "Ur of the Chaldees: most scholars place it at the Sumerian city of Ur, about 200 miles southeast of Baghdad.",
+                "cite": [
+                  {
+                    "src": "web-abraham",
+                    "at": "11:31"
+                  },
+                  {
+                    "src": "brit-abraham",
+                    "at": "ur"
+                  }
+                ]
+              },
+              {
+                "id": "r-haran",
+                "kind": "context",
+                "text": "Haran: in upper Mesopotamia, in modern Turkey. Terah dies here; Abram leaves at seventy-five.",
+                "cite": [
+                  {
+                    "src": "web-abraham",
+                    "at": "11:32; 12:4"
+                  },
+                  {
+                    "src": "brit-abraham",
+                    "at": "harran"
+                  }
+                ]
+              },
+              {
+                "id": "r-shechem",
+                "kind": "text",
+                "text": "Shechem, the oak of Moreh: Yahweh promises the land, and Abram builds an altar.",
+                "cite": [
+                  {
+                    "src": "web-abraham",
+                    "at": "12:6; 12:7"
+                  }
+                ]
+              },
+              {
+                "id": "r-bethel",
+                "kind": "context",
+                "text": "Between Bethel and Ai: a second altar. Bethel's name means house of El, God.",
+                "cite": [
+                  {
+                    "src": "web-abraham",
+                    "at": "12:8"
+                  },
+                  {
+                    "src": "brit-abraham",
+                    "at": "route"
+                  }
+                ]
+              },
+              {
+                "id": "r-south",
+                "kind": "text",
+                "text": "Toward the South.",
+                "cite": [
+                  {
+                    "src": "web-abraham",
+                    "at": "12:9"
+                  }
+                ]
+              },
+              {
+                "id": "r-egypt",
+                "kind": "text",
+                "text": "Egypt, to escape the famine.",
+                "cite": [
+                  {
+                    "src": "web-abraham",
+                    "at": "12:10"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "history",
+      "block": "Debate",
+      "props": {
+        "heading": "Did Abraham's world exist?",
+        "a": {
+          "label": "Genesis 11:31",
+          "quote": {
+            "text": "Terah took Abram his son, Lot the son of Haran, his son’s son, and Sarai his daughter-in-law, his son Abram’s wife. They went from Ur of the Chaldees, to go into the land of Canaan. They came to Haran and lived there.",
+            "src": "web-abraham",
+            "at": "11:31"
+          }
+        },
+        "b": {
+          "label": "Genesis 12:6",
+          "quote": {
+            "text": "Abram passed through the land to the place of Shechem, to the oak of Moreh. At that time, Canaanites were in the land.",
+            "src": "web-abraham",
+            "at": "12:6"
+          }
+        },
+        "question": "How should we read the stories of the patriarchs as history?",
+        "options": [
+          "They keep real memories of an early age",
+          "They were written much later and project that age back",
+          "They are literature, and history is the wrong question",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "hist-sarna",
+            "kind": "debated",
+            "text": "The stories keep authentic memories. A later writer would not have made the ancestors strangers in Canaan, or kept Jacob's marriage to two sisters, which Deuteronomy forbids.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "sarna-side"
+              }
+            ],
+            "side": "Nahum Sarna"
+          },
+          {
+            "id": "hist-mari",
+            "kind": "debated",
+            "text": "Tablets from Mari on the Euphrates fit the Genesis stories well to the early second millennium BCE and poorly to a later period.",
+            "cite": [
+              {
+                "src": "brit-abraham",
+                "at": "mari"
+              }
+            ],
+            "side": "Britannica, on the Mari tablets"
+          },
+          {
+            "id": "hist-thompson",
+            "kind": "debated",
+            "text": "The stories are \"entirely fabricated retrojections\" of a much later age. Customs that match the Nuzi and Mari tablets were still alive in the first millennium, so they prove nothing about date.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "thompson-side"
+              }
+            ],
+            "side": "Thomas Thompson and John Van Seters"
+          },
+          {
+            "id": "hist-hayes",
+            "kind": "context",
+            "text": "Hayes calls scholarly opinion \"seriously divided\". Her own view is that reading the Bible as a historical record is \"a genre mistake\", like reading Hamlet as history.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "divided; genre"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "block": "Debate",
+      "props": {
+        "heading": "What is the test about?",
+        "a": {
+          "label": "Genesis 22:2",
+          "quote": {
+            "text": "He said, “Now take your son, your only son, whom you love, even Isaac, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.”",
+            "src": "web-abraham",
+            "at": "22:2"
+          }
+        },
+        "b": {
+          "label": "Genesis 22:12",
+          "quote": {
+            "text": "He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.”",
+            "src": "web-abraham",
+            "at": "22:12"
+          }
+        },
+        "question": "What is Genesis 22 about?",
+        "options": [
+          "A test of faith that Abraham passes",
+          "A story reworked to speak against child sacrifice",
+          "Something the text leaves open",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "test-faith",
+            "kind": "debated",
+            "text": "Abraham is ready to obey God's command to sacrifice Isaac, \"a test of his faith\", and in the end God substitutes a ram.",
+            "cite": [
+              {
+                "src": "brit-abraham",
+                "at": "account"
+              }
+            ],
+            "side": "Britannica"
+          },
+          {
+            "id": "test-polemic",
+            "kind": "debated",
+            "text": "Child sacrifice was probably practised in Israel during the monarchy. Some scholars argue an older story promoting it was edited into a story against it.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "child-sacrifice"
+              }
+            ],
+            "side": "Scholars Hayes reports"
+          },
+          {
+            "id": "test-open",
+            "kind": "context",
+            "text": "Hayes stresses how little the text says: why God tests, what Abraham intends, how old Isaac is. The Hebrew word for the test can also mean a trial in the sense of punishment.",
+            "cite": [
+              {
+                "src": "yale-ot-6",
+                "at": "questions; test-or-trial"
+              }
+            ]
+          },
+          {
+            "id": "test-faiths",
+            "kind": "context",
+            "text": "Christianity sees the near-sacrifice of Isaac as a foreshadowing of Jesus' sacrifice on the cross.",
+            "cite": [
+              {
+                "src": "brit-abraham",
+                "at": "three-faiths"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "heirs",
+      "block": "Sorter",
+      "props": {
+        "heading": "Whose heir?",
+        "prompt": "Judaism, Christianity and Islam all honour Abraham but read the promise differently. Sort each reading by the faith that holds it.",
+        "columns": [
+          "Judaism",
+          "Christianity",
+          "Islam"
+        ],
+        "items": [
+          {
+            "id": "isaac-people",
+            "text": "The promised offspring are a people descended from Isaac",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "heir-j",
+                "kind": "context",
+                "text": "In Judaism the promised offspring is the Jewish people descended from Isaac, born of Sarah.",
+                "cite": [
+                  {
+                    "src": "brit-abraham",
+                    "at": "three-faiths"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cross",
+            "text": "The near-sacrifice of Isaac points ahead to the cross",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "heir-c",
+                "kind": "context",
+                "text": "In Christianity Jesus' genealogy is traced to Isaac, and the near-sacrifice is seen as a foreshadowing of Jesus' sacrifice.",
+                "cite": [
+                  {
+                    "src": "brit-abraham",
+                    "at": "three-faiths"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ishmael",
+            "text": "Ishmael, Abraham's firstborn, fulfils the promise",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "heir-i",
+                "kind": "context",
+                "text": "In Islam it is Ishmael, born of Hagar, who fulfils God's promise, and the Prophet Muhammad is his descendant.",
+                "cite": [
+                  {
+                    "src": "brit-abraham",
+                    "at": "three-faiths"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "heir-note",
+          "kind": "context",
+          "text": "Hayes notes that God promises Hagar that Ishmael, regarded by Muslims as the ancestor of the Arabs, will also become a great nation.",
+          "cite": [
+            {
+              "src": "yale-ot-6",
+              "at": "hagar"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dates",
+      "block": "Timeline",
+      "props": {
+        "heading": "Two clocks: when the story is set, and when Genesis was written",
+        "from": -2100,
+        "to": -300,
+        "rows": [
+          {
+            "from": -2000,
+            "to": -1951,
+            "claim": {
+              "id": "tl-ur",
+              "kind": "context",
+              "text": "The migration from Ur: about 2000 BCE, in Britannica's reconstruction.",
+              "cite": [
+                {
+                  "src": "brit-abraham",
+                  "at": "harran"
+                }
+              ]
+            }
+          },
+          {
+            "from": -1800,
+            "to": -1701,
+            "claim": {
+              "id": "tl-mari",
+              "kind": "context",
+              "text": "The Mari tablets that mention Benjaminites near Harran: the 18th century BCE.",
+              "cite": [
+                {
+                  "src": "brit-abraham",
+                  "at": "mari"
+                }
+              ]
+            }
+          },
+          {
+            "from": -1000,
+            "to": -901,
+            "claim": {
+              "id": "tl-j",
+              "kind": "context",
+              "text": "The Yahwist strand of Genesis: perhaps as early as 950 BCE.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          },
+          {
+            "from": -500,
+            "to": -401,
+            "claim": {
+              "id": "tl-p",
+              "kind": "context",
+              "text": "The Priestly strand of Genesis: usually dated to the 5th century BCE.",
+              "cite": [
+                {
+                  "src": "brit-gen",
+                  "at": "strands"
+                }
+              ]
+            }
+          }
+        ],
+        "claims": [
+          {
+            "id": "tl-late",
+            "kind": "context",
+            "text": "Until the end of the 19th century many scholars assumed the stories projected a much later period, the 9th to 5th centuries BCE, back in time.",
+            "cite": [
+              {
+                "src": "brit-abraham",
+                "at": "no-biography"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-gen2",
+        "title": "BibleProject: Genesis 12-50",
+        "length": "8:07",
+        "what": "An overview of the rest of Genesis, from Abraham to Joseph."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "abr-rb-beats",
+      "form": "order",
+      "prompt": "Put the six beats in order.",
+      "options": [
+        "On the mountain",
+        "The call",
+        "Down to Egypt",
+        "Terah's family",
+        "The test",
+        "Into Canaan"
+      ],
+      "answer": [
+        3,
+        1,
+        5,
+        2,
+        4,
+        0
+      ],
+      "reason": [
+        {
+          "see": "beat-family"
+        },
+        {
+          "see": "beat-call"
+        },
+        {
+          "see": "beat-canaan"
+        },
+        {
+          "see": "beat-egypt"
+        },
+        {
+          "see": "beat-test"
+        },
+        {
+          "see": "beat-mountain"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "abr-rb-route",
+      "form": "order",
+      "prompt": "Put Abram's stops in order.",
+      "options": [
+        "Shechem",
+        "Egypt",
+        "Ur of the Chaldees",
+        "Between Bethel and Ai",
+        "Haran"
+      ],
+      "answer": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "reason": [
+        {
+          "see": "r-ur"
+        },
+        {
+          "see": "r-haran"
+        },
+        {
+          "see": "r-shechem"
+        },
+        {
+          "see": "r-bethel"
+        },
+        {
+          "see": "r-egypt"
+        }
+      ],
+      "spot": {
+        "block": "route"
+      }
+    },
+    {
+      "id": "abr-rb-sister",
+      "form": "choice",
+      "prompt": "As they near Egypt, what does Abram ask Sarai to say?",
+      "options": [
+        "That she is his sister",
+        "That she is a servant",
+        "That she is Pharaoh's relative",
+        "Nothing; she is to stay silent"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "id": "rb-sister-r",
+          "kind": "text",
+          "text": "\"Please say that you are my sister, that it may be well with me for your sake.\"",
+          "cite": [
+            {
+              "src": "web-abraham",
+              "at": "12:13"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "egypt"
+      }
+    },
+    {
+      "id": "abr-rb-ram",
+      "form": "choice",
+      "prompt": "What does Abraham offer in place of Isaac?",
+      "options": [
+        "A lamb he brought",
+        "A ram caught in a thicket",
+        "A dove",
+        "Nothing; he only prays"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-ram-r",
+          "kind": "text",
+          "text": "He sees a ram caught in the thicket by its horns, and offers it as a burnt offering instead of his son.",
+          "cite": [
+            {
+              "src": "web-abraham",
+              "at": "22:13"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "mountain"
+      }
+    },
+    {
+      "id": "abr-rb-place",
+      "form": "choice",
+      "prompt": "What does Abraham name the place on the mountain?",
+      "options": [
+        "Bethel",
+        "Yahweh Will Provide",
+        "Beersheba",
+        "Moriah"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-place-r",
+          "kind": "text",
+          "text": "\"Abraham called the name of that place Yahweh Will Provide.\"",
+          "cite": [
+            {
+              "src": "web-abraham",
+              "at": "22:14"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "mountain"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "abr-q-barren",
+      "form": "choice",
+      "prompt": "Why does the short line \"Sarai was barren\" (11:30) matter so much for what follows?",
+      "options": [
+        "It explains why they leave Ur",
+        "It sets up the tension: a great nation is promised to a man with no child",
+        "It shows Sarai is being punished",
+        "It doesn't; it is just a family detail"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "prom-3"
+        },
+        {
+          "id": "q-barren-r",
+          "kind": "text",
+          "text": "Right after it, God promises, \"I will make of you a great nation.\"",
+          "cite": [
+            {
+              "src": "web-abraham",
+              "at": "12:2"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "promise"
+      }
+    },
+    {
+      "id": "abr-q-threat",
+      "form": "choice",
+      "prompt": "Hayes says the greatest threat to the promise comes from God himself. Why?",
+      "options": [
+        "God sends a famine",
+        "God demands the very son the promise depends on",
+        "God takes the land away",
+        "God sends Abram to Egypt"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-threat-r",
+          "kind": "context",
+          "text": "In Genesis 22 God demands that Isaac, the child of the promise, be sacrificed by Abraham's own hand.",
+          "cite": [
+            {
+              "src": "yale-ot-6",
+              "at": "greatest-threat"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "test"
+      }
+    },
+    {
+      "id": "abr-q-sodom",
+      "form": "choice",
+      "prompt": "Hayes sets Genesis 22 beside Genesis 18, where Abraham bargains with God over Sodom. What contrast does she draw?",
+      "options": [
+        "In both he argues hard with God",
+        "He argues to save the wicked of Sodom, yet makes no objection when told to kill his innocent son",
+        "He obeys in both without a word",
+        "In Genesis 18 he refuses God outright"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-sodom-r",
+          "kind": "context",
+          "text": "In Genesis 18 Abraham asks, \"Shall not the judge of all the earth deal justly?\" and bargains down to ten innocent people. Hayes asks whether this can be the same Abraham who rises early to set out with Isaac.",
+          "cite": [
+            {
+              "src": "yale-ot-6",
+              "at": "sodom"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "test"
+      }
+    },
+    {
+      "id": "abr-q-liar",
+      "form": "choice",
+      "prompt": "Britannica calls Abraham, among much else, \"an unscrupulous liar to save his own skin\". Which episode in this lesson does that describe?",
+      "options": [
+        "Leaving Haran",
+        "Passing Sarai off as his sister in Egypt",
+        "Building the altar at Shechem",
+        "Telling his servants he and the boy would come back"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "q-liar-r",
+          "kind": "context",
+          "text": "Britannica points to the episode where he passes Sarah off as his sister and lets Pharaoh take her.",
+          "cite": [
+            {
+              "src": "brit-abraham",
+              "at": "character"
+            }
+          ]
+        },
+        {
+          "see": "beat-egypt"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "egypt"
+      }
+    },
+    {
+      "id": "abr-q-customs",
+      "form": "choice",
+      "prompt": "Thompson and Van Seters accept that customs in Genesis match tablets from Nuzi and Mari. Why don't they think that proves the stories are early?",
+      "options": [
+        "The tablets are forgeries",
+        "The same customs were still alive in the first millennium",
+        "Mari is too far from Canaan",
+        "They say the customs don't match after all"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "hist-thompson"
+        }
+      ],
+      "spot": {
+        "block": "history"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Abraham's call and his test, and say where readers disagree about it.",
+    "checklist": [
+      "I told the call, the three-fold promise, and the problem of Sarai's barrenness",
+      "I told the test: Isaac, the mountain, the ram",
+      "I named one disagreement, about history or about the test, with a view on each side"
+    ],
+    "keyPoints": [
+      "beat-call",
+      "prom-2",
+      "prom-3",
+      "beat-mountain",
+      "hist-sarna",
+      "hist-thompson",
+      "test-faith",
+      "test-polemic"
+    ]
+  },
+  "review": {
+    "use": [
+      "abr-rb-beats",
+      "abr-rb-route",
+      "abr-rb-sister",
+      "abr-rb-ram",
+      "abr-rb-place",
+      "abr-q-barren",
+      "abr-q-threat",
+      "abr-q-sodom",
+      "abr-q-liar",
+      "abr-q-customs"
+    ],
+    "extra": [
+      {
+        "id": "abr-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Abraham's call and test from memory, and name one thing readers disagree about.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-call"
+          },
+          {
+            "see": "beat-canaan"
+          },
+          {
+            "see": "beat-egypt"
+          },
+          {
+            "see": "beat-test"
+          },
+          {
+            "see": "beat-mountain"
+          },
+          {
+            "see": "prom-2"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

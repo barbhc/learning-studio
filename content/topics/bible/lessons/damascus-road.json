@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "id": "damascus-road",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Paul on the Damascus Road",
+  "summary": "Ride with Saul toward Damascus as the persecutor becomes the apostle, then compare Acts with what Paul says about himself.",
+  "minutes": 25,
+  "goals": [
+    "Retell the five beats of Saul's conversion in order",
+    "Name two ways Acts and Paul's own letters differ",
+    "Explain why the conversion matters in arguments about the resurrection"
+  ],
+  "sources": [
+    "web-acts9",
+    "yale-nt-martin",
+    "shenvi-resurrection",
+    "bp-acts1"
+  ],
+  "predict": [
+    {
+      "id": "p-voice",
+      "prompt": "What does the voice on the road say?",
+      "options": [
+        "\"Go to Rome\"",
+        "\"Repent and be baptized\"",
+        "\"Follow me\"",
+        "\"Saul, Saul, why do you persecute me?\""
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-voice-r",
+          "kind": "text",
+          "text": "He \"heard a voice saying to him, 'Saul, Saul, why do you persecute me?'\"",
+          "cite": [
+            {
+              "src": "web-acts9",
+              "at": "9:4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-ananias",
+      "prompt": "How does Ananias first react when told to go to Saul?",
+      "options": [
+        "Eagerly",
+        "He objects that Saul has done much evil",
+        "He refuses and flees",
+        "He tells the high priest"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-ananias-r",
+          "kind": "text",
+          "text": "\"Lord, I have heard from many about this man, how much evil he did to your saints at Jerusalem.\"",
+          "cite": [
+            {
+              "src": "web-acts9",
+              "at": "9:13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Saul first appears in Acts at the stoning of Stephen, then persecutes the church in Jerusalem \"house after house\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l5-acts-paul"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "From his own letters: Paul was of the tribe of Benjamin, a Pharisee, a persecutor of the church out of zeal for the law, and \"blameless\" under it.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l14-what-paul-says"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-acts9",
+        "textLabel": "World English Bible, Acts 9:1-19",
+        "beats": [
+          {
+            "id": "threats",
+            "name": "Breathing threats",
+            "range": "9:1 to 9:2",
+            "verses": [
+              {
+                "at": "9:1",
+                "text": "9:1 But Saul, still breathing threats and slaughter against the disciples of the Lord, went to the high priest,"
+              },
+              {
+                "at": "9:2",
+                "text": "9:2 and asked for letters from him to the synagogues of Damascus, that if he found any who were of the Way, whether men or women, he might bring them bound to Jerusalem."
+              }
+            ],
+            "summary": {
+              "id": "beat-threats",
+              "kind": "text",
+              "text": "Saul, \"still breathing threats and slaughter\" against the disciples, asks the high priest for letters to the synagogues of Damascus, to bring followers of the Way back to Jerusalem in chains.",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:1; 9:2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "light",
+            "name": "The light on the road",
+            "range": "9:3 to 9:6",
+            "verses": [
+              {
+                "at": "9:3",
+                "text": "9:3 As he traveled, he got close to Damascus, and suddenly a light from the sky shone around him."
+              },
+              {
+                "at": "9:4",
+                "text": "9:4 He fell on the earth, and heard a voice saying to him, “Saul, Saul, why do you persecute me?”"
+              },
+              {
+                "at": "9:5",
+                "text": "9:5 He said, “Who are you, Lord?” The Lord said, “I am Jesus, whom you are persecuting."
+              },
+              {
+                "at": "9:6",
+                "text": "9:6 But rise up, and enter into the city, and you will be told what you must do.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-light",
+              "kind": "text",
+              "text": "Near Damascus a light from the sky flashes around him. He falls and hears, \"Saul, Saul, why do you persecute me?\" \"Who are you, Lord?\" \"I am Jesus, whom you are persecuting.\"",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:3; 9:4; 9:5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "blind",
+            "name": "Three days blind",
+            "range": "9:7 to 9:9",
+            "verses": [
+              {
+                "at": "9:7",
+                "text": "9:7 The men who traveled with him stood speechless, hearing the sound, but seeing no one."
+              },
+              {
+                "at": "9:8",
+                "text": "9:8 Saul arose from the ground, and when his eyes were opened, he saw no one. They led him by the hand, and brought him into Damascus."
+              },
+              {
+                "at": "9:9",
+                "text": "9:9 He was without sight for three days, and neither ate nor drank."
+              }
+            ],
+            "summary": {
+              "id": "beat-blind",
+              "kind": "text",
+              "text": "His companions hear the sound but see no one. Saul gets up blind, is led into Damascus, and for three days neither eats nor drinks.",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:7; 9:8; 9:9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "ananias",
+            "name": "Ananias is sent",
+            "range": "9:10 to 9:16",
+            "verses": [
+              {
+                "at": "9:10",
+                "text": "9:10 Now there was a certain disciple at Damascus named Ananias. The Lord said to him in a vision, “Ananias!” He said, “Behold, it’s me, Lord.”"
+              },
+              {
+                "at": "9:11",
+                "text": "9:11 The Lord said to him, “Arise, and go to the street which is called Straight, and inquire in the house of Judah for one named Saul, a man of Tarsus. For behold, he is praying,"
+              },
+              {
+                "at": "9:12",
+                "text": "9:12 and in a vision he has seen a man named Ananias coming in, and laying his hands on him, that he might receive his sight.”"
+              },
+              {
+                "at": "9:13",
+                "text": "9:13 But Ananias answered, “Lord, I have heard from many about this man, how much evil he did to your saints at Jerusalem."
+              },
+              {
+                "at": "9:14",
+                "text": "9:14 Here he has authority from the chief priests to bind all who call on your name.”"
+              },
+              {
+                "at": "9:15",
+                "text": "9:15 But the Lord said to him, “Go your way, for he is my chosen vessel to bear my name before the nations and kings, and the children of Israel."
+              },
+              {
+                "at": "9:16",
+                "text": "9:16 For I will show him how many things he must suffer for my name’s sake.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-ananias",
+              "kind": "text",
+              "text": "In a vision the Lord sends a disciple, Ananias, to Straight Street. Ananias protests that this man has done much evil; the Lord answers, \"he is my chosen vessel to bear my name before the nations.\"",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:10; 9:11; 9:13; 9:15"
+                }
+              ]
+            }
+          },
+          {
+            "id": "scales",
+            "name": "\"Brother Saul\"",
+            "range": "9:17 to 9:19",
+            "verses": [
+              {
+                "at": "9:17",
+                "text": "9:17 Ananias departed, and entered into the house. Laying his hands on him, he said, “Brother Saul, the Lord, who appeared to you on the road by which you came, has sent me, that you may receive your sight, and be filled with the Holy Spirit.”"
+              },
+              {
+                "at": "9:18",
+                "text": "9:18 Immediately something like scales fell from his eyes, and he received his sight. He arose and was baptized."
+              },
+              {
+                "at": "9:19",
+                "text": "9:19 He took food and was strengthened. Saul stayed several days with the disciples who were at Damascus."
+              }
+            ],
+            "summary": {
+              "id": "beat-scales",
+              "kind": "text",
+              "text": "Ananias lays hands on him: \"Brother Saul\". Something like scales falls from his eyes; he sees, is baptized, and eats.",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:17; 9:18; 9:19"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Saul",
+            "role": "The persecutor",
+            "claim": {
+              "id": "cast-saul",
+              "kind": "text",
+              "text": "\"A man of Tarsus\", who comes to Damascus to arrest followers of the Way.",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:2; 9:11"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Ananias",
+            "role": "The disciple who goes",
+            "claim": {
+              "id": "cast-ananias",
+              "kind": "text",
+              "text": "A disciple in Damascus who calls him \"Brother Saul\".",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:10; 9:17"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The voice",
+            "role": "Jesus",
+            "claim": {
+              "id": "cast-voice",
+              "kind": "text",
+              "text": "\"I am Jesus, whom you are persecuting.\"",
+              "cite": [
+                {
+                  "src": "web-acts9",
+                  "at": "9:5"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "two",
+      "block": "Sorter",
+      "props": {
+        "heading": "Acts or Paul's own letters?",
+        "prompt": "Acts and Paul's letter to the Galatians tell his early years differently. Sort each statement to the source that makes it.",
+        "columns": [
+          "Acts",
+          "Galatians"
+        ],
+        "items": [
+          {
+            "id": "jeru",
+            "text": "He persecuted the church in Jerusalem, house after house",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "tw-jeru",
+                "kind": "context",
+                "text": "Acts has Paul persecute the church in Jerusalem and soon return there after his vision.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-acts-paul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "arabia",
+            "text": "After his call he went to Arabia, not Jerusalem",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "tw-arabia",
+                "kind": "context",
+                "text": "Paul says he did not go to Jerusalem but to Arabia, then Damascus; only after three years did he visit Peter for fifteen days.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-galatians-paul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "unknown",
+            "text": "The Judean churches did not know his face",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "tw-unknown",
+                "kind": "context",
+                "text": "Paul says he was \"still unknown by sight\" to the churches of Judea.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-galatians-paul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tarsus",
+            "text": "He came from Tarsus and was named Saul",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "tw-tarsus",
+                "kind": "context",
+                "text": "Only Acts says he was from Tarsus, named Saul, and studied in Jerusalem.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l14-what-paul-says; l5-acts-paul"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "tw-note",
+          "kind": "context",
+          "text": "Martin judges Paul's letter \"much more likely\" to be accurate: he is a first-hand witness writing to people who could check, while Acts may be shaping a church centred on Jerusalem. He says the question can be argued.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l5-which-is-right"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "matters",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the conversion matters",
+        "claims": [
+          {
+            "id": "ma-1",
+            "kind": "context",
+            "text": "Shenvi counts Paul as a \"hostile witness\": an enemy of the church whose sudden, costly change needs explaining by anyone who doubts the resurrection.",
+            "cite": [
+              {
+                "src": "shenvi-resurrection",
+                "at": "paul"
+              }
+            ]
+          },
+          {
+            "id": "ma-2",
+            "kind": "context",
+            "text": "Paul never met Jesus in life, only in visions, and passed on sayings and the Last Supper words as tradition he received.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-oral-tradition"
+              }
+            ]
+          },
+          {
+            "id": "ma-3",
+            "kind": "context",
+            "text": "Paul has been read as martyr, as the man who found grace, and as the real founder of Christianity; historians note that Jesus \"the proclaimer\" became, in Paul, \"the proclaimed\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l14-protean-paul"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-acts1",
+        "title": "BibleProject: Acts 1-12",
+        "length": "8:15",
+        "what": "An overview of the first half of Acts."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "dam-rb-beats",
+      "form": "order",
+      "prompt": "Put the five beats in order.",
+      "options": [
+        "Ananias is sent",
+        "Breathing threats",
+        "\"Brother Saul\"",
+        "The light on the road",
+        "Three days blind"
+      ],
+      "answer": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-threats"
+        },
+        {
+          "see": "beat-light"
+        },
+        {
+          "see": "beat-blind"
+        },
+        {
+          "see": "beat-ananias"
+        },
+        {
+          "see": "beat-scales"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "dam-rb-why",
+      "form": "choice",
+      "prompt": "Why was Saul going to Damascus?",
+      "options": [
+        "To preach",
+        "To arrest followers of the Way",
+        "To trade",
+        "To visit family"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-threats"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "threats"
+      }
+    },
+    {
+      "id": "dam-rb-sight",
+      "form": "choice",
+      "prompt": "How does Saul get his sight back?",
+      "options": [
+        "He washes in the Jordan",
+        "Ananias lays hands on him",
+        "Peter prays for him",
+        "It returns after forty days"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-scales"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "scales"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dam-q-arabia",
+      "form": "choice",
+      "prompt": "Where does Paul say he went right after his call?",
+      "options": [
+        "Jerusalem",
+        "Rome",
+        "Tarsus",
+        "Arabia"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "tw-arabia"
+        }
+      ],
+      "spot": {
+        "block": "two"
+      }
+    },
+    {
+      "id": "dam-q-trust",
+      "form": "choice",
+      "prompt": "Which account does Martin think is more likely accurate on Paul's early years?",
+      "options": [
+        "Acts",
+        "Paul's letter to the Galatians",
+        "Neither",
+        "Both equally"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "tw-note"
+        }
+      ],
+      "spot": {
+        "block": "two"
+      }
+    },
+    {
+      "id": "dam-q-hostile",
+      "form": "choice",
+      "prompt": "Why does Shenvi call Paul a hostile witness?",
+      "options": [
+        "He attacked the apostles in his letters",
+        "He had been an enemy of the church before his change",
+        "He testified in court",
+        "He doubted the resurrection all his life"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ma-1"
+        }
+      ],
+      "spot": {
+        "block": "matters"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend what happened on the Damascus road, and why it is argued over.",
+    "checklist": [
+      "I told the threats, the light and voice, the blindness and Ananias",
+      "I said Acts and Paul's letters differ, and why Paul's change matters to the resurrection debate"
+    ],
+    "keyPoints": [
+      "beat-threats",
+      "beat-light",
+      "beat-ananias",
+      "tw-note",
+      "ma-1"
+    ]
+  },
+  "review": {
+    "use": [
+      "dam-rb-beats",
+      "dam-rb-why",
+      "dam-rb-sight",
+      "dam-q-arabia",
+      "dam-q-trust",
+      "dam-q-hostile"
+    ],
+    "extra": [
+      {
+        "id": "dam-x-explain",
+        "form": "explain",
+        "prompt": "Tell Saul's conversion from memory, from the letters to the high priest to \"Brother Saul\".",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-threats"
+          },
+          {
+            "see": "beat-light"
+          },
+          {
+            "see": "beat-blind"
+          },
+          {
+            "see": "beat-ananias"
+          },
+          {
+            "see": "beat-scales"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "id": "elijah-carmel",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Elijah on Mount Carmel",
+  "summary": "Watch Elijah's contest with the prophets of Baal and his flight to the mountain of God, then see why a drought and a storm were a direct challenge to Baal, and why God is not in the storm at Horeb.",
+  "minutes": 25,
+  "goals": [
+    "Retell the seven beats from the drought to the still small voice",
+    "Explain why the contest on Carmel is a challenge to Baal as god of the storm",
+    "Say how Horeb balances Carmel, and how Elijah is shaped on the model of Moses"
+  ],
+  "sources": [
+    "web-carmel",
+    "yale-ot-15",
+    "bp-kings"
+  ],
+  "predict": [
+    {
+      "id": "p-test",
+      "prompt": "What test does Elijah set between Yahweh and Baal?",
+      "options": [
+        "Which god sends rain first",
+        "Which prophets can heal the sick",
+        "Which side wins a battle",
+        "Which god answers by fire"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-test-r",
+          "kind": "text",
+          "text": "\"The God who answers by fire, let him be God.\"",
+          "cite": [
+            {
+              "src": "web-carmel",
+              "at": "18:24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-voice",
+      "prompt": "At Horeb, where is Yahweh?",
+      "options": [
+        "In the wind",
+        "In the earthquake",
+        "In the fire",
+        "In none of these: after them comes a still small voice"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-voice-r",
+          "kind": "text",
+          "text": "Yahweh was not in the wind, the earthquake or the fire. \"After the fire, there was a still small voice.\"",
+          "cite": [
+            {
+              "src": "web-carmel",
+              "at": "19:11; 19:12"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Elijah's stories are in 1 Kings 17 to 19 and 21. He opposes King Ahab of the northern kingdom, who brought in the cult of Baal and Asherah to please his queen, Jezebel.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "elijah-who"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "\"Every king had his prophetic thorn in the side\": Samuel against Saul, Nathan against David, Elijah against Ahab.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "thorn"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-carmel",
+        "textLabel": "World English Bible, 1 Kings 18 and 19, selected verses",
+        "beats": [
+          {
+            "id": "troubler",
+            "name": "\"You troubler of Israel\"",
+            "range": "18:1 to 18:20",
+            "verses": [
+              {
+                "at": "18:1",
+                "text": "18:1 After many days, Yahweh’s word came to Elijah, in the third year, saying, “Go, show yourself to Ahab; and I will send rain on the earth.”"
+              },
+              {
+                "at": "18:17",
+                "text": "18:17 When Ahab saw Elijah, Ahab said to him, “Is that you, you troubler of Israel?”"
+              },
+              {
+                "at": "18:18",
+                "text": "18:18 He answered, “I have not troubled Israel; but you, and your father’s house, in that you have forsaken Yahweh’s commandments, and you have followed the Baals."
+              },
+              {
+                "at": "18:19",
+                "text": "18:19 Now therefore send, and gather to me all Israel to Mount Carmel, and four hundred fifty of the prophets of Baal, and four hundred of the prophets of the Asherah, who eat at Jezebel’s table.”"
+              },
+              {
+                "at": "18:20",
+                "text": "18:20 So Ahab sent to all the children of Israel, and gathered the prophets together to Mount Carmel."
+              }
+            ],
+            "summary": {
+              "id": "beat-troubler",
+              "kind": "text",
+              "text": "In the third year of drought, Elijah meets King Ahab: \"Is that you, you troubler of Israel?\" Elijah blames Ahab's house for following the Baals and calls all Israel to Mount Carmel with 450 prophets of Baal and 400 of Asherah.",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:1; 18:17; 18:18; 18:19"
+                }
+              ]
+            }
+          },
+          {
+            "id": "choose",
+            "name": "\"How long will you waver?\"",
+            "range": "18:21 to 18:24",
+            "verses": [
+              {
+                "at": "18:21",
+                "text": "18:21 Elijah came near to all the people, and said, “How long will you waver between the two sides? If Yahweh is God, follow him; but if Baal, then follow him.” The people didn’t say a word."
+              },
+              {
+                "at": "18:22",
+                "text": "18:22 Then Elijah said to the people, “I, even I only, am left as a prophet of Yahweh; but Baal’s prophets are four hundred fifty men."
+              },
+              {
+                "at": "18:23",
+                "text": "18:23 Let them therefore give us two bulls; and let them choose one bull for themselves, and cut it in pieces, and lay it on the wood, and put no fire under; and I will dress the other bull, and lay it on the wood, and put no fire under it."
+              },
+              {
+                "at": "18:24",
+                "text": "18:24 You call on the name of your god, and I will call on Yahweh’s name. The God who answers by fire, let him be God.” All the people answered, “What you say is good.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-choose",
+              "kind": "text",
+              "text": "Elijah asks the people how long they will waver between two sides, and sets the test: \"The God who answers by fire, let him be God.\"",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:21; 18:24"
+                }
+              ]
+            }
+          },
+          {
+            "id": "baal",
+            "name": "\"Baal, hear us!\"",
+            "range": "18:25 to 18:29",
+            "verses": [
+              {
+                "at": "18:25",
+                "text": "18:25 Elijah said to the prophets of Baal, “Choose one bull for yourselves, and dress it first; for you are many; and call on the name of your god, but put no fire under it.”"
+              },
+              {
+                "at": "18:26",
+                "text": "18:26 They took the bull which was given them, and they dressed it, and called on the name of Baal from morning even until noon, saying, “Baal, hear us!” But there was no voice, and nobody answered. They leaped about the altar which was made."
+              },
+              {
+                "at": "18:27",
+                "text": "18:27 At noon, Elijah mocked them, and said, “Cry aloud; for he is a god. Either he is deep in thought, or he has gone somewhere, or he is on a journey, or perhaps he sleeps and must be awakened.”"
+              },
+              {
+                "at": "18:28",
+                "text": "18:28 They cried aloud, and cut themselves in their way with knives and lances, until the blood gushed out on them."
+              },
+              {
+                "at": "18:29",
+                "text": "18:29 When midday was past, they prophesied until the time of the evening offering; but there was no voice, no answer, and nobody paid attention."
+              }
+            ],
+            "summary": {
+              "id": "beat-baal",
+              "kind": "text",
+              "text": "The prophets of Baal call from morning to noon and beyond, and cut themselves. Elijah mocks them: perhaps their god is asleep. No voice answers.",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:26; 18:27; 18:28; 18:29"
+                }
+              ]
+            }
+          },
+          {
+            "id": "fire",
+            "name": "Fire from heaven",
+            "range": "18:30 to 18:39",
+            "verses": [
+              {
+                "at": "18:30",
+                "text": "18:30 Elijah said to all the people, “Come near to me!”; and all the people came near to him. He repaired Yahweh’s altar that had been thrown down."
+              },
+              {
+                "at": "18:31",
+                "text": "18:31 Elijah took twelve stones, according to the number of the tribes of the sons of Jacob, to whom Yahweh’s word came, saying, “Israel shall be your name.”"
+              },
+              {
+                "at": "18:32",
+                "text": "18:32 With the stones he built an altar in Yahweh’s name. He made a trench around the altar, large enough to contain two seahs of seed."
+              },
+              {
+                "at": "18:33",
+                "text": "18:33 He put the wood in order, and cut the bull in pieces, and laid it on the wood. He said, “Fill four jars with water, and pour it on the burnt offering, and on the wood.”"
+              },
+              {
+                "at": "18:34",
+                "text": "18:34 He said, “Do it a second time”; and they did it the second time. He said, “Do it a third time”; and they did it the third time."
+              },
+              {
+                "at": "18:35",
+                "text": "18:35 The water ran around the altar; and he also filled the trench with water."
+              },
+              {
+                "at": "18:36",
+                "text": "18:36 At the time of the evening offering, Elijah the prophet came near, and said, “Yahweh, the God of Abraham, of Isaac, and of Israel, let it be known today that you are God in Israel, and that I am your servant, and that I have done all these things at your word."
+              },
+              {
+                "at": "18:37",
+                "text": "18:37 Hear me, Yahweh, hear me, that this people may know that you, Yahweh, are God, and that you have turned their heart back again.”"
+              },
+              {
+                "at": "18:38",
+                "text": "18:38 Then Yahweh’s fire fell, and consumed the burnt offering, the wood, the stones, and the dust, and licked up the water that was in the trench."
+              },
+              {
+                "at": "18:39",
+                "text": "18:39 When all the people saw it, they fell on their faces. They said, “Yahweh, he is God! Yahweh, he is God!”"
+              }
+            ],
+            "summary": {
+              "id": "beat-fire",
+              "kind": "text",
+              "text": "Elijah rebuilds Yahweh's altar with twelve stones, soaks it three times with water, and prays. Fire falls and consumes even the water; the people cry, \"Yahweh, he is God!\"",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:31; 18:34; 18:38; 18:39"
+                }
+              ]
+            }
+          },
+          {
+            "id": "rain",
+            "name": "A cloud like a hand",
+            "range": "18:40 to 18:46",
+            "verses": [
+              {
+                "at": "18:40",
+                "text": "18:40 Elijah said to them, “Seize the prophets of Baal! Don’t let one of them escape!” They seized them; and Elijah brought them down to the brook Kishon, and killed them there."
+              },
+              {
+                "at": "18:41",
+                "text": "18:41 Elijah said to Ahab, “Get up, eat and drink; for there is the sound of abundance of rain.”"
+              },
+              {
+                "at": "18:42",
+                "text": "18:42 So Ahab went up to eat and to drink. Elijah went up to the top of Carmel; and he bowed himself down on the earth, and put his face between his knees."
+              },
+              {
+                "at": "18:43",
+                "text": "18:43 He said to his servant, “Go up now, and look toward the sea.” He went up, and looked, and said, “There is nothing.” He said, “Go again” seven times."
+              },
+              {
+                "at": "18:44",
+                "text": "18:44 On the seventh time, he said, “Behold, a small cloud, like a man’s hand, is rising out of the sea.” He said, “Go up, tell Ahab, ‘Get ready and go down, so that the rain doesn’t stop you.’”"
+              },
+              {
+                "at": "18:45",
+                "text": "18:45 In a little while, the sky grew black with clouds and wind, and there was a great rain. Ahab rode, and went to Jezreel."
+              },
+              {
+                "at": "18:46",
+                "text": "18:46 Yahweh’s hand was on Elijah; and he tucked his cloak into his belt and ran before Ahab to the entrance of Jezreel."
+              }
+            ],
+            "summary": {
+              "id": "beat-rain",
+              "kind": "text",
+              "text": "The prophets of Baal are killed at the brook Kishon. Elijah prays on Carmel; on the seventh look a cloud like a man's hand rises from the sea, and a great rain falls.",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:40; 18:42; 18:44; 18:45"
+                }
+              ]
+            }
+          },
+          {
+            "id": "flight",
+            "name": "\"It is enough\"",
+            "range": "19:1 to 19:8",
+            "verses": [
+              {
+                "at": "19:1",
+                "text": "19:1 Ahab told Jezebel all that Elijah had done, and how he had killed all the prophets with the sword."
+              },
+              {
+                "at": "19:2",
+                "text": "19:2 Then Jezebel sent a messenger to Elijah, saying, “So let the gods do to me, and more also, if I don’t make your life as the life of one of them by tomorrow about this time!”"
+              },
+              {
+                "at": "19:3",
+                "text": "19:3 When he saw that, he arose, and ran for his life, and came to Beersheba, which belongs to Judah, and left his servant there."
+              },
+              {
+                "at": "19:4",
+                "text": "19:4 But he himself went a day’s journey into the wilderness, and came and sat down under a juniper tree. Then he requested for himself that he might die, and said, “It is enough. Now, O Yahweh, take away my life; for I am not better than my fathers.”"
+              },
+              {
+                "at": "19:8",
+                "text": "19:8 He arose, and ate and drank, and went in the strength of that food forty days and forty nights to Horeb, God’s Mountain."
+              }
+            ],
+            "summary": {
+              "id": "beat-flight",
+              "kind": "text",
+              "text": "Jezebel swears to kill him. Elijah runs into the wilderness, asks to die, then travels forty days and forty nights to Horeb, God's mountain.",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "19:2; 19:4; 19:8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "voice",
+            "name": "A still small voice",
+            "range": "19:9 to 19:13",
+            "verses": [
+              {
+                "at": "19:9",
+                "text": "19:9 He came to a cave there, and camped there; and behold, Yahweh’s word came to him, and he said to him, “What are you doing here, Elijah?”"
+              },
+              {
+                "at": "19:10",
+                "text": "19:10 He said, “I have been very jealous for Yahweh, the God of Armies; for the children of Israel have forsaken your covenant, thrown down your altars, and killed your prophets with the sword. I, even I only, am left; and they seek my life, to take it away.”"
+              },
+              {
+                "at": "19:11",
+                "text": "19:11 He said, “Go out, and stand on the mountain before Yahweh.” Behold, Yahweh passed by, and a great and strong wind tore the mountains, and broke in pieces the rocks before Yahweh; but Yahweh was not in the wind. After the wind there was an earthquake; but Yahweh was not in the earthquake."
+              },
+              {
+                "at": "19:12",
+                "text": "19:12 After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice."
+              },
+              {
+                "at": "19:13",
+                "text": "19:13 When Elijah heard it, he wrapped his face in his mantle, went out, and stood in the entrance of the cave. Behold, a voice came to him, and said, “What are you doing here, Elijah?”"
+              }
+            ],
+            "summary": {
+              "id": "beat-voice",
+              "kind": "text",
+              "text": "On the mountain a great wind, an earthquake and a fire pass by, but Yahweh is not in them. After the fire comes \"a still small voice\".",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "19:11; 19:12; 19:13"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Elijah",
+            "role": "The prophet",
+            "claim": {
+              "id": "cast-elijah",
+              "kind": "context",
+              "text": "Elijah the Tishbite, from Gilead east of the Jordan, dressed in hair with a leather belt. His name means \"my God is Yahweh\".",
+              "cite": [
+                {
+                  "src": "yale-ot-15",
+                  "at": "elijah-who; rain"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Ahab",
+            "role": "King of Israel",
+            "claim": {
+              "id": "cast-ahab",
+              "kind": "text",
+              "text": "Calls Elijah \"you troubler of Israel\"; Elijah says the trouble is Ahab's, for following the Baals.",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:17; 18:18"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Jezebel",
+            "role": "The queen",
+            "claim": {
+              "id": "cast-jezebel",
+              "kind": "text",
+              "text": "Feeds the prophets of Baal and Asherah at her table, and swears to kill Elijah.",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:19; 19:2"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The prophets of Baal",
+            "role": "The rivals",
+            "claim": {
+              "id": "cast-baal",
+              "kind": "text",
+              "text": "Four hundred fifty of them call on Baal all day, but \"there was no voice, no answer\".",
+              "cite": [
+                {
+                  "src": "web-carmel",
+                  "at": "18:22; 18:29"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "storm",
+      "block": "Claims",
+      "props": {
+        "heading": "A contest about rain",
+        "claims": [
+          {
+            "id": "st-1",
+            "kind": "context",
+            "text": "Elijah's first act is to announce a drought in Yahweh's name, \"a direct challenge to Baal\", who was believed to control the rain and the land's fertility.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "drought"
+              }
+            ]
+          },
+          {
+            "id": "st-2",
+            "kind": "context",
+            "text": "The storm that ends the drought is described in the language used for Baal. The point: \"Yahweh is the real god of the storm, not Baal.\"",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "rain"
+              }
+            ]
+          },
+          {
+            "id": "st-3",
+            "kind": "text",
+            "text": "\"The sky grew black with clouds and wind, and there was a great rain.\"",
+            "cite": [
+              {
+                "src": "web-carmel",
+                "at": "18:45"
+              }
+            ]
+          },
+          {
+            "id": "st-4",
+            "kind": "context",
+            "text": "Hayes calls the scene with the Baal prophets \"wonderfully satirical\", and Elijah's soaking of the altar heightens the miracle.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "satire"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "horeb",
+      "block": "Compare",
+      "props": {
+        "heading": "Fire on Carmel, silence on Horeb",
+        "a": {
+          "label": "1 Kings 18:38",
+          "quote": {
+            "text": "Then Yahweh’s fire fell, and consumed the burnt offering, the wood, the stones, and the dust, and licked up the water that was in the trench.",
+            "src": "web-carmel",
+            "at": "18:38"
+          }
+        },
+        "b": {
+          "label": "1 Kings 19:12",
+          "quote": {
+            "text": "After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice.",
+            "src": "web-carmel",
+            "at": "19:12"
+          }
+        },
+        "claims": [
+          {
+            "id": "hb-1",
+            "kind": "context",
+            "text": "At Horeb God is not in the wind, earthquake or fire but in the quiet after. Hayes reads this as a corrective to Carmel: God masters the storm but is not a nature god like Baal.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "still-small"
+              }
+            ]
+          },
+          {
+            "id": "hb-2",
+            "kind": "context",
+            "text": "God then sends Elijah back to his work: Israel's God acts in history, and his prophet cannot stay on the mountain.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "still-small"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "moses",
+      "block": "Sorter",
+      "props": {
+        "heading": "A second Moses?",
+        "prompt": "Scholars see Elijah's story shaped on the model of Moses. Sort each detail: is it told of Moses, of Elijah, or of both?",
+        "columns": [
+          "Moses",
+          "Elijah",
+          "Both"
+        ],
+        "items": [
+          {
+            "id": "forty",
+            "text": "Forty days and forty nights at Horeb, God's mountain",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "mo-forty",
+                "kind": "context",
+                "text": "Elijah spends 40 days and 40 nights at Horeb, or Sinai, as Moses did.",
+                "cite": [
+                  {
+                    "src": "yale-ot-15",
+                    "at": "horeb"
+                  }
+                ]
+              },
+              {
+                "id": "mo-forty-t",
+                "kind": "text",
+                "text": "He went forty days and forty nights to Horeb, God's Mountain.",
+                "cite": [
+                  {
+                    "src": "web-carmel",
+                    "at": "19:8"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cleft",
+            "text": "Hides in a rock or cave on the mountain as God passes by",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "mo-cleft",
+                "kind": "context",
+                "text": "Elijah hides in a cleft as Moses did to glimpse God passing by.",
+                "cite": [
+                  {
+                    "src": "yale-ot-15",
+                    "at": "horeb"
+                  }
+                ]
+              },
+              {
+                "id": "mo-cleft-t",
+                "kind": "text",
+                "text": "\"Behold, Yahweh passed by.\"",
+                "cite": [
+                  {
+                    "src": "web-carmel",
+                    "at": "19:11"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "twelve",
+            "text": "Builds an altar of twelve stones for the tribes on Carmel",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "mo-twelve",
+                "kind": "text",
+                "text": "Elijah took twelve stones, according to the number of the tribes.",
+                "cite": [
+                  {
+                    "src": "web-carmel",
+                    "at": "18:31"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "chariot",
+            "text": "Taken up in a fiery chariot in a whirlwind",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "mo-chariot",
+                "kind": "context",
+                "text": "Elijah's story ends with his ascent in a fiery chariot, which led to the belief that he never died and will return before the Messiah.",
+                "cite": [
+                  {
+                    "src": "yale-ot-15",
+                    "at": "chariot"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "mo-note",
+          "kind": "context",
+          "text": "Hayes: there was \"a conscious literary shaping of the Elijah traditions on the model of Moses\".",
+          "cite": [
+            {
+              "src": "yale-ot-15",
+              "at": "horeb"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "origins",
+      "block": "Debate",
+      "props": {
+        "heading": "Where did \"Yahweh alone\" come from?",
+        "a": {
+          "label": "1 Kings 18:21",
+          "quote": {
+            "text": "Elijah came near to all the people, and said, “How long will you waver between the two sides? If Yahweh is God, follow him; but if Baal, then follow him.” The people didn’t say a word.",
+            "src": "web-carmel",
+            "at": "18:21"
+          }
+        },
+        "b": {
+          "label": "1 Kings 18:39",
+          "quote": {
+            "text": "When all the people saw it, they fell on their faces. They said, “Yahweh, he is God! Yahweh, he is God!”",
+            "src": "web-carmel",
+            "at": "18:39"
+          }
+        },
+        "question": "Did most Israelites see a choice between Yahweh and Baal?",
+        "options": [
+          "Yes, the people knew they had to choose",
+          "No, many worshipped both, and the prophets demanded a choice",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "or-both",
+            "kind": "debated",
+            "text": "There is good evidence Baal was worshipped in the north down to its fall, and many Israelites may have seen no conflict between the two cults. In the story, the prophets of both sides demand that it be one or the other.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "popular-religion"
+              }
+            ],
+            "side": "Christine Hayes"
+          },
+          {
+            "id": "or-prophets",
+            "kind": "debated",
+            "text": "Exclusive worship of Yahweh may have begun with zealous northern prophets like Elijah and Elisha, whose traditions later came south and shaped the Deuteronomistic history.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "yahweh-only"
+              }
+            ],
+            "side": "Some scholars, as Hayes reports"
+          },
+          {
+            "id": "or-folk",
+            "kind": "context",
+            "text": "The Elijah and Elisha stories began as folk tales full of miracles, later set by southern editors in a history that condemns the northern kings.",
+            "cite": [
+              {
+                "src": "yale-ot-15",
+                "at": "folk-stories"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-kings",
+        "title": "BibleProject: 1 & 2 Kings",
+        "length": "8:51",
+        "what": "An overview of the books of Kings, where Elijah's story is told."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "eli-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven beats in order.",
+      "options": [
+        "Fire from heaven",
+        "A still small voice",
+        "\"How long will you waver?\"",
+        "\"It is enough\"",
+        "\"You troubler of Israel\"",
+        "A cloud like a hand",
+        "\"Baal, hear us!\""
+      ],
+      "answer": [
+        4,
+        2,
+        6,
+        0,
+        5,
+        3,
+        1
+      ],
+      "reason": [
+        {
+          "see": "beat-troubler"
+        },
+        {
+          "see": "beat-choose"
+        },
+        {
+          "see": "beat-baal"
+        },
+        {
+          "see": "beat-fire"
+        },
+        {
+          "see": "beat-rain"
+        },
+        {
+          "see": "beat-flight"
+        },
+        {
+          "see": "beat-voice"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "eli-rb-water",
+      "form": "choice",
+      "prompt": "What does Elijah have poured over his altar before he prays?",
+      "options": [
+        "Oil",
+        "Wine",
+        "Blood",
+        "Water, three times"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "id": "rb-water-r",
+          "kind": "text",
+          "text": "\"Fill four jars with water ... Do it a third time\"; even the trench was filled.",
+          "cite": [
+            {
+              "src": "web-carmel",
+              "at": "18:33; 18:34; 18:35"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "fire"
+      }
+    },
+    {
+      "id": "eli-rb-mock",
+      "form": "choice",
+      "prompt": "How does Elijah mock the prophets of Baal?",
+      "options": [
+        "He says Baal is a statue",
+        "He laughs at their clothes",
+        "He calls them foreigners",
+        "He says perhaps Baal is busy, travelling or asleep"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "id": "rb-mock-r",
+          "kind": "text",
+          "text": "\"Either he is deep in thought, or he has gone somewhere, or he is on a journey, or perhaps he sleeps.\"",
+          "cite": [
+            {
+              "src": "web-carmel",
+              "at": "18:27"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "baal"
+      }
+    },
+    {
+      "id": "eli-rb-cloud",
+      "form": "choice",
+      "prompt": "What sign of rain does Elijah's servant see?",
+      "options": [
+        "Lightning over the hills",
+        "A small cloud like a man's hand rising from the sea",
+        "Birds flying low",
+        "A rainbow"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-cloud-r",
+          "kind": "text",
+          "text": "\"Behold, a small cloud, like a man's hand, is rising out of the sea.\"",
+          "cite": [
+            {
+              "src": "web-carmel",
+              "at": "18:44"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "rain"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "eli-q-drought",
+      "form": "choice",
+      "prompt": "Why is a drought announced in Yahweh's name a challenge to Baal?",
+      "options": [
+        "Baal was a sea god",
+        "Baal lived on Carmel",
+        "Baal was believed to control the rain and fertility",
+        "Baal had forbidden rain"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "st-1"
+        }
+      ],
+      "spot": {
+        "block": "storm"
+      }
+    },
+    {
+      "id": "eli-q-horeb",
+      "form": "choice",
+      "prompt": "How does Hayes read God's absence from the wind, earthquake and fire?",
+      "options": [
+        "As a corrective: God masters the storm but is not a nature god like Baal",
+        "As a sign God had left Elijah",
+        "As proof Baal was stronger",
+        "As a later mistake in the text"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "hb-1"
+        }
+      ],
+      "spot": {
+        "block": "horeb"
+      }
+    },
+    {
+      "id": "eli-q-name",
+      "form": "choice",
+      "prompt": "What does Elijah's name mean?",
+      "options": [
+        "My God is Yahweh",
+        "Fire of God",
+        "Man of the mountain",
+        "Troubler of Israel"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "cast-elijah"
+        }
+      ],
+      "spot": {
+        "block": "cast"
+      }
+    },
+    {
+      "id": "eli-q-both",
+      "form": "choice",
+      "prompt": "What does Hayes say about ordinary Israelites and Baal?",
+      "options": [
+        "None of them worshipped Baal",
+        "Many may have seen no conflict between worshipping Baal and Yahweh",
+        "They all followed Jezebel",
+        "They worshipped only Asherah"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "or-both"
+        }
+      ],
+      "spot": {
+        "block": "origins"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Elijah on Mount Carmel, and say why it is a contest about rain.",
+    "checklist": [
+      "I told the drought, the challenge, the Baal prophets' failure, the fire and the rain",
+      "I said Baal was thought to control the rain, so Yahweh sending fire and storm answers him"
+    ],
+    "keyPoints": [
+      "beat-troubler",
+      "beat-choose",
+      "beat-baal",
+      "beat-fire",
+      "beat-rain",
+      "st-1",
+      "st-2"
+    ]
+  },
+  "review": {
+    "use": [
+      "eli-rb-beats",
+      "eli-rb-water",
+      "eli-rb-mock",
+      "eli-rb-cloud",
+      "eli-q-drought",
+      "eli-q-horeb",
+      "eli-q-name",
+      "eli-q-both"
+    ],
+    "extra": [
+      {
+        "id": "eli-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Elijah on Carmel and at Horeb from memory.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-troubler"
+          },
+          {
+            "see": "beat-choose"
+          },
+          {
+            "see": "beat-baal"
+          },
+          {
+            "see": "beat-fire"
+          },
+          {
+            "see": "beat-rain"
+          },
+          {
+            "see": "beat-flight"
+          },
+          {
+            "see": "beat-voice"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

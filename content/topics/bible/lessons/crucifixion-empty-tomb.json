@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 1,
+  "id": "crucifixion-empty-tomb",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "The Crucifixion and the Empty Tomb",
+  "summary": "Follow Mark's account from Pilate to the empty tomb, meet Mary Magdalene in John's garden, and weigh what historians can say about the resurrection.",
+  "minutes": 30,
+  "goals": [
+    "Retell the five beats of Mark's account in order",
+    "Say why historians are sure Jesus was crucified as \"King of the Jews\"",
+    "Lay out both sides of the debate over the resurrection as history"
+  ],
+  "sources": [
+    "web-passion",
+    "web-john20",
+    "yale-nt-martin",
+    "shenvi-resurrection",
+    "bp-mark"
+  ],
+  "predict": [
+    {
+      "id": "p-sign",
+      "prompt": "What charge is written over Jesus on the cross?",
+      "options": [
+        "Blasphemer",
+        "The King of the Jews",
+        "False prophet",
+        "Rebel against Caesar"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-sign-r",
+          "kind": "text",
+          "text": "\"The superscription of his accusation was written over him, 'THE KING OF THE JEWS.'\"",
+          "cite": [
+            {
+              "src": "web-passion",
+              "at": "15:26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-end",
+      "prompt": "How does the earliest form of Mark's gospel end?",
+      "options": [
+        "With Jesus appearing to the twelve",
+        "With Jesus rising into heaven",
+        "With the women fleeing the tomb, afraid",
+        "With Peter preaching"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-end-r",
+          "kind": "context",
+          "text": "Mark most likely ends at 16:8, with the women saying nothing \"for they were afraid\"; the risen Jesus never appears. The longer endings were added later by scribes.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l6-ending"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "A scholar called Mark \"a passion narrative with an extended introduction\": the last week fills about a third of the book.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-not-biographies"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "The gospels' trial scenes differ: in Mark Jesus says almost nothing, in John he talks with Pilate about truth.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-trial"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-passion",
+        "textLabel": "World English Bible, Mark 15 and 16, selected verses",
+        "beats": [
+          {
+            "id": "pilate",
+            "name": "Before Pilate",
+            "range": "15:1 to 15:15",
+            "verses": [
+              {
+                "at": "15:1",
+                "text": "15:1 Immediately in the morning the chief priests, with the elders and scribes, and the whole council, held a consultation, and bound Jesus, and carried him away, and delivered him up to Pilate."
+              },
+              {
+                "at": "15:2",
+                "text": "15:2 Pilate asked him, “Are you the King of the Jews?” He answered, “So you say.”"
+              },
+              {
+                "at": "15:12",
+                "text": "15:12 Pilate again asked them, “What then should I do to him whom you call the King of the Jews?”"
+              },
+              {
+                "at": "15:13",
+                "text": "15:13 They cried out again, “Crucify him!”"
+              },
+              {
+                "at": "15:14",
+                "text": "15:14 Pilate said to them, “Why, what evil has he done?” But they cried out exceedingly, “Crucify him!”"
+              },
+              {
+                "at": "15:15",
+                "text": "15:15 Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified."
+              }
+            ],
+            "summary": {
+              "id": "beat-pilate",
+              "kind": "text",
+              "text": "At dawn the council hands Jesus over to Pilate, who asks, \"Are you the King of the Jews?\" The crowd cries \"Crucify him!\" Pilate releases Barabbas and has Jesus flogged and crucified.",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:1; 15:2; 15:13; 15:15"
+                }
+              ]
+            }
+          },
+          {
+            "id": "golgotha",
+            "name": "Golgotha",
+            "range": "15:22 to 15:26",
+            "verses": [
+              {
+                "at": "15:22",
+                "text": "15:22 They brought him to the place called Golgotha, which is, being interpreted, “The place of a skull.”"
+              },
+              {
+                "at": "15:23",
+                "text": "15:23 They offered him wine mixed with myrrh to drink, but he didn’t take it."
+              },
+              {
+                "at": "15:24",
+                "text": "15:24 Crucifying him, they parted his garments among them, casting lots on them, what each should take."
+              },
+              {
+                "at": "15:25",
+                "text": "15:25 It was the third hour, and they crucified him."
+              },
+              {
+                "at": "15:26",
+                "text": "15:26 The superscription of his accusation was written over him, “THE KING OF THE JEWS.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-golgotha",
+              "kind": "text",
+              "text": "At Golgotha, \"the place of a skull\", they crucify him and cast lots for his clothes. The charge over him reads \"THE KING OF THE JEWS.\"",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:22; 15:24; 15:25; 15:26"
+                }
+              ]
+            }
+          },
+          {
+            "id": "death",
+            "name": "\"My God, why have you forsaken me?\"",
+            "range": "15:33 to 15:39",
+            "verses": [
+              {
+                "at": "15:33",
+                "text": "15:33 When the sixth hour had come, there was darkness over the whole land until the ninth hour."
+              },
+              {
+                "at": "15:34",
+                "text": "15:34 At the ninth hour Jesus cried with a loud voice, saying, “Eloi, Eloi, lama sabachthani?” which is, being interpreted, “My God, my God, why have you forsaken me?”"
+              },
+              {
+                "at": "15:35",
+                "text": "15:35 Some of those who stood by, when they heard it, said, “Behold, he is calling Elijah.”"
+              },
+              {
+                "at": "15:36",
+                "text": "15:36 One ran, and filling a sponge full of vinegar, put it on a reed, and gave it to him to drink, saying, “Let him be. Let’s see whether Elijah comes to take him down.”"
+              },
+              {
+                "at": "15:37",
+                "text": "15:37 Jesus cried out with a loud voice, and gave up the spirit."
+              },
+              {
+                "at": "15:38",
+                "text": "15:38 The veil of the temple was torn in two from the top to the bottom."
+              },
+              {
+                "at": "15:39",
+                "text": "15:39 When the centurion, who stood by opposite him, saw that he cried out like this and breathed his last, he said, “Truly this man was the Son of God!”"
+              }
+            ],
+            "summary": {
+              "id": "beat-death",
+              "kind": "text",
+              "text": "Darkness covers the land. Jesus cries \"Eloi, Eloi, lama sabachthani?\" and dies; the temple veil tears in two. The centurion says, \"Truly this man was the Son of God!\"",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:33; 15:34; 15:37; 15:38; 15:39"
+                }
+              ]
+            }
+          },
+          {
+            "id": "burial",
+            "name": "The burial",
+            "range": "15:42 to 15:47",
+            "verses": [
+              {
+                "at": "15:42",
+                "text": "15:42 When evening had now come, because it was the Preparation Day, that is, the day before the Sabbath,"
+              },
+              {
+                "at": "15:43",
+                "text": "15:43 Joseph of Arimathaea, a prominent council member who also himself was looking for God’s Kingdom, came. He boldly went in to Pilate, and asked for Jesus’ body."
+              },
+              {
+                "at": "15:44",
+                "text": "15:44 Pilate marveled if he were already dead; and summoning the centurion, he asked him whether he had been dead long."
+              },
+              {
+                "at": "15:45",
+                "text": "15:45 When he found out from the centurion, he granted the body to Joseph."
+              },
+              {
+                "at": "15:46",
+                "text": "15:46 He bought a linen cloth, and taking him down, wound him in the linen cloth, and laid him in a tomb which had been cut out of a rock. He rolled a stone against the door of the tomb."
+              },
+              {
+                "at": "15:47",
+                "text": "15:47 Mary Magdalene and Mary, the mother of Joses, saw where he was laid."
+              }
+            ],
+            "summary": {
+              "id": "beat-burial",
+              "kind": "text",
+              "text": "Joseph of Arimathaea, a council member, asks Pilate for the body, wraps it in linen and lays it in a rock tomb with a stone at the door. Mary Magdalene and Mary the mother of Joses see where he is laid.",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:43; 15:46; 15:47"
+                }
+              ]
+            }
+          },
+          {
+            "id": "tomb",
+            "name": "The empty tomb",
+            "range": "16:1 to 16:8",
+            "verses": [
+              {
+                "at": "16:1",
+                "text": "16:1 When the Sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome, bought spices, that they might come and anoint him."
+              },
+              {
+                "at": "16:2",
+                "text": "16:2 Very early on the first day of the week, they came to the tomb when the sun had risen."
+              },
+              {
+                "at": "16:3",
+                "text": "16:3 They were saying among themselves, “Who will roll away the stone from the door of the tomb for us?”"
+              },
+              {
+                "at": "16:4",
+                "text": "16:4 for it was very big. Looking up, they saw that the stone was rolled back."
+              },
+              {
+                "at": "16:5",
+                "text": "16:5 Entering into the tomb, they saw a young man sitting on the right side, dressed in a white robe, and they were amazed."
+              },
+              {
+                "at": "16:6",
+                "text": "16:6 He said to them, “Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen. He is not here. Behold, the place where they laid him!"
+              },
+              {
+                "at": "16:7",
+                "text": "16:7 But go, tell his disciples and Peter, ‘He goes before you into Galilee. There you will see him, as he said to you.’”"
+              },
+              {
+                "at": "16:8",
+                "text": "16:8 They went out, and fled from the tomb, for trembling and astonishment had come on them. They said nothing to anyone; for they were afraid."
+              }
+            ],
+            "summary": {
+              "id": "beat-tomb",
+              "kind": "text",
+              "text": "After the Sabbath the women come with spices and find the stone rolled back. A young man in white says, \"He has risen. He is not here.\" They flee and say nothing to anyone, \"for they were afraid.\"",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "16:1; 16:4; 16:5; 16:6; 16:8"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Pontius Pilate",
+            "role": "The Roman governor",
+            "claim": {
+              "id": "cast-pilate",
+              "kind": "text",
+              "text": "Asks \"What evil has he done?\" yet hands Jesus over to please the crowd.",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:14; 15:15"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The centurion",
+            "role": "The Roman officer",
+            "claim": {
+              "id": "cast-cent",
+              "kind": "text",
+              "text": "Watches Jesus die and says, \"Truly this man was the Son of God!\"",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:39"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Joseph of Arimathaea",
+            "role": "The one who buries him",
+            "claim": {
+              "id": "cast-joseph",
+              "kind": "text",
+              "text": "A prominent council member who asks for the body.",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:43"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Mary Magdalene",
+            "role": "Witness",
+            "claim": {
+              "id": "cast-mary",
+              "kind": "text",
+              "text": "Sees where he is laid, and goes to the tomb on the first day of the week.",
+              "cite": [
+                {
+                  "src": "web-passion",
+                  "at": "15:47; 16:1"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "king",
+      "block": "Claims",
+      "props": {
+        "heading": "\"King of the Jews\": why historians are sure",
+        "claims": [
+          {
+            "id": "ki-1",
+            "kind": "context",
+            "text": "The sign on the cross is reported independently by Mark and John, and \"King of the Jews\" was not a title Christians used for Jesus, so historians judge it genuine.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-examples"
+              }
+            ]
+          },
+          {
+            "id": "ki-2",
+            "kind": "context",
+            "text": "Martin: Jesus was executed for sedition, as a would-be king; \"Only the Roman senate got to make kings.\"",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          },
+          {
+            "id": "ki-3",
+            "kind": "context",
+            "text": "Shenvi notes historians are \"virtually unanimous\" that Jesus died on the cross; even Gerd Ludemann, a skeptic, calls it \"indisputable.\"",
+            "cite": [
+              {
+                "src": "shenvi-resurrection",
+                "at": "death-burial"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "garden",
+      "block": "Compare",
+      "props": {
+        "heading": "At the tomb: Mark and John",
+        "a": {
+          "label": "Mark 16:8",
+          "quote": {
+            "text": "They went out, and fled from the tomb, for trembling and astonishment had come on them. They said nothing to anyone; for they were afraid.",
+            "src": "web-passion",
+            "at": "16:8"
+          }
+        },
+        "b": {
+          "label": "John 20:16",
+          "quote": {
+            "text": "Jesus said to her, “Mary.” She turned and said to him, “Rabboni!” which is to say, “Teacher!”",
+            "src": "web-john20",
+            "at": "20:16"
+          }
+        },
+        "claims": [
+          {
+            "id": "ga-1",
+            "kind": "text",
+            "text": "In John, Mary Magdalene finds the stone moved and runs to tell Peter and the beloved disciple, who find only the linen cloths.",
+            "cite": [
+              {
+                "src": "web-john20",
+                "at": "20:1; 20:2; 20:6; 20:7"
+              }
+            ]
+          },
+          {
+            "id": "ga-2",
+            "kind": "text",
+            "text": "Weeping at the tomb, Mary meets Jesus, takes him for the gardener, and knows him when he says her name.",
+            "cite": [
+              {
+                "src": "web-john20",
+                "at": "20:14; 20:15; 20:16"
+              }
+            ]
+          },
+          {
+            "id": "ga-3",
+            "kind": "text",
+            "text": "Mary Magdalene goes and tells the disciples that she has seen the Lord.",
+            "cite": [
+              {
+                "src": "web-john20",
+                "at": "20:18"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "rose",
+      "block": "Debate",
+      "props": {
+        "heading": "Can history say Jesus rose?",
+        "a": {
+          "label": "Mark 16:6",
+          "quote": {
+            "text": "He said to them, “Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen. He is not here. Behold, the place where they laid him!",
+            "src": "web-passion",
+            "at": "16:6"
+          }
+        },
+        "b": {
+          "label": "Mark 16:8",
+          "quote": {
+            "text": "They went out, and fled from the tomb, for trembling and astonishment had come on them. They said nothing to anyone; for they were afraid.",
+            "src": "web-passion",
+            "at": "16:8"
+          }
+        },
+        "question": "Does the historical evidence point to a real resurrection?",
+        "options": [
+          "Yes, the evidence is strong",
+          "History can't settle it; the accounts are later and differ",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "ro-tomb",
+            "kind": "debated",
+            "text": "Most scholars who write on it accept the empty tomb. Women found it, and their testimony carried little weight then, so no one inventing the story would have chosen them.",
+            "cite": [
+              {
+                "src": "shenvi-resurrection",
+                "at": "empty-tomb"
+              }
+            ],
+            "side": "Neil Shenvi (Crossway)"
+          },
+          {
+            "id": "ro-apostles",
+            "kind": "debated",
+            "text": "The disciples sincerely believed they saw Jesus alive, and suffered for it; Paul, once a persecutor, changed sides. Even \"from a purely secular standpoint\" the case is strong.",
+            "cite": [
+              {
+                "src": "shenvi-resurrection",
+                "at": "apostles; paul; position"
+              }
+            ],
+            "side": "Neil Shenvi (Crossway)"
+          },
+          {
+            "id": "ro-mark",
+            "kind": "debated",
+            "text": "The earliest gospel ends with an empty tomb and frightened women; the risen Jesus never appears in it, and later scribes added appearances from the other gospels.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-ending"
+              }
+            ],
+            "side": "Dale Martin (Yale)"
+          },
+          {
+            "id": "ro-paul",
+            "kind": "debated",
+            "text": "Paul, the earliest writer, speaks of a \"spiritual\" resurrection body, saying \"flesh and blood cannot inherit the kingdom of God\"; he did not picture the same flesh leaving the tomb.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l15-resurrection-body"
+              }
+            ],
+            "side": "Dale Martin (Yale)"
+          },
+          {
+            "id": "ro-method",
+            "kind": "context",
+            "text": "Martin's frame: he reads the New Testament as a historian reads any ancient text. The historical Jesus is an account built with a historian's ordinary tools, not \"the real Jesus\" and not the Jesus of faith.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-past-vs-history; l1-approach"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-mark",
+        "title": "BibleProject: Mark",
+        "length": "9:32",
+        "what": "An overview of the gospel of Mark."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "cro-rb-beats",
+      "form": "order",
+      "prompt": "Put the five beats in order.",
+      "options": [
+        "The burial",
+        "Before Pilate",
+        "The empty tomb",
+        "Golgotha",
+        "\"My God, why have you forsaken me?\""
+      ],
+      "answer": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-pilate"
+        },
+        {
+          "see": "beat-golgotha"
+        },
+        {
+          "see": "beat-death"
+        },
+        {
+          "see": "beat-burial"
+        },
+        {
+          "see": "beat-tomb"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "cro-rb-cent",
+      "form": "choice",
+      "prompt": "What does the centurion say when Jesus dies?",
+      "options": [
+        "\"He saved others\"",
+        "\"He is calling Elijah\"",
+        "\"Truly this man was the Son of God!\"",
+        "\"What is truth?\""
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-death"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "death"
+      }
+    },
+    {
+      "id": "cro-rb-bury",
+      "form": "choice",
+      "prompt": "Who buries Jesus?",
+      "options": [
+        "Peter and John",
+        "Mary Magdalene",
+        "The Roman soldiers",
+        "Joseph of Arimathaea"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "beat-burial"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "burial"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "cro-q-sign",
+      "form": "choice",
+      "prompt": "Why do historians trust the sign \"King of the Jews\"?",
+      "options": [
+        "Two independent gospels report it, and Christians did not use that title",
+        "It survives in a museum",
+        "Pilate wrote about it",
+        "All four gospels word it the same"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "ki-1"
+        }
+      ],
+      "spot": {
+        "block": "king"
+      }
+    },
+    {
+      "id": "cro-q-mary",
+      "form": "choice",
+      "prompt": "In John, when does Mary Magdalene recognize Jesus?",
+      "options": [
+        "When she sees his wounds",
+        "When he breaks bread",
+        "When the angels tell her",
+        "When he says her name"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "ga-2"
+        }
+      ],
+      "spot": {
+        "block": "garden"
+      }
+    },
+    {
+      "id": "cro-q-women",
+      "form": "choice",
+      "prompt": "Why does Shenvi think the women finding the tomb counts as evidence?",
+      "options": [
+        "Women were the usual official witnesses",
+        "Their testimony carried little weight then, so no one would invent it",
+        "They wrote it down at once",
+        "The guards confirmed it"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ro-tomb"
+        }
+      ],
+      "spot": {
+        "block": "rose"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend what Mark says happened from Pilate to the tomb, and how people disagree about the resurrection.",
+    "checklist": [
+      "I told the trial, the crucifixion as King of the Jews, the burial and the empty tomb",
+      "I gave one point from each side of the resurrection debate"
+    ],
+    "keyPoints": [
+      "beat-pilate",
+      "beat-golgotha",
+      "beat-tomb",
+      "ro-tomb",
+      "ro-mark"
+    ]
+  },
+  "review": {
+    "use": [
+      "cro-rb-beats",
+      "cro-rb-cent",
+      "cro-rb-bury",
+      "cro-q-sign",
+      "cro-q-mary",
+      "cro-q-women"
+    ],
+    "extra": [
+      {
+        "id": "cro-x-explain",
+        "form": "explain",
+        "prompt": "Tell Mark's account from memory, from Pilate to the women at the tomb.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-pilate"
+          },
+          {
+            "see": "beat-golgotha"
+          },
+          {
+            "see": "beat-death"
+          },
+          {
+            "see": "beat-burial"
+          },
+          {
+            "see": "beat-tomb"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}
