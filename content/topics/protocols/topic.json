@@ -150,6 +150,66 @@
       "retrievedOn": "2026-12-08",
       "notesFile": "notes/bjornsson-2020.md",
       "notesHash": "9ab793cc825bb995"
+    },
+    {
+      "id": "morton-2018",
+      "publisher": "British Journal of Sports Medicine",
+      "title": "Protein supplementation and resistance training gains in muscle mass and strength: a meta-analysis",
+      "author": "Robert W. Morton and others",
+      "published": "11 July 2017",
+      "url": "https://doi.org/10.1136/bjsports-2017-097608",
+      "kind": "scholar",
+      "usedFor": "Fact check: how much protein a day builds muscle (chapter 4)",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. 49 trials; few in people over 45.",
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/morton-2018.md",
+      "notesHash": "1fb9ae3b6cb9a991"
+    },
+    {
+      "id": "wastyk-2021",
+      "publisher": "Cell",
+      "title": "Gut-microbiota-targeted diets modulate human immune status",
+      "author": "Hannah C. Wastyk and others",
+      "published": "12 July 2021",
+      "url": "https://doi.org/10.1016/j.cell.2021.06.019",
+      "kind": "scholar",
+      "usedFor": "Fact check: fermented foods and inflammation (chapter 4)",
+      "readInFull": true,
+      "limits": "Read from PubMed Central; the long discussion skimmed. 36 people, no control arm.",
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/wastyk-2021.md",
+      "notesHash": "27c5e0fdc28ee582"
+    },
+    {
+      "id": "windred-2024",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "title": "Brighter nights and darker days predict higher mortality risk",
+      "author": "Daniel P. Windred and others",
+      "published": "15 October 2024",
+      "url": "https://doi.org/10.1073/pnas.2405924121",
+      "kind": "scholar",
+      "usedFor": "Fact check: day and night light and risk of death (chapter 5)",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. Correlational: 88,905 UK adults, one week of light data.",
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/windred-2024.md",
+      "notesHash": "db390b3116f870f8"
+    },
+    {
+      "id": "shinhmar-2021",
+      "publisher": "Scientific Reports",
+      "title": "Weeklong improved colour contrast sensitivity after single 670 nm exposures",
+      "author": "Harpreet Shinhmar, Glen Jeffery and others",
+      "published": "24 November 2021",
+      "url": "https://doi.org/10.1038/s41598-021-02311-1",
+      "kind": "scholar",
+      "usedFor": "Fact check: morning red light and ageing eyes (chapter 5)",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. Small groups (6 to 20 people), noisy data.",
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/shinhmar-2021.md",
+      "notesHash": "3c090065072b86e9"
     }
   ],
   "path": [
@@ -174,6 +234,24 @@
     {
       "lessonId": "ch03-stress",
       "title": "Chapter 3: Protocols for Stress Control",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its protocols as an argument, and a check of its claims against the studies.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch04-nutrition",
+      "title": "Chapter 4: Protocols for Nutrition",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its protocols as an argument, and a check of its claims against the studies.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch05-light",
+      "title": "Chapter 5: Protocols for Light",
       "minutes": 30,
       "type": "chapter",
       "typeReason": "One chapter of the book: its protocols as an argument, and a check of its claims against the studies.",
