@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "parallel-postulate",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "The Fifth Postulate and Other Geometries",
+  "summary": "The one postulate Euclid seemed to avoid, what rests on it, and what geometry looks like without it.",
+  "minutes": 20,
+  "goals": [
+    "State the fifth postulate in plain words",
+    "Name what in Book I depends on it",
+    "Tell elliptic, Euclidean and hyperbolic geometry apart by their parallels"
+  ],
+  "sources": [
+    "joyce-euclid",
+    "joyce-i29",
+    "joyce-i26"
+  ],
+  "predict": [
+    {
+      "id": "p-count",
+      "prompt": "Through a point off a line, how many lines can you draw that never meet it?",
+      "options": [
+        "Exactly one, on a flat plane; other geometries say none, or infinitely many",
+        "Always exactly one, in every geometry",
+        "None"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-count-r",
+          "kind": "context",
+          "text": "Geometries can be told apart by how many lines through a given point are parallel to a given line: none in elliptic, exactly one in Euclidean, infinitely many in hyperbolic.",
+          "cite": [
+            {
+              "src": "joyce-i29",
+              "at": "three-geometries"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "Three geometries",
+        "parts": [
+          {
+            "id": "elliptic",
+            "name": "Elliptic",
+            "claim": {
+              "id": "sys-ell",
+              "kind": "context",
+              "text": "No parallels through a point. I.16 is the first proposition that fails here.",
+              "cite": [
+                {
+                  "src": "joyce-i29",
+                  "at": "three-geometries"
+                }
+              ]
+            }
+          },
+          {
+            "id": "euclid",
+            "name": "Euclidean",
+            "claim": {
+              "id": "sys-euc",
+              "kind": "context",
+              "text": "Exactly one parallel through a point.",
+              "cite": [
+                {
+                  "src": "joyce-i29",
+                  "at": "three-geometries"
+                }
+              ]
+            }
+          },
+          {
+            "id": "hyper",
+            "name": "Hyperbolic",
+            "claim": {
+              "id": "sys-hyp",
+              "kind": "context",
+              "text": "Infinitely many parallels through a point. I.29 is the first proposition that fails here.",
+              "cite": [
+                {
+                  "src": "joyce-i29",
+                  "at": "three-geometries; guide"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fifth",
+      "block": "Claims",
+      "props": {
+        "heading": "The fifth postulate",
+        "claims": [
+          {
+            "id": "p5",
+            "kind": "context",
+            "text": "If a line crossing two lines makes the two inside angles on one side less than two right angles, those two lines meet on that side.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "postulates"
+              }
+            ]
+          },
+          {
+            "id": "par",
+            "kind": "context",
+            "text": "Parallel lines are lines in one plane that never meet however far they are extended.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "definitions"
+              }
+            ]
+          },
+          {
+            "id": "first",
+            "kind": "context",
+            "text": "I.29, about a line crossing parallels, is the first proposition that depends on the parallel postulate.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "guide"
+              }
+            ]
+          },
+          {
+            "id": "avoid",
+            "kind": "context",
+            "text": "Euclid apparently did not want to use the parallel postulate unless necessary: it is why I.26 has two cases, coming before the angle sum I.32.",
+            "cite": [
+              {
+                "src": "joyce-i26",
+                "at": "two-cases"
+              }
+            ]
+          },
+          {
+            "id": "rests",
+            "kind": "context",
+            "text": "Joyce's dependency table shows I.32, the angle sum of a triangle, rests on I.29, and I.47, Pythagoras, rests on I.4, I.14, I.31, I.41 and I.46.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "structure"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "model",
+      "block": "Claims",
+      "props": {
+        "heading": "A picture of hyperbolic geometry",
+        "claims": [
+          {
+            "id": "poin-1",
+            "kind": "context",
+            "text": "In Poincaré's model the points are those inside a fixed circle, and the lines are arcs of circles at right angles to it.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "poincare"
+              }
+            ]
+          },
+          {
+            "id": "poin-2",
+            "kind": "context",
+            "text": "Angles are true angles but distances are not: near the edge a short arc stands for a very long line.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "poincare"
+              }
+            ]
+          },
+          {
+            "id": "poin-3",
+            "kind": "context",
+            "text": "Infinitely many such lines through a point miss a given line.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "poincare"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "wi-angle",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "In hyperbolic geometry, would a triangle's angles still have to add to 180°?",
+        "options": [
+          "Yes, always",
+          "Not necessarily: the proof uses I.29, which fails there",
+          "They would add to 360°"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-angle-r",
+            "kind": "reasoning",
+            "text": "The angle-sum proof, I.32, rests on I.29, and I.29 is the first proposition that fails in hyperbolic geometry, so the proof no longer works.",
+            "cite": [],
+            "basedOn": [
+              "rests",
+              "sys-hyp"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-early",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Which of these would still hold without the fifth postulate?",
+        "options": [
+          "Vertical angles are equal (I.15)",
+          "The angles of a triangle add to 180° (I.32)",
+          "Pythagoras (I.47)"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-early-r",
+            "kind": "reasoning",
+            "text": "I.15 comes before I.29, the first proposition to need the fifth postulate, so it does not depend on it.",
+            "cite": [],
+            "basedOn": [
+              "first"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "pp-rb-par",
+      "form": "order",
+      "prompt": "Put the three geometries in order of how many parallels pass through a point, fewest first.",
+      "options": [
+        "Hyperbolic",
+        "Elliptic",
+        "Euclidean"
+      ],
+      "answer": [
+        1,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "sys-ell"
+        },
+        {
+          "see": "sys-euc"
+        },
+        {
+          "see": "sys-hyp"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "elliptic"
+      }
+    },
+    {
+      "id": "pp-rb-first",
+      "form": "choice",
+      "prompt": "Which is the first proposition in Book I that needs the fifth postulate?",
+      "options": [
+        "I.1",
+        "I.15",
+        "I.29"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "first"
+        }
+      ],
+      "spot": {
+        "block": "fifth"
+      }
+    },
+    {
+      "id": "pp-rb-poin",
+      "form": "choice",
+      "prompt": "In Poincaré's model, what are the lines?",
+      "options": [
+        "Arcs of circles at right angles to the boundary circle",
+        "Straight chords of the circle",
+        "Radii from the center"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "poin-1"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pp-q-angle",
+      "form": "what-if",
+      "prompt": "What if the fifth postulate were false? What happens to the proof that a triangle's angles add to 180°?",
+      "options": [
+        "It breaks, because it rests on I.29",
+        "Nothing",
+        "It proves 360° instead"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-angle-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-angle"
+      }
+    },
+    {
+      "id": "pp-q-two",
+      "form": "choice",
+      "prompt": "Why does I.26 have two cases?",
+      "options": [
+        "It comes before the angle sum, which needs the fifth postulate",
+        "One case is false",
+        "Euclid copied it twice"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "avoid"
+        }
+      ],
+      "spot": {
+        "block": "fifth"
+      }
+    },
+    {
+      "id": "pp-q-dist",
+      "form": "choice",
+      "prompt": "In Poincaré's model, why can infinitely many lines through a point miss a given line?",
+      "options": [
+        "Lines are arcs, and many arcs through a point can avoid another arc inside the circle",
+        "Distances are true distances",
+        "There are no lines"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "poin-1"
+        },
+        {
+          "see": "poin-3"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "pp-q-fifth",
+      "form": "choice",
+      "prompt": "What does the fifth postulate say?",
+      "options": [
+        "If the inside angles on one side are less than two right angles, the lines meet on that side",
+        "All right angles are equal",
+        "A circle can be drawn with any center"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "p5"
+        }
+      ],
+      "spot": {
+        "block": "fifth"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what the fifth postulate is, and what would change in geometry without it.",
+    "checklist": [
+      "Did I state it: two lines meet on the side where the inside angles are less than two right angles?",
+      "Did I say I.29 and what rests on it, such as the angle sum, depend on it?",
+      "Did I name a geometry where it fails, with many parallels through a point?"
+    ],
+    "keyPoints": [
+      "p5",
+      "first",
+      "sys-hyp"
+    ]
+  },
+  "review": {
+    "use": [
+      "pp-rb-par",
+      "pp-rb-first",
+      "pp-rb-poin",
+      "pp-q-angle",
+      "pp-q-two",
+      "pp-q-fifth"
+    ],
+    "extra": [
+      {
+        "id": "pp-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do elliptic, Euclidean and hyperbolic geometry differ?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-ell"
+          },
+          {
+            "see": "sys-euc"
+          },
+          {
+            "see": "sys-hyp"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

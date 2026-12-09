@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "id": "divide-and-fractions",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Dividing, and Fractions as Decimals",
+  "summary": "Divide by one- and two-digit numbers from the left, simplify before you divide, and know the common fractions as decimals.",
+  "minutes": 25,
+  "goals": [
+    "Divide by a one- or two-digit number in your head, left to right",
+    "Make a division smaller by halving both numbers or dropping shared zeros",
+    "Turn halves to elevenths into decimals, and test a number for 3, 4 and 9"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "cornell-mec"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "Before working it out: how many digits does the answer to 597 ÷ 14 have?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "597 lies between 14 × 10 and 14 × 100, so the answer has two digits: 14 × 40 = 560, and the answer is 42 remainder 9.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch4-two-digit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-frac",
+      "prompt": "Which is 3/8 as a decimal?",
+      "options": [
+        ".38",
+        ".375",
+        ".3125"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-frac-r",
+          "kind": "context",
+          "text": "1/8 = .125, so 3/8 = 3 × .125 = .375.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch4-decimals"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: the tens of the answer, then the ones",
+        "drill": "div-two",
+        "a": 952,
+        "b": 28,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 28 × 30 is 840, which leaves 112, and 112 is 28 × 4. So 34.",
+          "cite": [],
+          "basedOn": [
+            "two"
+          ]
+        }
+      }
+    },
+    {
+      "id": "left",
+      "block": "Claims",
+      "props": {
+        "heading": "Left to right, the school way",
+        "claims": [
+          {
+            "id": "one",
+            "kind": "context",
+            "text": "179 ÷ 7: first find how many digits the answer has. 7 × 20 = 140 fits under 179 and 7 × 30 = 210 doesn't, so the answer is 20-something. 179 − 140 = 39, and 39 ÷ 7 = 5 remainder 4: 25 remainder 4, or 25 4/7.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-one-digit"
+              }
+            ]
+          },
+          {
+            "id": "simpl",
+            "kind": "context",
+            "text": "Each step leaves a smaller division: 947 ÷ 4 takes away 4 × 200 = 800 (147 left), then 4 × 30 = 120 (27 left), then 27 ÷ 4 = 6 remainder 3: 236 3/4. Division is simplification.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-one-digit"
+              }
+            ]
+          },
+          {
+            "id": "two",
+            "kind": "context",
+            "text": "Two-digit divisors work the same way. 597 ÷ 14: 14 × 40 = 560, so say forty; 597 − 560 = 37; 14 × 2 = 28 leaves 9: 42 9/14.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-two-digit"
+              }
+            ]
+          },
+          {
+            "id": "toohigh",
+            "kind": "context",
+            "text": "A trial product that comes out a little high gives the remainder at once: 62 × 8 = 496 is 5 more than 491, so 491 ÷ 62 is 7, remainder 62 − 5 = 57.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-too-high-trick"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "simplify",
+      "block": "Claims",
+      "props": {
+        "heading": "Make it smaller first",
+        "claims": [
+          {
+            "id": "halve",
+            "kind": "context",
+            "text": "Divide both numbers by a common factor. When both are even, halve both: 1652 ÷ 36 = 826 ÷ 18 = 413 ÷ 9 = 45 8/9. Benjamin finds halving twice easier than dividing by 4.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-simplifying"
+              }
+            ]
+          },
+          {
+            "id": "asfrac",
+            "kind": "context",
+            "text": "With this method give the remainder as a fraction: 858 ÷ 16 = 429 ÷ 8 = 53 5/8. The remainders differ (10 and 5), but 10/16 = 5/8.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-simplifying"
+              }
+            ]
+          },
+          {
+            "id": "zeros",
+            "kind": "context",
+            "text": "When both end in 0, divide both by 10: 580 ÷ 70 = 58 ÷ 7 = 8 2/7.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-simplifying"
+              }
+            ]
+          },
+          {
+            "id": "by5",
+            "kind": "context",
+            "text": "To divide by 5, double both numbers and divide by 10: 2196 ÷ 5 = 4392 ÷ 10 = 439.2.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-one-digit"
+              }
+            ]
+          },
+          {
+            "id": "by25",
+            "kind": "context",
+            "text": "Dividing by 25 is multiplying by 4 and dividing by 100, since 25 = 100 ÷ 4.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "division-fractions"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "decimals",
+      "block": "Claims",
+      "props": {
+        "heading": "Fractions as decimals",
+        "claims": [
+          {
+            "id": "dec",
+            "kind": "context",
+            "text": "Learn the one-digit fractions by heart: 1/4 = .25, 3/4 = .75; fifths are .20, .40, .60, .80; 1/8 = .125, 3/8 = .375, 5/8 = .625, 7/8 = .875.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-decimals"
+              }
+            ]
+          },
+          {
+            "id": "ninths",
+            "kind": "context",
+            "text": "Ninths repeat their numerator: 4/9 = .444…. Elevenths repeat 9 times the numerator as two digits: 5/11 = .4545…, 8/11 = .7272….",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-decimals"
+              }
+            ]
+          },
+          {
+            "id": "sevenths",
+            "kind": "context",
+            "text": "1/7 = .142857 repeating, and every other seventh uses the same six digits from a different starting point. Find the start with .14 times the numerator: for 3/7, 3 × .14 = .42, so .428571….",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-sevenths"
+              }
+            ]
+          },
+          {
+            "id": "d5",
+            "kind": "context",
+            "text": "A divisor ending in 5: double both, then divide by 10. 29/45 = 58/90 = .6444….",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-decimal-tricks"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works, and quick tests",
+        "claims": [
+          {
+            "id": "equal",
+            "kind": "context",
+            "text": "Multiplying or dividing the top and bottom of a fraction by the same number gives an equal fraction: 25/35 = 5/7.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-fractions-simplify"
+              }
+            ]
+          },
+          {
+            "id": "whyhalve",
+            "kind": "reasoning",
+            "text": "A division is a fraction, so 1652 ÷ 36 and 826 ÷ 18 are the same fraction with top and bottom halved. The answer can't change, though a remainder has to be read as a fraction of the new divisor.",
+            "cite": [],
+            "basedOn": [
+              "equal",
+              "halve",
+              "asfrac"
+            ]
+          },
+          {
+            "id": "test39",
+            "kind": "context",
+            "text": "A number divides by 3 when its digit sum does, and by 9 when its digit sum is a multiple of 9: 57,852 sums to 27, so it divides by both. The test works because 1, 10, 100, 1,000 are each 1 more than a multiple of 9.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-divisibility"
+              }
+            ]
+          },
+          {
+            "id": "test4",
+            "kind": "context",
+            "text": "For 4, look only at the last two digits, since 4 divides any multiple of 100: 57,852 ends in 52 = 13 × 4, so yes.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-divisibility"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "div-one",
+            "name": "One-digit divisor",
+            "note": "Hundreds, then tens, then ones of the answer."
+          },
+          {
+            "drill": "div-two",
+            "name": "Two-digit divisor",
+            "note": "The tens of the answer, then the ones."
+          },
+          {
+            "drill": "div-halve",
+            "name": "Halve both",
+            "note": "Halve both numbers until the divisor is one digit."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "div-rb-1",
+      "form": "exercise",
+      "drill": "div-one",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "one"
+        },
+        {
+          "see": "simpl"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "div-rb-2",
+      "form": "exercise",
+      "drill": "div-one",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "simpl"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "div-rb-3",
+      "form": "exercise",
+      "drill": "div-two",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "two"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "div-rb-4",
+      "form": "exercise",
+      "drill": "div-halve",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "halve"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "div-q-1",
+      "form": "choice",
+      "prompt": "In 179 ÷ 7, why work out 7 × 20 first?",
+      "options": [
+        "It finds how many digits the answer has and leaves a smaller division",
+        "20 is close to 179 ÷ 7 rounded",
+        "Because 7 × 20 is easy to remember"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "one"
+        },
+        {
+          "see": "simpl"
+        }
+      ],
+      "spot": {
+        "block": "left"
+      }
+    },
+    {
+      "id": "div-q-2",
+      "form": "choice",
+      "prompt": "491 ÷ 62: 62 × 8 = 496 is 5 too high. What is the remainder?",
+      "options": [
+        "5",
+        "57",
+        "62"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "toohigh"
+        }
+      ],
+      "spot": {
+        "block": "left"
+      }
+    },
+    {
+      "id": "div-q-3",
+      "form": "choice",
+      "prompt": "Why does halving both numbers in 858 ÷ 16 not change the answer?",
+      "options": [
+        "Halving makes it an estimate",
+        "It's the same fraction with top and bottom halved",
+        "It only works because 16 is a power of two"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "equal"
+        },
+        {
+          "see": "whyhalve"
+        }
+      ],
+      "spot": {
+        "block": "simplify"
+      }
+    },
+    {
+      "id": "div-q-4",
+      "form": "choice",
+      "prompt": "Where does 4/7 start in the cycle 142857?",
+      "options": [
+        "At 4, so .428571…",
+        "At 5, since 4 × .14 = .56, so .571428…",
+        "At 2, so .285714…"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sevenths"
+        }
+      ],
+      "spot": {
+        "block": "decimals"
+      }
+    },
+    {
+      "id": "div-q-5",
+      "form": "choice",
+      "prompt": "Why does adding up the digits tell you whether a number divides by 9?",
+      "options": [
+        "Because 1, 10, 100 and 1,000 are each 1 more than a multiple of 9",
+        "Because 9 is the largest digit",
+        "It only works for numbers under 1,000"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "test39"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd work out 1764 ÷ 36 in your head, and why your shortcut gives the right answer.",
+    "checklist": [
+      "Did I halve both numbers, to 882 ÷ 18 and then 441 ÷ 9?",
+      "Did I divide 441 by 9 from the left: 9 × 40 = 360, leaving 81, which is 9 × 9, so 49?",
+      "Did I say why halving is fair: it's the same fraction with top and bottom halved?"
+    ],
+    "keyPoints": [
+      "halve",
+      "one",
+      "whyhalve"
+    ]
+  },
+  "review": {
+    "use": [
+      "div-rb-3",
+      "div-q-2",
+      "div-rb-4",
+      "div-q-3",
+      "div-rb-1",
+      "div-q-4"
+    ],
+    "extra": [
+      {
+        "id": "div-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you divide by a two-digit number in your head, and what can you do first to make it easier?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "two"
+          },
+          {
+            "see": "halve"
+          }
+        ],
+        "spot": {
+          "block": "left"
+        }
+      }
+    ]
+  }
+}

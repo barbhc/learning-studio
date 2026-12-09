@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { checkContent, type TopicContent } from "../../core/check.ts";
 import { addDays } from "../../core/dates.ts";
-import { DRILLS, placesOf, problemOf, readNumber, work } from "../../core/drills.ts";
+import { DRILLS, listOf, placesOf, problemOf, readNumber, work } from "../../core/drills.ts";
 import { fingerprint, fnv1a } from "../../core/fingerprint.ts";
 import type { LessonPayload, ReviewAnswerPayload, ReviewSessionPayload } from "../../core/view.ts";
 import { createApp } from "../../server/app.ts";
@@ -49,6 +49,76 @@ function setup() {
   return { at, store, get, send, seq, open, act, finish };
 }
 
+/** What each drill's answer must be, worked out here the plain way, independent of the drill's steps. */
+function expectedAnswer(name: string, a: number, b: number): number {
+  if (name.startsWith("add")) return a + b;
+  if (name.startsWith("sub") || name === "comp-100") return a - b;
+  if (/^(mul|square-two|square-five|same-first)/.test(name)) return a * b;
+  if (name === "times-11") return a * 11;
+  if (name.startsWith("div")) return a / b;
+  if (name === "tip-15") return (a * 15) / 100;
+  if (name === "tip-20") return (a * 20) / 100;
+  if (name === "tip-25") return a / 4;
+  if (name === "est-product") {
+    const big = Math.max(a, b);
+    const r = Math.round(big / 10) * 10;
+    return r * (Math.min(a, b) - (r - big));
+  }
+  if (name === "mod-sum") return 1 + ((a - 1) % 9);
+  if (name === "check-product") return 1 + ((a * b - 1) % 9);
+  if (name === "square-three") return a * a;
+  if (name === "cube-root") return Math.round(Math.cbrt(a));
+  if (name === "year-code") return yearCodeByCalendar(a);
+  if (name === "angle-straight" || name === "angle-co-interior") return 180 - a;
+  if (name === "angle-triangle") return 180 - a - b;
+  if (name === "polygon-sum") return (a - 2) * 180;
+  if (name === "regular-angle") return ((a - 2) * 180) / a;
+  if (name === "hypotenuse" || name === "missing-leg" || name === "grid-distance") return -1; // checked below by a² + b² = c²
+  if (name === "word-number") return [1, 2, 10, 32, 42, 74, 86, 67, 93, 55, 826, 951, 367, 17, 82, 741, 805, 922, 746, 9205, 362, 793, 12, 97, 8261][a]!;
+  if (name === "day-of-week") return new Date(Date.UTC(a, Math.floor(b / 100) - 1, b % 100)).getUTCDay();
+  if (name === "pct-of") return (a * b) / 100;
+  if (name === "pct-what") return (a * 100) / b;
+  if (name === "pct-up" || name === "pct-down") return (Math.abs(b - a) * 100) / a;
+  if (name === "ratio-split") return (a / (Math.floor(b / 100) + (b % 100))) * Math.floor(b / 100);
+  if (name === "scale-recipe") return (a % 100) * b;
+  if (name === "sale-price") return a - (a * b) / 100;
+  if (name === "original-price") return a;
+  if (name === "simple-interest") return (a * Math.floor(b / 100) * (b % 100)) / 100;
+  if (name === "compound-years") return Math.round(a * (1 + Math.floor(b / 10) / 100) ** (b % 10));
+  if (name === "rule-70") return 70 / a;
+  if (name === "eval-linear") return Math.floor(b / 100) * a + (b % 100);
+  if (name === "collect-terms") return Math.floor(a / 100) + (a % 100) + b;
+  if (name === "expand-bracket") return a * b;
+  if (name === "solve-two-step") return (b - (a % 100)) / Math.floor(a / 100);
+  if (name === "solve-both-sides" || name === "solve-inequality") return ((b % 100) + (a % 100)) / (Math.floor(a / 100) - Math.floor(b / 100));
+  if (name === "solve-for-t") return a / b;
+  if (name === "f-to-c") return ((a - 32) * 5) / 9;
+  if (name === "perimeter-length") return (a - 2 * b) / 2;
+  if (name === "flip-inequality") return b / a;
+  if (name === "budget-count") return Math.floor((a - Math.floor(b / 100)) / (b % 100));
+  if (name === "slope-points") return ((b % 10) - (a % 10)) / (Math.floor(b / 10) - Math.floor(a / 10));
+  if (name === "two-offers") return a / (Math.floor(b / 100) - (b % 100));
+  if (name === "system-add") return (a - b) / 2;
+  if (name === "factor-quadratic") return a % 100;
+  if (name === "square-root-solve") return Math.sqrt(a);
+  if (name === "mean-of") { const xs = listOf(a, b); return xs.reduce((s, x) => s + x, 0) / b; }
+  if (name === "median-of") { const xs = listOf(a, b).sort((x, y) => x - y); return b % 2 ? xs[(b - 1) / 2]! : (xs[b / 2 - 1]! + xs[b / 2]!) / 2; }
+  if (name === "one-in-x") return b / a;
+  if (name === "expected-pct") return (a * b) / 100;
+  if (name === "test-positives") return (a * Math.floor(b / 100)) / 100 + ((1000 - a) * (b % 100)) / 100;
+  if (name === "risk-new") return a + (a * b) / 100;
+  if (name === "risk-relative") return (Math.abs(b - a) * 100) / a;
+  if (name === "number-needed") return 1000 / (a - b);
+  throw new Error(`no expected answer for ${name}`);
+}
+
+/**
+ * May's month code is 0 in every year, so May 7 falls on the weekday of the year code (7 is 0).
+ */
+function yearCodeByCalendar(y: number): number {
+  return new Date(Date.UTC(y, 4, 7)).getUTCDay();
+}
+
 describe("Skill lessons (L4)", () => {
   it("L4 every drill makes the same problem from the same seed, and its steps arrive at the answer", () => {
     for (const name of Object.keys(DRILLS).filter((n) => !/^(tile|hand)-/.test(n))) {
@@ -56,8 +126,13 @@ describe("Skill lessons (L4)", () => {
         const p = problemOf(name, `seed-${i}`);
         expect(problemOf(name, `seed-${i}`)).toEqual(p);
         const w = work(p);
-        const sub = name.startsWith("sub") || name === "comp-100";
-        expect(w.answer).toBe(sub ? p.a - p.b : p.a + p.b);
+        const expected = expectedAnswer(name, p.a, p.b);
+        if (expected >= 0) expect(w.answer).toBe(expected);
+        else {
+          // a right-triangle drill: its last three steps are a² + b², c² and c, with c² = a² + b²
+          const sq = w.steps.at(-2)!.ans;
+          expect(w.answer * w.answer).toBe(sq);
+        }
         expect(w.answer).toBeGreaterThanOrEqual(0);
         expect(w.steps.at(-1)!.ans).toBe(w.answer);
         expect(w.tape.at(-1)).toMatchObject({ final: true, line: String(w.answer) });

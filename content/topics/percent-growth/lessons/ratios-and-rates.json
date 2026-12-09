@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "id": "ratios-and-rates",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "skill",
+  "title": "Ratios, Rates and Proportions",
+  "summary": "Split a total in a ratio, scale a recipe up or down, and use a unit rate to answer any \"how many for this much\" question.",
+  "minutes": 20,
+  "goals": [
+    "Split an amount in a given ratio",
+    "Find a unit rate and use it to scale",
+    "Solve a proportion, and know when cross multiplying is allowed"
+  ],
+  "sources": [
+    "elwes-percentages",
+    "openstax-54"
+  ],
+  "predict": [
+    {
+      "id": "p-cocktail",
+      "prompt": "A drink is orange juice and vodka in the ratio 3:1. How much juice goes in a 200 ml glass?",
+      "options": [
+        "150 ml",
+        "133 ml",
+        "66 ml"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-cocktail-r",
+          "kind": "context",
+          "text": "3:1 is four parts in all. One part of 200 ml is 50 ml, so the juice is 3 × 50 = 150 ml and the vodka 50 ml.",
+          "cite": [
+            {
+              "src": "elwes-percentages",
+              "at": "ratios"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: split in a ratio",
+        "drill": "ratio-split",
+        "a": 200,
+        "b": 301,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 3 and 1 make 4 parts, 200 divided by 4 is 50, and 3 parts is 150.",
+          "cite": [],
+          "basedOn": [
+            "parts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ratios",
+      "block": "Claims",
+      "props": {
+        "heading": "Ratios",
+        "claims": [
+          {
+            "id": "ratio",
+            "kind": "context",
+            "text": "A ratio compares two numbers, written a to b, a:b or a/b. It can compare part to part, part to whole or whole to part; a fraction only compares part to whole.",
+            "cite": [
+              {
+                "src": "openstax-54",
+                "at": "ratio"
+              }
+            ]
+          },
+          {
+            "id": "parts",
+            "kind": "context",
+            "text": "To turn a ratio into fractions, add up the parts: the total goes on the bottom of every fraction, each number on top. 5:1:2 is eight parts: 5/8, 1/8 and 2/8.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "ratio-fractions"
+              }
+            ]
+          },
+          {
+            "id": "scale-up",
+            "kind": "context",
+            "text": "Ratios scale: the same 3:1 drink in a 2-liter jug is 1.5 liters of juice and 0.5 of vodka.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "ratios"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rates",
+      "block": "Claims",
+      "props": {
+        "heading": "Unit rates and proportions",
+        "claims": [
+          {
+            "id": "constant",
+            "kind": "context",
+            "text": "2¼ cups of flour for 60 cookies, 38¼ cups for 1,020 and 27 cups for 720 all divide to 0.0375: the constant of proportionality, 0.0375 cups per cookie, or 26⅔ cookies per cup.",
+            "cite": [
+              {
+                "src": "openstax-54",
+                "at": "constant"
+              }
+            ]
+          },
+          {
+            "id": "one",
+            "kind": "context",
+            "text": "A unit rate puts \"one\" in the denominator: per cup, per hour, per kilometer.",
+            "cite": [
+              {
+                "src": "openstax-54",
+                "at": "constant"
+              }
+            ]
+          },
+          {
+            "id": "proportion",
+            "kind": "context",
+            "text": "Two ratios a/b and c/d are proportional when a/b = c/d, which holds exactly when a × d = b × c. Three known numbers give the fourth.",
+            "cite": [
+              {
+                "src": "openstax-54",
+                "at": "proportion"
+              }
+            ]
+          },
+          {
+            "id": "cross",
+            "kind": "context",
+            "text": "Cross multiplying works only when two ratios, and only two, are set equal.",
+            "cite": [
+              {
+                "src": "openstax-54",
+                "at": "cross-multiply"
+              }
+            ]
+          },
+          {
+            "id": "mars",
+            "kind": "context",
+            "text": "A worked proportion: a person who weighs 170 pounds on Earth would weigh 64 pounds on Mars.",
+            "cite": [
+              {
+                "src": "openstax-54",
+                "at": "examples"
+              }
+            ]
+          },
+          {
+            "id": "scale",
+            "kind": "context",
+            "text": "A map scale of 1 inch = 200 miles, or a 1:24 model car, is a ratio used to scale up or down.",
+            "cite": [
+              {
+                "src": "openstax-54",
+                "at": "scale"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why-unit",
+            "kind": "reasoning",
+            "text": "Dividing by the cups gives cookies for one cup; multiplying by any number of cups then scales straight up, because every cup does the same work.",
+            "cite": [],
+            "basedOn": [
+              "one",
+              "constant"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "ratio-split",
+            "name": "Split in a ratio",
+            "note": "Add the parts, find one part, multiply."
+          },
+          {
+            "drill": "scale-recipe",
+            "name": "Scale a recipe",
+            "note": "Find the rate for one cup, then multiply."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "ra-rb-1",
+      "form": "exercise",
+      "drill": "ratio-split",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "parts"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ra-rb-2",
+      "form": "exercise",
+      "drill": "scale-recipe",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "one"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ra-rb-3",
+      "form": "exercise",
+      "drill": "ratio-split",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "parts"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ra-q-1",
+      "form": "choice",
+      "prompt": "Wolves to rabbits in a park is 3:5. Rabbits as a fraction of all the animals is:",
+      "options": [
+        "5/3",
+        "5/8",
+        "3/8"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "parts"
+        }
+      ],
+      "spot": {
+        "block": "ratios"
+      }
+    },
+    {
+      "id": "ra-q-2",
+      "form": "choice",
+      "prompt": "Can you cross multiply to solve x/46 = 20/90 + 4?",
+      "options": [
+        "Yes",
+        "No: there are not just two ratios set equal",
+        "Only if x is positive"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "cross"
+        }
+      ],
+      "spot": {
+        "block": "rates"
+      }
+    },
+    {
+      "id": "ra-q-3",
+      "form": "choice",
+      "prompt": "A person who weighs 170 pounds on Earth weighs 64 on Mars. A 1,000-pound horse on Mars weighs about:",
+      "options": [
+        "376 pounds",
+        "2,656 pounds",
+        "64 pounds"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "proportion"
+        },
+        {
+          "see": "mars"
+        }
+      ],
+      "spot": {
+        "block": "rates"
+      }
+    },
+    {
+      "id": "ra-q-4",
+      "form": "choice",
+      "prompt": "A 1:24 model car is 9 inches long. The real car is:",
+      "options": [
+        "24 inches",
+        "216 inches, 18 feet",
+        "33 inches"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "scale"
+        }
+      ],
+      "spot": {
+        "block": "rates"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to make 1,020 cookies from a recipe that uses 2¼ cups of flour for 60.",
+    "checklist": [
+      "Did I find a unit rate, cups per cookie or cookies per cup?",
+      "Did I scale by 1,020?",
+      "Did I check with a proportion, a × d = b × c?"
+    ],
+    "keyPoints": [
+      "constant",
+      "proportion"
+    ]
+  },
+  "review": {
+    "use": [
+      "ra-rb-1",
+      "ra-rb-2",
+      "ra-rb-3",
+      "ra-q-1",
+      "ra-q-2",
+      "ra-q-4"
+    ],
+    "extra": [
+      {
+        "id": "ra-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you split 2 liters in the ratio 5:1:2?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "parts"
+          }
+        ],
+        "spot": {
+          "block": "ratios"
+        }
+      }
+    ]
+  }
+}

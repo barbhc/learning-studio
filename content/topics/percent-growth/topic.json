@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "percent-growth",
+  "title": "Percent, Ratio and Growth",
+  "summary": "Percents, percent change, ratios and rates, interest, and how things grow or shrink by a steady percentage.",
+  "origin": {
+    "words": "Complete all of the math topics.",
+    "askedOn": "2026-12-09"
+  },
+  "planRev": 1,
+  "decisions": [
+    {
+      "id": "math-path",
+      "question": "Where does this topic sit in the math path?",
+      "choice": "Second, after Mental Math",
+      "decidedOn": "2026-12-08"
+    }
+  ],
+  "sources": [
+    {
+      "id": "elwes-percentages",
+      "title": "The Math Handbook, \"Percentages and proportions\"",
+      "usedFor": "Percents as hundredths, percent change against the old number, ratios as parts, interest growing by a percent",
+      "publisher": "Quercus",
+      "author": "Richard Elwes",
+      "published": "2011 (US edition)",
+      "url": "https://richardelwes.co.uk/my-book-the-maths-handbook/",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Barb's own copy; the page linked is the author's page for the book.",
+      "notesFile": "notes/elwes-percentages.md",
+      "notesHash": "1cd948ea65f9aa6e"
+    },
+    {
+      "id": "elwes-powers",
+      "title": "The Math Handbook, \"Powers\"",
+      "usedFor": "Powers as repeated multiplication, Sessa's chessboard, exponential growth and decay",
+      "publisher": "Quercus",
+      "author": "Richard Elwes",
+      "published": "2011 (US edition)",
+      "url": "https://richardelwes.co.uk/my-book-the-maths-handbook/",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Barb's own copy; the page linked is the author's page for the book.",
+      "notesFile": "notes/elwes-powers.md",
+      "notesHash": "fb9bbc0f3a197e8e"
+    },
+    {
+      "id": "elwes-roots-logs",
+      "title": "The Math Handbook, \"Roots and logs\"",
+      "usedFor": "Roots and logarithms as the two ways to run a power backward; the law of logarithms",
+      "publisher": "Quercus",
+      "author": "Richard Elwes",
+      "published": "2011 (US edition)",
+      "url": "https://richardelwes.co.uk/my-book-the-maths-handbook/",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Barb's own copy; the page linked is the author's page for the book.",
+      "notesFile": "notes/elwes-roots-logs.md",
+      "notesHash": "9a264cd6c914dd85"
+    },
+    {
+      "id": "openstax-54",
+      "title": "Contemporary Mathematics, 5.4 Ratios and Proportions",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/5-4-ratios-and-proportions",
+      "usedFor": "Ratios, proportions, cross multiplying, unit rates and scale",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read.",
+      "notesFile": "notes/openstax-54.md",
+      "notesHash": "6fce4af44262b605"
+    },
+    {
+      "id": "openstax-61",
+      "title": "Contemporary Mathematics, 6.1 Understanding Percent",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/6-1-understanding-percent",
+      "usedFor": "Percent, decimal and fraction forms; part = percent × total",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read.",
+      "notesFile": "notes/openstax-61.md",
+      "notesHash": "030f50831a7584e1"
+    },
+    {
+      "id": "openstax-62",
+      "title": "Contemporary Mathematics, 6.2 Discounts, Markups, and Sales Tax",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+      "usedFor": "Discounts, stacked discounts, markups and sales tax",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read.",
+      "notesFile": "notes/openstax-62.md",
+      "notesHash": "700589e97ea92ce1"
+    },
+    {
+      "id": "openstax-63",
+      "title": "Contemporary Mathematics, 6.3 Simple Interest",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/6-3-simple-interest",
+      "usedFor": "Simple interest, future and present value",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read.",
+      "notesFile": "notes/openstax-63.md",
+      "notesHash": "d9a09e1d10111cae"
+    },
+    {
+      "id": "openstax-64",
+      "title": "Contemporary Mathematics, 6.4 Compound Interest",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest",
+      "usedFor": "Compound interest, its formula, present value and effective annual yield",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Worked solutions sit behind buttons and were not read.",
+      "notesFile": "notes/openstax-64.md",
+      "notesHash": "9cde26a4c001c596"
+    },
+    {
+      "id": "benjamin-shermer",
+      "publisher": "Three Rivers Press",
+      "title": "Secrets of Mental Math",
+      "author": "Arthur Benjamin and Michael Shermer",
+      "published": "2008 (paperback)",
+      "url": "https://www.penguinrandomhouse.com/books/11339/secrets-of-mental-math-by-arthur-benjamin-and-michael-shermer-with-a-foreword-by-bill-nye/9780307347466/",
+      "kind": "primary",
+      "usedFor": "The rule of 70 for doubling time, with worked checks",
+      "readInFull": true,
+      "retrievedOn": "2026-12-03",
+      "notesFile": "notes/benjamin-shermer.md",
+      "notesHash": "ce3f5b5d3e45ea61"
+    }
+  ],
+  "path": [
+    {
+      "lessonId": "what-a-percent-is",
+      "title": "Percents, Fractions and Decimals",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "percent-change",
+      "title": "Percent Change, Up and Down",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ratios-and-rates",
+      "title": "Ratios, Rates and Proportions",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "discounts-markups-tax",
+      "title": "Discounts, Markups and Sales Tax",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "simple-and-compound",
+      "title": "Simple and Compound Interest",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why compounding pulls away from simple interest, on one growth picture you change.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "doubling-time",
+      "title": "Doubling Time and the Rule of 70",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "growth-and-decay",
+      "title": "Exponential Growth and Decay",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see what a steady percentage does over many steps, up and down, on one curve.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "logarithms",
+      "title": "Logarithms: Counting the Multiplications",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see a logarithm as the number of times you multiply, on the same growth picture.",
+      "onPath": false,
+      "stage": "ready"
+    }
+  ]
+}

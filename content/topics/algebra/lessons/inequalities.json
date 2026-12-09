@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "inequalities",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "skill",
+  "title": "Inequalities",
+  "summary": "When the answer is a range, not one number: solve it like an equation, but turn the sign round when you multiply or divide by a negative.",
+  "minutes": 20,
+  "goals": [
+    "Read <, >, ≤ and ≥",
+    "Solve an inequality like an equation",
+    "Know the two moves that reverse the sign, and use it for a budget"
+  ],
+  "sources": [
+    "elwes-equations",
+    "openstax-53",
+    "openstax-52"
+  ],
+  "predict": [
+    {
+      "id": "p-flip",
+      "prompt": "−x < −7. Which is right?",
+      "options": [
+        "x < 7",
+        "x > 7",
+        "x = 7"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-flip-r",
+          "kind": "context",
+          "text": "x = 8 makes −x < −7 true (−8 is less than −7), but x = 6 does not, so the answer is x > 7, not x < 7.",
+          "cite": [
+            {
+              "src": "elwes-equations",
+              "at": "reverse"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: Elwes's inequality",
+        "drill": "solve-inequality",
+        "a": 504,
+        "b": 302,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: take 3x from both sides, 2x minus 4 is less than 2; add 4, 2x is less than 6; divide by 2, x < 3.",
+          "cite": [],
+          "basedOn": [
+            "solve",
+            "range"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "block": "Claims",
+      "props": {
+        "heading": "A range of answers",
+        "claims": [
+          {
+            "id": "symbols",
+            "kind": "context",
+            "text": "< is less than, > greater than, ≤ less than or equal to, ≥ greater than or equal to. 4 ≤ 4 is true, but 4 < 4 is not.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "inequality-symbols"
+              }
+            ]
+          },
+          {
+            "id": "when",
+            "kind": "context",
+            "text": "Inequalities are for when the possible answers are many, or the exact answer isn't known but lies within a range, like how many credit hours fit a tuition budget.",
+            "cite": [
+              {
+                "src": "openstax-53",
+                "at": "when"
+              }
+            ]
+          },
+          {
+            "id": "solve",
+            "kind": "context",
+            "text": "Solve as you would an equation: 5x − 4 < 3x + 2 becomes 2x − 4 < 2, then 2x < 6, then x < 3.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "solve-inequality"
+              }
+            ]
+          },
+          {
+            "id": "range",
+            "kind": "context",
+            "text": "The answer is a range: any x below 3 makes the original true; 3 or more does not.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "solve-inequality"
+              }
+            ]
+          },
+          {
+            "id": "line",
+            "kind": "context",
+            "text": "x > 3 has infinitely many solutions, 4, 37, a million, 3.001, so they are shaded on a number line instead of listed.",
+            "cite": [
+              {
+                "src": "openstax-53",
+                "at": "infinite"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "flip",
+      "block": "Claims",
+      "props": {
+        "heading": "When the sign turns round",
+        "claims": [
+          {
+            "id": "neg",
+            "kind": "context",
+            "text": "\"When we divide or multiply an inequality by a negative number, the inequality sign reverses.\"",
+            "cite": [
+              {
+                "src": "openstax-53",
+                "at": "multiply-divide"
+              }
+            ]
+          },
+          {
+            "id": "swap",
+            "kind": "context",
+            "text": "Swapping the two sides also reverses it: 8 > 2x becomes 2x < 8.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "reverse"
+              }
+            ]
+          },
+          {
+            "id": "only",
+            "kind": "context",
+            "text": "Only then. 2x < −4 becomes x < −2 with no reversal, though −4 is negative, because you divided by a positive 2.",
+            "cite": [
+              {
+                "src": "openstax-53",
+                "at": "only-negative"
+              }
+            ]
+          },
+          {
+            "id": "add",
+            "kind": "context",
+            "text": "Adding or subtracting the same amount on both sides never changes the sign: 2 < 4, and 8 < 10.",
+            "cite": [
+              {
+                "src": "openstax-53",
+                "at": "add-subtract"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "budget",
+      "block": "Claims",
+      "props": {
+        "heading": "Budgets",
+        "claims": [
+          {
+            "id": "apps",
+            "kind": "context",
+            "text": "Turn the words into an inequality and solve it; when the answer must be a whole number, the situation tells you whether to round up or down.",
+            "cite": [
+              {
+                "src": "openstax-53",
+                "at": "applications"
+              }
+            ]
+          },
+          {
+            "id": "gym",
+            "kind": "context",
+            "text": "A gym at $10 a month plus $5 per class, with $75 to spend, is the kind of question this answers.",
+            "cite": [
+              {
+                "src": "openstax-52",
+                "at": "everyday"
+              }
+            ]
+          },
+          {
+            "id": "gym-r",
+            "kind": "reasoning",
+            "text": "10 + 5n ≤ 75, so 5n ≤ 65 and n ≤ 13: up to 13 classes.",
+            "cite": [],
+            "basedOn": [
+              "gym",
+              "apps"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the sign turns round",
+        "claims": [
+          {
+            "id": "why-neg",
+            "kind": "context",
+            "text": "10 < 15, but times −5 they become −50 and −75, and −50 is the bigger: the order has flipped.",
+            "cite": [
+              {
+                "src": "openstax-53",
+                "at": "multiply-divide"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "solve-inequality",
+            "name": "Solve like an equation",
+            "note": "Collect the xs, then the numbers."
+          },
+          {
+            "drill": "flip-inequality",
+            "name": "Dividing by a negative",
+            "note": "Turn the sign round."
+          },
+          {
+            "drill": "budget-count",
+            "name": "How many fit the budget",
+            "note": "Round down to whole ones."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "iq-rb-1",
+      "form": "exercise",
+      "drill": "solve-inequality",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "solve"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "iq-rb-2",
+      "form": "exercise",
+      "drill": "flip-inequality",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "neg"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "iq-rb-3",
+      "form": "exercise",
+      "drill": "budget-count",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "gym-r"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "iq-q-1",
+      "form": "choice",
+      "prompt": "Which move reverses the inequality sign?",
+      "options": [
+        "Adding 5 to both sides",
+        "Dividing both sides by −2",
+        "Dividing both sides by 2"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "neg"
+        },
+        {
+          "see": "only"
+        }
+      ],
+      "spot": {
+        "block": "flip"
+      }
+    },
+    {
+      "id": "iq-q-2",
+      "form": "choice",
+      "prompt": "Solve 2x < −4:",
+      "options": [
+        "x < −2",
+        "x > −2",
+        "x < 2"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "only"
+        }
+      ],
+      "spot": {
+        "block": "flip"
+      }
+    },
+    {
+      "id": "iq-q-3",
+      "form": "choice",
+      "prompt": "Is 4 ≤ 4 true?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "symbols"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "iq-q-4",
+      "form": "choice",
+      "prompt": "$10 a month plus $5 a class, $75 budget. At most how many classes?",
+      "options": [
+        "13",
+        "15",
+        "17"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "gym-r"
+        }
+      ],
+      "spot": {
+        "block": "budget"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why −x < −7 means x > 7.",
+    "checklist": [
+      "Did I say multiplying or dividing by a negative reverses the sign?",
+      "Did I test a number, such as 8?",
+      "Did I say adding and subtracting don't reverse it?"
+    ],
+    "keyPoints": [
+      "neg",
+      "add"
+    ]
+  },
+  "review": {
+    "use": [
+      "iq-rb-1",
+      "iq-rb-2",
+      "iq-rb-3",
+      "iq-q-1",
+      "iq-q-2",
+      "iq-q-4"
+    ],
+    "extra": [
+      {
+        "id": "iq-x-explain",
+        "form": "explain",
+        "prompt": "From memory: name the two moves that turn an inequality sign round.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "neg"
+          },
+          {
+            "see": "swap"
+          }
+        ],
+        "spot": {
+          "block": "flip"
+        }
+      }
+    ]
+  }
+}

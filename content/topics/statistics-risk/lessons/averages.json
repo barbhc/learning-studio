@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "averages",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "skill",
+  "title": "Mean, Median and Mode",
+  "summary": "Three ways to say what's typical. The mean shares the total; the median is the middle one; and when a few values are huge, they tell different stories.",
+  "minutes": 20,
+  "goals": [
+    "Work out a mean and a median by hand",
+    "Say when the mean and the median disagree, and why",
+    "Pick the average that answers the question being asked"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-income",
+      "prompt": "Three people in a room earn £400, £500 and £600 a week. Two people earning £5,000 a week walk in. What happens to the median income?",
+      "options": [
+        "It hardly moves, to £600",
+        "It jumps to £2,300",
+        "It stays at £500"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-income-r",
+          "kind": "context",
+          "text": "The mean shoots up from £500 to £11,500 ÷ 5 = £2,300, while the median hardly moves, to £600.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "notes-footnotes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: one room, two averages",
+        "drill": "mean-of",
+        "a": 405065050,
+        "b": 5,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "In hundreds of pounds a week: 4 + 5 + 6 + 50 + 50 = 115, and 115 shared among 5 people is 23, a mean of £2,300. In order, the middle number is 6, a median of £600. Two big earners pulled the mean far above what three of the five people earn.",
+          "cite": [],
+          "basedOn": [
+            "mean-def",
+            "median-def",
+            "skew"
+          ]
+        }
+      }
+    },
+    {
+      "id": "three",
+      "block": "Claims",
+      "props": {
+        "heading": "Three kinds of average",
+        "claims": [
+          {
+            "id": "mean-def",
+            "kind": "context",
+            "text": "The mean adds up the values and divides by how many there are: if 5 people have 3, 2, 1, 0 and 1 children, the mean is 7 ÷ 5 = 1.4.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "glossary-terms"
+              }
+            ]
+          },
+          {
+            "id": "median-def",
+            "kind": "context",
+            "text": "The median is the middle value once the numbers are put in order; with an even count, take the average of the two middle values.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "glossary-terms"
+              }
+            ]
+          },
+          {
+            "id": "mode-def",
+            "kind": "context",
+            "text": "The mode is the most common value.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "glossary-terms"
+              }
+            ]
+          },
+          {
+            "id": "average-word",
+            "kind": "context",
+            "text": "\"Average\" can mean any of the three, so it's worth asking which one you're being given.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-averages"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "skew",
+      "block": "Claims",
+      "props": {
+        "heading": "When the mean misleads",
+        "claims": [
+          {
+            "id": "skew",
+            "kind": "context",
+            "text": "A few very high values drag the mean up, so a mean income can look little like most people's experience. Means \"can be highly misleading\" when data are skewed.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-mean-skew"
+              }
+            ]
+          },
+          {
+            "id": "legs",
+            "kind": "context",
+            "text": "Most people have more than the mean number of legs: a few people with fewer pull the mean just below two.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-mean-skew"
+              }
+            ]
+          },
+          {
+            "id": "house",
+            "kind": "context",
+            "text": "Official house price indices use medians, because a long tail of expensive homes would inflate the mean.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-mean-skew"
+              }
+            ]
+          },
+          {
+            "id": "income",
+            "kind": "context",
+            "text": "\"Average income\" (the mean) is not the income of the average person (the median).",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-mean-skew"
+              }
+            ]
+          },
+          {
+            "id": "natsal",
+            "kind": "context",
+            "text": "In a UK survey of people aged 35 to 44, men reported a mean of 14.3 lifetime partners, a median of 8 and a mode of 1.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "notes-footnotes"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the two disagree",
+        "claims": [
+          {
+            "id": "why",
+            "kind": "reasoning",
+            "text": "The mean uses the size of every value, so one huge value moves it a lot. The median only uses the order, so a huge value at the top just counts as one more number above the middle.",
+            "cite": [],
+            "basedOn": [
+              "mean-def",
+              "median-def"
+            ]
+          },
+          {
+            "id": "galton",
+            "kind": "context",
+            "text": "In 1907 Francis Galton took the median of 787 guesses at an ox's weight: 1,207 lb, against a true 1,198 lb.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-galton"
+              }
+            ]
+          },
+          {
+            "id": "beans",
+            "kind": "context",
+            "text": "For 915 guesses at a jar of 1,616 jelly beans the median was 1,775 and the mean 2,408, pulled up by a few wild guesses.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-crowd-result"
+              },
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-jellybeans"
+              }
+            ]
+          },
+          {
+            "id": "risk-avg",
+            "kind": "context",
+            "text": "An average risk can mislead too: 1% of 63-year-old UK men die before 64, but many of those are already ill, so most healthy men that age have less than the average risk.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-risk-average"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "mean-of",
+            "name": "Mean",
+            "note": "Add them all, then divide by how many."
+          },
+          {
+            "drill": "median-of",
+            "name": "Median",
+            "note": "Put them in order first; with an even count, halve the two middle numbers."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "av-rb-1",
+      "form": "exercise",
+      "drill": "mean-of",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "mean-def"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "av-rb-2",
+      "form": "exercise",
+      "drill": "median-of",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "median-def"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "av-rb-3",
+      "form": "exercise",
+      "drill": "median-of",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "median-def"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "av-q-1",
+      "form": "choice",
+      "prompt": "House prices have a long tail of very expensive homes. Which average do official price indices use?",
+      "options": [
+        "The median",
+        "The mean",
+        "The mode"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "house"
+        }
+      ],
+      "spot": {
+        "block": "skew"
+      }
+    },
+    {
+      "id": "av-q-2",
+      "form": "choice",
+      "prompt": "Men's mean number of partners was 14.3 but the median was 8. What does that tell you?",
+      "options": [
+        "A few very high answers pulled the mean up",
+        "Most men reported more than 14",
+        "The survey was wrong"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "natsal"
+        },
+        {
+          "see": "skew"
+        }
+      ],
+      "spot": {
+        "block": "skew"
+      }
+    },
+    {
+      "id": "av-q-3",
+      "form": "choice",
+      "prompt": "What is the mode of 3, 2, 1, 0, 1?",
+      "options": [
+        "1",
+        "1.4",
+        "0"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "mode-def"
+        }
+      ],
+      "spot": {
+        "block": "three"
+      }
+    },
+    {
+      "id": "av-q-4",
+      "form": "choice",
+      "prompt": "Why does one huge value move the mean but barely move the median?",
+      "options": [
+        "The mean uses every value's size; the median only uses the order",
+        "The median ignores the top half",
+        "The mean leaves out extremes"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "why"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why \"average income\" can be much higher than what most people earn.",
+    "checklist": [
+      "Did I say the mean adds everything up and shares it out?",
+      "Did I say a few very high incomes drag the mean up?",
+      "Did I say the median, the middle person, is a better guide?"
+    ],
+    "keyPoints": [
+      "mean-def",
+      "skew",
+      "income"
+    ]
+  },
+  "review": {
+    "use": [
+      "av-rb-1",
+      "av-rb-2",
+      "av-rb-3",
+      "av-q-1",
+      "av-q-2",
+      "av-q-4"
+    ],
+    "extra": [
+      {
+        "id": "av-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you find the median of six numbers?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "median-def"
+          }
+        ],
+        "spot": {
+          "block": "three"
+        }
+      }
+    ]
+  }
+}

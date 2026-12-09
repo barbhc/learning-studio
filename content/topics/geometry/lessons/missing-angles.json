@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "id": "missing-angles",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "skill",
+  "title": "Finding Missing Angles",
+  "summary": "Use four facts, straight lines, crossings, parallels and triangles, to find any missing angle, then the angles of any polygon.",
+  "minutes": 20,
+  "goals": [
+    "Find a missing angle on a straight line, at a crossing, or across parallels",
+    "Find a triangle's third angle",
+    "Work out the angle sum, and each angle of a regular polygon"
+  ],
+  "sources": [
+    "joyce-i13",
+    "joyce-i15",
+    "joyce-i29",
+    "joyce-i32",
+    "openstax-103",
+    "openstax-104"
+  ],
+  "predict": [
+    {
+      "id": "p-third",
+      "prompt": "A triangle has angles of 50° and 65°. What is the third?",
+      "options": [
+        "55°",
+        "65°",
+        "75°"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-third-r",
+          "kind": "context",
+          "text": "The interior angles of a triangle add to 180°: 50 + 65 = 115, and 180 − 115 = 65.",
+          "cite": [
+            {
+              "src": "openstax-103",
+              "at": "angle-sum-proof"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-oct",
+      "prompt": "Each angle of a stop sign, a regular octagon?",
+      "options": [
+        "120°",
+        "135°",
+        "145°"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-oct-r",
+          "kind": "context",
+          "text": "Each interior angle of a regular n-sided polygon is (n − 2) × 180° ÷ n: for eight sides, 1,080° ÷ 8 = 135°.",
+          "cite": [
+            {
+              "src": "openstax-104",
+              "at": "polygon-angles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: a triangle's third angle",
+        "drill": "angle-triangle",
+        "a": 50,
+        "b": 65,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 50 and 65 make 115, and 180 minus 115 is 65.",
+          "cite": [],
+          "basedOn": [
+            "tri"
+          ]
+        }
+      }
+    },
+    {
+      "id": "facts",
+      "block": "Claims",
+      "props": {
+        "heading": "Four facts that find any angle",
+        "claims": [
+          {
+            "id": "line",
+            "kind": "context",
+            "text": "Angles on a straight line add to two right angles, 180°.",
+            "cite": [
+              {
+                "src": "joyce-i13",
+                "at": "statement"
+              },
+              {
+                "src": "openstax-103",
+                "at": "angle-sum-proof"
+              }
+            ]
+          },
+          {
+            "id": "vert",
+            "kind": "context",
+            "text": "Where two lines cross, the angles across from each other are equal.",
+            "cite": [
+              {
+                "src": "joyce-i15",
+                "at": "statement"
+              }
+            ]
+          },
+          {
+            "id": "par",
+            "kind": "context",
+            "text": "A line crossing parallels makes the alternate angles equal, and the two inside angles on the same side add to two right angles.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "statement"
+              }
+            ]
+          },
+          {
+            "id": "tri",
+            "kind": "context",
+            "text": "A triangle's three angles add to 180°.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "angle-sum-proof"
+              }
+            ]
+          },
+          {
+            "id": "ext",
+            "kind": "context",
+            "text": "A triangle's exterior angle equals the two opposite interior angles together.",
+            "cite": [
+              {
+                "src": "joyce-i32",
+                "at": "proof"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "polygons",
+      "block": "Claims",
+      "props": {
+        "heading": "Polygons",
+        "claims": [
+          {
+            "id": "poly",
+            "kind": "context",
+            "text": "A polygon with n sides has angles adding to (n − 2) × 180°: 360° for a quadrilateral.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "polygon-angles"
+              }
+            ]
+          },
+          {
+            "id": "reg",
+            "kind": "context",
+            "text": "In a regular polygon all angles are equal, so each is the sum divided by n.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "polygons"
+              },
+              {
+                "src": "openstax-104",
+                "at": "polygon-angles"
+              }
+            ]
+          },
+          {
+            "id": "ext360",
+            "kind": "context",
+            "text": "Each exterior angle of a regular n-sided polygon is 360° ÷ n, 60° for a hexagon.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "exterior-angles"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why-tri",
+            "kind": "reasoning",
+            "text": "Subtracting from 180° works because the three angles of a triangle together make a straight angle.",
+            "cite": [],
+            "basedOn": [
+              "tri",
+              "line"
+            ]
+          },
+          {
+            "id": "why-poly",
+            "kind": "reasoning",
+            "text": "Lines from one corner of a polygon cut it into n − 2 triangles, each bringing 180°.",
+            "cite": [],
+            "basedOn": [
+              "poly",
+              "tri"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "angle-straight",
+            "name": "On a straight line",
+            "note": "Take the angle from 180."
+          },
+          {
+            "drill": "angle-co-interior",
+            "name": "Across parallels",
+            "note": "Same-side inside angles add to 180."
+          },
+          {
+            "drill": "angle-triangle",
+            "name": "A triangle's third angle",
+            "note": "Add the two you know, take from 180."
+          },
+          {
+            "drill": "polygon-sum",
+            "name": "A polygon's angle sum",
+            "note": "Two fewer than the sides, times 180."
+          },
+          {
+            "drill": "regular-angle",
+            "name": "Each angle of a regular polygon",
+            "note": "The sum, shared equally."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "ma-rb-1",
+      "form": "exercise",
+      "drill": "angle-straight",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "line"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ma-rb-2",
+      "form": "exercise",
+      "drill": "angle-triangle",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "tri"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ma-rb-3",
+      "form": "exercise",
+      "drill": "angle-co-interior",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "par"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ma-rb-4",
+      "form": "exercise",
+      "drill": "polygon-sum",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "poly"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "ma-rb-5",
+      "form": "exercise",
+      "drill": "regular-angle",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "reg"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ma-q-1",
+      "form": "choice",
+      "prompt": "Two lines cross. One angle is 70°. What is the angle across from it?",
+      "options": [
+        "70°",
+        "110°",
+        "290°"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "vert"
+        }
+      ],
+      "spot": {
+        "block": "facts"
+      }
+    },
+    {
+      "id": "ma-q-2",
+      "form": "choice",
+      "prompt": "Extend one side of a triangle whose other angles are 40° and 75°. The outside angle is:",
+      "options": [
+        "65°",
+        "115°",
+        "140°"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ext"
+        }
+      ],
+      "spot": {
+        "block": "facts"
+      }
+    },
+    {
+      "id": "ma-q-3",
+      "form": "choice",
+      "prompt": "Each exterior angle of a regular hexagon is 60°. What is each interior angle?",
+      "options": [
+        "60°",
+        "120°",
+        "135°"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ext360"
+        },
+        {
+          "see": "line"
+        }
+      ],
+      "spot": {
+        "block": "polygons"
+      }
+    },
+    {
+      "id": "ma-q-4",
+      "form": "choice",
+      "prompt": "Why is a quadrilateral's angle sum 360°?",
+      "options": [
+        "A diagonal splits it into two triangles of 180°",
+        "It has four right angles",
+        "Each side adds 90°"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "why-poly"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to find each angle of a regular pentagon, and why the method works.",
+    "checklist": [
+      "Did I take two from the number of sides and multiply by 180°, getting 540°?",
+      "Did I share it equally among five angles, 108° each?",
+      "Did I say why: lines from one corner make three triangles?"
+    ],
+    "keyPoints": [
+      "poly",
+      "reg",
+      "why-poly"
+    ]
+  },
+  "review": {
+    "use": [
+      "ma-rb-1",
+      "ma-rb-2",
+      "ma-rb-3",
+      "ma-rb-4",
+      "ma-rb-5",
+      "ma-q-1",
+      "ma-q-3"
+    ],
+    "extra": [
+      {
+        "id": "ma-x-explain",
+        "form": "explain",
+        "prompt": "From memory: name the four facts that find a missing angle.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "line"
+          },
+          {
+            "see": "vert"
+          },
+          {
+            "see": "par"
+          },
+          {
+            "see": "tri"
+          }
+        ],
+        "spot": {
+          "block": "facts"
+        }
+      }
+    ]
+  }
+}

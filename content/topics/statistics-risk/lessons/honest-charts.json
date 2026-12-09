@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "id": "honest-charts",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Charts That Tell the Truth",
+  "summary": "The same numbers can look calm or dramatic. Where the axis starts, how bars are ranked and which way a number is framed all change the story.",
+  "minutes": 20,
+  "goals": [
+    "Spot a bar chart whose axis doesn't start at a sensible baseline",
+    "Say why ranking into a league table can mislead",
+    "Reframe a number both ways, positive and negative"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-axis",
+      "prompt": "Thirteen hospitals' survival rates range from 96.3% to 99.0%. Drawn as bars from 0%, how do they look?",
+      "options": [
+        "Almost the same",
+        "Wildly different",
+        "Impossible to read"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-axis-r",
+          "kind": "context",
+          "text": "With the axis from 0% the hospitals all look the same; starting it at 95% makes small differences look dramatic.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch1-axis"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The choices behind a chart",
+        "parts": [
+          {
+            "id": "axis",
+            "name": "The axis",
+            "claim": {
+              "id": "sys-axis",
+              "kind": "context",
+              "text": "Where a bar chart's axis starts matters; Alberto Cairo advises a \"logical and meaningful baseline\".",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch1-axis"
+                }
+              ]
+            }
+          },
+          {
+            "id": "order",
+            "name": "The order",
+            "claim": {
+              "id": "sys-order",
+              "kind": "context",
+              "text": "Ranking hospitals in league tables can be grossly misleading: differences may be chance, and hospitals take different kinds of cases.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch1-league"
+                }
+              ]
+            }
+          },
+          {
+            "id": "frame",
+            "name": "The frame",
+            "claim": {
+              "id": "sys-frame",
+              "kind": "context",
+              "text": "\"5% mortality\" sounds worse than \"95% survival\": positive and negative framing change the emotional effect.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch1-framing"
+                }
+              ]
+            }
+          },
+          {
+            "id": "shape",
+            "name": "The shape",
+            "claim": {
+              "id": "sys-shape",
+              "kind": "context",
+              "text": "Pie charts confuse, especially in 3D, which makes front slices look bigger; a bar chart compares by length.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch1-categorical"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "good",
+      "block": "Claims",
+      "props": {
+        "heading": "What a good chart does",
+        "claims": [
+          {
+            "id": "cairo",
+            "kind": "context",
+            "text": "Alberto Cairo's good chart has reliable information, makes the relevant patterns noticeable, looks attractive without getting in the way of honesty and clarity, and allows some exploration.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-cairo"
+              }
+            ]
+          },
+          {
+            "id": "rule",
+            "kind": "context",
+            "text": "Numbers do not speak for themselves: context, language and design shape how they are received.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-communication"
+              }
+            ]
+          },
+          {
+            "id": "both",
+            "kind": "context",
+            "text": "Ideally, show a number both ways: a London Underground advert said 99% of young Londoners do not commit serious youth violence, which is also about 10,000 young people who do.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-framing"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "bar-axis",
+        "heading": "See it work: thirteen hospitals, one chart",
+        "controls": [
+          {
+            "id": "axis",
+            "label": "Axis starts at",
+            "states": [
+              {
+                "id": "zero",
+                "label": "0%",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-zero",
+                    "kind": "context",
+                    "text": "From 0%, the thirteen children's heart surgery units, from 96.3% to 99.0% survival, all look about the same.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      },
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch1-axis"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cut",
+                "label": "95%",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-cut",
+                    "kind": "context",
+                    "text": "Starting the axis at 95% makes small, chance differences look dramatic: \"the oldest trick of misleading graphics\".",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch1-axis"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "order",
+            "label": "Order",
+            "states": [
+              {
+                "id": "size",
+                "label": "By size",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-size",
+                    "kind": "context",
+                    "text": "Here the units run from the smallest, 418 operations, to the biggest, 1,892; overall survival was 98.0%.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ranked",
+                "label": "Ranked",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-ranked",
+                    "kind": "context",
+                    "text": "Ranked best to worst, it becomes a league table, inviting you to read chance differences as real ones.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch1-league"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-frame",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if the same hospital reports \"2% mortality\" instead of \"98% survival\"?",
+        "options": [
+          "It sounds worse, though nothing has changed",
+          "It sounds better",
+          "It means something different"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "frame",
+            "kind": "context",
+            "text": "Mortality and survival are the same fact; the negative frame just sounds worse.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch1-framing"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "real",
+      "block": "Claims",
+      "props": {
+        "heading": "More tricks to watch",
+        "claims": [
+          {
+            "id": "log",
+            "kind": "context",
+            "text": "A logarithmic scale, where 100 to 1,000 takes the same space as 1,000 to 10,000, can show patterns a normal scale hides, as with world population by continent.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-jellybeans"
+              },
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-population"
+              }
+            ]
+          },
+          {
+            "id": "split",
+            "kind": "context",
+            "text": "\"It is always valuable to split data according to a factor\" that explains some of the variability.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch2-population"
+              }
+            ]
+          },
+          {
+            "id": "gene",
+            "kind": "context",
+            "text": "A study finding 10% of people carry a protective gene was spun as \"nine in ten people carry a gene which increases the risk of high blood pressure\".",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch12-pipeline"
+              }
+            ]
+          },
+          {
+            "id": "vivid",
+            "kind": "context",
+            "text": "Vivid but uninformative graphics are on the list of ways the media spice up statistical stories.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch12-media"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "hc-rb-axis",
+      "form": "choice",
+      "prompt": "What does Cairo advise for a chart's axis?",
+      "options": [
+        "A logical and meaningful baseline",
+        "Always start at the smallest value",
+        "No axis at all"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-axis"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "axis"
+      }
+    },
+    {
+      "id": "hc-rb-frame",
+      "form": "choice",
+      "prompt": "Which sounds worse, though it's the same fact?",
+      "options": [
+        "5% mortality",
+        "95% survival",
+        "They sound the same"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-frame"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "frame"
+      }
+    },
+    {
+      "id": "hc-rb-pie",
+      "form": "choice",
+      "prompt": "Why prefer a bar chart to a 3D pie?",
+      "options": [
+        "Bars compare by length; 3D pies make front slices look bigger",
+        "Pies can't show percents",
+        "Bars are more colourful"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-shape"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "shape"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hc-q-cut",
+      "form": "choice",
+      "prompt": "Survival rates of 96% to 99% are drawn with the axis starting at 95%. What happens?",
+      "options": [
+        "Small differences look dramatic",
+        "The chart becomes more accurate",
+        "All bars look the same"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-cut"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "hc-q-rank",
+      "form": "choice",
+      "prompt": "Why can a hospital league table mislead?",
+      "options": [
+        "Differences may be chance, and hospitals take different cases",
+        "Hospitals are never different",
+        "Rankings are always secret"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-order"
+        },
+        {
+          "see": "wm-ranked"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "hc-q-frame",
+      "form": "what-if",
+      "prompt": "What if a hospital says \"2% mortality\" instead of \"98% survival\"?",
+      "options": [
+        "It sounds worse, though nothing has changed",
+        "It means fewer deaths",
+        "It means more deaths"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "frame"
+        }
+      ],
+      "spot": {
+        "block": "wi-frame"
+      }
+    },
+    {
+      "id": "hc-q-both",
+      "form": "choice",
+      "prompt": "\"99% of young Londoners do not commit serious violence.\" What's the other frame?",
+      "options": [
+        "About 10,000 young people do",
+        "1% is nothing to worry about",
+        "100% are safe"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "both"
+        }
+      ],
+      "spot": {
+        "block": "good"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how a bar chart can make tiny differences look huge, and what to check.",
+    "checklist": [
+      "Did I say to look where the axis starts?",
+      "Did I mention that ranking can make chance look like a real difference?",
+      "Did I suggest framing the number both ways?"
+    ],
+    "keyPoints": [
+      "sys-axis",
+      "sys-order",
+      "sys-frame"
+    ]
+  },
+  "review": {
+    "use": [
+      "hc-rb-axis",
+      "hc-rb-frame",
+      "hc-rb-pie",
+      "hc-q-cut",
+      "hc-q-rank",
+      "hc-q-frame"
+    ],
+    "extra": [
+      {
+        "id": "hc-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is \"the oldest trick of misleading graphics\"?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "wm-cut"
+          }
+        ],
+        "spot": {
+          "block": "model"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "id": "normal-curve",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "The Bell Curve and Percentiles",
+  "summary": "Many small influences add up to a bell-shaped curve. Its mean and standard deviation tell you what's ordinary: about 95% sit within two standard deviations, and a percentile says where one value stands.",
+  "minutes": 20,
+  "goals": [
+    "Say what kinds of measurement follow a bell curve, and which don't",
+    "Use \"within two standard deviations\" to judge how unusual a value is",
+    "Read a percentile, like a baby on the 11th"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-baby",
+      "prompt": "Full-term US babies average 3,480 g, with a standard deviation of 462 g. A baby weighs 2,910 g. About what share of babies weigh less?",
+      "options": [
+        "About 11%",
+        "About 50%",
+        "About 1%"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-baby-r",
+          "kind": "context",
+          "text": "A 2,910 g baby is about 1.2 standard deviations below the mean, on the 11th percentile: 11% of such babies weigh less.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch3-baby"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The parts of a bell curve",
+        "parts": [
+          {
+            "id": "curve",
+            "name": "The curve",
+            "claim": {
+              "id": "sys-curve",
+              "kind": "context",
+              "text": "The normal distribution, the bell-shaped curve, is expected for traits driven by many small influences, such as birth weight or height.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-normal"
+                }
+              ]
+            }
+          },
+          {
+            "id": "mean",
+            "name": "Mean",
+            "claim": {
+              "id": "sys-mean",
+              "kind": "context",
+              "text": "For a symmetric curve like the normal, the median, the 50th percentile, equals the mean.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-percentiles"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sd",
+            "name": "Standard deviation",
+            "claim": {
+              "id": "sys-sd",
+              "kind": "context",
+              "text": "Roughly 95% of a normal population lies within two standard deviations of the mean, and 99.8% within three.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-sd-rule"
+                }
+              ]
+            }
+          },
+          {
+            "id": "z",
+            "name": "Z-score",
+            "claim": {
+              "id": "sys-z",
+              "kind": "context",
+              "text": "The number of standard deviations a value lies from the mean is its Z-score; a Z-score of 3 is a fairly extreme outlier.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-sd-rule"
+                },
+                {
+                  "src": "spiegelhalter",
+                  "at": "glossary-terms"
+                }
+              ]
+            }
+          },
+          {
+            "id": "pct",
+            "name": "Percentile",
+            "claim": {
+              "id": "sys-pct",
+              "kind": "context",
+              "text": "The 25th and 75th percentiles are the quartiles: 3,167 g and 3,791 g for these babies.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch3-percentiles"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "data",
+      "block": "Claims",
+      "props": {
+        "heading": "One real curve",
+        "claims": [
+          {
+            "id": "births",
+            "kind": "context",
+            "text": "Over a million US full-term births to non-Hispanic white women in 2013 fit a normal curve with mean 3,480 g and standard deviation 462 g.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-normal"
+              }
+            ]
+          },
+          {
+            "id": "income",
+            "kind": "context",
+            "text": "Income is not normal: it has a long right-hand tail.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-normal"
+              }
+            ]
+          },
+          {
+            "id": "two-roles",
+            "kind": "context",
+            "text": "The area under the curve below a weight is both the proportion of babies that light and the probability a randomly chosen baby is.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-two-roles"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "bell-curve",
+        "heading": "See it work: how much sits near the middle",
+        "controls": [
+          {
+            "id": "band",
+            "label": "Shade within",
+            "states": [
+              {
+                "id": "sd1",
+                "label": "±1 SD",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-16",
+                    "kind": "context",
+                    "text": "The chance of being more than one standard deviation below the mean is 0.16.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "glossary-terms"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "wm-68",
+                    "kind": "reasoning",
+                    "text": "By symmetry 16% lie more than one above too, so about 100 − 16 − 16 = 68% lie within one standard deviation.",
+                    "cite": [],
+                    "basedOn": [
+                      "wm-16"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "sd2",
+                "label": "±2 SD",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-95",
+                    "kind": "context",
+                    "text": "Within two standard deviations: roughly 95% of the population.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch3-sd-rule"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "sd3",
+                "label": "±3 SD",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-998",
+                    "kind": "context",
+                    "text": "Within three standard deviations: 99.8%, so a value beyond three is rare.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch3-sd-rule"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mark",
+            "label": "Mark",
+            "states": [
+              {
+                "id": "none",
+                "label": "None",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-none",
+                    "kind": "reasoning",
+                    "text": "With nothing marked, the peak sits at the mean, which here is also the median.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-mean"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "baby",
+                "label": "A 2,910 g baby",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-baby",
+                    "kind": "context",
+                    "text": "The 2,910 g baby sits about 1.2 standard deviations below the mean; the shaded tail, 11%, weighs less.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch3-baby"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-low",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if we ask how many babies are under 2,500 g, \"low birth weight\"?",
+        "options": [
+          "The curve predicts 1.7%; 1.3% actually were",
+          "About half",
+          "None"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "low",
+            "kind": "context",
+            "text": "Below 2,500 g is low birth weight: the curve predicts 1.7%, and 1.3% (14,170 babies) actually were.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-baby"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "more",
+      "block": "Claims",
+      "props": {
+        "heading": "Why bell curves turn up everywhere",
+        "claims": [
+          {
+            "id": "clt",
+            "kind": "context",
+            "text": "The Central Limit Theorem: whatever the shape of the data, the average of a large sample can be treated as drawn from a normal curve.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch9-clt"
+              }
+            ]
+          },
+          {
+            "id": "quetelet",
+            "kind": "context",
+            "text": "Adolphe Quetelet noticed that individual events are unpredictable, yet overall patterns are remarkably regular.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch8-quetelet"
+              }
+            ]
+          },
+          {
+            "id": "track",
+            "kind": "context",
+            "text": "A baby's growth is tracked against its percentile; a drop to a lower percentile could be a concern.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch3-baby"
+              }
+            ]
+          },
+          {
+            "id": "wm-2sd",
+            "kind": "reasoning",
+            "text": "Two standard deviations either side of 3,480 g is 3,480 − 924 = 2,556 g to 3,480 + 924 = 4,404 g.",
+            "cite": [],
+            "basedOn": [
+              "births"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "nc-rb-curve",
+      "form": "choice",
+      "prompt": "Which is most likely to follow a bell curve?",
+      "options": [
+        "Birth weight",
+        "Income",
+        "House prices"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-curve"
+        },
+        {
+          "see": "income"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "curve"
+      }
+    },
+    {
+      "id": "nc-rb-95",
+      "form": "choice",
+      "prompt": "Roughly what share of a normal population lies within two standard deviations of the mean?",
+      "options": [
+        "95%",
+        "50%",
+        "68%"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-sd"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "sd"
+      }
+    },
+    {
+      "id": "nc-rb-pct",
+      "form": "choice",
+      "prompt": "A baby is on the 11th percentile. What does that mean?",
+      "options": [
+        "11% of such babies weigh less",
+        "It weighs 11% less than average",
+        "It is in the top 11%"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "p-baby-r"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "pct"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "nc-q-68",
+      "form": "choice",
+      "prompt": "About what share lies within one standard deviation of the mean?",
+      "options": [
+        "About 68%",
+        "About 95%",
+        "About 16%"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-68"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "nc-q-low",
+      "form": "what-if",
+      "prompt": "What if we ask how many babies are under 2,500 g?",
+      "options": [
+        "The curve predicts 1.7%; 1.3% were",
+        "About half",
+        "None"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "low"
+        }
+      ],
+      "spot": {
+        "block": "wi-low"
+      }
+    },
+    {
+      "id": "nc-q-z",
+      "form": "choice",
+      "prompt": "A value has a Z-score of 3. What does that say?",
+      "options": [
+        "It's 3 standard deviations above the mean: fairly extreme",
+        "It's the 3rd percentile",
+        "It's 3% above the mean"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-z"
+        }
+      ],
+      "spot": {
+        "block": "system"
+      }
+    },
+    {
+      "id": "nc-q-income",
+      "form": "choice",
+      "prompt": "Why is income not a bell curve?",
+      "options": [
+        "It has a long right-hand tail",
+        "Everyone earns the same",
+        "Too few people earn money"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "income"
+        }
+      ],
+      "spot": {
+        "block": "data"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what \"within two standard deviations of the mean\" tells you about a measurement.",
+    "checklist": [
+      "Did I say it's where about 95% of values lie?",
+      "Did I say values beyond three are rare?",
+      "Did I say this works for bell-shaped data, not skewed data like income?"
+    ],
+    "keyPoints": [
+      "sys-sd",
+      "income"
+    ]
+  },
+  "review": {
+    "use": [
+      "nc-rb-curve",
+      "nc-rb-95",
+      "nc-rb-pct",
+      "nc-q-68",
+      "nc-q-low",
+      "nc-q-z"
+    ],
+    "extra": [
+      {
+        "id": "nc-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is a percentile? Use the 11th percentile baby.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "p-baby-r"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

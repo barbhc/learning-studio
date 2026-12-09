@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "id": "functions",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Functions: One Input, One Output",
+  "summary": "A function gives each input exactly one output. See it in a list of pairs, in a rule like f(x) = 4x − 5, and on a graph.",
+  "minutes": 20,
+  "goals": [
+    "Say what makes a relation a function",
+    "Read and use f(x) notation",
+    "Use the vertical line test on a graph"
+  ],
+  "sources": [
+    "openstax-57",
+    "openstax-56",
+    "openstax-58"
+  ],
+  "predict": [
+    {
+      "id": "p-bday",
+      "prompt": "Each friend has one birthday, and two friends share July 24. Is \"friend → birthday\" a function?",
+      "options": [
+        "Yes",
+        "No, because of the shared birthday"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-bday-r",
+          "kind": "context",
+          "text": "Since each person has exactly one birthday, the relation is a function; it is fine for two people to share one.",
+          "cite": [
+            {
+              "src": "openstax-57",
+              "at": "birthdays"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The parts of a function",
+        "parts": [
+          {
+            "id": "input",
+            "name": "Input x",
+            "claim": {
+              "id": "sys-in",
+              "kind": "context",
+              "text": "x is the independent variable: it can be any value in the domain, the set of all inputs.",
+              "cite": [
+                {
+                  "src": "openstax-57",
+                  "at": "notation"
+                }
+              ]
+            }
+          },
+          {
+            "id": "rule",
+            "name": "Rule f",
+            "claim": {
+              "id": "sys-rule",
+              "kind": "context",
+              "text": "\"A function is a relation that assigns to each element in its domain exactly one element in the range.\"",
+              "cite": [
+                {
+                  "src": "openstax-57",
+                  "at": "function"
+                }
+              ]
+            }
+          },
+          {
+            "id": "output",
+            "name": "Output f(x)",
+            "claim": {
+              "id": "sys-out",
+              "kind": "context",
+              "text": "f(x), read \"f of x\", is the output; y is the dependent variable because its value depends on x. The outputs make up the range.",
+              "cite": [
+                {
+                  "src": "openstax-57",
+                  "at": "notation"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "notation",
+      "block": "Claims",
+      "props": {
+        "heading": "Using f(x)",
+        "claims": [
+          {
+            "id": "eval",
+            "kind": "context",
+            "text": "f(x) = 4x − 5 is y = 4x − 5 with a name: f(2) = 4 · 2 − 5 = 3. The brackets in f(2) do not mean multiplication.",
+            "cite": [
+              {
+                "src": "openstax-57",
+                "at": "evaluate"
+              },
+              {
+                "src": "openstax-57",
+                "at": "notation"
+              }
+            ]
+          },
+          {
+            "id": "emails",
+            "kind": "context",
+            "text": "Sylvia has 75 unread emails, growing by 10 a day: N(t) = 75 + 10t.",
+            "cite": [
+              {
+                "src": "openstax-57",
+                "at": "emails"
+              }
+            ]
+          },
+          {
+            "id": "emails-r",
+            "kind": "reasoning",
+            "text": "N(5) = 75 + 10 × 5 = 125: after 5 days she has 125 unread emails.",
+            "cite": [],
+            "basedOn": [
+              "emails"
+            ]
+          },
+          {
+            "id": "euler",
+            "kind": "context",
+            "text": "Euler first wrote f(x) for a function, in 1734.",
+            "cite": [
+              {
+                "src": "openstax-57",
+                "at": "history"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "block": "Claims",
+      "props": {
+        "heading": "Is it a function?",
+        "claims": [
+          {
+            "id": "rule-test",
+            "kind": "context",
+            "text": "If each input leads to only one output it is a function; if any input leads to two or more, it is not.",
+            "cite": [
+              {
+                "src": "openstax-57",
+                "at": "test"
+              }
+            ]
+          },
+          {
+            "id": "pairs",
+            "kind": "context",
+            "text": "{(9, −3), (4, −2), …, (9, 3)} pairs the input 9 with both −3 and 3, so it is not a function. Repeated outputs are fine; repeated inputs with different outputs are not.",
+            "cite": [
+              {
+                "src": "openstax-57",
+                "at": "pairs"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "vertical-line-test",
+        "heading": "See it work: the vertical line test",
+        "controls": [
+          {
+            "id": "shape",
+            "label": "Graph",
+            "states": [
+              {
+                "id": "line",
+                "label": "y = 2x − 3",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-line",
+                    "kind": "context",
+                    "text": "On y = 2x − 3 each vertical line meets the graph once: one y for every x, so it is a function.",
+                    "cite": [
+                      {
+                        "src": "openstax-57",
+                        "at": "vertical-line"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "parabola",
+                "label": "y = x² − 1",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-para",
+                    "kind": "reasoning",
+                    "text": "A parabola passes too: x and −x give the same y, but each x still gives only one y.",
+                    "cite": [],
+                    "basedOn": [
+                      "vlt",
+                      "para"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "sideways",
+                "label": "x = y²",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-side",
+                    "kind": "reasoning",
+                    "text": "x = y² fails: the line x = 2 meets it twice, at y = √2 and y = −√2, so one input has two outputs.",
+                    "cite": [],
+                    "basedOn": [
+                      "vlt"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vlt-why",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the test works",
+        "claims": [
+          {
+            "id": "vlt",
+            "kind": "context",
+            "text": "The vertical line test: a graph is a function if every vertical line meets it in at most one point. A second meeting means one x mapped to two ys.",
+            "cite": [
+              {
+                "src": "openstax-57",
+                "at": "vertical-line"
+              }
+            ]
+          },
+          {
+            "id": "para",
+            "kind": "context",
+            "text": "For y = x², x = 1 and x = −1 both give y = 1, and x = 2 and x = −2 both give 4.",
+            "cite": [
+              {
+                "src": "openstax-56",
+                "at": "parabola"
+              }
+            ]
+          },
+          {
+            "id": "lines",
+            "kind": "context",
+            "text": "Every straight line is a function except a vertical one: x = −3 has an undefined slope, and every y goes with the same x.",
+            "cite": [
+              {
+                "src": "openstax-58",
+                "at": "horizontal-vertical"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-roster",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "A class roster pairs each student with an ID number. What if one student were given two IDs?",
+        "options": [
+          "It would stop being a function",
+          "It would still be a function",
+          "It would become a parabola"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "roster",
+            "kind": "context",
+            "text": "A roster pairing names with ID numbers is a relation, a set of ordered pairs.",
+            "cite": [
+              {
+                "src": "openstax-57",
+                "at": "relation"
+              }
+            ]
+          },
+          {
+            "id": "roster-r",
+            "kind": "reasoning",
+            "text": "With two IDs one input would have two outputs, which a function never allows.",
+            "cite": [],
+            "basedOn": [
+              "roster",
+              "rule-test"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "fn-rb-eval",
+      "form": "choice",
+      "prompt": "f(x) = 4x − 5. What is f(2)?",
+      "options": [
+        "3",
+        "8",
+        "−3"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "eval"
+        }
+      ],
+      "spot": {
+        "block": "notation"
+      }
+    },
+    {
+      "id": "fn-rb-which",
+      "form": "choice",
+      "prompt": "Which set of pairs is NOT a function?",
+      "options": [
+        "(1, 2), (2, 2), (3, 2)",
+        "(9, 3), (9, −3), (4, 2)",
+        "(0, 0), (1, 1), (2, 4)"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "pairs"
+        }
+      ],
+      "spot": {
+        "block": "test"
+      }
+    },
+    {
+      "id": "fn-rb-dep",
+      "form": "choice",
+      "prompt": "In y = f(x), which is the dependent variable?",
+      "options": [
+        "y",
+        "x",
+        "f"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-out"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "output"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "fn-q-side",
+      "form": "choice",
+      "prompt": "Why is x = y² not a function of x?",
+      "options": [
+        "A vertical line meets it twice",
+        "It is curved",
+        "It goes through the origin"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-side"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "fn-q-roster",
+      "form": "what-if",
+      "prompt": "What if one student had two ID numbers?",
+      "options": [
+        "The roster would stop being a function",
+        "Nothing would change",
+        "Every student would need two"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "roster-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-roster"
+      }
+    },
+    {
+      "id": "fn-q-emails",
+      "form": "choice",
+      "prompt": "N(t) = 75 + 10t. What does N(5) = 125 mean?",
+      "options": [
+        "After 5 days there are 125 unread emails",
+        "125 emails arrive each day",
+        "5 emails are read"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "emails-r"
+        }
+      ],
+      "spot": {
+        "block": "notation"
+      }
+    },
+    {
+      "id": "fn-q-share",
+      "form": "choice",
+      "prompt": "Two friends share a birthday. Is \"friend → birthday\" still a function?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "rule-test"
+        }
+      ],
+      "spot": {
+        "block": "test"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what makes something a function, with an everyday example.",
+    "checklist": [
+      "Did I say each input has exactly one output?",
+      "Did I say two inputs may share an output?",
+      "Did I mention the vertical line test?"
+    ],
+    "keyPoints": [
+      "sys-rule",
+      "rule-test",
+      "vlt"
+    ]
+  },
+  "review": {
+    "use": [
+      "fn-rb-eval",
+      "fn-rb-which",
+      "fn-rb-dep",
+      "fn-q-side",
+      "fn-q-roster",
+      "fn-q-emails"
+    ],
+    "extra": [
+      {
+        "id": "fn-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how does the vertical line test work?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "vlt"
+          }
+        ],
+        "spot": {
+          "block": "vlt-why"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "id": "what-a-percent-is",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "skill",
+  "title": "Percents, Fractions and Decimals",
+  "summary": "A percent is just a hundredth. Switch between percents, decimals and fractions, find a percent of a number, and say what percent one number is of another.",
+  "minutes": 20,
+  "goals": [
+    "Turn a percent into a decimal and back, without slipping on 8% and 0.8",
+    "Find a percent of a number",
+    "Say what percent a part is of a total"
+  ],
+  "sources": [
+    "elwes-percentages",
+    "openstax-61"
+  ],
+  "predict": [
+    {
+      "id": "p-8",
+      "prompt": "8% as a decimal is:",
+      "options": [
+        "0.8",
+        "0.08",
+        "8.0"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-8-r",
+          "kind": "context",
+          "text": "8% means exactly 8 hundredths, so it is 0.08. The decimal 0.8 is 80%.",
+          "cite": [
+            {
+              "src": "elwes-percentages",
+              "at": "decimals"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-park",
+      "prompt": "The National Park Service got $3.5 billion out of $6.6 trillion in U.S. government spending in 2020. About what percent is that?",
+      "options": [
+        "About 5%",
+        "About 0.5%",
+        "Less than 0.1%"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-park-r",
+          "kind": "context",
+          "text": "In 2020 the National Park Service was budgeted $3.5 billion out of total outlays of $6.6 trillion: less than one-tenth of 1 percent.",
+          "cite": [
+            {
+              "src": "openstax-61",
+              "at": "perspective"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: a percent of a number",
+        "drill": "pct-of",
+        "a": 15,
+        "b": 80,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 15 times 80 is 1200, and 1200 divided by 100 is 12.",
+          "cite": [],
+          "basedOn": [
+            "of"
+          ]
+        }
+      }
+    },
+    {
+      "id": "what",
+      "block": "Claims",
+      "props": {
+        "heading": "What a percent is",
+        "claims": [
+          {
+            "id": "hundredth",
+            "kind": "context",
+            "text": "A percent is a hundredth, \"nothing more, nothing less\": eating 75% of a sandwich means eating 75 hundredths of it.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "percent"
+              }
+            ]
+          },
+          {
+            "id": "latin",
+            "kind": "context",
+            "text": "The word comes from the Latin per centum, \"by the hundred\", so n% is the fraction n/100. A percent need not be a whole number and can be more than 100.",
+            "cite": [
+              {
+                "src": "openstax-61",
+                "at": "per-centum"
+              }
+            ]
+          },
+          {
+            "id": "shift",
+            "kind": "context",
+            "text": "To switch between a percent and a decimal, move the decimal point two places: 99% is 0.99, 64.3% is 0.643, and back again.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "decimals"
+              },
+              {
+                "src": "openstax-61",
+                "at": "decimal"
+              }
+            ]
+          },
+          {
+            "id": "three",
+            "kind": "context",
+            "text": "Percents, decimals and fractions are three ways to give the same proportion: 13 out of 25 is 13/25 = 52/100 = 52%.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "proportion"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "of",
+      "block": "Claims",
+      "props": {
+        "heading": "Finding a percent of a number",
+        "claims": [
+          {
+            "id": "of",
+            "kind": "context",
+            "text": "\"Of\" means multiply. Turn the percent into a decimal and multiply: 25% of 52 is 0.25 × 52 = 13.",
+            "cite": [
+              {
+                "src": "openstax-61",
+                "at": "part-total"
+              }
+            ]
+          },
+          {
+            "id": "formula",
+            "kind": "context",
+            "text": "part = percent × total. Knowing any two of the three gives the third: what percent of 500 is 175, or what total has 70 as its 35%.",
+            "cite": [
+              {
+                "src": "openstax-61",
+                "at": "part-total"
+              }
+            ]
+          },
+          {
+            "id": "sandwich",
+            "kind": "context",
+            "text": "With a 100-gram sandwich, 1% is 1 gram, so 75% is 75 grams. With a 200-gram sandwich, 75% is 150 grams.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "of"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why-of",
+            "kind": "reasoning",
+            "text": "Since 15% is 15 hundredths, 15% of 80 is 15 × 80 hundredths: 1,200 hundredths, which is 12.",
+            "cite": [],
+            "basedOn": [
+              "hundredth",
+              "of"
+            ]
+          },
+          {
+            "id": "why-what",
+            "kind": "reasoning",
+            "text": "Asking what percent 13 is of 25 asks how many hundredths of 25 it is: 13 ÷ 25 × 100 = 52.",
+            "cite": [],
+            "basedOn": [
+              "formula",
+              "three"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "pct-of",
+            "name": "A percent of a number",
+            "note": "Multiply, then divide by 100."
+          },
+          {
+            "drill": "pct-what",
+            "name": "What percent is it?",
+            "note": "Part times 100, divided by the total."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "pc-rb-1",
+      "form": "exercise",
+      "drill": "pct-of",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "of"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "pc-rb-2",
+      "form": "exercise",
+      "drill": "pct-what",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "formula"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "pc-rb-3",
+      "form": "exercise",
+      "drill": "pct-of",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "of"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pc-q-1",
+      "form": "choice",
+      "prompt": "Which is the same as 64.3%?",
+      "options": [
+        "6.43",
+        "0.643",
+        "0.0643"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "shift"
+        }
+      ],
+      "spot": {
+        "block": "what"
+      }
+    },
+    {
+      "id": "pc-q-2",
+      "form": "choice",
+      "prompt": "Can a percent be more than 100?",
+      "options": [
+        "No, 100% is everything",
+        "Yes: 156% of 720 is more than 720",
+        "Only for money"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "latin"
+        }
+      ],
+      "spot": {
+        "block": "what"
+      }
+    },
+    {
+      "id": "pc-q-3",
+      "form": "choice",
+      "prompt": "20% commission came to $153. To find the total sales, you know:",
+      "options": [
+        "the part and the percent, so you can find the total",
+        "only the total",
+        "nothing useful"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "formula"
+        }
+      ],
+      "spot": {
+        "block": "of"
+      }
+    },
+    {
+      "id": "pc-q-4",
+      "form": "choice",
+      "prompt": "Why move the decimal point two places?",
+      "options": [
+        "A percent is hundredths, and 100 has two zeros",
+        "It is a rule with no reason",
+        "To round the answer"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "hundredth"
+        },
+        {
+          "see": "shift"
+        }
+      ],
+      "spot": {
+        "block": "what"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to find 15% of 80 and how to check that 12 is right.",
+    "checklist": [
+      "Did I say a percent is hundredths?",
+      "Did I multiply 15 × 80 and divide by 100?",
+      "Did I check it a second way, such as 1% of 80 is 0.8, and 15 of those is 12?"
+    ],
+    "keyPoints": [
+      "hundredth",
+      "of"
+    ]
+  },
+  "review": {
+    "use": [
+      "pc-rb-1",
+      "pc-rb-2",
+      "pc-rb-3",
+      "pc-q-1",
+      "pc-q-3"
+    ],
+    "extra": [
+      {
+        "id": "pc-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is a percent, and how do you turn 8% into a decimal without slipping?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "hundredth"
+          },
+          {
+            "see": "p-8-r"
+          }
+        ],
+        "spot": {
+          "block": "what"
+        }
+      }
+    ]
+  }
+}
