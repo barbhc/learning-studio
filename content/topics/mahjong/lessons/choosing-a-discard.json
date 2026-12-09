@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "choosing-a-discard",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Choosing a Discard",
+  "summary": "Keep a flexible hand and let go of the tile that helps you least and others least.",
+  "minutes": 20,
+  "goals": [
+    "Spot the tile that connects with nothing",
+    "Prefer letting go of 1s, 9s and lone honors early",
+    "Read the table to find the safer discard"
+  ],
+  "sources": [
+    "harr-pung-chow",
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-which",
+      "prompt": "Early in a hand, which is usually the better tile to let go: a lone 9 or a lone 5?",
+      "options": [
+        "The 9",
+        "The 5"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "terminals",
+          "kind": "context",
+          "text": "1s and 9s are harder to combine into runs than 2 to 8, so when they don't connect they are generally better to discard.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "strategy-probability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-safe",
+      "prompt": "Someone has already let a green dragon go. You hold another. Is it safe to discard?",
+      "options": [
+        "Probably",
+        "Never"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "safer",
+          "kind": "context",
+          "text": "A tile already discarded is generally safer than one discarded for the first time. If someone already let a green dragon go, a second one is probably safe.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "discarding"
+            },
+            {
+              "src": "wong",
+              "at": "strategy-counting-tiles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "shape",
+      "block": "TileTray",
+      "props": {
+        "heading": "What to keep, what to let go",
+        "rows": [
+          {
+            "name": "Keep together",
+            "tiles": [
+              12,
+              13,
+              22,
+              22
+            ],
+            "claim": {
+              "id": "cluster",
+              "kind": "context",
+              "text": "Early on, keep pairs together and cluster tiles of the same suit; discard the tiles that will be hardest to connect.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "strategy-assessing"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Hard to use",
+            "tiles": [
+              0,
+              8,
+              17
+            ],
+            "claim": {
+              "id": "hard",
+              "kind": "context",
+              "text": "Discard what is least likely to connect into sets and runs.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "discarding"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Risky late",
+            "tiles": [
+              31,
+              32,
+              33,
+              27
+            ],
+            "claim": {
+              "id": "valuelate",
+              "kind": "context",
+              "text": "Discarding dragons or winds late in the hand is always risky.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "discarding"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "block": "Claims",
+      "props": {
+        "heading": "A flexible hand",
+        "claims": [
+          {
+            "id": "balance",
+            "kind": "context",
+            "text": "Strike a balance between keeping your options open and narrowing on a plan.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-assessing"
+              }
+            ]
+          },
+          {
+            "id": "valuetrade",
+            "kind": "context",
+            "text": "Letting value tiles go early lowers others' chances but may throw away a tile you later match. Holding them raises your chance of a set but makes safe discards harder.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-value-tiles"
+              }
+            ]
+          },
+          {
+            "id": "seatwinds",
+            "kind": "context",
+            "text": "Letting go of other players' seat winds early is fairly safe.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-value-tiles"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "reading",
+      "block": "Claims",
+      "props": {
+        "heading": "Reading the table",
+        "claims": [
+          {
+            "id": "read",
+            "kind": "context",
+            "text": "If a player discards a suit, they are probably not collecting it; if they lay down sets or runs in a suit, they probably hold more of it.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-counting-tiles"
+              }
+            ]
+          },
+          {
+            "id": "right",
+            "kind": "context",
+            "text": "Be careful with the player to your right, who has more chances to take your discards. If they have bamboo revealed, think twice before discarding bamboo.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-counting-tiles"
+              }
+            ]
+          },
+          {
+            "id": "bighand",
+            "kind": "context",
+            "text": "A player who has revealed several sets with value tiles may be close to a big hand. Playing defensively can mean giving up your own chances.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-table-talk"
+              }
+            ]
+          },
+          {
+            "id": "penalty",
+            "kind": "context",
+            "text": "Throwing the third dragon to a player with two dragon sets revealed, or the fourth wind to one with three wind sets, makes the discarder pay for the other non-winners too.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "penalties"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p67-penalties"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Pick the discard",
+        "levels": [
+          {
+            "drill": "loner",
+            "name": "The loner",
+            "note": "Fourteen tiles: which one works with nothing?"
+          },
+          {
+            "drill": "safer-discard",
+            "name": "Safer tile",
+            "note": "Two tiles to let go: which is safer?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "shape",
+  "rebuild": [
+    {
+      "id": "cd-rb-1",
+      "form": "exercise",
+      "drill": "loner",
+      "prompt": "From memory: which tile works with nothing?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "hard"
+        },
+        {
+          "see": "cluster"
+        }
+      ],
+      "spot": {
+        "block": "shape"
+      }
+    },
+    {
+      "id": "cd-rb-2",
+      "form": "exercise",
+      "drill": "loner",
+      "prompt": "And here?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "hard"
+        },
+        {
+          "see": "cluster"
+        }
+      ],
+      "spot": {
+        "block": "shape"
+      }
+    },
+    {
+      "id": "cd-rb-3",
+      "form": "exercise",
+      "drill": "safer-discard",
+      "prompt": "Which is safer?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "safer"
+        }
+      ],
+      "spot": {
+        "block": "reading"
+      }
+    },
+    {
+      "id": "cd-rb-4",
+      "form": "exercise",
+      "drill": "safer-discard",
+      "prompt": "And these?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "safer"
+        }
+      ],
+      "spot": {
+        "block": "reading"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "cd-q-1",
+      "form": "choice",
+      "prompt": "The player to your right has a bamboo run revealed. You hold a spare bamboo and a spare circles tile. Which do you let go?",
+      "options": [
+        "The bamboo",
+        "The circles"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "right"
+        },
+        {
+          "see": "read"
+        }
+      ],
+      "spot": {
+        "block": "reading"
+      }
+    },
+    {
+      "id": "cd-q-2",
+      "form": "choice",
+      "prompt": "Why let go of a lone 1 or 9 before a lone 5?",
+      "options": [
+        "1s and 9s score less",
+        "1s and 9s are harder to build into runs",
+        "5s are safer to discard"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "terminals"
+        }
+      ],
+      "spot": {
+        "block": "shape"
+      }
+    },
+    {
+      "id": "cd-q-3",
+      "form": "choice",
+      "prompt": "An opponent has two dragon sets revealed, and you hold the third dragon. Why hold on to it?",
+      "options": [
+        "It scores you a double",
+        "If they win on it, you pay for the other non-winners too",
+        "Dragons can't be discarded late"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "penalty"
+        }
+      ],
+      "spot": {
+        "block": "reading"
+      }
+    },
+    {
+      "id": "cd-q-4",
+      "form": "choice",
+      "prompt": "A player has discarded several characters. What does that suggest?",
+      "options": [
+        "They are probably not collecting characters",
+        "They are close to a characters hand",
+        "Nothing"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "read"
+        }
+      ],
+      "spot": {
+        "block": "reading"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you choose what to discard, early in a hand and late.",
+    "checklist": [
+      "Did I say keep pairs and same-suit clusters, and let go of what connects least?",
+      "Did I say why lone 1s and 9s go first?",
+      "Did I say how to read other players' discards and revealed sets?",
+      "Did I say why late dragons and winds are risky?"
+    ],
+    "keyPoints": [
+      "cluster",
+      "hard",
+      "terminals",
+      "read",
+      "safer",
+      "valuelate"
+    ]
+  },
+  "review": {
+    "use": [
+      "cd-rb-1",
+      "cd-rb-3",
+      "cd-q-1",
+      "cd-q-2",
+      "cd-q-3"
+    ],
+    "extra": [
+      {
+        "id": "cd-x-explain",
+        "form": "explain",
+        "prompt": "From memory: which tiles do you let go first, and how do you judge a safe discard?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "terminals"
+          },
+          {
+            "see": "safer"
+          }
+        ],
+        "spot": {
+          "block": "shape"
+        }
+      }
+    ]
+  }
+}
