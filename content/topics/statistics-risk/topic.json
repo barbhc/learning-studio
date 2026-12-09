@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "statistics-risk",
+  "title": "Statistics and Risk",
+  "summary": "Reading numbers in the news and in studies: averages, spread, charts, risk, samples and trials.",
+  "origin": {
+    "words": "Complete all of the math topics.",
+    "askedOn": "2026-12-09"
+  },
+  "planRev": 1,
+  "decisions": [
+    {
+      "id": "math-path",
+      "question": "Where does this topic sit in the math path?",
+      "choice": "Third, after Percent, ratio and growth",
+      "decidedOn": "2026-12-08"
+    }
+  ],
+  "sources": [],
+  "path": [
+    {
+      "lessonId": "averages",
+      "title": "Mean, Median and Mode",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "spread",
+      "title": "Spread: Range and Standard Deviation",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see what spread means, so you move the data and watch the measures change.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "honest-charts",
+      "title": "Charts That Tell the Truth",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see how the same numbers can look different, on one chart you change.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "expected-frequencies",
+      "title": "Probability as Expected Frequencies",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "relative-absolute-risk",
+      "title": "Relative and Absolute Risk",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "samples-and-surveys",
+      "title": "Samples, Surveys and Margins of Error",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why a sample's answer wobbles, and by how much, on one picture of many samples.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "correlation-causation",
+      "title": "Correlation, Causation and Trials",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why randomizing makes a fair comparison, kept as one diagram of a trial.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "normal-curve",
+      "title": "The Bell Curve and Percentiles",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see where the familiar 68-95-99.7 pattern comes from, on one curve.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "reading-a-study",
+      "title": "Reading a Study: Confidence Intervals and p-values",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see what these numbers claim and what they do not, kept beside one real study.",
+      "onPath": false,
+      "stage": "outlined"
+    }
+  ]
+}

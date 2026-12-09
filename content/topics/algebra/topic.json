@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "algebra",
+  "title": "Algebra as a Tool",
+  "summary": "Letters for unknown numbers, solving equations, rearranging formulas, graphs of lines, and two equations at once.",
+  "origin": {
+    "words": "Complete all of the math topics.",
+    "askedOn": "2026-12-09"
+  },
+  "planRev": 1,
+  "decisions": [
+    {
+      "id": "math-path",
+      "question": "Where does this topic sit in the math path?",
+      "choice": "Fourth, after Statistics and risk",
+      "decidedOn": "2026-12-08"
+    }
+  ],
+  "sources": [],
+  "path": [
+    {
+      "lessonId": "letters-for-numbers",
+      "title": "Letters for Numbers: Expressions",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "solving-equations",
+      "title": "Solving Linear Equations",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "rearranging-formulas",
+      "title": "Rearranging Formulas",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "inequalities",
+      "title": "Inequalities",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "graphing-lines",
+      "title": "Graphs of Lines: Slope and Intercept",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see what slope and intercept do, so you change them and watch one line move.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "two-equations",
+      "title": "Two Equations, Two Unknowns",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "quadratics",
+      "title": "Quadratic Equations",
+      "minutes": 25,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "functions",
+      "title": "Functions and Their Graphs",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see a function as a rule from input to output, with its graph kept on screen.",
+      "onPath": false,
+      "stage": "outlined"
+    }
+  ]
+}

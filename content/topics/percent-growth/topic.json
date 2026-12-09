@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "percent-growth",
+  "title": "Percent, Ratio and Growth",
+  "summary": "Percents, percent change, ratios and rates, interest, and how things grow or shrink by a steady percentage.",
+  "origin": {
+    "words": "Complete all of the math topics.",
+    "askedOn": "2026-12-09"
+  },
+  "planRev": 1,
+  "decisions": [
+    {
+      "id": "math-path",
+      "question": "Where does this topic sit in the math path?",
+      "choice": "Second, after Mental Math",
+      "decidedOn": "2026-12-08"
+    }
+  ],
+  "sources": [],
+  "path": [
+    {
+      "lessonId": "what-a-percent-is",
+      "title": "Percents, Fractions and Decimals",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "percent-change",
+      "title": "Percent Change, Up and Down",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "ratios-and-rates",
+      "title": "Ratios, Rates and Proportions",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "discounts-markups-tax",
+      "title": "Discounts, Markups and Sales Tax",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "simple-and-compound",
+      "title": "Simple and Compound Interest",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see why compounding pulls away from simple interest, on one growth picture you change.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "doubling-time",
+      "title": "Doubling Time and the Rule of 70",
+      "minutes": 20,
+      "type": "skill",
+      "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "growth-and-decay",
+      "title": "Exponential Growth and Decay",
+      "minutes": 25,
+      "type": "mechanism",
+      "typeReason": "The aim is to see what a steady percentage does over many steps, up and down, on one curve.",
+      "onPath": true,
+      "stage": "outlined"
+    },
+    {
+      "lessonId": "logarithms",
+      "title": "Logarithms: Counting the Multiplications",
+      "minutes": 20,
+      "type": "mechanism",
+      "typeReason": "The aim is to see a logarithm as the number of times you multiply, on the same growth picture.",
+      "onPath": false,
+      "stage": "outlined"
+    }
+  ]
+}
