@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "id": "good-samaritan",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "The Good Samaritan",
+  "summary": "Hear the parable Jesus told when a lawyer asked \"Who is my neighbor?\", and see why making the hero a Samaritan was the point.",
+  "minutes": 20,
+  "goals": [
+    "Retell the parable in its five beats",
+    "Explain how Jesus turns the lawyer's question around",
+    "Say why a Samaritan hero would have surprised Jesus's listeners"
+  ],
+  "sources": [
+    "web-luke10",
+    "web-luke9",
+    "yale-nt-martin",
+    "bp-luke2"
+  ],
+  "predict": [
+    {
+      "id": "p-who",
+      "prompt": "Who stops to help the beaten man?",
+      "options": [
+        "A priest",
+        "A Levite",
+        "A Samaritan",
+        "An innkeeper"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-who-r",
+          "kind": "text",
+          "text": "The priest and the Levite pass by; \"a certain Samaritan\" is moved with compassion.",
+          "cite": [
+            {
+              "src": "web-luke10",
+              "at": "10:31; 10:32; 10:33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-q",
+      "prompt": "What question does the parable answer?",
+      "options": [
+        "\"How should I pray?\"",
+        "\"Who is the greatest?\"",
+        "\"Should we pay taxes?\"",
+        "\"Who is my neighbor?\""
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-q-r",
+          "kind": "text",
+          "text": "\"But he, desiring to justify himself, asked Jesus, 'Who is my neighbor?'\"",
+          "cite": [
+            {
+              "src": "web-luke10",
+              "at": "10:29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "Luke builds his gospel on a journey: from 9:51 Jesus \"set his face to go to Jerusalem\", and the next ten chapters, a section found only in Luke, happen on the road. This parable comes early on that road.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-geography"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Luke's Jesus is a prophet like Elijah and Elisha, who helped foreigners, and Luke's story bends toward outsiders, ending in Acts with the message going to the Gentiles.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-nazareth-sermon"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-luke10",
+        "textLabel": "World English Bible, Luke 10:25-37",
+        "beats": [
+          {
+            "id": "question",
+            "name": "The lawyer's test",
+            "range": "10:25 to 10:28",
+            "verses": [
+              {
+                "at": "10:25",
+                "text": "10:25 Behold, a certain lawyer stood up and tested him, saying, “Teacher, what shall I do to inherit eternal life?”"
+              },
+              {
+                "at": "10:26",
+                "text": "10:26 He said to him, “What is written in the law? How do you read it?”"
+              },
+              {
+                "at": "10:27",
+                "text": "10:27 He answered, “You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind; and your neighbor as yourself.”"
+              },
+              {
+                "at": "10:28",
+                "text": "10:28 He said to him, “You have answered correctly. Do this, and you will live.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-question",
+              "kind": "text",
+              "text": "A lawyer tests Jesus: \"Teacher, what shall I do to inherit eternal life?\" He answers from the law himself: love God with all your heart, \"and your neighbor as yourself.\" Jesus: \"Do this, and you will live.\"",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:25; 10:27; 10:28"
+                }
+              ]
+            }
+          },
+          {
+            "id": "neighbor",
+            "name": "\"Who is my neighbor?\"",
+            "range": "10:29 to 10:30",
+            "verses": [
+              {
+                "at": "10:29",
+                "text": "10:29 But he, desiring to justify himself, asked Jesus, “Who is my neighbor?”"
+              },
+              {
+                "at": "10:30",
+                "text": "10:30 Jesus answered, “A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead."
+              }
+            ],
+            "summary": {
+              "id": "beat-neighbor",
+              "kind": "text",
+              "text": "Wanting to justify himself, the lawyer asks who his neighbor is. Jesus tells of a man going down from Jerusalem to Jericho who is stripped, beaten and left half dead by robbers.",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:29; 10:30"
+                }
+              ]
+            }
+          },
+          {
+            "id": "pass",
+            "name": "Two pass by",
+            "range": "10:31 to 10:32",
+            "verses": [
+              {
+                "at": "10:31",
+                "text": "10:31 By chance a certain priest was going down that way. When he saw him, he passed by on the other side."
+              },
+              {
+                "at": "10:32",
+                "text": "10:32 In the same way a Levite also, when he came to the place, and saw him, passed by on the other side."
+              }
+            ],
+            "summary": {
+              "id": "beat-pass",
+              "kind": "text",
+              "text": "A priest sees him and passes by on the other side. A Levite does the same.",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:31; 10:32"
+                }
+              ]
+            }
+          },
+          {
+            "id": "samaritan",
+            "name": "The Samaritan stops",
+            "range": "10:33 to 10:35",
+            "verses": [
+              {
+                "at": "10:33",
+                "text": "10:33 But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion,"
+              },
+              {
+                "at": "10:34",
+                "text": "10:34 came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, and brought him to an inn, and took care of him."
+              },
+              {
+                "at": "10:35",
+                "text": "10:35 On the next day, when he departed, he took out two denarii, and gave them to the host, and said to him, ‘Take care of him. Whatever you spend beyond that, I will repay you when I return.’"
+              }
+            ],
+            "summary": {
+              "id": "beat-samaritan",
+              "kind": "text",
+              "text": "A Samaritan is moved with compassion. He binds the man's wounds with oil and wine, takes him to an inn on his own animal, and pays the innkeeper two denarii, promising to cover the rest.",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:33; 10:34; 10:35"
+                }
+              ]
+            }
+          },
+          {
+            "id": "likewise",
+            "name": "\"Go and do likewise\"",
+            "range": "10:36 to 10:37",
+            "verses": [
+              {
+                "at": "10:36",
+                "text": "10:36 Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?”"
+              },
+              {
+                "at": "10:37",
+                "text": "10:37 He said, “He who showed mercy on him.” Then Jesus said to him, “Go and do likewise.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-likewise",
+              "kind": "text",
+              "text": "Jesus asks which of the three was a neighbor. The lawyer says, \"He who showed mercy on him.\" Jesus: \"Go and do likewise.\"",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:36; 10:37"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "The lawyer",
+            "role": "The questioner",
+            "claim": {
+              "id": "cast-lawyer",
+              "kind": "text",
+              "text": "An expert in the law who tests Jesus and wants to justify himself.",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:25; 10:29"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The priest and the Levite",
+            "role": "Those who pass by",
+            "claim": {
+              "id": "cast-priest",
+              "kind": "text",
+              "text": "Both see the man and pass by on the other side.",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:31; 10:32"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The Samaritan",
+            "role": "The neighbor",
+            "claim": {
+              "id": "cast-sam",
+              "kind": "text",
+              "text": "A traveller moved with compassion, who pays for the stranger's care.",
+              "cite": [
+                {
+                  "src": "web-luke10",
+                  "at": "10:33; 10:35"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "why",
+      "block": "Compare",
+      "props": {
+        "heading": "Why a Samaritan?",
+        "a": {
+          "label": "Luke 9:53",
+          "quote": {
+            "text": "They didn’t receive him, because he was traveling with his face set towards Jerusalem.",
+            "src": "web-luke9",
+            "at": "9:53"
+          }
+        },
+        "b": {
+          "label": "Luke 10:33",
+          "quote": {
+            "text": "But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion,",
+            "src": "web-luke10",
+            "at": "10:33"
+          }
+        },
+        "claims": [
+          {
+            "id": "wy-1",
+            "kind": "text",
+            "text": "Just one chapter earlier, a Samaritan village refuses to receive Jesus because he is heading for Jerusalem.",
+            "cite": [
+              {
+                "src": "web-luke9",
+                "at": "9:52; 9:53"
+              }
+            ]
+          },
+          {
+            "id": "wy-2",
+            "kind": "text",
+            "text": "James and John want to call down fire on the village \"just as Elijah did\"; Jesus rebukes them.",
+            "cite": [
+              {
+                "src": "web-luke9",
+                "at": "9:54; 9:55"
+              }
+            ]
+          },
+          {
+            "id": "wy-3",
+            "kind": "text",
+            "text": "Now Jesus makes a Samaritan the one who keeps the law's command to love your neighbor.",
+            "cite": [
+              {
+                "src": "web-luke10",
+                "at": "10:27; 10:33; 10:37"
+              }
+            ]
+          },
+          {
+            "id": "wy-4",
+            "kind": "reasoning",
+            "text": "The lawyer asked whom he must love. Jesus ends by asking who acted as a neighbor, and the answer is the outsider. The lawyer's reply, \"He who showed mercy\", even avoids saying the word Samaritan.",
+            "cite": [],
+            "basedOn": [
+              "beat-likewise",
+              "wy-1"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-luke2",
+        "title": "BibleProject: Luke 10-24",
+        "length": "7:48",
+        "what": "An overview of the second half of Luke's gospel."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "sam-rb-beats",
+      "form": "order",
+      "prompt": "Put the five beats in order.",
+      "options": [
+        "The Samaritan stops",
+        "\"Who is my neighbor?\"",
+        "\"Go and do likewise\"",
+        "The lawyer's test",
+        "Two pass by"
+      ],
+      "answer": [
+        3,
+        1,
+        4,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "beat-question"
+        },
+        {
+          "see": "beat-neighbor"
+        },
+        {
+          "see": "beat-pass"
+        },
+        {
+          "see": "beat-samaritan"
+        },
+        {
+          "see": "beat-likewise"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "sam-rb-care",
+      "form": "choice",
+      "prompt": "What does the Samaritan do?",
+      "options": [
+        "Gives the man money and leaves",
+        "Binds his wounds, takes him to an inn and pays for his care",
+        "Fetches a priest",
+        "Chases the robbers"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "beat-samaritan"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "samaritan"
+      }
+    },
+    {
+      "id": "sam-rb-law",
+      "form": "choice",
+      "prompt": "How does the lawyer answer his own question about eternal life?",
+      "options": [
+        "Keep the Sabbath",
+        "Give to the temple",
+        "Love God, and your neighbor as yourself",
+        "Follow Jesus"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "beat-question"
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "question"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sam-q-turn",
+      "form": "choice",
+      "prompt": "How does Jesus turn the lawyer's question around?",
+      "options": [
+        "He refuses to answer",
+        "He asks who acted as a neighbor, not who counts as one",
+        "He quotes Moses",
+        "He tells him to sell everything"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "wy-4"
+        }
+      ],
+      "spot": {
+        "block": "why"
+      }
+    },
+    {
+      "id": "sam-q-village",
+      "form": "choice",
+      "prompt": "What happened with a Samaritan village one chapter earlier?",
+      "options": [
+        "It welcomed Jesus",
+        "It was healed",
+        "It was destroyed by fire",
+        "It refused to receive him"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "wy-1"
+        }
+      ],
+      "spot": {
+        "block": "why"
+      }
+    },
+    {
+      "id": "sam-q-road",
+      "form": "choice",
+      "prompt": "Where in Luke's gospel does this parable come?",
+      "options": [
+        "At Jesus's birth",
+        "After the resurrection",
+        "In the temple",
+        "On the long journey to Jerusalem"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "where-1"
+        }
+      ],
+      "spot": {
+        "block": "where"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the parable of the Good Samaritan, and why the Samaritan matters.",
+    "checklist": [
+      "I told the question, the two who passed by and the Samaritan who helped",
+      "I said Samaritans had just turned Jesus away, so the hero is an outsider"
+    ],
+    "keyPoints": [
+      "beat-neighbor",
+      "beat-pass",
+      "beat-samaritan",
+      "wy-1"
+    ]
+  },
+  "review": {
+    "use": [
+      "sam-rb-beats",
+      "sam-rb-care",
+      "sam-rb-law",
+      "sam-q-turn",
+      "sam-q-village",
+      "sam-q-road"
+    ],
+    "extra": [
+      {
+        "id": "sam-x-explain",
+        "form": "explain",
+        "prompt": "Tell the parable of the Good Samaritan from memory, from the lawyer's question to \"Go and do likewise.\"",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-question"
+          },
+          {
+            "see": "beat-neighbor"
+          },
+          {
+            "see": "beat-pass"
+          },
+          {
+            "see": "beat-samaritan"
+          },
+          {
+            "see": "beat-likewise"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

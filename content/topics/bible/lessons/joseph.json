@@ -1,0 +1,1413 @@
+{
+  "schemaVersion": 1,
+  "id": "joseph",
+  "topicId": "bible",
+  "rev": 1,
+  "type": "story",
+  "title": "Joseph and His Brothers",
+  "summary": "Follow Joseph from the coat and the pit to the court of Pharaoh and the moment he tells his brothers who he is, then weigh what the story is mainly about, and how it brings Israel into Egypt.",
+  "minutes": 30,
+  "goals": [
+    "Retell the seven beats of the Joseph story in order",
+    "Explain how the story moves Jacob's family into Egypt",
+    "Name two readings of the story's main point, with a source for each"
+  ],
+  "sources": [
+    "web-joseph",
+    "brit-joseph",
+    "yale-ot-7",
+    "bp-gen2"
+  ],
+  "predict": [
+    {
+      "id": "p-who",
+      "prompt": "Which brother talks the others into selling Joseph rather than killing him?",
+      "options": [
+        "Reuben",
+        "Judah",
+        "Benjamin",
+        "Simeon"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-who-r",
+          "kind": "text",
+          "text": "Reuben has them throw Joseph into a pit, meaning to rescue him later. It is Judah who says, \"let's sell him to the Ishmaelites\".",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "37:22; 37:26; 37:27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-credit",
+      "prompt": "When Pharaoh asks Joseph to interpret his dream, what does Joseph say first?",
+      "options": [
+        "\"I can, for a price\"",
+        "\"It isn't in me. God will give Pharaoh an answer\"",
+        "\"Tell me the dream again\"",
+        "\"Only the magicians can\""
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-credit-r",
+          "kind": "text",
+          "text": "\"It isn't in me. God will give Pharaoh an answer of peace.\"",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "41:16"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "The Bible story path"
+      }
+    },
+    {
+      "id": "where",
+      "block": "Claims",
+      "props": {
+        "heading": "Where this story sits",
+        "claims": [
+          {
+            "id": "where-1",
+            "kind": "context",
+            "text": "The Joseph story fills the end of Genesis, chapters 37 to 50. Joseph is Jacob's son by Rachel, but he is not counted a patriarch.",
+            "cite": [
+              {
+                "src": "brit-joseph",
+                "at": "who"
+              }
+            ]
+          },
+          {
+            "id": "where-2",
+            "kind": "context",
+            "text": "Hayes calls it \"like a little novella\": intensely human, about family jealousy, with little supernatural intervention.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "novella"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beats",
+      "block": "BeatReader",
+      "props": {
+        "textSource": "web-joseph",
+        "textLabel": "World English Bible, Genesis 37 to 45, selected verses",
+        "beats": [
+          {
+            "id": "dreams",
+            "name": "The coat and the dreams",
+            "range": "37:2 to 37:11",
+            "verses": [
+              {
+                "at": "37:2",
+                "text": "37:2 This is the history of the generations of Jacob. Joseph, being seventeen years old, was feeding the flock with his brothers. He was a boy with the sons of Bilhah and Zilpah, his father’s wives. Joseph brought an evil report of them to their father."
+              },
+              {
+                "at": "37:3",
+                "text": "37:3 Now Israel loved Joseph more than all his children, because he was the son of his old age, and he made him a coat of many colors."
+              },
+              {
+                "at": "37:4",
+                "text": "37:4 His brothers saw that their father loved him more than all his brothers, and they hated him, and couldn’t speak peaceably to him."
+              },
+              {
+                "at": "37:5",
+                "text": "37:5 Joseph dreamed a dream, and he told it to his brothers, and they hated him all the more."
+              },
+              {
+                "at": "37:6",
+                "text": "37:6 He said to them, “Please hear this dream which I have dreamed:"
+              },
+              {
+                "at": "37:7",
+                "text": "37:7 for behold, we were binding sheaves in the field, and behold, my sheaf arose and also stood upright; and behold, your sheaves came around, and bowed down to my sheaf.”"
+              },
+              {
+                "at": "37:8",
+                "text": "37:8 His brothers said to him, “Will you indeed reign over us? Or will you indeed have dominion over us?” They hated him all the more for his dreams and for his words."
+              },
+              {
+                "at": "37:9",
+                "text": "37:9 He dreamed yet another dream, and told it to his brothers, and said, “Behold, I have dreamed yet another dream: and behold, the sun and the moon and eleven stars bowed down to me.”"
+              },
+              {
+                "at": "37:10",
+                "text": "37:10 He told it to his father and to his brothers. His father rebuked him, and said to him, “What is this dream that you have dreamed? Will I and your mother and your brothers indeed come to bow ourselves down to you to the earth?”"
+              },
+              {
+                "at": "37:11",
+                "text": "37:11 His brothers envied him, but his father kept this saying in mind."
+              }
+            ],
+            "summary": {
+              "id": "beat-dreams",
+              "kind": "text",
+              "text": "Israel loves Joseph most and makes him a coat of many colors. Joseph dreams that his brothers' sheaves, and then the sun, moon and eleven stars, bow down to him, and his brothers hate him for it.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "37:3; 37:4; 37:7; 37:9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sold",
+            "name": "Into the pit",
+            "range": "37:18 to 37:36",
+            "verses": [
+              {
+                "at": "37:18",
+                "text": "37:18 They saw him afar off, and before he came near to them, they conspired against him to kill him."
+              },
+              {
+                "at": "37:19",
+                "text": "37:19 They said to one another, “Behold, this dreamer comes."
+              },
+              {
+                "at": "37:20",
+                "text": "37:20 Come now therefore, and let’s kill him, and cast him into one of the pits, and we will say, ‘An evil animal has devoured him.’ We will see what will become of his dreams.”"
+              },
+              {
+                "at": "37:21",
+                "text": "37:21 Reuben heard it, and delivered him out of their hand, and said, “Let’s not take his life.”"
+              },
+              {
+                "at": "37:22",
+                "text": "37:22 Reuben said to them, “Shed no blood. Throw him into this pit that is in the wilderness, but lay no hand on him”—that he might deliver him out of their hand, to restore him to his father."
+              },
+              {
+                "at": "37:23",
+                "text": "37:23 When Joseph came to his brothers, they stripped Joseph of his coat, the coat of many colors that was on him;"
+              },
+              {
+                "at": "37:24",
+                "text": "37:24 and they took him, and threw him into the pit. The pit was empty. There was no water in it."
+              },
+              {
+                "at": "37:25",
+                "text": "37:25 They sat down to eat bread, and they lifted up their eyes and looked, and saw a caravan of Ishmaelites was coming from Gilead, with their camels bearing spices and balm and myrrh, going to carry it down to Egypt."
+              },
+              {
+                "at": "37:26",
+                "text": "37:26 Judah said to his brothers, “What profit is it if we kill our brother and conceal his blood?"
+              },
+              {
+                "at": "37:27",
+                "text": "37:27 Come, and let’s sell him to the Ishmaelites, and not let our hand be on him; for he is our brother, our flesh.” His brothers listened to him."
+              },
+              {
+                "at": "37:28",
+                "text": "37:28 Midianites who were merchants passed by, and they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmaelites for twenty pieces of silver. They brought Joseph into Egypt."
+              },
+              {
+                "at": "37:29",
+                "text": "37:29 Reuben returned to the pit; and saw that Joseph wasn’t in the pit; and he tore his clothes."
+              },
+              {
+                "at": "37:30",
+                "text": "37:30 He returned to his brothers, and said, “The child is no more; and I, where will I go?”"
+              },
+              {
+                "at": "37:31",
+                "text": "37:31 They took Joseph’s coat, and killed a male goat, and dipped the coat in the blood."
+              },
+              {
+                "at": "37:32",
+                "text": "37:32 They took the coat of many colors, and they brought it to their father, and said, “We have found this. Examine it, now, whether it is your son’s coat or not.”"
+              },
+              {
+                "at": "37:33",
+                "text": "37:33 He recognized it, and said, “It is my son’s coat. An evil animal has devoured him. Joseph is without doubt torn in pieces.”"
+              },
+              {
+                "at": "37:34",
+                "text": "37:34 Jacob tore his clothes, and put sackcloth on his waist, and mourned for his son many days."
+              },
+              {
+                "at": "37:35",
+                "text": "37:35 All his sons and all his daughters rose up to comfort him, but he refused to be comforted. He said, “For I will go down to Sheol to my son mourning.” His father wept for him."
+              },
+              {
+                "at": "37:36",
+                "text": "37:36 The Midianites sold him into Egypt to Potiphar, an officer of Pharaoh’s, the captain of the guard."
+              }
+            ],
+            "summary": {
+              "id": "beat-sold",
+              "kind": "text",
+              "text": "The brothers plot to kill \"this dreamer\". Reuben talks them into a pit instead; Judah proposes selling him. Joseph is sold for twenty pieces of silver, and Jacob is shown the coat dipped in goat's blood.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "37:19; 37:22; 37:27; 37:28; 37:31; 37:33"
+                }
+              ]
+            }
+          },
+          {
+            "id": "egypt",
+            "name": "Up and down in Egypt",
+            "range": "39:1 to 39:21",
+            "verses": [
+              {
+                "at": "39:1",
+                "text": "39:1 Joseph was brought down to Egypt. Potiphar, an officer of Pharaoh’s, the captain of the guard, an Egyptian, bought him from the hand of the Ishmaelites that had brought him down there."
+              },
+              {
+                "at": "39:2",
+                "text": "39:2 Yahweh was with Joseph, and he was a prosperous man. He was in the house of his master the Egyptian."
+              },
+              {
+                "at": "39:3",
+                "text": "39:3 His master saw that Yahweh was with him, and that Yahweh made all that he did prosper in his hand."
+              },
+              {
+                "at": "39:4",
+                "text": "39:4 Joseph found favor in his sight. He ministered to him, and he made him overseer over his house, and all that he had he put into his hand."
+              },
+              {
+                "at": "39:20",
+                "text": "39:20 Joseph’s master took him, and put him into the prison, the place where the king’s prisoners were bound, and he was there in custody."
+              },
+              {
+                "at": "39:21",
+                "text": "39:21 But Yahweh was with Joseph, and showed kindness to him, and gave him favor in the sight of the keeper of the prison."
+              }
+            ],
+            "summary": {
+              "id": "beat-egypt",
+              "kind": "text",
+              "text": "Bought by Potiphar, Joseph prospers because \"Yahweh was with Joseph\", but ends up in the king's prison, where Yahweh is still with him.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "39:1; 39:2; 39:20; 39:21"
+                }
+              ]
+            }
+          },
+          {
+            "id": "pharaoh",
+            "name": "Pharaoh's dreams",
+            "range": "41:1 to 41:57",
+            "verses": [
+              {
+                "at": "41:1",
+                "text": "41:1 At the end of two full years, Pharaoh dreamed: and behold, he stood by the river."
+              },
+              {
+                "at": "41:14",
+                "text": "41:14 Then Pharaoh sent and called Joseph, and they brought him hastily out of the dungeon. He shaved himself, changed his clothing, and came in to Pharaoh."
+              },
+              {
+                "at": "41:15",
+                "text": "41:15 Pharaoh said to Joseph, “I have dreamed a dream, and there is no one who can interpret it. I have heard it said of you, that when you hear a dream you can interpret it.”"
+              },
+              {
+                "at": "41:16",
+                "text": "41:16 Joseph answered Pharaoh, saying, “It isn’t in me. God will give Pharaoh an answer of peace.”"
+              },
+              {
+                "at": "41:25",
+                "text": "41:25 Joseph said to Pharaoh, “The dream of Pharaoh is one. What God is about to do he has declared to Pharaoh."
+              },
+              {
+                "at": "41:26",
+                "text": "41:26 The seven good cattle are seven years; and the seven good heads of grain are seven years. The dream is one."
+              },
+              {
+                "at": "41:27",
+                "text": "41:27 The seven thin and ugly cattle that came up after them are seven years, and also the seven empty heads of grain blasted with the east wind; they will be seven years of famine."
+              },
+              {
+                "at": "41:29",
+                "text": "41:29 Behold, there come seven years of great plenty throughout all the land of Egypt."
+              },
+              {
+                "at": "41:30",
+                "text": "41:30 There will arise after them seven years of famine, and all the plenty will be forgotten in the land of Egypt. The famine will consume the land,"
+              },
+              {
+                "at": "41:38",
+                "text": "41:38 Pharaoh said to his servants, “Can we find such a one as this, a man in whom is the Spirit of God?”"
+              },
+              {
+                "at": "41:39",
+                "text": "41:39 Pharaoh said to Joseph, “Because God has shown you all of this, there is no one so discreet and wise as you."
+              },
+              {
+                "at": "41:40",
+                "text": "41:40 You shall be over my house, and according to your word will all my people be ruled. Only in the throne I will be greater than you.”"
+              },
+              {
+                "at": "41:41",
+                "text": "41:41 Pharaoh said to Joseph, “Behold, I have set you over all the land of Egypt.”"
+              },
+              {
+                "at": "41:42",
+                "text": "41:42 Pharaoh took off his signet ring from his hand, and put it on Joseph’s hand, and arrayed him in robes of fine linen, and put a gold chain about his neck,"
+              },
+              {
+                "at": "41:54",
+                "text": "41:54 The seven years of famine began to come, just as Joseph had said. There was famine in all lands, but in all the land of Egypt there was bread."
+              },
+              {
+                "at": "41:57",
+                "text": "41:57 All countries came into Egypt, to Joseph, to buy grain, because the famine was severe in all the earth."
+              }
+            ],
+            "summary": {
+              "id": "beat-pharaoh",
+              "kind": "text",
+              "text": "Joseph tells Pharaoh, \"It isn't in me. God will give Pharaoh an answer\": seven years of plenty, then seven of famine. Pharaoh sets him over all Egypt, and the whole world comes to him for grain.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "41:16; 41:29; 41:30; 41:41; 41:57"
+                }
+              ]
+            }
+          },
+          {
+            "id": "brothers",
+            "name": "The brothers bow",
+            "range": "42:1 to 42:24",
+            "verses": [
+              {
+                "at": "42:1",
+                "text": "42:1 Now Jacob saw that there was grain in Egypt, and Jacob said to his sons, “Why do you look at one another?”"
+              },
+              {
+                "at": "42:2",
+                "text": "42:2 He said, “Behold, I have heard that there is grain in Egypt. Go down there, and buy for us from there, so that we may live, and not die.”"
+              },
+              {
+                "at": "42:3",
+                "text": "42:3 Joseph’s ten brothers went down to buy grain from Egypt."
+              },
+              {
+                "at": "42:4",
+                "text": "42:4 But Jacob didn’t send Benjamin, Joseph’s brother, with his brothers; for he said, “Lest perhaps harm happen to him.”"
+              },
+              {
+                "at": "42:6",
+                "text": "42:6 Joseph was the governor over the land. It was he who sold to all the people of the land. Joseph’s brothers came, and bowed themselves down to him with their faces to the earth."
+              },
+              {
+                "at": "42:7",
+                "text": "42:7 Joseph saw his brothers, and he recognized them, but acted like a stranger to them, and spoke roughly with them. He said to them, “Where did you come from?” They said, “From the land of Canaan to buy food.”"
+              },
+              {
+                "at": "42:8",
+                "text": "42:8 Joseph recognized his brothers, but they didn’t recognize him."
+              },
+              {
+                "at": "42:9",
+                "text": "42:9 Joseph remembered the dreams which he dreamed about them, and said to them, “You are spies! You have come to see the nakedness of the land.”"
+              },
+              {
+                "at": "42:21",
+                "text": "42:21 They said to one another, “We are certainly guilty concerning our brother, in that we saw the distress of his soul, when he begged us, and we wouldn’t listen. Therefore this distress has come upon us.”"
+              },
+              {
+                "at": "42:22",
+                "text": "42:22 Reuben answered them, saying, “Didn’t I tell you, saying, ‘Don’t sin against the child,’ and you wouldn’t listen? Therefore also, behold, his blood is required.”"
+              },
+              {
+                "at": "42:23",
+                "text": "42:23 They didn’t know that Joseph understood them; for there was an interpreter between them."
+              },
+              {
+                "at": "42:24",
+                "text": "42:24 He turned himself away from them, and wept. Then he returned to them, and spoke to them, and took Simeon from among them, and bound him before their eyes."
+              }
+            ],
+            "summary": {
+              "id": "beat-brothers",
+              "kind": "text",
+              "text": "Ten brothers come to buy grain and bow down to the governor. Joseph knows them; they don't know him. He calls them spies, hears them confess their guilt, turns away to weep, and keeps Simeon.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "42:3; 42:6; 42:8; 42:9; 42:21; 42:24"
+                }
+              ]
+            }
+          },
+          {
+            "id": "cup",
+            "name": "The silver cup",
+            "range": "44:1 to 44:34",
+            "verses": [
+              {
+                "at": "44:1",
+                "text": "44:1 He commanded the steward of his house, saying, “Fill the men’s sacks with food, as much as they can carry, and put each man’s money in his sack’s mouth."
+              },
+              {
+                "at": "44:2",
+                "text": "44:2 Put my cup, the silver cup, in the sack’s mouth of the youngest, with his grain money.” He did according to the word that Joseph had spoken."
+              },
+              {
+                "at": "44:12",
+                "text": "44:12 He searched, beginning with the oldest, and ending at the youngest. The cup was found in Benjamin’s sack."
+              },
+              {
+                "at": "44:13",
+                "text": "44:13 Then they tore their clothes, and each man loaded his donkey, and returned to the city."
+              },
+              {
+                "at": "44:16",
+                "text": "44:16 Judah said, “What will we tell my lord? What will we speak? Or how will we clear ourselves? God has found out the iniquity of your servants. Behold, we are my lord’s slaves, both we, and he also in whose hand the cup is found.”"
+              },
+              {
+                "at": "44:17",
+                "text": "44:17 He said, “Far be it from me that I should do so. The man in whose hand the cup is found, he will be my slave; but as for you, go up in peace to your father.”"
+              },
+              {
+                "at": "44:18",
+                "text": "44:18 Then Judah came near to him, and said, “Oh, my lord, please let your servant speak a word in my lord’s ears, and don’t let your anger burn against your servant; for you are even as Pharaoh."
+              },
+              {
+                "at": "44:30",
+                "text": "44:30 Now therefore when I come to your servant my father, and the boy is not with us; since his life is bound up in the boy’s life;"
+              },
+              {
+                "at": "44:31",
+                "text": "44:31 it will happen, when he sees that the boy is no more, that he will die. Your servants will bring down the gray hairs of your servant, our father, with sorrow to Sheol."
+              },
+              {
+                "at": "44:33",
+                "text": "44:33 Now therefore, please let your servant stay instead of the boy, my lord’s slave; and let the boy go up with his brothers."
+              },
+              {
+                "at": "44:34",
+                "text": "44:34 For how will I go up to my father, if the boy isn’t with me?—lest I see the evil that will come on my father.”"
+              }
+            ],
+            "summary": {
+              "id": "beat-cup",
+              "kind": "text",
+              "text": "Joseph has his silver cup hidden in Benjamin's sack. When it is found, Judah offers himself as a slave in the boy's place, so as not to see the evil that would come on their father.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "44:2; 44:12; 44:18; 44:33; 44:34"
+                }
+              ]
+            }
+          },
+          {
+            "id": "reveal",
+            "name": "\"I am Joseph\"",
+            "range": "45:1 to 45:15",
+            "verses": [
+              {
+                "at": "45:1",
+                "text": "45:1 Then Joseph couldn’t control himself before all those who stood before him, and he cried, “Cause everyone to go out from me!” No one else stood with him, while Joseph made himself known to his brothers."
+              },
+              {
+                "at": "45:2",
+                "text": "45:2 He wept aloud. The Egyptians heard, and the house of Pharaoh heard."
+              },
+              {
+                "at": "45:3",
+                "text": "45:3 Joseph said to his brothers, “I am Joseph! Does my father still live?” His brothers couldn’t answer him; for they were terrified at his presence."
+              },
+              {
+                "at": "45:4",
+                "text": "45:4 Joseph said to his brothers, “Come near to me, please.” They came near. “He said, I am Joseph, your brother, whom you sold into Egypt."
+              },
+              {
+                "at": "45:5",
+                "text": "45:5 Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life."
+              },
+              {
+                "at": "45:7",
+                "text": "45:7 God sent me before you to preserve for you a remnant in the earth, and to save you alive by a great deliverance."
+              },
+              {
+                "at": "45:8",
+                "text": "45:8 So now it wasn’t you who sent me here, but God, and he has made me a father to Pharaoh, lord of all his house, and ruler over all the land of Egypt."
+              },
+              {
+                "at": "45:9",
+                "text": "45:9 Hurry, and go up to my father, and tell him, ‘This is what your son Joseph says, “God has made me lord of all Egypt. Come down to me. Don’t wait."
+              },
+              {
+                "at": "45:10",
+                "text": "45:10 You shall dwell in the land of Goshen, and you will be near to me, you, your children, your children’s children, your flocks, your herds, and all that you have."
+              },
+              {
+                "at": "45:14",
+                "text": "45:14 He fell on his brother Benjamin’s neck, and wept, and Benjamin wept on his neck."
+              },
+              {
+                "at": "45:15",
+                "text": "45:15 He kissed all his brothers, and wept on them. After that his brothers talked with him."
+              }
+            ],
+            "summary": {
+              "id": "beat-reveal",
+              "kind": "text",
+              "text": "Joseph sends everyone out, weeps aloud and says, \"I am Joseph!\" It was not they but God who sent him ahead to preserve life. He tells them to bring their father down to Goshen.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "45:1; 45:3; 45:5; 45:8; 45:10"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who is in it",
+        "people": [
+          {
+            "name": "Joseph",
+            "role": "The favourite",
+            "claim": {
+              "id": "cast-joseph",
+              "kind": "text",
+              "text": "Seventeen when the story starts, the son of Jacob's old age. He ends as ruler over all the land of Egypt.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "37:2; 37:3; 45:8"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Jacob (Israel)",
+            "role": "The father",
+            "claim": {
+              "id": "cast-jacob",
+              "kind": "text",
+              "text": "Loves Joseph more than all his children, and refuses to be comforted when he thinks him dead.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "37:3; 37:35"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Reuben",
+            "role": "The eldest",
+            "claim": {
+              "id": "cast-reuben",
+              "kind": "text",
+              "text": "\"Shed no blood.\" He means to rescue Joseph from the pit, and tears his clothes when he finds it empty.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "37:22; 37:29"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Judah",
+            "role": "The brother who changes",
+            "claim": {
+              "id": "cast-judah",
+              "kind": "text",
+              "text": "Proposes selling Joseph, and later offers himself as a slave in Benjamin's place.",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "37:27; 44:33"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Benjamin",
+            "role": "The youngest",
+            "claim": {
+              "id": "cast-benjamin",
+              "kind": "context",
+              "text": "Rachel's other son and Joseph's only full brother; Jacob will not at first let him go to Egypt.",
+              "cite": [
+                {
+                  "src": "brit-joseph",
+                  "at": "bow"
+                },
+                {
+                  "src": "web-joseph",
+                  "at": "42:4"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pharaoh",
+            "role": "King of Egypt",
+            "claim": {
+              "id": "cast-pharaoh",
+              "kind": "text",
+              "text": "\"Can we find such a one as this, a man in whom is the Spirit of God?\"",
+              "cite": [
+                {
+                  "src": "web-joseph",
+                  "at": "41:38"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "dreams",
+      "block": "Compare",
+      "props": {
+        "heading": "The dream, and the day it came true",
+        "a": {
+          "label": "Genesis 37:7",
+          "quote": {
+            "text": "for behold, we were binding sheaves in the field, and behold, my sheaf arose and also stood upright; and behold, your sheaves came around, and bowed down to my sheaf.”",
+            "src": "web-joseph",
+            "at": "37:7"
+          }
+        },
+        "b": {
+          "label": "Genesis 42:6",
+          "quote": {
+            "text": "Joseph was the governor over the land. It was he who sold to all the people of the land. Joseph’s brothers came, and bowed themselves down to him with their faces to the earth.",
+            "src": "web-joseph",
+            "at": "42:6"
+          }
+        },
+        "claims": [
+          {
+            "id": "dr-1",
+            "kind": "text",
+            "text": "In 37:7 his brothers' sheaves bow down to his. In 42:6 the brothers come and bow down to him with their faces to the earth, not knowing who he is.",
+            "cite": [
+              {
+                "src": "web-joseph",
+                "at": "37:7; 42:6; 42:8"
+              }
+            ]
+          },
+          {
+            "id": "dr-2",
+            "kind": "text",
+            "text": "\"Joseph remembered the dreams which he dreamed about them.\"",
+            "cite": [
+              {
+                "src": "web-joseph",
+                "at": "42:9"
+              }
+            ]
+          },
+          {
+            "id": "dr-3",
+            "kind": "context",
+            "text": "Hayes notes that Egyptians were known as dream interpreters, but the narrator presents Joseph as passing on what God reveals, not practising an occult art.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "dreams"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "block": "Claims",
+      "props": {
+        "heading": "Why Joseph tests his brothers",
+        "claims": [
+          {
+            "id": "test-1",
+            "kind": "context",
+            "text": "Hayes reads the cup in Benjamin's sack as a test: Joseph wants to know whether these are still the men who sold their father's favourite.",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "test"
+              }
+            ]
+          },
+          {
+            "id": "test-2",
+            "kind": "text",
+            "text": "They have changed. Judah, who proposed selling Joseph, now says, \"please let your servant stay instead of the boy\".",
+            "cite": [
+              {
+                "src": "web-joseph",
+                "at": "37:27; 44:33"
+              }
+            ]
+          },
+          {
+            "id": "test-3",
+            "kind": "text",
+            "text": "Even before the cup, the brothers say to one another, \"We are certainly guilty concerning our brother.\"",
+            "cite": [
+              {
+                "src": "web-joseph",
+                "at": "42:21"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "point",
+      "block": "Debate",
+      "props": {
+        "heading": "What is the story mainly about?",
+        "a": {
+          "label": "Genesis 45:5",
+          "quote": {
+            "text": "Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.",
+            "src": "web-joseph",
+            "at": "45:5"
+          }
+        },
+        "b": {
+          "label": "Genesis 45:15",
+          "quote": {
+            "text": "He kissed all his brothers, and wept on them. After that his brothers talked with him.",
+            "src": "web-joseph",
+            "at": "45:15"
+          }
+        },
+        "question": "What is the story of Joseph mainly about?",
+        "options": [
+          "God working through human wrongs to keep Israel alive",
+          "Forgiveness between brothers",
+          "A faithful man rising to serve at a foreign court",
+          "I'm not sure yet"
+        ],
+        "notes": [
+          {
+            "id": "pt-providence",
+            "kind": "debated",
+            "text": "God's providence: the brothers' jealousy and plotting are \"unwitting instruments\" of a divine plan, summed up in Genesis 50:20, \"you meant evil against me, but God meant it for good\".",
+            "cite": [
+              {
+                "src": "yale-ot-7",
+                "at": "providence"
+              }
+            ],
+            "side": "Christine Hayes"
+          },
+          {
+            "id": "pt-forgive",
+            "kind": "debated",
+            "text": "Joseph's forgiveness of his brothers is \"the paramount takeaway\".",
+            "cite": [
+              {
+                "src": "brit-joseph",
+                "at": "readings"
+              }
+            ],
+            "side": "Some Christian readers, as Britannica reports"
+          },
+          {
+            "id": "pt-court",
+            "kind": "debated",
+            "text": "Joseph is a model of the \"court Jew\", an adviser to royalty who rescues his people.",
+            "cite": [
+              {
+                "src": "brit-joseph",
+                "at": "readings"
+              }
+            ],
+            "side": "Some commentators, as Britannica reports"
+          },
+          {
+            "id": "pt-faithful",
+            "kind": "context",
+            "text": "Britannica adds that while God turns everyone's wrongs to good, the good outcome is also due to \"the faithfulness of Joseph\".",
+            "cite": [
+              {
+                "src": "brit-joseph",
+                "at": "providence"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "egypt",
+      "block": "Sorter",
+      "props": {
+        "heading": "How Egyptian is the story?",
+        "prompt": "Scholars are divided over the Egyptian details. Sort each point: does it suggest an old memory of Egypt, a later literary work, or is it a way the narrator reshapes Egyptian material?",
+        "columns": [
+          "Points to an old memory",
+          "Points to later writing",
+          "Narrator reshapes Egypt"
+        ],
+        "items": [
+          {
+            "id": "names",
+            "text": "Egyptian names, customs and laws in the story",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "eg-names",
+                "kind": "context",
+                "text": "Some scholars point to Egyptian names, customs, religious beliefs and laws as signs that a historical memory is preserved.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "egyptian-elements"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "anach",
+            "text": "Anachronisms and a general lack of specific detail",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "eg-anach",
+                "kind": "context",
+                "text": "Others point to anachronisms and lack of specificity as signs that the stories were composed quite late.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "egyptian-elements"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tale",
+            "text": "A plot borrowed in part from the Egyptian \"Tale of Two Brothers\", minus its magic",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "eg-tale",
+                "kind": "context",
+                "text": "Britannica says authorities agree parts of the story depend on the Egyptian \"Tale of Two Brothers\", but the Genesis narrator drops its mythical and magical motifs.",
+                "cite": [
+                  {
+                    "src": "brit-joseph",
+                    "at": "two-brothers"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dream",
+            "text": "Dream interpretation credited to God, not to skill",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "eg-dream",
+                "kind": "context",
+                "text": "The narrator presents Joseph as reporting what God reveals to him, not relying on the Egyptian science of dream interpretation.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "dreams"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "eg-note",
+          "kind": "context",
+          "text": "Hayes's summary: \"Scholars are divided\" over the Egyptian elements, and you will read radically different views.",
+          "cite": [
+            {
+              "src": "yale-ot-7",
+              "at": "egyptian-elements"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge",
+      "block": "Sequence",
+      "props": {
+        "heading": "How the family ends up in Egypt",
+        "intro": "The Joseph story is the bridge from Genesis to Exodus.",
+        "columns": [
+          {
+            "label": "Genesis 37 to Exodus 1",
+            "steps": [
+              {
+                "id": "br-1",
+                "kind": "text",
+                "text": "Joseph is sold and taken to Egypt.",
+                "cite": [
+                  {
+                    "src": "web-joseph",
+                    "at": "37:28"
+                  }
+                ]
+              },
+              {
+                "id": "br-2",
+                "kind": "text",
+                "text": "Famine strikes all lands, but Egypt has bread.",
+                "cite": [
+                  {
+                    "src": "web-joseph",
+                    "at": "41:54"
+                  }
+                ]
+              },
+              {
+                "id": "br-3",
+                "kind": "text",
+                "text": "Joseph invites the family to live in the land of Goshen.",
+                "cite": [
+                  {
+                    "src": "web-joseph",
+                    "at": "45:10"
+                  }
+                ]
+              },
+              {
+                "id": "br-4",
+                "kind": "context",
+                "text": "The descent to Egypt overcomes another threat to the promise, famine.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "providence"
+                  }
+                ]
+              },
+              {
+                "id": "br-5",
+                "kind": "context",
+                "text": "A later pharaoh who did not know Joseph will enslave the Israelites, and the book of Exodus begins.",
+                "cite": [
+                  {
+                    "src": "yale-ot-7",
+                    "at": "providence"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "watch": [
+    {
+      "id": "bp-video",
+      "block": "Video",
+      "props": {
+        "source": "bp-gen2",
+        "title": "BibleProject: Genesis 12-50",
+        "length": "8:07",
+        "what": "An overview of the rest of Genesis, from Abraham to Joseph."
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "jos-rb-beats",
+      "form": "order",
+      "prompt": "Put the seven beats in order.",
+      "options": [
+        "Pharaoh's dreams",
+        "The silver cup",
+        "The coat and the dreams",
+        "\"I am Joseph\"",
+        "Up and down in Egypt",
+        "The brothers bow",
+        "Into the pit"
+      ],
+      "answer": [
+        2,
+        6,
+        4,
+        0,
+        5,
+        1,
+        3
+      ],
+      "reason": [
+        {
+          "see": "beat-dreams"
+        },
+        {
+          "see": "beat-sold"
+        },
+        {
+          "see": "beat-egypt"
+        },
+        {
+          "see": "beat-pharaoh"
+        },
+        {
+          "see": "beat-brothers"
+        },
+        {
+          "see": "beat-cup"
+        },
+        {
+          "see": "beat-reveal"
+        }
+      ],
+      "spot": {
+        "block": "beats"
+      }
+    },
+    {
+      "id": "jos-rb-coat",
+      "form": "choice",
+      "prompt": "What do the brothers show Jacob to make him believe Joseph is dead?",
+      "options": [
+        "A torn sandal",
+        "His coat dipped in goat's blood",
+        "A lion's tooth",
+        "Twenty pieces of silver"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-coat-r",
+          "kind": "text",
+          "text": "\"They took Joseph's coat, and killed a male goat, and dipped the coat in the blood.\"",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "37:31; 37:32"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "sold"
+      }
+    },
+    {
+      "id": "jos-rb-cows",
+      "form": "choice",
+      "prompt": "What do Pharaoh's seven thin cattle stand for?",
+      "options": [
+        "Seven plagues",
+        "Seven years of famine",
+        "Seven kings",
+        "Seven years of plenty"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-cows-r",
+          "kind": "text",
+          "text": "\"The seven thin and ugly cattle that came up after them are seven years ... they will be seven years of famine.\"",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "41:27"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "pharaoh"
+      }
+    },
+    {
+      "id": "jos-rb-simeon",
+      "form": "choice",
+      "prompt": "On the first trip, which brother does Joseph keep in Egypt?",
+      "options": [
+        "Reuben",
+        "Benjamin",
+        "Simeon",
+        "Judah"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "rb-simeon-r",
+          "kind": "text",
+          "text": "He took Simeon from among them, and bound him before their eyes.",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "42:24"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "brothers"
+      }
+    },
+    {
+      "id": "jos-rb-goshen",
+      "form": "choice",
+      "prompt": "Where does Joseph tell his family to live?",
+      "options": [
+        "Shechem",
+        "The land of Goshen",
+        "Beersheba",
+        "Pharaoh's palace"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "id": "rb-goshen-r",
+          "kind": "text",
+          "text": "\"You shall dwell in the land of Goshen, and you will be near to me.\"",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "45:10"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "reveal"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "jos-q-judah",
+      "form": "choice",
+      "prompt": "Why does Judah's speech in chapter 44 matter so much?",
+      "options": [
+        "He reveals the plot to Pharaoh",
+        "The brother who proposed selling Joseph now offers himself as a slave to save Benjamin",
+        "He accuses Joseph of theft",
+        "He is the eldest"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "test-1"
+        },
+        {
+          "see": "test-2"
+        }
+      ],
+      "spot": {
+        "block": "test"
+      }
+    },
+    {
+      "id": "jos-q-sent",
+      "form": "choice",
+      "prompt": "How does Joseph explain to his brothers what happened to him?",
+      "options": [
+        "They meant well",
+        "It was Potiphar's fault",
+        "God sent him ahead to preserve life",
+        "It was all a dream"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "id": "q-sent-r",
+          "kind": "text",
+          "text": "\"It wasn't you who sent me here, but God.\" God sent him \"to preserve life\".",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "45:5; 45:8"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "beats",
+        "item": "reveal"
+      }
+    },
+    {
+      "id": "jos-q-dreamwork",
+      "form": "choice",
+      "prompt": "Dream interpretation was a developed art in Egypt. How does Genesis present Joseph's gift?",
+      "options": [
+        "As Egyptian magic he learned",
+        "As God's revelation passed on",
+        "As a lucky guess",
+        "It doesn't say"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "dr-3"
+        },
+        {
+          "id": "q-dreamwork-r",
+          "kind": "text",
+          "text": "\"It isn't in me. God will give Pharaoh an answer.\"",
+          "cite": [
+            {
+              "src": "web-joseph",
+              "at": "41:16"
+            }
+          ]
+        }
+      ],
+      "spot": {
+        "block": "dreams"
+      }
+    },
+    {
+      "id": "jos-q-bridge",
+      "form": "choice",
+      "prompt": "Why does the Joseph story need to be in Genesis at all, for the story that follows?",
+      "options": [
+        "It explains how Israel's family came to live in Egypt",
+        "It explains where the Ten Commandments came from",
+        "It explains why Joseph became a patriarch",
+        "It doesn't connect to Exodus"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "br-3"
+        },
+        {
+          "see": "br-5"
+        }
+      ],
+      "spot": {
+        "block": "bridge"
+      }
+    },
+    {
+      "id": "jos-q-history",
+      "form": "choice",
+      "prompt": "Some scholars see the Egyptian names and customs in the story as signs of a real memory. What do others point to?",
+      "options": [
+        "Inscriptions naming Joseph",
+        "Anachronisms and a lack of specific detail",
+        "Joseph's tomb",
+        "Pharaoh's records of the famine"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "eg-anach"
+        }
+      ],
+      "spot": {
+        "block": "egypt",
+        "item": "anach"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Tell a friend the story of Joseph, and say what you think it is mainly about.",
+    "checklist": [
+      "I told the coat and dreams, the sale, the rise in Egypt and the famine",
+      "I told the test of the brothers and Joseph revealing himself",
+      "I named a reading of the story's point, such as providence or forgiveness, and whose it is"
+    ],
+    "keyPoints": [
+      "beat-dreams",
+      "beat-sold",
+      "beat-pharaoh",
+      "beat-cup",
+      "beat-reveal",
+      "pt-providence",
+      "pt-forgive"
+    ]
+  },
+  "review": {
+    "use": [
+      "jos-rb-beats",
+      "jos-rb-coat",
+      "jos-rb-cows",
+      "jos-rb-simeon",
+      "jos-rb-goshen",
+      "jos-q-judah",
+      "jos-q-sent",
+      "jos-q-dreamwork",
+      "jos-q-bridge",
+      "jos-q-history"
+    ],
+    "extra": [
+      {
+        "id": "jos-x-explain",
+        "form": "explain",
+        "prompt": "Tell the story of Joseph and his brothers from memory, and say how it ends up in Egypt.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "beat-dreams"
+          },
+          {
+            "see": "beat-sold"
+          },
+          {
+            "see": "beat-pharaoh"
+          },
+          {
+            "see": "beat-brothers"
+          },
+          {
+            "see": "beat-cup"
+          },
+          {
+            "see": "beat-reveal"
+          },
+          {
+            "see": "br-3"
+          }
+        ],
+        "spot": {
+          "block": "beats"
+        }
+      }
+    ]
+  }
+}

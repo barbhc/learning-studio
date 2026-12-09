@@ -23,12 +23,12 @@ describe("sources grouped by site", () => {
     ]);
   });
 
-  it("A11 the Bible topic's 20 sources come down to far fewer decisions", () => {
+  it("A11 the Bible topic's 79 sources come down to far fewer decisions", () => {
     const bible = allContent().find((t) => t.topic.id === "bible")!;
     const groups = groupSources(bible.topic.sources);
-    expect(bible.topic.sources).toHaveLength(20);
-    expect(groups.find((x) => x.name === "Encyclopaedia Britannica")?.sources).toHaveLength(8);
-    expect(groups.length).toBeLessThan(12);
+    expect(bible.topic.sources).toHaveLength(79);
+    expect(groups.find((x) => x.name === "Encyclopaedia Britannica")?.sources).toHaveLength(13);
+    expect(groups.length).toBeLessThan(16);
   });
 
   it("A11 one tap approves a whole group, saved one by one in a single write", async () => {
