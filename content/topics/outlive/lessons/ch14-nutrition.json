@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "id": "ch14-nutrition",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 14: Nutrition 3.0",
+  "summary": "Why Attia gave up diet dogma, the few nutrition rules we can trust, and why most nutrition studies can't tell us much.",
+  "minutes": 20,
+  "goals": [
+    "Say what Attia means by nutritional biochemistry.",
+    "List the few nutrition rules he trusts.",
+    "Explain why nutrition epidemiology often misleads."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 14,
+    "title": "Nutrition 3.0"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "No tribe",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch why he left keto behind as a doctrine.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 14, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Small effects",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch how food risks compare with smoking.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 14, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Sticking to it",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch why compliance decides both trials and diets.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 14, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Epidemiology",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Studying patterns of health in large groups; it shows links, not causes.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 14, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Healthy user bias",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Healthier people choose certain habits, so the habit looks protective.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 14, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Efficacy vs effectiveness",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Whether a diet works when followed perfectly, versus in real life.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 14, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, think about one food headline you believed, and whether it was a link or a cause."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Does Attia think one diet is best for everyone?",
+      "options": [
+        "No",
+        "Yes, keto",
+        "Yes, Mediterranean"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "No: each of us reacts differently.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 14, part 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "How much did red and processed meat raise colorectal cancer risk?",
+      "options": [
+        "Tenfold",
+        "Not at all",
+        "About 17 percent"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "About 17 percent, a small effect next to smoking.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 14, part 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "In PREDIMED, how did olive oil compare with a low-fat diet?",
+      "options": [
+        "No difference",
+        "About 31 percent fewer strokes, heart attacks and deaths",
+        "It raised risk"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "About 31 percent fewer.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 14, part 5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 14 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With why he dreads talking about diet at parties.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 14, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Nutrition matters less than its noise suggests: a few rules hold (right calories, enough protein, no toxins), most studies show links not causes, and the right diet is the one that works for your body and that you can stick to.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 14, part 1; Chapter 14, part 5"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "From diet to nutritional biochemistry",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Nutrition is emotionally loaded and full of bad information; diet camps behave like tribes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "After three years on a ketogenic diet, he no longer holds any way of eating as dogma.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "No single diet works best for everyone; each of us reacts to food differently.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "He calls his approach nutritional biochemistry: personal, rigorous and driven by feedback and data.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "The few rules we know",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "For most patients the goal is fewer calories and more lean mass: less energy, more protein, plus exercise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "He no longer thinks nutrition extends life almost magically the way exercise does.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "What we know: not too many calories or too few, enough protein and essential fats, vitamins and minerals, and no toxins.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "A tactic that corrects disease, such as a strict diet for diabetes, differs from a plan for a healthy person.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Why nutrition studies mislead",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Epidemiology can't separate correlation from causation: diet soda is linked to diabetes, but people worried about weight drink it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Effects are small: red and processed meat raised colorectal cancer risk 17 percent, against ten to twenty-five times for smoking and lung cancer.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "In mice, the biggest eaters lived longest only because the healthiest mice ate most: healthy user bias.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "A genetic study found no healthy dose of alcohol once the traits of moderate drinkers were removed.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "What trials can and can't show",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Trials trade off size, length and control; sticking to the diet is the central problem.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "The Women's Health Initiative's 'low-fat' group ate 28 percent of calories from fat against 37 percent, so it compared two similar diets.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "In PREDIMED, olive oil cut stroke, heart attack and death about 31 percent and nuts 28 percent compared with a low-fat diet.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Averages hide big differences: on the same diet some people lose a lot and others gain.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 14, part 5"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "The correlation between poor metabolic health and being overnourished and undermuscled is very high. Hence, for a majority of patients the goal is to reduce energy intake while adding lean mass. This means we need to find ways to get them to consume fewer calories while also increasing their protein intake, and to pair this with proper exercise. This is the most common problem we are trying to solve around nutrition.",
+              "src": "highlights",
+              "at": "Chapter 14, highlight 1"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "Nutrition is relatively simple, actually. It boils down to a few basic rules: don’t eat too many calories, or too few; consume sufficient protein and essential fats; obtain the vitamins and minerals you need; and avoid pathogens like E. coli and toxins like mercury or lead.",
+              "src": "highlights",
+              "at": "Chapter 14, highlight 2"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "Efficacy tests how well the intervention works under perfect conditions and adherence (i.e., if one does everything exactly as prescribed). Effectiveness tests how well the intervention works under real-world conditions, in real people. Most people confuse these and therefore fail to appreciate this nuance of clinical trials. Tags: key definition",
+              "src": "highlights",
+              "at": "Chapter 14, highlight 3"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "The Bradford Hill criteria are (1) strength of the association (i.e., effect size), (2) consistency (i.e., reproducibility), (3) specificity (i.e., is it an observation of disease in a very specific population at a specific site, with no other likely explanation?), (4) temporality (i.e., does the cause precede the effect?), (5) dose response (i.e., does the effect get stronger with a higher dose?), (6) plausibility (i.e., does it make sense?), (7) coherence (i.e., does it agree with data from controlled experiments in animals?), (8) experiment (i.e. is there experimental evidence to back up the findings?), and (9) analogy (i.e., the effect of similar factors may be considered). Tags: key definition",
+              "src": "highlights",
+              "at": "Chapter 14, highlight 4"
+            },
+            "beside": "m4"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch14c1",
+      "form": "choice",
+      "prompt": "What does Attia call his approach to food?",
+      "options": [
+        "Keto",
+        "Intuitive eating",
+        "Nutritional biochemistry"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s1d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch14c2",
+      "form": "choice",
+      "prompt": "For most patients, what's the nutrition goal?",
+      "options": [
+        "Fewer calories and more lean mass",
+        "More carbohydrates",
+        "Fasting every week"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch14c3",
+      "form": "choice",
+      "prompt": "Why did the biggest-eating mice live longest?",
+      "options": [
+        "Food extends life",
+        "The healthiest mice ate most",
+        "They exercised more"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch14c4",
+      "form": "choice",
+      "prompt": "What did PREDIMED compare?",
+      "options": [
+        "Olive oil and nuts against a low-fat diet",
+        "Keto against vegan",
+        "Fasting against snacking"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch14rc1",
+      "form": "recall",
+      "prompt": "What are the few nutrition rules Attia trusts?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch14rc2",
+      "form": "recall",
+      "prompt": "Why did the Women's Health Initiative find no benefit from low fat?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch14t1",
+      "form": "choice",
+      "prompt": "A headline says coffee drinkers live longer. What would Attia ask first?",
+      "options": [
+        "How much coffee to drink",
+        "Which brand",
+        "Whether coffee drinkers differ in other ways"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch14t2",
+      "form": "choice",
+      "prompt": "A friend lost 20 pounds on a diet; you lost none. What does the chapter suggest?",
+      "options": [
+        "You did it wrong",
+        "People respond differently; find what works for you and that you can stick to",
+        "Diets never work"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4d"
+        },
+        {
+          "see": "s1c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch14t3",
+      "form": "choice",
+      "prompt": "Someone with type 2 diabetes is on a strict fast to reverse it. Should a healthy person copy it?",
+      "options": [
+        "Yes, always",
+        "Not necessarily: a treatment for disease differs from a plan for health",
+        "Only on weekends"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia distrust most nutrition headlines?",
+    "checklist": [
+      "They show links, not causes",
+      "The effects are small"
+    ],
+    "keyPoints": [
+      "s3a",
+      "s3b"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch14c1",
+      "ch14c2",
+      "ch14c3",
+      "ch14c4",
+      "ch14t1",
+      "ch14t2",
+      "ch14t3"
+    ],
+    "extra": []
+  }
+}

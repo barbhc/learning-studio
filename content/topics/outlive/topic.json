@@ -29,7 +29,7 @@
       "limits": "Barb's own ebook copy, quoted briefly. The ebook has no page numbers, so notes name the chapter and its part.",
       "retrievedOn": "2026-12-07",
       "notesFile": "notes/attia-outlive.md",
-      "notesHash": "d064456638e8e93e"
+      "notesHash": "3313fbabbe3f3107"
     },
     {
       "id": "highlights",
@@ -179,6 +179,51 @@
       "retrievedOn": "2026-12-08",
       "notesFile": "notes/vandyck-2023.md",
       "notesHash": "ce222fbf75dd831a"
+    },
+    {
+      "id": "fda-2024",
+      "publisher": "US Food and Drug Administration",
+      "title": "FDA Clears First Over-the-Counter Continuous Glucose Monitor",
+      "author": "US Food and Drug Administration",
+      "published": "5 March 2024",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-clears-first-over-counter-continuous-glucose-monitor",
+      "kind": "agency",
+      "usedFor": "Fact check: whether a glucose monitor (CGM) still needs a prescription (chapter 15)",
+      "readInFull": true,
+      "limits": "A news release on one device clearance; says nothing on whether CGM helps people without diabetes.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/fda-2024.md",
+      "notesHash": "6d7f145322d35a29"
+    },
+    {
+      "id": "hu-2026",
+      "publisher": "The Nutrition Source, Harvard T.H. Chan School of Public Health",
+      "title": "Dietary Guidelines for Americans 2025-2030: progress on added sugar, protein hype, saturated fat",
+      "author": "The Nutrition Source, with Frank Hu and Deirdre Tobias",
+      "published": "9 January 2026",
+      "url": "https://nutritionsource.hsph.harvard.edu/2026/01/09/dietary-guidelines-for-americans-2025-2030/",
+      "kind": "scholar",
+      "usedFor": "Fact check: what the 2025-2030 US guidelines now say about protein (chapter 15)",
+      "readInFull": true,
+      "limits": "A Harvard commentary on the guidelines, not the guidelines themselves; it takes a critical view.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/hu-2026.md",
+      "notesHash": "dc8ed5a1abb5b1ab"
+    },
+    {
+      "id": "cdc-2026",
+      "publisher": "CDC National Center for Health Statistics",
+      "title": "U.S. Overdose Deaths Decrease for Third Consecutive Year in 2025",
+      "author": "CDC National Center for Health Statistics",
+      "published": "13 May 2026",
+      "url": "https://www.cdc.gov/nchs/pressroom/releases/20260513.html",
+      "kind": "agency",
+      "usedFor": "Fact check: whether overdose deaths are still over 100,000 a year (chapter 17)",
+      "readInFull": true,
+      "limits": "Provisional counts that may still change; read with the May 2025 release on 2024.",
+      "retrievedOn": "2026-12-08",
+      "notesFile": "notes/cdc-2026.md",
+      "notesHash": "9819af1ae8b0b9b3"
     }
   ],
   "path": [
@@ -267,6 +312,69 @@
       "lessonId": "ch10-thinking-tactically",
       "title": "Chapter 10: Thinking Tactically",
       "minutes": 15,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch11-exercise",
+      "title": "Chapter 11: Exercise",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch12-training-101",
+      "title": "Chapter 12: Training 101",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch13-stability",
+      "title": "Chapter 13: The Gospel of Stability",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch14-nutrition",
+      "title": "Chapter 14: Nutrition 3.0",
+      "minutes": 20,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch15-nutrition-in-practice",
+      "title": "Chapter 15: Putting Nutritional Biochemistry into Practice",
+      "minutes": 35,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch16-sleep",
+      "title": "Chapter 16: The Awakening",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch17-emotional-health",
+      "title": "Chapter 17: Work in Progress, and the epilogue",
+      "minutes": 30,
       "type": "chapter",
       "typeReason": "One chapter of the book: its argument, your highlights beside it, and a check of its claims against newer sources.",
       "onPath": true,

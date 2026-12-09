@@ -1,0 +1,1060 @@
+{
+  "schemaVersion": 1,
+  "id": "ch15-nutrition-in-practice",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 15: Putting Nutritional Biochemistry into Practice",
+  "summary": "Attia's practical rules: three ways to eat less, a glucose monitor for carbs, protein first, better fats, and fasting only as a last resort.",
+  "minutes": 35,
+  "goals": [
+    "Name the three levers every diet uses.",
+    "Say how much protein Attia recommends and why.",
+    "Explain what a glucose monitor can and can't tell you."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "fda-2024",
+    "hu-2026"
+  ],
+  "chapter": {
+    "n": 15,
+    "title": "Putting Nutritional Biochemistry into Practice"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Three levers",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch the trade-offs of eating less, cutting foods and limiting when you eat.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 15, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Protein",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch why he calls protein the one nutrient not to shortchange.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 15, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Fasting",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch why he changed his mind about it.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 15, part 1; Chapter 15, part 2"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "CGM",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "A continuous glucose monitor: a small sensor that sends blood sugar to your phone in real time.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 15, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "g/kg",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Grams of protein per kilogram of body weight per day.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 15, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Time restriction",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Limiting when you eat, from daily eating windows to multiday fasts.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 15, part 1"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, estimate how many grams of protein you ate yesterday."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How much protein does Attia set as a minimum?",
+      "options": [
+        "1.6 g per kg",
+        "0.8 g per kg",
+        "4 g per kg"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "1.6 g per kg a day, twice the official allowance.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 15, part 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "What did a 2020 trial of an eight-hour eating window find?",
+      "options": [
+        "Big weight loss",
+        "No weight or metabolic benefit",
+        "More muscle"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "No benefit.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 15, part 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "If he could take one food away from everyone, what would it be?",
+      "options": [
+        "Sweet drinks and fruit juice",
+        "Bread",
+        "Red meat"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Sodas and fruit juices: eat fruit instead.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 15, part 2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 15 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With his six months as a junk-food vegan resident, who lost nothing.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 15, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Use whichever levers you can sustain to avoid overeating, watch glucose to tune carbs, never shortchange protein, favour unsaturated fats, and keep fasting for rescue; nutrition matters less than exercise.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 15, part 1; Chapter 15, part 2"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Three ways to eat less",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "The Standard American Diet solves for plenty, price, shelf life and taste, but not for harmlessness.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Almost every diet uses one of three levers: eat less overall, cut certain foods, or limit when you eat.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Two monkey studies disagreed on whether eating less extends life; the one that found a benefit fed its controls chow that was 28.5 percent sugar.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Food quality may matter as much as quantity; if you eat well and are metabolically healthy, simply not overeating may be enough.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "The treatment fails the patient",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "His patient Eduardo cut tortillas, rice and litres of sports drinks a day, and his HbA1c fell from 9.7 to 5.3 percent in about five months.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "The same diet makes some people lose weight and others gain: the patient hasn't failed the treatment, the treatment has failed the patient.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Alcohol has no nutritional purpose; he urges fewer than seven drinks a week and no more than two on any day.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Carbohydrates and glucose monitors",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "A continuous glucose monitor (CGM) shows in real time how blood sugar responds to food, sleep, stress and exercise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "His targets: average glucose at or below 100 mg/dL, with little variation and no spikes above 160.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Refined carbs spike most; fibre, eating carbs after exercise, and mixing them with other foods all blunt the rise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Poor sleep and stress raise glucose too.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Protein first",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "He calls the recommended 0.8 g of protein per kg of body weight a joke: older people eating it lose muscle.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "His minimum is 1.6 g/kg a day, and about 2.2 g/kg (a gram per pound) for active people, spread over four meals.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Plant protein is less usable by the body than animal protein.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Older adults who ate the least protein lost 40 percent more muscle over three years than those who ate the most.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Fats",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "He aims for most fat from olive oil, avocados and nuts, with fatty fish for omega-3s.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Large reviews found small effects from swapping fat types, too small to guide an individual.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Some people's apoB jumps with saturated fat and others' don't, so he tests rather than assumes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Fasting, and the bottom line",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "A 2020 trial found no weight or metabolic benefit from eating in an eight-hour window.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "Alternate-day fasting lost more muscle than simply eating 25 percent less each day.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "He uses fasting only in extremis, as for a patient who lost sixty-seven pounds after nothing else worked.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "Bad nutrition hurts more than good nutrition helps: get energy balance and protein right, then go outside and exercise.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 15, part 2"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "Re: Alcohol: It’s especially disruptive for people who are overnourished, for three reasons: it’s an “empty” calorie source that offers zero nutrition value; the oxidation of ethanol delays fat oxidation, which is the exact opposite of what we want if we’re trying to lose fat mass; and drinking alcohol very often leads to mindless eating.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 1"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "Once you strip away the labels and the ideology, almost all diets rely on at least one of the following three strategies to accomplish this: CALORIC RESTRICTION, or CR: eating less in total, but without attention to what is being eaten or when it’s being eaten DIETARY RESTRICTION, or DR: eating less of some particular element(s) within the diet (e.g., meat, sugar, fats) TIME RESTRICTION, or TR: restricting eating to certain times, up to and including multiday fasting",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 2"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "Upshot: the quality of your diet may matter as much as the quantity. Taken together, then, what do these two monkey studies have to tell us about nutritional biochemistry? Avoiding diabetes and related metabolic dysfunction—especially by eliminating or reducing junk food—is very important to longevity. There appears to be a strong link between calories and cancer, the leading cause of death in the control monkeys in both studies. The CR monkeys had a 50 percent lower incidence of cancer. The quality of the food you eat could be as important as the quantity. If you’re eating the SAD, then you should eat much less of it. Conversely, if your diet is high quality to begin with, and you are metabolically healthy, then only a slight degree of caloric restriction—or simply not eating to excess—can still be beneficial.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 3"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "The real art to dietary restriction, Nutrition 3.0–style, is not picking which evil foods we’re eliminating. Rather, it’s finding the best mix of macronutrients for our patient—coming up with an eating pattern that helps them achieve their goals, in a way that they can sustain.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 4"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "The way we do this is by manipulating our four macronutrients: alcohol, carbohydrates, protein, and fat.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 5"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "Alcohol It’s easy to overlook, but alcohol should be considered as its own category of macronutrient because it is so widely consumed, it has such potent effects on our metabolism, and it is so calorically dense at 7 kcal/g (closer to the 9 kcal/g of fat than the 4 kcal/g of both protein and carbohydrate). Alcohol serves no nutritional or health purpose",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 6"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "Carbohydrates The balance of our nonalcohol diet consists of carbohydrates, protein, and fat, and it’s largely a job of finding the right mix for you as an individual.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 7"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "Carbohydrates are our primary energy source. In digestion, most carbohydrates are broken down to glucose, which is consumed by all cells to create energy in the form of ATP. Excess glucose, beyond what we need immediately, can be stored in the liver or muscles as glycogen for near-term use or socked away in adipose tissue (or other places) as fat. This decision is made with the help of the hormone insulin, which surges in response to the increase in blood glucose.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 8"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "Overall, I like to keep average glucose at or below 100 mg/dL, with a standard deviation of less than 15 mg/dL. These are aggressive goals: 100 mg/dL corresponds to an HbA1c of 5.1 percent, which is quite low.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 9"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "Stress prompts an elevation in cortisol, which in turn stimulates the liver to drip more glucose into circulation.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 10"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "Lessons from Continuous Glucose Monitoring In the years that I have used CGM, I have gleaned the following insights—some of which may seem obvious, but the power of confirmation cannot be ignored: Not all carbs are created equal. The more refined the carb (think dinner roll, potato chips), the faster and higher the glucose spike. Less processed carbohydrates and those with more fiber, on the other hand, blunt the glucose impact. I try to eat more than fifty grams of fiber per day. Rice and oatmeal are surprisingly glycemic (meaning they cause a sharp rise in glucose levels), despite not being particularly refined; more surprising is that brown rice is only slightly less glycemic than long-grain white rice. Fructose does not get measured by CGM, but because fructose is almost always consumed in combination with glucose, fructose-heavy foods will still likely cause blood-glucose spikes. Timing, duration, and intensity of exercise matter a lot. In general, aerobic exercise seems most efficacious at removing glucose from circulation, while high-intensity exercise and strength training tend to increase glucose transiently, because the liver is sending more glucose into the circulation to fuel the muscles. Don’t be alarmed by glucose spikes when you are exercising. A good versus bad night of sleep makes a world of difference in terms of glucose control. All things equal, it appears that sleeping just five to six hours (versus eight hours) accounts for about a 10 to 20 mg/dL (that’s a lot!) jump in peak glucose response, and about 5 to 10 mg/dL in overall levels. Stress, presumably, via cortisol and other stress hormones, has a surprising impact on blood glucose, even while one is fasting or restricting carbohydrates. It’s difficult to quantify, but the effect is most visible during sleep or periods long after meals. Nonstarchy veggies such as spinach or broccoli have virtually no impact on blood sugar. Have at them. Foods high in protein and fat (e.g., eggs, beef short ribs) have virtually no effect on blood sugar (assuming the short ribs are not coated in sweet sauce), but large amounts of lean protein (e.g., chicken breast) will elevate glucose slightly. Protein shakes, especially if low in fat, have a more pronounced effect (particularly if they contain sugar, obviously). Stacking the above insights—in both directions, positive or negative—is very powerful. So if you’re stressed out, sleeping poorly, and unable to make time to exercise, be as careful as possible with what you eat. Perhaps the most important insight of them all? Simply tracking my glucose has a positive impact on my eating behavior. I’ve come to appreciate the fact that CGM creates its own Hawthorne effect, a phenomenon where study subjects change their behavior because they are being observed. It makes me think twice when I see the bag of chocolate-covered raisins in the pantry, or anything else that might raise my blood glucose levels.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 11"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "Unlike carbs and fat, protein is not a primary source of energy. We do not rely on it in order to make ATP, nor do we store it the way we store fat (in fat cells) or glucose (as glycogen). If you consume more protein than you can synthesize into lean mass, you will simply excrete the excess in your urine as urea. Protein is all about structure. The twenty amino acids that make up proteins are the building blocks for our muscles, our enzymes, and many of the most important hormones in our body. They go into everything from growing and maintaining our hair, skin, and nails to helping form the antibodies in our immune system. On top of this, we must obtain nine of the twenty amino acids that we require from our diet, because we can’t synthesize them.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 12"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "How much protein do we actually need? It varies from person to person. In my patients I typically set 1.6 g/kg/day as the minimum, which is twice the RDA. The ideal amount can vary from person to person, but the data suggest that for active people with normal kidney function, one gram per pound of body weight per day (or 2.2 g/kg/day) is a good place to start—nearly triple the minimal recommendation. Tags: personal, health, favorite, tip",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 13"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "it should not be taken in one sitting but rather spread out over the day to avoid losing amino acids to oxidation (i.e., using them to produce energy when we want them to be available for muscle protein synthesis). The literature suggests that the ideal way to achieve this is by consuming four servings of protein per day, each at \\~0.25 g/lb of body weight. A six-ounce serving of chicken, fish, or meat will provide about 40 to 45 grams (at about 7 grams of actual protein per ounce of meat),",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 14"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h15",
+            "quote": {
+              "text": "Typically, I will consume a protein shake, a high-protein snack, and two protein meals.) Now, a word on plant protein. Do you need to eat meat, fish, and dairy to get sufficient protein? No. But if you choose to get all your protein from plants, you need to understand two things. First, the protein found in plants is there for the benefit of the plant, which means it is largely tied up in indigestible fiber, and therefore less bioavailable to the person eating it. Because much of the plant’s protein is tied to its roots, leaves, and other structures, only about 60 to 70 percent of what you consume is contributing to your needs,",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 15"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h16",
+            "quote": {
+              "text": "The distribution of amino acids is not the same as in animal protein. In particular, plant protein has less of the essential amino acids methionine, lysine, and tryptophan, potentially leading to reduced protein synthesis. Taken together, these two factors tell us that the overall quality of protein derived from plants is significantly lower than that from animal products. The same is true of protein supplements. Whey protein isolate (from dairy) is richer in available amino acids than soy protein isolate.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 16"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h17",
+            "quote": {
+              "text": "Layman suggests focusing on a handful of important amino acids, such as leucine, lycine, and methionine. Focus on the absolute amount of these amino acids found in each meal, and be sure to get about three to four grams per day of leucine and lycine and at least one gram per day of methionine for maintenance of lean mass. If you are trying to increase lean mass, you’ll need even more leucine, closer to two to three grams per serving, four times per day.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 17"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h18",
+            "quote": {
+              "text": "While carbohydrates are primarily a source of fuel and amino acids are primarily building blocks, fats are both. They are very efficient fuel for oxidation (think: slow-burning logs) and also the building blocks for many of our hormones (in the form of cholesterol) and cell membranes.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 18"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h19",
+            "quote": {
+              "text": "There are (broadly) three types of fats: saturated fatty acids (SFA), monounsaturated fatty acids (MUFA), and polyunsaturated fatty acids (PUFA). The differences between these have to do with differences in their chemical structure; a “saturated” fat simply has more hydrogen atoms attached to its carbon chain. Within PUFA, we make one more important distinction, which is to separate the omega-6 from the omega-3 variants (also a chemical distinction having to do with the position of the first double bond). We can further subdivide omega-3 PUFA into marine (EPA, DHA) and nonmarine sources (ALA). Salmon and other oil-rich seafood provide the former, nuts and flaxseed the latter. The key thing to remember—and somehow this is almost always overlooked—is that virtually no food belongs to just one group of fats. Olive oil and safflower oil might be as close as you can get to a pure monounsaturated fat, while palm and coconut oil might be as close as you can get to a pure saturated fat, but all foods that contain fats typically contain all three categories of fat: PUFA, MUFA, and SFA.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 19"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h20",
+            "quote": {
+              "text": "we try to boost MUFA closer to 50–55 percent, while cutting SFA down to 15–20 percent and adjusting total PUFA to fill the gap. We also boost EPA and DHA, those fatty acids that are likely important to brain and cardiovascular health, with marine fat sources and/or supplementation.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 20"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h21",
+            "quote": {
+              "text": "Putting all these changes into practice typically means eating more olive oil and avocados and nuts, cutting back on (but not necessarily eliminating) things like butter and lard, and reducing the omega-6-rich corn, soybean, and sunflower oils—while also looking for ways to increase high-omega-3 marine PUFAs from sources such as salmon and anchovies. Tags: nutrition, tip, health, personal, favorite",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 21"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h22",
+            "quote": {
+              "text": "In the final analysis, I tell my patients that on the basis of the least bad, least ambiguous data available, MUFAs are probably the fat that should make up most of our dietary fat mix, which means extra virgin olive oil and high-MUFA vegetable oils. After that, it’s kind of a toss-up, and the actual ratio of SFA and PUFA probably comes down to individual factors such as lipid response and measured inflammation. Finally, unless they are eating a lot of fatty fish, filling their coffers with marine omega-3 PUFA, they almost always need to take EPA and DHA supplements in capsule or oil form.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 22"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h23",
+            "quote": {
+              "text": "There is no denying that some good things happen when we are not eating. Insulin drops dramatically because there are no incoming calories to trigger an insulin response. The liver is emptied of fat in fairly short order. Over time, within three days or so, the body enters a state called “starvation ketosis,” where fat stores are mobilized to fulfill the need for energy—yet at the same time, as I often noticed when I was undergoing regular lengthy fasts, hunger virtually disappears. This paradoxical phenomenon is likely due to the ultrahigh levels of ketones that this state produces, which tamp down feelings of hunger. Fasting over long periods also turns down mTOR, the pro-growth and pro-aging pathway we discussed in chapter 5. This would also be desirable, one might think, at least for some tissues. At the same time, lack of nutrients accelerates autophagy, the cellular “recycling” process that helps our cells become more resilient, and it activates FOXO, the cellular repair genes that may help centenarians live so long. In short, fasting triggers many of the physiological and cellular mechanisms that we want to see. So why don’t I recommend it to all my patients?",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 23"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h24",
+            "quote": {
+              "text": "The differences between types of fats all come down to organic chemistry. Fatty acids are essentially chains of carbon atoms of various lengths. That’s why we refer to some fats as medium-chain fatty acids versus long-chain fatty acids, for example. A saturated fat gets its name from the fact that it is fully “saturated” with hydrogen atoms attached to that carbon chain. A “monounsaturated” fat refers to the fact that the chain is not fully saturated with hydrogens, and in this case, the reason is that there is one (i.e., mono) double bond in the chain of carbons rather than a single bond. With polyunsaturated fats, there is more than one double bond (confused yet?). Double bonds cause bends in the carbon chain and make the fatty acid more prone to oxidation. Saturated fats are more stable and do not easily react with other molecules. Since saturated fats are linear and can be densely packed together, they can be more solid at room temperature. Because unsaturated fats have kinks in their structure, they are more likely to be liquid at room temperature.",
+              "src": "highlights",
+              "at": "Chapter 15, highlight 24"
+            },
+            "beside": "m6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Attia says a glucose monitor is available only by prescription.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 15, part 1"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "Since March 2024 the FDA has cleared monitors sold over the counter, for adults who don't use insulin, including people without diabetes.",
+                "cite": [
+                  {
+                    "src": "fda-2024",
+                    "at": "clearance"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "The FDA says not to make medical decisions from its readings without talking to a doctor.",
+                "cite": [
+                  {
+                    "src": "fda-2024",
+                    "at": "use and limits"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m3"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "Attia calls the official 0.8 g/kg of protein a joke and sets 1.6 g/kg as his minimum.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 15, part 1"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "The 2025-2030 US Dietary Guidelines now suggest 1.2 to 1.6 g/kg a day, 50 to 100 percent more than before.",
+                "cite": [
+                  {
+                    "src": "hu-2026",
+                    "at": "protein"
+                  }
+                ]
+              },
+              {
+                "id": "fn2b",
+                "kind": "context",
+                "text": "Harvard nutrition experts call this protein hype: many Americans already eat enough, and the source of the protein matters.",
+                "cite": [
+                  {
+                    "src": "hu-2026",
+                    "at": "protein"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m4"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch15c1",
+      "form": "choice",
+      "prompt": "Which is NOT one of the three levers every diet uses?",
+      "options": [
+        "Eating less overall",
+        "Eating more often",
+        "Cutting certain foods"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch15c2",
+      "form": "choice",
+      "prompt": "What's Attia's alcohol limit?",
+      "options": [
+        "One a day is healthy",
+        "Fewer than seven drinks a week, no more than two a day",
+        "No limit for wine"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch15c3",
+      "form": "choice",
+      "prompt": "What does Attia target for average glucose?",
+      "options": [
+        "At or below 100 mg/dL",
+        "Around 150 mg/dL",
+        "Below 50 mg/dL"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch15c4",
+      "form": "choice",
+      "prompt": "Why does he avoid long fasts for most people?",
+      "options": [
+        "They raise glucose",
+        "They're too easy",
+        "They cost muscle"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s6b"
+        },
+        {
+          "see": "s6c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch15rc1",
+      "form": "recall",
+      "prompt": "How much protein does Attia recommend, and how would you spread it?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch15rc2",
+      "form": "recall",
+      "prompt": "What lessons did the two monkey studies teach?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s1c"
+        },
+        {
+          "see": "s1d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch15t1",
+      "form": "choice",
+      "prompt": "You eat in an eight-hour window but rarely hit your protein. What would Attia say?",
+      "options": [
+        "Perfect, keep going",
+        "The window may cost muscle; protein comes first",
+        "Shorten it to four hours"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch15t2",
+      "form": "choice",
+      "prompt": "Your glucose spikes after oatmeal. What could blunt it, per the chapter?",
+      "options": [
+        "Eat it later at night",
+        "Add juice",
+        "Eat it after exercise or with protein and fibre"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch15t3",
+      "form": "choice",
+      "prompt": "Do you still need a prescription for a glucose monitor in the US?",
+      "options": [
+        "No: over-the-counter ones were cleared in 2024",
+        "Yes, always",
+        "Only children can use them"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "fn1"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    },
+    {
+      "id": "ch15t4",
+      "form": "choice",
+      "prompt": "What do the new US guidelines say about protein?",
+      "options": [
+        "They kept 0.8 g/kg",
+        "They advise cutting protein",
+        "They suggest 1.2 to 1.6 g/kg, closer to Attia's view"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "fn2"
+        },
+        {
+          "see": "fn2b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f2"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia put protein ahead of every other nutrition choice?",
+    "checklist": [
+      "Muscle depends on it, and is lost on too little",
+      "The official allowance is too low, especially with age"
+    ],
+    "keyPoints": [
+      "s4a",
+      "s4d"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch15c1",
+      "ch15c2",
+      "ch15c3",
+      "ch15c4",
+      "ch15t1",
+      "ch15t2",
+      "ch15t3",
+      "ch15t4"
+    ],
+    "extra": []
+  }
+}
