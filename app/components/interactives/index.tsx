@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import { GrowthDecay, InterestGrowth } from "./growth.tsx";
 import { LineGraph, VerticalLineTest } from "./algebra.tsx";
+import { BarAxis, BellCurve, FairTrial, IntervalPlot, SampleIntervals, SpreadDots } from "./stats.tsx";
 import { CircleSlices, CrossingLines, ParallelogramArea, PythagorasSquares, SimilarShadows, TriangleSum } from "./geometry.tsx";
 
 /**
@@ -57,4 +58,10 @@ export const INTERACTIVE_DRAWINGS: Record<string, Drawing> = {
   "growth-decay": GrowthDecay,
   "line-graph": LineGraph,
   "vertical-line-test": VerticalLineTest,
+  "spread-dots": SpreadDots,
+  "bar-axis": BarAxis,
+  "sample-intervals": SampleIntervals,
+  "fair-trial": FairTrial,
+  "bell-curve": BellCurve,
+  "interval-plot": IntervalPlot,
 };

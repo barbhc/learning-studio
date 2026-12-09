@@ -27,4 +27,16 @@ export const INTERACTIVES: Record<string, { controls: Record<string, string[]> }
   "line-graph": { controls: { slope: ["sm1", "s05", "s1", "s2"], intercept: ["cm2", "c0", "c2"] } },
   // algebra: a vertical line at x = 2 against three graphs
   "vertical-line-test": { controls: { shape: ["line", "parabola", "sideways"] } },
+  // statistics: ten values, and the range, middle half or standard deviation shaded
+  "spread-dots": { controls: { data: ["tight", "wide", "outlier"], measure: ["range", "iqr", "sd"] } },
+  // statistics: thirteen hospitals' survival as bars, axis from 0% or from 95%
+  "bar-axis": { controls: { axis: ["zero", "cut"], order: ["size", "ranked"] } },
+  // statistics: sample means with 95% intervals for four sample sizes
+  "sample-intervals": { controls: { size: ["n10", "n50", "n200", "n796"] } },
+  // statistics: treated and control rows, allocated by hand or at random
+  "fair-trial": { controls: { allocate: ["chosen", "random"], look: ["hidden", "shown"] } },
+  // statistics: a bell curve with ±1, 2 or 3 standard deviations shaded
+  "bell-curve": { controls: { band: ["sd1", "sd2", "sd3"], mark: ["none", "baby"] } },
+  // statistics: a trial result as an estimate with its 95% confidence interval
+  "interval-plot": { controls: { outcome: ["heart", "stroke", "death"] } },
 };

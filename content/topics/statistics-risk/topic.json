@@ -16,7 +16,23 @@
       "decidedOn": "2026-12-08"
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "id": "spiegelhalter",
+      "title": "The Art of Statistics: How to Learn from Data",
+      "usedFor": "Every lesson: averages, spread, charts, risk, probability, samples, causation, the bell curve, intervals",
+      "publisher": "Basic Books",
+      "author": "David Spiegelhalter",
+      "published": "2019 (first US edition)",
+      "url": "https://www.hachettebookgroup.com/titles/david-spiegelhalter/the-art-of-statistics/9781541618527/",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "limits": "Barb's own ebook copy; the page linked is the publisher's page. UK examples, for a general reader.",
+      "notesFile": "notes/spiegelhalter.md",
+      "notesHash": "fdc26366dd691fc5"
+    }
+  ],
   "path": [
     {
       "lessonId": "averages",
@@ -25,7 +41,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "spread",
@@ -34,7 +50,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see what spread means, so you move the data and watch the measures change.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "honest-charts",
@@ -43,7 +59,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see how the same numbers can look different, on one chart you change.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "expected-frequencies",
@@ -52,7 +68,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "relative-absolute-risk",
@@ -61,7 +77,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, solve fresh ones, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "samples-and-surveys",
@@ -70,7 +86,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see why a sample's answer wobbles, and by how much, on one picture of many samples.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "correlation-causation",
@@ -79,16 +95,16 @@
       "type": "mechanism",
       "typeReason": "The aim is to see why randomizing makes a fair comparison, kept as one diagram of a trial.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "normal-curve",
       "title": "The Bell Curve and Percentiles",
       "minutes": 20,
       "type": "mechanism",
-      "typeReason": "The aim is to see where the familiar 68-95-99.7 pattern comes from, on one curve.",
+      "typeReason": "The aim is to see why most values sit within two standard deviations of the mean, on one curve.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "reading-a-study",
@@ -97,7 +113,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see what these numbers claim and what they do not, kept beside one real study.",
       "onPath": false,
-      "stage": "outlined"
+      "stage": "ready"
     }
   ]
 }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { checkContent, type TopicContent } from "../../core/check.ts";
 import { addDays } from "../../core/dates.ts";
-import { DRILLS, placesOf, problemOf, readNumber, work } from "../../core/drills.ts";
+import { DRILLS, listOf, placesOf, problemOf, readNumber, work } from "../../core/drills.ts";
 import { fingerprint, fnv1a } from "../../core/fingerprint.ts";
 import type { LessonPayload, ReviewAnswerPayload, ReviewSessionPayload } from "../../core/view.ts";
 import { createApp } from "../../server/app.ts";
@@ -101,6 +101,14 @@ function expectedAnswer(name: string, a: number, b: number): number {
   if (name === "system-add") return (a - b) / 2;
   if (name === "factor-quadratic") return a % 100;
   if (name === "square-root-solve") return Math.sqrt(a);
+  if (name === "mean-of") { const xs = listOf(a, b); return xs.reduce((s, x) => s + x, 0) / b; }
+  if (name === "median-of") { const xs = listOf(a, b).sort((x, y) => x - y); return b % 2 ? xs[(b - 1) / 2]! : (xs[b / 2 - 1]! + xs[b / 2]!) / 2; }
+  if (name === "one-in-x") return b / a;
+  if (name === "expected-pct") return (a * b) / 100;
+  if (name === "test-positives") return (a * Math.floor(b / 100)) / 100 + ((1000 - a) * (b % 100)) / 100;
+  if (name === "risk-new") return a + (a * b) / 100;
+  if (name === "risk-relative") return (Math.abs(b - a) * 100) / a;
+  if (name === "number-needed") return 1000 / (a - b);
   throw new Error(`no expected answer for ${name}`);
 }
 

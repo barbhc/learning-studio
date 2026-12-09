@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "id": "reading-a-study",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Reading a Study: Confidence Intervals and p-values",
+  "summary": "A study's result comes with a confidence interval and a P-value. Learn what each claims, what each doesn't, and the questions to ask before you believe a headline.",
+  "minutes": 25,
+  "goals": [
+    "Read a confidence interval, and whether it clears \"no effect\"",
+    "Say what a P-value is, and the two things it is not",
+    "Ask the ten questions before trusting a statistical claim"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-higgs",
+      "prompt": "The Higgs boson result had a P-value of about 1 in 3.5 million. What does that mean?",
+      "options": [
+        "Data this extreme would be that rare if there were no Higgs",
+        "The chance there's no Higgs is 1 in 3.5 million",
+        "The result is 3.5 million times more likely to be right"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-higgs-r",
+          "kind": "context",
+          "text": "The BBC got it right: about a one-in-3.5 million chance the signal would appear if there were no Higgs particle. Forbes's version, the chance it's not the Higgs, is the prosecutor's fallacy.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch10-higgs-press"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The numbers in a results table",
+        "parts": [
+          {
+            "id": "null",
+            "name": "Null hypothesis",
+            "claim": {
+              "id": "sys-null",
+              "kind": "context",
+              "text": "The null hypothesis is the default assumption, often \"no effect\", kept until there's enough evidence against it. It is never proved, only possibly disproved.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch10-null"
+                }
+              ]
+            }
+          },
+          {
+            "id": "ci",
+            "name": "Confidence interval",
+            "claim": {
+              "id": "sys-ci",
+              "kind": "context",
+              "text": "A 95% confidence interval comes from a method that, used again and again, would contain the true value 95% of the time.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch9-confidence"
+                }
+              ]
+            }
+          },
+          {
+            "id": "p",
+            "name": "P-value",
+            "claim": {
+              "id": "sys-p",
+              "kind": "context",
+              "text": "A P-value is the probability of getting a result at least as extreme as we did, if the null hypothesis (and all the other assumptions) were really true.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch10-pvalue"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sig",
+            "name": "Significance",
+            "claim": {
+              "id": "sys-sig",
+              "kind": "context",
+              "text": "If the P-value is below a threshold, often 0.05, the result is called statistically significant.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch10-significance"
+                }
+              ]
+            }
+          },
+          {
+            "id": "link",
+            "name": "The link",
+            "claim": {
+              "id": "sys-link",
+              "kind": "context",
+              "text": "A two-sided P-value is less than 0.05 exactly when the 95% confidence interval leaves out the null value, generally 0.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch10-ci-link"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "not",
+      "block": "Claims",
+      "props": {
+        "heading": "What a P-value is not",
+        "claims": [
+          {
+            "id": "not-truth",
+            "kind": "context",
+            "text": "P-values do not measure the probability that the hypothesis is true, or that the data were produced by chance alone.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-asa"
+              }
+            ]
+          },
+          {
+            "id": "not-size",
+            "kind": "context",
+            "text": "A P-value, or statistical significance, does not measure the size of an effect or its importance.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-asa"
+              }
+            ]
+          },
+          {
+            "id": "weak",
+            "kind": "context",
+            "text": "A P-value near 0.05 offers only weak evidence against the null hypothesis.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-asa"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "interval-plot",
+        "heading": "See it work: the Heart Protection Study's results",
+        "controls": [
+          {
+            "id": "outcome",
+            "label": "Outcome",
+            "states": [
+              {
+                "id": "heart",
+                "label": "Heart attacks",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-heart",
+                    "kind": "context",
+                    "text": "Statins cut heart attacks by an estimated 27%, with a 95% interval from 21% to 33%, far from 0.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "stroke",
+                "label": "Strokes",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-stroke",
+                    "kind": "context",
+                    "text": "Strokes fell by 25%, with an interval from 15% to 34%.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "death",
+                "label": "Death from any cause",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-death",
+                    "kind": "context",
+                    "text": "Deaths fell by 13%, with an interval from 6% to 19% and P = 0.0003.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "notes-tables"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "wm-clear",
+                    "kind": "reasoning",
+                    "text": "All three intervals sit clear of the dashed line at 0%, so each is significant at P < 0.05.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-link",
+                      "wm-death"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-zero",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if a study's interval does include 0?",
+        "options": [
+          "It's not significant, but that doesn't mean there's no effect",
+          "It proves there's no effect",
+          "The study was faked"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "zero",
+            "kind": "context",
+            "text": "Reading \"not significantly different from 0\" as \"the effect is 0\" is very misleading, especially in small studies with wide intervals.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-not-significant"
+              }
+            ]
+          },
+          {
+            "id": "alcohol",
+            "kind": "context",
+            "text": "A study's wide intervals for moderate drinking were fully compatible with a 10% to 20% lower death rate, yet The Times reported \"Alcohol Has No Health Benefits After All\".",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-not-significant"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "traps",
+      "block": "Claims",
+      "props": {
+        "heading": "How studies mislead",
+        "claims": [
+          {
+            "id": "multiple",
+            "kind": "context",
+            "text": "Run enough tests and something turns up: an fMRI scan of a dead salmon shown photos of human emotions found 16 of 8,064 brain sites \"significant\".",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-multiple"
+              }
+            ]
+          },
+          {
+            "id": "false",
+            "kind": "context",
+            "text": "If only 10% of tested ideas are true, then even with good studies about 36% of \"discoveries\" are false.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-false-discoveries"
+              }
+            ]
+          },
+          {
+            "id": "replicate",
+            "kind": "context",
+            "text": "When 100 psychology studies were repeated, 97% of the originals had been significant but only 36% of the repeats; effects were on average about half the size.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch12-reproducibility"
+              }
+            ]
+          },
+          {
+            "id": "practical",
+            "kind": "context",
+            "text": "Big data can give results that are statistically significant but not of practical significance, like 6 brain tumours per 3,000 men instead of 5.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch10-brain-tumour"
+              }
+            ]
+          },
+          {
+            "id": "hacking",
+            "kind": "context",
+            "text": "Choosing what to analyse after seeing the data, P-hacking, can make almost anything significant; confirmatory studies should follow a protocol set in advance.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch12-qrp"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ten",
+      "block": "Claims",
+      "props": {
+        "heading": "Ten questions before you believe it",
+        "claims": [
+          {
+            "id": "q-numbers",
+            "kind": "context",
+            "text": "How trustworthy are the numbers? How rigorous was the study, how uncertain are the findings, and is the summary right, such as absolute rather than only relative risks?",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch13-ten-questions"
+              }
+            ]
+          },
+          {
+            "id": "q-source",
+            "kind": "context",
+            "text": "How trustworthy is the source? Why does it want me to hear this, is it being spun, and \"What am I not being told?\", perhaps the most important question.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch13-ten-questions"
+              }
+            ]
+          },
+          {
+            "id": "q-interp",
+            "kind": "context",
+            "text": "How trustworthy is the interpretation? Does it fit what else is known, is the explanation correlation or causation, does it apply to me, and is the effect big enough to matter?",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch13-ten-questions"
+              }
+            ]
+          },
+          {
+            "id": "plausible",
+            "kind": "context",
+            "text": "When faced with a claim based on statistical evidence, first feel whether it seems plausible.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch13-summary"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "rs-rb-p",
+      "form": "choice",
+      "prompt": "What is a P-value?",
+      "options": [
+        "The chance of a result this extreme if the null hypothesis were true",
+        "The chance the null hypothesis is true",
+        "The size of the effect"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-p"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "p"
+      }
+    },
+    {
+      "id": "rs-rb-link",
+      "form": "choice",
+      "prompt": "A 95% interval runs from 6% to 19%. Is the effect significant at P < 0.05?",
+      "options": [
+        "Yes: the interval leaves out 0",
+        "No: it's too wide",
+        "You can't tell"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-link"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "link"
+      }
+    },
+    {
+      "id": "rs-rb-null",
+      "form": "choice",
+      "prompt": "What happens to the null hypothesis when the evidence is weak?",
+      "options": [
+        "It's kept as a working assumption, not proved",
+        "It's proved true",
+        "It's thrown out"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-null"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "null"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "rs-q-clear",
+      "form": "choice",
+      "prompt": "All three Heart Protection Study intervals sit clear of 0%. What follows?",
+      "options": [
+        "Each result is significant at P < 0.05",
+        "The effects are all the same size",
+        "Statins work for everyone"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-clear"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "rs-q-zero",
+      "form": "what-if",
+      "prompt": "What if the interval includes 0?",
+      "options": [
+        "Not significant, but not proof of no effect",
+        "Proof of no effect",
+        "The study was faked"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "zero"
+        }
+      ],
+      "spot": {
+        "block": "wi-zero"
+      }
+    },
+    {
+      "id": "rs-q-salmon",
+      "form": "choice",
+      "prompt": "A dead salmon showed \"significant\" brain activity. What went wrong?",
+      "options": [
+        "Thousands of tests: some come up by chance",
+        "The salmon was alive",
+        "The scanner was broken"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "multiple"
+        }
+      ],
+      "spot": {
+        "block": "traps"
+      }
+    },
+    {
+      "id": "rs-q-most",
+      "form": "choice",
+      "prompt": "Which question did Spiegelhalter call perhaps the most important?",
+      "options": [
+        "What am I not being told?",
+        "Who wrote this?",
+        "Is the sample big?"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "q-source"
+        }
+      ],
+      "spot": {
+        "block": "ten"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what \"statistically significant\" does and doesn't tell them about a new study.",
+    "checklist": [
+      "Did I say it means data this extreme would be unlikely if there were no effect?",
+      "Did I say it isn't the chance the finding is true?",
+      "Did I say it doesn't say how big or important the effect is?"
+    ],
+    "keyPoints": [
+      "sys-p",
+      "not-truth",
+      "not-size"
+    ]
+  },
+  "review": {
+    "use": [
+      "rs-rb-p",
+      "rs-rb-link",
+      "rs-rb-null",
+      "rs-q-clear",
+      "rs-q-zero",
+      "rs-q-salmon"
+    ],
+    "extra": [
+      {
+        "id": "rs-x-explain",
+        "form": "explain",
+        "prompt": "From memory: name three of the ten questions to ask about a statistical claim.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "q-numbers"
+          },
+          {
+            "see": "q-source"
+          },
+          {
+            "see": "q-interp"
+          }
+        ],
+        "spot": {
+          "block": "ten"
+        }
+      }
+    ]
+  }
+}

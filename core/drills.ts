@@ -1023,6 +1023,129 @@ function squareRootSolve(a: number, _b: number): Worked {
   };
 }
 
+/* ---------------------------------------------------- statistics and risk */
+
+/** A short list packed two digits a number, first number leftmost: [4, 5, 60] is 40560. */
+export const listOf = (a: number, n: number): number[] => {
+  const xs: number[] = [];
+  for (let i = 0; i < n; i++) {
+    xs.unshift(a % 100);
+    a = Math.floor(a / 100);
+  }
+  return xs;
+};
+const packList = (xs: number[]) => xs.reduce((s, x) => s * 100 + x, 0);
+const sumOf = (xs: number[]) => xs.reduce((s, x) => s + x, 0);
+
+/** The mean of b numbers packed in a: add them all, then share the total equally. */
+function meanOf(a: number, b: number): Worked {
+  const xs = listOf(a, b);
+  const sum = sumOf(xs);
+  const ans = sum / b;
+  return {
+    head: `What is the mean of ${xs.join(", ")}?`,
+    steps: [{ q: `${xs.join(" + ")} =`, ans: sum }, { q: `${sum} ÷ ${b} =`, ans }],
+    tape: [{ line: `total ${sum}`, note: "add them all" }, { line: `${sum} ÷ ${b}`, note: "share it equally" }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** The median of b numbers packed in a: put them in order and take the middle one, or the middle two halved. */
+function medianOf(a: number, b: number): Worked {
+  const s = [...listOf(a, b)].sort((x, y) => x - y);
+  if (b % 2 === 1) {
+    const m = s[(b - 1) / 2]!;
+    return {
+      head: `What is the median of ${listOf(a, b).join(", ")}?`,
+      steps: [{ q: `In order: ${s.join(", ")}. The middle number is`, ans: m }],
+      tape: [{ line: s.join(", "), note: "put them in order" }, { line: `number ${(b + 1) / 2} of ${b}`, note: "the middle one" }, { line: `${m}`, final: true }],
+      answer: m,
+    };
+  }
+  const lo = s[b / 2 - 1]!, hi = s[b / 2]!;
+  const m = (lo + hi) / 2;
+  return {
+    head: `What is the median of ${listOf(a, b).join(", ")}?`,
+    steps: [{ q: `In order: ${s.join(", ")}. The two middle numbers add to`, ans: lo + hi }, { q: `${lo + hi} ÷ 2 =`, ans: m }],
+    tape: [{ line: s.join(", "), note: "put them in order" }, { line: `(${lo} + ${hi}) ÷ 2`, note: "two middle numbers" }, { line: `${m}`, final: true }],
+    answer: m,
+  };
+}
+
+/** A 1 in a chance, among b people: how many would you expect? */
+function oneInX(a: number, b: number): Worked {
+  const ans = b / a;
+  return {
+    head: `A 1 in ${a} chance. Out of ${b.toLocaleString("en-US")} people, how many would you expect?`,
+    steps: [{ q: `${b} ÷ ${a} =`, ans }],
+    tape: [{ line: `${b} ÷ ${a}`, note: "people ÷ the X in 1 in X" }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** An a% chance, among b people: how many would you expect? */
+function expectedPct(a: number, b: number): Worked {
+  const ans = (a * b) / 100;
+  return {
+    head: `A ${a}% chance. Out of ${b.toLocaleString("en-US")} people, how many would you expect?`,
+    steps: [{ q: `${b} ÷ 100 =`, ans: b / 100 }, { q: `${b / 100} × ${a} =`, ans }],
+    tape: [{ line: `${b / 100} in each 100`, note: "per 100 people" }, { line: `${b / 100} × ${a}` }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/**
+ * 1,000 people tested, a of them ill; b = sensitivity × 100 + false-positive rate (both in %).
+ * How many test positive in all? The tree: ill and caught, plus well but flagged.
+ */
+function testPositives(a: number, b: number): Worked {
+  const sens = Math.floor(b / 100), fpr = b % 100;
+  const tp = (a * sens) / 100, well = 1000 - a, fp = (well * fpr) / 100;
+  const ans = tp + fp;
+  return {
+    head: `Of 1,000 people tested, ${a} have the disease. The test catches ${sens}% of them, and wrongly flags ${fpr}% of the people without it. How many test positive in all?`,
+    steps: [{ q: `${sens}% of ${a} =`, ans: tp }, { q: `1,000 − ${a} =`, ans: well }, { q: `${fpr}% of ${well} =`, ans: fp }, { q: `${tp} + ${fp} =`, ans }],
+    tape: [{ line: `ill ${a}: ${tp} positive`, note: "true positives" }, { line: `well ${well}: ${fp} positive`, note: "false alarms" }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** A risk of a in 1,000 goes up by b% (relative). What is the new risk, in 1,000? */
+function riskNew(a: number, b: number): Worked {
+  const extra = (a * b) / 100;
+  const ans = a + extra;
+  return {
+    head: `A risk of ${a} in 1,000 goes up by ${b}%. What is the new risk, out of 1,000?`,
+    steps: [{ q: `${b}% of ${a} =`, ans: extra }, { q: `${a} + ${extra} =`, ans }],
+    tape: [{ line: `${extra} extra in 1,000`, note: "the absolute increase" }, { line: `${a} + ${extra}` }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** A risk goes from a to b in 1,000. What is the relative change, in %? */
+function riskRelative(a: number, b: number): Worked {
+  const d = Math.abs(b - a);
+  const ans = (d * 100) / a;
+  return {
+    head: `A risk goes from ${a} to ${b} in 1,000. What is the relative ${b > a ? "increase" : "reduction"}, in %?`,
+    steps: [{ q: b > a ? `${b} − ${a} =` : `${a} − ${b} =`, ans: d }, { q: `${d} × 100 =`, ans: d * 100 }, { q: `${d * 100} ÷ ${a} =`, ans }],
+    tape: [{ line: `${d} in 1,000`, note: "the absolute change" }, { line: `${d} ÷ ${a} × 100`, note: "over the old risk" }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
+/** Risk a in 1,000 without the treatment, b in 1,000 with it: how many people must take it for one to benefit? */
+function numberNeeded(a: number, b: number): Worked {
+  const d = a - b;
+  const ans = 1000 / d;
+  return {
+    head: `Without the treatment ${a} in 1,000 have the event; with it, ${b} in 1,000. How many people need treating for one to avoid it?`,
+    steps: [{ q: `${a} − ${b} =`, ans: d }, { q: `1,000 ÷ ${d} =`, ans }],
+    tape: [{ line: `${d} fewer in 1,000`, note: "the absolute reduction" }, { line: `1,000 ÷ ${d}` }, { line: `${ans}`, final: true }],
+    answer: ans,
+  };
+}
+
 export const DRILLS: Record<string, Drill> = {
   // lesson 1, adding left to right
   "add-two": { make: (r) => [ri(r, 21, 89), ri(r, 12, 89)], work: addPlaces },
@@ -1109,6 +1232,15 @@ export const DRILLS: Record<string, Drill> = {
   "system-add": { make: (r) => { const x = ri(r, 4, 15), y = ri(r, 1, x - 1); return [x + y, x - y]; }, work: systemAdd },
   "factor-quadratic": { make: (r) => { const m = ri(r, 1, 8); return [m * 100 + ri(r, m + 1, 12), 0]; }, work: factorQuadratic },
   "square-root-solve": { make: (r) => { const k = ri(r, 2, 15); return [k * k, 0]; }, work: squareRootSolve },
+  // statistics and risk
+  "mean-of": { make: (r) => until(r, (r) => { const n = ri(r, 4, 5); return [packList(Array.from({ length: n }, () => ri(r, 1, 40))), n]; }, (a, b) => sumOf(listOf(a, b)) % b === 0), work: meanOf },
+  "median-of": { make: (r) => until(r, (r) => { const n = ri(r, 5, 6); return [packList(Array.from({ length: n }, () => ri(r, 1, 60))), n]; }, (a, b) => { const s = [...listOf(a, b)].sort((x, y) => x - y); return b % 2 === 1 || (s[b / 2 - 1]! + s[b / 2]!) % 2 === 0; }), work: medianOf },
+  "one-in-x": { make: (r) => { const x = [4, 5, 8, 10, 20, 25, 40, 50, 100, 200][ri(r, 0, 9)]!; return [x, x * ri(r, 1, 20) * [1, 5, 10][ri(r, 0, 2)]!]; }, work: oneInX },
+  "expected-pct": { make: (r) => [ri(r, 1, 40), ri(r, 1, 20) * 100], work: expectedPct },
+  "test-positives": { make: (r) => until(r, (r) => [ri(r, 1, 10) * 10, [80, 90, 95][ri(r, 0, 2)]! * 100 + [5, 10, 20][ri(r, 0, 2)]!], (a, b) => (a * Math.floor(b / 100)) % 100 === 0 && ((1000 - a) * (b % 100)) % 100 === 0), work: testPositives },
+  "risk-new": { make: (r) => until(r, (r) => [ri(r, 1, 20) * 10, ri(r, 1, 20) * 5], (a, b) => (a * b) % 100 === 0), work: riskNew },
+  "risk-relative": { make: (r) => until(r, (r) => { const a = ri(r, 1, 20) * 10; return [a, a + (r() < 0.5 ? -1 : 1) * ri(r, 1, 18) * 5 * a / 100]; }, (a, b) => Number.isInteger(b) && b > 0 && b !== a), work: riskRelative },
+  "number-needed": { make: (r) => { const d = [5, 10, 20, 25, 40, 50, 100][ri(r, 0, 6)]!; const b = ri(r, 1, 30) * 5; return [b + d, b]; }, work: numberNeeded },
   // Mahjong lesson 1, know the tiles
   "tile-group": { make: (r) => [ri(r, 0, TILE_COUNT - 1), 0], work: tileGroup },
   "tile-name": { make: (r) => [ri(r, 0, TILE_COUNT - 1), ri(r, 0, SEED_MAX)], work: tileNameOf },
