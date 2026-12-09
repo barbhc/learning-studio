@@ -8,7 +8,14 @@
     "askedOn": "2026-12-04"
   },
   "planRev": 1,
-  "decisions": [],
+  "decisions": [
+    {
+      "id": "open-all",
+      "question": "Write all 11 on-path lessons tonight, or keep two ahead of you?",
+      "choice": "Write all 11 tonight",
+      "decidedOn": "2026-12-09"
+    }
+  ],
   "sources": [
     {
       "id": "aslan-zealot",
@@ -49,7 +56,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "judea-under-rome",
@@ -58,7 +65,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "age-of-messiahs",
@@ -67,7 +74,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "nazareth-and-birth",
@@ -76,7 +83,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "john-the-baptist",
@@ -85,7 +92,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "healer-exorcist",
@@ -94,7 +101,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "kingdom-of-god",
@@ -103,7 +110,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "who-was-he",
@@ -112,7 +119,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "temple-and-cross",
@@ -121,7 +128,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "after-easter",
@@ -130,7 +137,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "war-and-gospels",
@@ -139,7 +146,7 @@
       "type": "story",
       "typeReason": "It is history told in order, so your place on the path, map and timeline stay in view.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "four-gospels",
@@ -195,5 +202,6 @@
       "onPath": false,
       "stage": "outlined"
     }
-  ]
+  ],
+  "openAll": true
 }

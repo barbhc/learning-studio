@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": 1,
+  "id": "after-easter",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "After Easter: James, Peter and Paul",
+  "summary": "See what historians can say about the resurrection belief, who led in Jerusalem, and how Paul took the message to gentiles.",
+  "minutes": 30,
+  "goals": [
+    "Say what the oldest resurrection report is and how historians treat it",
+    "Name the leaders after Jesus and what each stood for",
+    "Explain the faith and works debate from both sides"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-oldest",
+      "prompt": "What is the oldest written account that Jesus was raised and seen by his followers?",
+      "options": [
+        "Mark's empty tomb story",
+        "A formula Paul passes on in 1 Corinthians",
+        "John's story of Thomas",
+        "Josephus"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-oldest-r",
+          "kind": "context",
+          "text": "Paul, writing to Corinth around 50, hands on an older formula listing who saw the risen Jesus (1 Corinthians 15:3-8). Aslan dates it possibly to the early 40s. Q and Mark have no appearance at all.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch13-earliest-creed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-leader",
+      "prompt": "Who led the first community of Jesus's followers in Jerusalem?",
+      "options": [
+        "Peter",
+        "Paul",
+        "James, Jesus's brother",
+        "Mary Magdalene"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-leader-r",
+          "kind": "context",
+          "text": "Aslan: scholars almost all agree James, Jesus's brother, headed the first community. Matthew 16:18 makes Peter the rock, but most scholars reject it as unhistorical, Aslan says; that is contested.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch15-james-leader"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "ch15-peter-rock"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "raised",
+      "block": "Claims",
+      "props": {
+        "heading": "\"If Christ has not been risen\"",
+        "claims": [
+          {
+            "id": "ra-creed",
+            "kind": "context",
+            "text": "Paul's formula: Christ died for our sins, was buried, rose on the third day, and was seen by Cephas, the Twelve, \"over five hundred brothers at once\", James, all the apostles, and last by Paul.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch13-earliest-creed"
+              }
+            ]
+          },
+          {
+            "id": "ra-history",
+            "kind": "debated",
+            "text": "Aslan: the resurrection is \"not a historical event\" but a matter of faith; it \"falls beyond the scope\" of the historical Jesus.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch13-resurrection-history"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "ra-martin",
+            "kind": "context",
+            "text": "Martin: historically \"all we can say is that they believed they saw him raised from the dead\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l23-apocalyptic-worldview"
+              }
+            ]
+          },
+          {
+            "id": "ra-new",
+            "kind": "context",
+            "text": "The first followers were a small group of Jews, shocked by the crucifixion, who believed Jesus was the Messiah; Martin says they \"basically had to invent a new concept\" of the Messiah.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l10-not-history"
+              }
+            ]
+          },
+          {
+            "id": "ra-curse",
+            "kind": "context",
+            "text": "Deuteronomy says anyone hung on a tree is under God's curse, and Paul calls the cross \"a stumbling block to the Jews\". The resurrection turned the cross from failure to victory, Aslan argues.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch13-curse"
+              }
+            ]
+          },
+          {
+            "id": "ra-about",
+            "kind": "context",
+            "text": "Martin: very soon after his death, already in Paul, \"the gospel of Jesus ... became the gospel about Jesus\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l26-teaching-to-gospel"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "when",
+      "block": "Timeline",
+      "props": {
+        "heading": "After Easter, by Aslan's dates",
+        "from": 33,
+        "to": 70,
+        "rows": [
+          {
+            "from": 33,
+            "to": 35,
+            "claim": {
+              "id": "tl-stephen",
+              "kind": "context",
+              "text": "Stephen, a Greek-speaking Jew, is stoned for blasphemy, the first follower killed",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "prologue-3-stephen"
+                }
+              ]
+            }
+          },
+          {
+            "from": 37,
+            "to": 37,
+            "claim": {
+              "id": "tl-call",
+              "kind": "context",
+              "text": "Paul's conversion, by Aslan's date; Hengel puts it about 33",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-saul"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "n-ch14"
+                }
+              ]
+            }
+          },
+          {
+            "from": 40,
+            "to": 40,
+            "claim": {
+              "id": "tl-visit",
+              "kind": "context",
+              "text": "Paul's first Jerusalem visit, to Peter and James",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-council"
+                }
+              ]
+            }
+          },
+          {
+            "from": 48,
+            "to": 56,
+            "claim": {
+              "id": "tl-letters",
+              "kind": "context",
+              "text": "Paul's letters, from 1 Thessalonians (48 to 50) to Romans (about 56)",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-council"
+                }
+              ]
+            }
+          },
+          {
+            "from": 50,
+            "to": 50,
+            "claim": {
+              "id": "tl-council",
+              "kind": "context",
+              "text": "The Jerusalem council on whether gentile believers must keep the law",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-council"
+                }
+              ]
+            }
+          },
+          {
+            "from": 57,
+            "to": 57,
+            "claim": {
+              "id": "tl-arrest",
+              "kind": "context",
+              "text": "Paul is seized in the Temple and later sent to Rome",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-arrest"
+                }
+              ]
+            }
+          },
+          {
+            "from": 62,
+            "to": 62,
+            "claim": {
+              "id": "tl-james",
+              "kind": "context",
+              "text": "The high priest Ananus has James, \"the brother of Jesus\", stoned",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch15-james-death"
+                }
+              ]
+            }
+          },
+          {
+            "from": 70,
+            "to": 70,
+            "claim": {
+              "id": "tl-fall",
+              "kind": "context",
+              "text": "Titus destroys Jerusalem; the Jerusalem community's leadership likely stayed until then",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch15-end"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-groups",
+      "block": "Claims",
+      "props": {
+        "heading": "Hebrews and Hellenists",
+        "claims": [
+          {
+            "id": "tg-acts",
+            "kind": "context",
+            "text": "Acts 6:1 splits the Jerusalem community into \"Hebrews\", who spoke Aramaic, and \"Hellenists\", Greek-speaking Jews from the Diaspora. Stephen was one of the Seven chosen to serve the Hellenists.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch13-hebrews-hellenists"
+              }
+            ]
+          },
+          {
+            "id": "tg-scatter",
+            "kind": "context",
+            "text": "After Stephen's death the Hellenists were driven out; they preached in Greek in Antioch and elsewhere, at first only to Jews, then to gentiles. In Antioch followers were first called Christians.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch13-hebrews-hellenists"
+              }
+            ]
+          },
+          {
+            "id": "tg-mother",
+            "kind": "context",
+            "text": "Peter, John and James kept Jewish law and stayed in Jerusalem; Aslan calls the Jerusalem church the \"mother assembly\" over all others until 70.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch13-mother-assembly"
+              }
+            ]
+          },
+          {
+            "id": "tg-stephen",
+            "kind": "context",
+            "text": "Martin: Stephen's speech in Acts 7 is against the Temple, while elsewhere Luke shows the disciples worshipping there, so one book holds two kinds of early Christianity.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l10-stephen"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who led after Jesus",
+        "people": [
+          {
+            "name": "James the Just",
+            "role": "Jesus's brother, head of the Jerusalem community",
+            "claim": {
+              "id": "cast-james",
+              "kind": "context",
+              "text": "Hegesippus says he owned nothing, drank no wine and prayed until his knees were hard \"as a camel's\". Josephus records his stoning in 62.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch15-james-the-just"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch15-james-death"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Peter (Cephas)",
+            "role": "Disciple; one of the \"pillars\"",
+            "claim": {
+              "id": "cast-peter",
+              "kind": "context",
+              "text": "Paul names James, Peter and John as the \"pillars\" in Jerusalem. Aslan says Nero executed Peter and Paul in 66; that is tradition, as Acts ends before their deaths.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-apostle"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-arrest"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Paul of Tarsus",
+            "role": "Pharisee, then apostle to the gentiles",
+            "claim": {
+              "id": "cast-paul",
+              "kind": "context",
+              "text": "\"Of the tribe of Benjamin, a Hebrew born of Hebrews\", a Pharisee and a persecutor of the church. He never met Jesus and says, \"Am I not an apostle? Have I not seen Jesus our Lord?\"",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-saul"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch14-apostle"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Stephen",
+            "role": "One of the Seven",
+            "claim": {
+              "id": "cast-stephen",
+              "kind": "context",
+              "text": "A Greek-speaking Diaspora Jew who never met Jesus; stoned between 33 and 35, with Saul approving.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "prologue-3-stephen"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "prologue-3-paul"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Simeon son of Clopas",
+            "role": "Next leader in Jerusalem",
+            "claim": {
+              "id": "cast-simeon",
+              "kind": "context",
+              "text": "Said to be Jesus's cousin; he led the Jerusalem assembly after James.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch15-family-succession"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "n-ch15"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-accounts",
+      "block": "Sorter",
+      "props": {
+        "heading": "Acts or Paul's own letter?",
+        "prompt": "Martin compares Acts with Galatians 1-2. Sort each detail by where it comes from.",
+        "columns": [
+          "Acts",
+          "Paul's letter to the Galatians"
+        ],
+        "items": [
+          {
+            "id": "ta-road",
+            "text": "A vision on the road to Damascus",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ta-road-n",
+                "kind": "context",
+                "text": "Acts tells the Damascus road story; Aslan notes Paul never tells it himself.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch14-saul"
+                  },
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-acts-paul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ta-persecute",
+            "text": "He persecuted the church in Jerusalem \"house after house\"",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ta-persecute-n",
+                "kind": "context",
+                "text": "Acts 8:3 has him persecute the church in Jerusalem.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-acts-paul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ta-arabia",
+            "text": "After his call he went to Arabia, not Jerusalem",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "ta-arabia-n",
+                "kind": "context",
+                "text": "Galatians: Arabia, then Damascus, and Jerusalem only after three years.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-galatians-paul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ta-unknown",
+            "text": "He was \"still unknown by sight\" to the Judean churches",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "ta-unknown-n",
+                "kind": "context",
+                "text": "Paul says this in Galatians; Martin notes it clashes with Acts' Jerusalem persecution.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-galatians-paul"
+                  },
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-which-is-right"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ta-james",
+            "text": "James announces the council's decision",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "ta-james-n",
+                "kind": "context",
+                "text": "In Acts 15, James rules that gentiles need keep only a few rules.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-acts-paul"
+                  },
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch14-council"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ta-poor",
+            "text": "The leaders asked only that he \"remember the poor\"",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "ta-poor-n",
+                "kind": "context",
+                "text": "Galatians 2: James, Cephas and John agreed he should go to the gentiles.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l5-galatians-paul"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "ta-note",
+          "kind": "context",
+          "text": "Martin judges Paul's letter \"much more likely\" to be accurate: he is a first-hand witness writing to people who could check, though he has an axe to grind.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l5-which-is-right"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "faith-works",
+      "block": "Compare",
+      "props": {
+        "heading": "Faith and works",
+        "a": {
+          "label": "Paul, Romans 3:28",
+          "quote": {
+            "text": "a man is justified by faith apart from works of the law",
+            "src": "aslan-zealot",
+            "at": "ch15-faith-works"
+          }
+        },
+        "b": {
+          "label": "James 2:24",
+          "quote": {
+            "text": "a person is justified by works and not by faith alone",
+            "src": "yale-nt-martin",
+            "at": "l18-faith-works"
+          }
+        },
+        "claims": [
+          {
+            "id": "fw-abraham",
+            "kind": "context",
+            "text": "Both cite Abraham and the same verse, Genesis 15:6.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l18-faith-works"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch15-faith-works"
+              }
+            ]
+          },
+          {
+            "id": "fw-terms",
+            "kind": "context",
+            "text": "Martin: they may use the words differently. For Paul, \"works\" mainly means works of the Jewish law such as circumcision and kosher food; for James, works are justice for the poor.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l18-faith-works"
+              }
+            ]
+          },
+          {
+            "id": "fw-aslan",
+            "kind": "debated",
+            "text": "Aslan reads the Letter of James as a deliberate answer to Paul.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch15-faith-works"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "fw-martin",
+            "kind": "debated",
+            "text": "Martin: whether James is arguing against Paul himself is uncertain.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l18-faith-works"
+              }
+            ],
+            "side": "Dale Martin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paul-judaism",
+      "block": "Debate",
+      "props": {
+        "heading": "Did Paul leave Judaism?",
+        "a": {
+          "label": "Rudolf Bultmann (via Aslan's notes)",
+          "quote": {
+            "text": "basically a wholly new religion",
+            "src": "aslan-zealot",
+            "at": "n-ch14"
+          }
+        },
+        "b": {
+          "label": "Aslan",
+          "quote": {
+            "text": "there is some truth in both views",
+            "src": "aslan-zealot",
+            "at": "n-ch14"
+          }
+        },
+        "question": "Was Paul's message a new religion, or Judaism opened to gentiles?",
+        "options": [
+          "A new religion",
+          "A loyal Jew translating Judaism for gentiles",
+          "Some truth in both"
+        ],
+        "notes": [
+          {
+            "id": "pj-bultmann",
+            "kind": "debated",
+            "text": "Bultmann called Paul's doctrine \"basically a wholly new religion\"; Ludemann agrees.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch14"
+              }
+            ],
+            "side": "Rudolf Bultmann, Gerd Ludemann"
+          },
+          {
+            "id": "pj-white",
+            "kind": "debated",
+            "text": "L. Michael White and Marie-Éloise Rosenblatt see Paul as a loyal Jew translating Judaism for gentiles.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch14"
+              }
+            ],
+            "side": "L. Michael White, Marie-Éloise Rosenblatt"
+          },
+          {
+            "id": "pj-martin",
+            "kind": "debated",
+            "text": "Martin notes Paul never says he stopped being a Pharisee, and calls himself \"blameless\" under the law, which questions the picture of a man crushed by it.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l14-what-paul-says"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "pj-law",
+            "kind": "context",
+            "text": "Yet Paul calls the law a \"ministry of death\" and calls those urging circumcision \"dogs\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch14-law"
+              }
+            ]
+          },
+          {
+            "id": "pj-gal",
+            "kind": "context",
+            "text": "Martin: for gentiles, Paul says, taking on the law cuts them off from Christ, which he calls radical for a first-century Jew.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l16-galatians"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rivals",
+      "block": "Claims",
+      "props": {
+        "heading": "Rivals or partners?",
+        "claims": [
+          {
+            "id": "rv-aslan",
+            "kind": "debated",
+            "text": "Aslan frames James's camp and Paul's as \"bitter and openly hostile adversaries\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-3-who-wrote"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "rv-antioch",
+            "kind": "context",
+            "text": "At Antioch, Paul says, Peter stopped eating with gentiles when James's delegation came; Paul is the only source for this.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch14"
+              }
+            ]
+          },
+          {
+            "id": "rv-nazirite",
+            "kind": "debated",
+            "text": "In Acts 21 James has Paul join four men under a Nazirite vow; Aslan reads it as a public renunciation.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch15-nazirite"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "rv-ebionites",
+            "kind": "context",
+            "text": "Followers of James's teaching later called themselves Ebionites, \"the Poor\": they kept the law, held Jesus to be a man, and were marginalized after Nicaea.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch15"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-order",
+      "form": "order",
+      "prompt": "Put these in order, earliest first, by Aslan's dates.",
+      "options": [
+        "James is stoned in Jerusalem",
+        "Stephen is stoned",
+        "The Jerusalem council",
+        "Paul's conversion",
+        "Titus destroys Jerusalem"
+      ],
+      "answer": [
+        1,
+        3,
+        2,
+        0,
+        4
+      ],
+      "reason": [
+        {
+          "see": "tl-stephen"
+        },
+        {
+          "see": "tl-call"
+        },
+        {
+          "see": "tl-council"
+        },
+        {
+          "see": "tl-james"
+        },
+        {
+          "see": "tl-fall"
+        }
+      ],
+      "spot": {
+        "block": "when"
+      }
+    },
+    {
+      "id": "rb-accounts",
+      "form": "choice",
+      "prompt": "Martin weighs Acts against Galatians on Paul's early years. Which does he trust more, and why?",
+      "options": [
+        "Acts, because it is longer",
+        "Galatians, because Paul is a first-hand witness writing to people who could check",
+        "Neither; both are invented",
+        "Acts, because Luke was there"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ta-note"
+        }
+      ],
+      "spot": {
+        "block": "two-accounts"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-creed",
+      "form": "choice",
+      "prompt": "Who is last in Paul's list of those who saw the risen Jesus?",
+      "options": [
+        "Peter",
+        "James",
+        "Paul himself",
+        "Mary Magdalene"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "ra-creed"
+        }
+      ],
+      "spot": {
+        "block": "raised"
+      }
+    },
+    {
+      "id": "q-hellenists",
+      "form": "choice",
+      "prompt": "Who were the \"Hellenists\" in Acts 6?",
+      "options": [
+        "Greek philosophers",
+        "Greek-speaking Diaspora Jews",
+        "Roman soldiers",
+        "Samaritans"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "tg-acts"
+        }
+      ],
+      "spot": {
+        "block": "two-groups"
+      }
+    },
+    {
+      "id": "q-james-death",
+      "form": "choice",
+      "prompt": "Who records James's death in 62?",
+      "options": [
+        "Paul",
+        "Josephus",
+        "Tacitus",
+        "Luke"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "tl-james"
+        }
+      ],
+      "spot": {
+        "block": "when"
+      }
+    },
+    {
+      "id": "q-works",
+      "form": "choice",
+      "prompt": "On Martin's reading, what does Paul mainly mean by \"works\"?",
+      "options": [
+        "Any good deed",
+        "Works of the Jewish law, such as circumcision and kosher food",
+        "Justice for the poor",
+        "Miracles"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fw-terms"
+        }
+      ],
+      "spot": {
+        "block": "faith-works"
+      }
+    },
+    {
+      "id": "q-pillars",
+      "form": "choice",
+      "prompt": "Whom does Paul call the \"pillars\" in Jerusalem?",
+      "options": [
+        "James, Peter and John",
+        "Stephen and Philip",
+        "Barnabas and Titus",
+        "Mary and Martha"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "cast-peter"
+        }
+      ],
+      "spot": {
+        "block": "cast"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how Jesus's followers carried on after his death, and why James and Paul pulled in different directions.",
+    "checklist": [
+      "I said what the oldest resurrection report is, and how historians treat it",
+      "I named James as leader in Jerusalem",
+      "I described Paul's mission to gentiles and his view of the law",
+      "I gave both sides of faith and works, or of Paul and Judaism"
+    ],
+    "keyPoints": [
+      "ra-creed",
+      "ra-martin",
+      "tg-mother",
+      "cast-james",
+      "fw-terms",
+      "pj-bultmann",
+      "pj-white"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-order",
+      "rb-accounts",
+      "q-creed",
+      "q-hellenists",
+      "q-james-death",
+      "q-works",
+      "q-pillars"
+    ],
+    "extra": [
+      {
+        "id": "x-after",
+        "form": "explain",
+        "prompt": "From memory: who led the movement after Jesus's death, and what divided them?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "tg-mother"
+          },
+          {
+            "see": "cast-james"
+          },
+          {
+            "see": "tl-council"
+          },
+          {
+            "see": "fw-terms"
+          }
+        ],
+        "spot": {
+          "block": "two-groups"
+        }
+      }
+    ]
+  }
+}

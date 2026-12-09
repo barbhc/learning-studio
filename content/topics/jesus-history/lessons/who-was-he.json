@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "id": "who-was-he",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "Messiah, Son of Man, Son of God",
+  "summary": "Find out what the titles meant to Jews of Jesus's day, why Mark keeps his identity secret, and how followers later answered who he was.",
+  "minutes": 30,
+  "goals": [
+    "Say what Messiah and Son of God meant to Jews of the time",
+    "Give two readings of \"Son of Man\"",
+    "Lay out Martin's map of how followers answered whether Jesus was divine"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-son-god",
+      "prompt": "To a Jew of Jesus's time, what did the title \"Son of God\" usually mean?",
+      "options": [
+        "Someone divine",
+        "Israel's king",
+        "An angel",
+        "A priest"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-son-god-r",
+          "kind": "context",
+          "text": "Aslan: it was \"the traditional designation for Israel's kings\", above all David (2 Samuel 7:14; Psalm 2:7), not a claim to be divine.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch11-son-of-god"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-suffer",
+      "prompt": "Did Jews of the time expect the Messiah to suffer and die?",
+      "options": [
+        "Yes, it was the common hope",
+        "No",
+        "Only the Pharisees did",
+        "Only the Essenes did"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-suffer-r",
+          "kind": "context",
+          "text": "Martin: \"There's no Jewish expectation in the ancient world that the Messiah would suffer and die\"; he was expected to rule as David's heir.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l6-suffering-messiah"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "Who did people say he was?",
+        "claims": [
+          {
+            "id": "wh-elijah",
+            "kind": "context",
+            "text": "Antipas's court wondered if Jesus was Elijah or another prophet; Antipas thought he was John the Baptist risen. Malachi had foretold Elijah's return before \"the great and terrible day of the Lord\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-elijah"
+              }
+            ]
+          },
+          {
+            "id": "wh-peter",
+            "kind": "context",
+            "text": "Near Caesarea Philippi Jesus asks \"But who do you say I am?\", and Peter answers that he is the messiah (Mark 8:27-29).",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-peter-confession"
+              }
+            ]
+          },
+          {
+            "id": "wh-suffer",
+            "kind": "context",
+            "text": "In Mark, Jesus tells them to keep silent and begins to teach that \"the Son of Man must undergo great suffering\". Peter rebukes him and is called \"Satan\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-suffering-messiah"
+              }
+            ]
+          },
+          {
+            "id": "wh-redefine",
+            "kind": "context",
+            "text": "Martin: Mark redefines the Messiah: suffering must come before glory, for Jesus and for his followers.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-suffering-messiah"
+              }
+            ]
+          },
+          {
+            "id": "wh-martin",
+            "kind": "context",
+            "text": "Martin on whether Jesus thought himself the Messiah: \"I don't know.\" He makes no open claim in the first three gospels, only in John, which is less reliable here.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          },
+          {
+            "id": "wh-not-divine",
+            "kind": "context",
+            "text": "Martin: \"Messiah\" did not mean divine. The historical Jesus was a prophet, executed as a king.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l18-christology-map"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hopes",
+      "block": "Sorter",
+      "props": {
+        "heading": "Three kinds of messiah",
+        "prompt": "Aslan sorts the hopes of the time into three kinds. Sort these figures.",
+        "columns": [
+          "King like David",
+          "Liberator like Moses",
+          "End-times prophet"
+        ],
+        "items": [
+          {
+            "id": "hp-judas",
+            "text": "Judas the Galilean",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "hp-judas-n",
+                "kind": "context",
+                "text": "Aslan counts him among the king-messiahs, with Hezekiah, Athronges and Menahem.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch11-messiah-types"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hp-theudas",
+            "text": "Theudas, who would part the Jordan",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "hp-theudas-n",
+                "kind": "context",
+                "text": "A liberator-messiah, with the Egyptian and the Samaritan.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch11-messiah-types"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hp-john",
+            "text": "John the Baptist",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "hp-john-n",
+                "kind": "context",
+                "text": "A prophet, with Jesus son of Ananias.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch11-messiah-types"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hp-egyptian",
+            "text": "The Egyptian, who would make the walls fall",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "hp-egyptian-n",
+                "kind": "context",
+                "text": "A liberator-messiah in Aslan's scheme.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch11-messiah-types"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "hp-athronges",
+            "text": "Athronges, the shepherd who crowned himself",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "hp-athronges-n",
+                "kind": "context",
+                "text": "A king-messiah in Aslan's scheme.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch11-messiah-types"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "secret",
+      "block": "Claims",
+      "props": {
+        "heading": "The messianic secret",
+        "claims": [
+          {
+            "id": "sc-mark",
+            "kind": "context",
+            "text": "In Mark Jesus never plainly calls himself messiah. He silences demons, swears the healed to secrecy and tells the disciples to tell no one.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-messianic-secret"
+              }
+            ]
+          },
+          {
+            "id": "sc-wrede",
+            "kind": "debated",
+            "text": "William Wrede (1901) held the secret was Mark's creation, and that \"Jesus actually did not give himself out as messiah\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch11"
+              }
+            ],
+            "side": "William Wrede"
+          },
+          {
+            "id": "sc-aslan",
+            "kind": "debated",
+            "text": "Aslan thinks the secrecy likely goes back to Jesus himself, as Oscar Cullmann and James D. G. Dunn also argue.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-messianic-secret"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch11"
+              }
+            ],
+            "side": "Reza Aslan, Cullmann and Dunn"
+          },
+          {
+            "id": "sc-martin",
+            "kind": "debated",
+            "text": "Martin notes the theory that Mark invented the secret fails on its own terms, since in Mark people spread the news anyway.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-messianic-secret"
+              }
+            ],
+            "side": "Dale Martin"
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "son-of-man",
+      "block": "Claims",
+      "props": {
+        "heading": "\"The Son of Man\"",
+        "claims": [
+          {
+            "id": "sm-his",
+            "kind": "context",
+            "text": "Jesus's own name for himself was \"the Son of Man\". It appears some eighty times in the New Testament, only once from anyone else, and never in Paul, so Aslan calls it \"almost certainly\" his own.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-son-of-man-title"
+              }
+            ]
+          },
+          {
+            "id": "sm-human",
+            "kind": "context",
+            "text": "In Aramaic or Hebrew the phrase can just mean \"a human being\"; God calls Ezekiel \"son of man\" nearly ninety times.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-son-of-man-title"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-daniel"
+              }
+            ]
+          },
+          {
+            "id": "sm-daniel",
+            "kind": "context",
+            "text": "Its main source is Daniel 7: \"one like a son of man coming with the clouds of heaven\", given an everlasting kingdom.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-daniel"
+              }
+            ]
+          },
+          {
+            "id": "sm-caiaphas",
+            "kind": "context",
+            "text": "Before the high priest, Mark has Jesus say \"I am\", then speak of the Son of Man \"coming with the clouds of heaven\", joining Psalm 110 and Daniel 7. Aslan says most scholars accept this saying.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-before-caiaphas"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "som-debate",
+      "block": "Debate",
+      "props": {
+        "heading": "A title, or just \"I\"?",
+        "a": {
+          "label": "Aslan, Zealot",
+          "quote": {
+            "text": "A peasant king",
+            "src": "aslan-zealot",
+            "at": "ch11-peasant-king"
+          }
+        },
+        "b": {
+          "label": "Geza Vermes (via Aslan's notes)",
+          "quote": {
+            "text": "is never a title in Aramaic sources",
+            "src": "aslan-zealot",
+            "at": "n-ch11"
+          }
+        },
+        "question": "When Jesus called himself \"the Son of Man\", what did he mean?",
+        "options": [
+          "A claim to rule God's coming kingdom",
+          "Just a way of saying \"I\" or \"a man like me\"",
+          "He meant someone else"
+        ],
+        "notes": [
+          {
+            "id": "sd-aslan",
+            "kind": "debated",
+            "text": "Aslan argues it was a title: Jesus claimed to be the king of God's kingdom, \"A peasant king\", while avoiding the dangerous word messiah.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-peasant-king"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-son-of-man-title"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "sd-vermes",
+            "kind": "debated",
+            "text": "Geza Vermes argues the Aramaic phrase is never a title and may simply mean \"I\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch11"
+              }
+            ],
+            "side": "Geza Vermes"
+          },
+          {
+            "id": "sd-bultmann",
+            "kind": "debated",
+            "text": "Rudolf Bultmann and Julius Wellhausen thought Jesus meant someone other than himself.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch11"
+              }
+            ],
+            "side": "Bultmann and Wellhausen"
+          },
+          {
+            "id": "sd-seminar",
+            "kind": "debated",
+            "text": "Scholars differ on which sayings are genuine: Albert Schweitzer kept only the Daniel-like ones; Barnabas Lindars only the everyday ones; the Jesus Seminar rejected nearly all.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch11"
+              }
+            ],
+            "side": "Schweitzer, Lindars, the Jesus Seminar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "Sequence",
+      "props": {
+        "heading": "After his death: how followers answered",
+        "intro": "Martin's map of the choices early followers made about who Jesus was.",
+        "columns": [
+          {
+            "label": "Was Jesus divine?",
+            "steps": [
+              {
+                "id": "mp-human",
+                "kind": "context",
+                "text": "Only human: some Jewish followers into the second century",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l18-christology-map"
+                  }
+                ]
+              },
+              {
+                "id": "mp-became",
+                "kind": "context",
+                "text": "Became divine, at his birth, his baptism or his resurrection (later called adoptionism, a heresy)",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l18-christology-map"
+                  },
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l18-adoptionist-texts"
+                  }
+                ]
+              },
+              {
+                "id": "mp-docetic",
+                "kind": "context",
+                "text": "Always divine, but not truly flesh (Docetism)",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l18-christology-map"
+                  }
+                ]
+              },
+              {
+                "id": "mp-both",
+                "kind": "context",
+                "text": "Always divine and truly flesh, as in John: the view that became orthodoxy",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l18-christology-map"
+                  },
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l12-christologies"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map-note",
+      "block": "Claims",
+      "props": {
+        "heading": "Traces in the New Testament",
+        "claims": [
+          {
+            "id": "tn-baptism",
+            "kind": "context",
+            "text": "Some manuscripts of Luke 3:22 have the voice at the baptism say \"today I have begotten you\". Bart Ehrman argues that was original and later removed; others think scribes added it.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l18-adoptionist-texts"
+              }
+            ]
+          },
+          {
+            "id": "tn-acts",
+            "kind": "context",
+            "text": "Acts 2:36 says \"God has made him both Lord and Messiah\", and Romans 1:4 says he was \"designated\" Son of God by the resurrection.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l18-adoptionist-texts"
+              }
+            ]
+          },
+          {
+            "id": "tn-six",
+            "kind": "context",
+            "text": "Martin: \"Out of six choices, only one of them is considered orthodox by the later church.\" Whether providence guided that outcome is not something a historian can judge.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l18-christology-map"
+              }
+            ]
+          },
+          {
+            "id": "tn-aslan",
+            "kind": "debated",
+            "text": "Aslan argues that by the scriptures' own standards Jesus fulfilled none of the messiah's tasks, so the early church changed the standards.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch11-failed-expectations"
+              }
+            ],
+            "side": "Reza Aslan"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-map",
+      "form": "order",
+      "prompt": "Martin lists the answers early followers gave. Put them in order, from least divine to most fully God and man.",
+      "options": [
+        "Always divine but not truly flesh",
+        "Only human",
+        "Always divine and truly flesh",
+        "Became divine at birth, baptism or resurrection"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "mp-human"
+        },
+        {
+          "see": "mp-became"
+        },
+        {
+          "see": "mp-docetic"
+        },
+        {
+          "see": "mp-both"
+        }
+      ],
+      "spot": {
+        "block": "map"
+      }
+    },
+    {
+      "id": "rb-theudas",
+      "form": "choice",
+      "prompt": "In Aslan's three kinds of messiah, where does Theudas belong?",
+      "options": [
+        "King like David",
+        "Liberator like Moses",
+        "End-times prophet"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "hp-theudas-n"
+        }
+      ],
+      "spot": {
+        "block": "hopes",
+        "item": "hp-theudas"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-sonman",
+      "form": "choice",
+      "prompt": "Which book is the main source of the \"Son of Man coming with the clouds\"?",
+      "options": [
+        "Isaiah",
+        "Daniel",
+        "Genesis",
+        "Psalms"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sm-daniel"
+        }
+      ],
+      "spot": {
+        "block": "son-of-man"
+      }
+    },
+    {
+      "id": "q-sonman-who",
+      "form": "choice",
+      "prompt": "Who calls Jesus \"the Son of Man\" in the New Testament?",
+      "options": [
+        "Paul, often",
+        "Almost only Jesus himself",
+        "The Pharisees",
+        "Pilate"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sm-his"
+        }
+      ],
+      "spot": {
+        "block": "son-of-man"
+      }
+    },
+    {
+      "id": "q-secret",
+      "form": "choice",
+      "prompt": "Who first argued that the messianic secret was Mark's own creation?",
+      "options": [
+        "Geza Vermes",
+        "William Wrede",
+        "Reza Aslan",
+        "Dale Martin"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sc-wrede"
+        }
+      ],
+      "spot": {
+        "block": "secret"
+      }
+    },
+    {
+      "id": "q-orthodox",
+      "form": "choice",
+      "prompt": "Which answer about Jesus became orthodoxy?",
+      "options": [
+        "Only human",
+        "Became divine at his baptism",
+        "Always divine and truly flesh",
+        "Divine but not truly flesh"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "mp-both"
+        }
+      ],
+      "spot": {
+        "block": "map"
+      }
+    },
+    {
+      "id": "q-peter",
+      "form": "choice",
+      "prompt": "What happens right after Peter calls Jesus the messiah in Mark?",
+      "options": [
+        "Jesus crowns him",
+        "Jesus tells them to keep silent and speaks of suffering",
+        "They enter Jerusalem",
+        "Jesus denies it"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "wh-suffer"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what \"Messiah\", \"Son of God\" and \"Son of Man\" meant in Jesus's world, and why it matters.",
+    "checklist": [
+      "I said Messiah meant an anointed king, not a divine being, and no one expected him to suffer",
+      "I said \"Son of God\" was a title for Israel's kings",
+      "I gave two readings of \"Son of Man\"",
+      "I said followers later gave different answers about whether Jesus was divine"
+    ],
+    "keyPoints": [
+      "wh-not-divine",
+      "p-suffer-r",
+      "p-son-god-r",
+      "sd-aslan",
+      "sd-vermes",
+      "mp-both"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-map",
+      "rb-theudas",
+      "q-sonman",
+      "q-sonman-who",
+      "q-secret",
+      "q-orthodox",
+      "q-peter"
+    ],
+    "extra": [
+      {
+        "id": "x-titles",
+        "form": "explain",
+        "prompt": "From memory: what did Messiah, Son of God and Son of Man mean to Jews of Jesus's day?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "wh-not-divine"
+          },
+          {
+            "see": "p-son-god-r"
+          },
+          {
+            "see": "sm-daniel"
+          },
+          {
+            "see": "sm-human"
+          }
+        ],
+        "spot": {
+          "block": "son-of-man"
+        }
+      }
+    ]
+  }
+}

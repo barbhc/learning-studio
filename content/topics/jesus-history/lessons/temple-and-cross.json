@@ -1,0 +1,865 @@
+{
+  "schemaVersion": 1,
+  "id": "temple-and-cross",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "The Temple, the Arrest and the Cross",
+  "summary": "Walk through the last week, separate what historians are surest of from later telling, and weigh the Temple incident and the tribute saying.",
+  "minutes": 30,
+  "goals": [
+    "Retell the last week in order",
+    "Say what historians are surest of about Jesus's death, and why",
+    "Explain how later gospels shifted blame from Rome, and why that matters"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-barabbas",
+      "prompt": "The gospels say Pilate had a Passover custom of freeing one prisoner. What other evidence is there for that custom?",
+      "options": [
+        "Josephus describes it",
+        "Roman law books record it",
+        "None outside the gospels",
+        "Coins from Judea show it"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-barabbas-r",
+          "kind": "context",
+          "text": "Aslan: \"outside the gospels there exists not a shred of historical evidence for any such Passover custom\".",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch12-barabbas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-penalty",
+      "prompt": "If Jewish leaders had condemned Jesus for blasphemy, what would the punishment have been under the Torah?",
+      "options": [
+        "Crucifixion",
+        "Stoning",
+        "Exile",
+        "A fine"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-penalty-r",
+          "kind": "context",
+          "text": "Stoning (Leviticus 24:16), as with Stephen in Acts 7. Martin: crucifixion was the Roman punishment; stoning was the Jewish one. Jesus was crucified by Rome.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch12-sanhedrin-trial"
+            },
+            {
+              "src": "yale-nt-martin",
+              "at": "l24-rulers-of-this-age"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "last-week",
+      "block": "Sequence",
+      "props": {
+        "heading": "The last week, as the gospels tell it",
+        "columns": [
+          {
+            "label": "In order",
+            "steps": [
+              {
+                "id": "lw-entry",
+                "kind": "context",
+                "text": "He rides into Jerusalem on a donkey to shouts of \"Hosanna!\"",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-2-entry"
+                  }
+                ]
+              },
+              {
+                "id": "lw-temple",
+                "kind": "context",
+                "text": "He overturns the money changers' tables in the Temple",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-2-temple"
+                  }
+                ]
+              },
+              {
+                "id": "lw-tribute",
+                "kind": "context",
+                "text": "Asked about paying tribute to Caesar, he answers with a coin",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-2-tribute"
+                  }
+                ]
+              },
+              {
+                "id": "lw-arrest",
+                "kind": "context",
+                "text": "Judas leads an armed party to arrest him at Gethsemane; the disciples flee",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch12-arrest"
+                  }
+                ]
+              },
+              {
+                "id": "lw-caiaphas",
+                "kind": "context",
+                "text": "He is questioned in Caiaphas's courtyard",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch12-arrest"
+                  }
+                ]
+              },
+              {
+                "id": "lw-pilate",
+                "kind": "context",
+                "text": "He is handed to Pilate",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch12-sanhedrin-trial"
+                  }
+                ]
+              },
+              {
+                "id": "lw-cross",
+                "kind": "context",
+                "text": "He is crucified between two lestai under a sign, \"King of the Jews\"",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-2-arrest"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "What historians are surest of",
+        "claims": [
+          {
+            "id": "su-temple",
+            "kind": "context",
+            "text": "The Temple incident is in all four gospels. Martin judges it historical, probably a prophetic act acting out the Temple's coming destruction by God, though he calls that reading \"more debatable\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-2-temple"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          },
+          {
+            "id": "su-swords",
+            "kind": "context",
+            "text": "Martin counts the swords at the arrest as likely historical: the gospels insist Jesus was no rebel, yet his followers were armed at Passover.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-examples"
+              }
+            ]
+          },
+          {
+            "id": "su-sign",
+            "kind": "context",
+            "text": "The sign \"King of the Jews\" is in Mark and John, and was not a title Christians used for him; Joseph Fitzmyer notes they would have written \"Christ\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-examples"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-tribute"
+              }
+            ]
+          },
+          {
+            "id": "su-threat",
+            "kind": "context",
+            "text": "A threat against the Temple appears in Matthew, Acts, John and the Gospel of Thomas; Aslan concludes Jesus \"had in fact threatened the Temple in some way\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch12-arrest"
+              }
+            ]
+          },
+          {
+            "id": "su-kernel",
+            "kind": "context",
+            "text": "Aslan's likely kernel: the Temple authorities arrested Jesus as a threat and handed him to Rome, and Pilate crucified him at Passover.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-sanhedrin-trial"
+              }
+            ]
+          },
+          {
+            "id": "su-trial",
+            "kind": "context",
+            "text": "The disciples had fled, so no follower, court record or reporter could know what was said. Martin: most historians think the trial scenes were \"very much made up by later Christians\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-trial"
+              }
+            ]
+          },
+          {
+            "id": "su-no-trial",
+            "kind": "context",
+            "text": "Martin: \"the Romans didn't need elaborate trials in order to crucify Jews who were rabble rousers in the first century, they did it all the time.\"",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-trial"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "crucifixion",
+      "block": "Claims",
+      "props": {
+        "heading": "Crucifixion",
+        "claims": [
+          {
+            "id": "cr-rome",
+            "kind": "context",
+            "text": "Persians, Assyrians, Greeks and others used crucifixion; Rome standardised it. It was public and meant to deter, and bodies were often left for scavengers.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-crucifixion"
+              }
+            ]
+          },
+          {
+            "id": "cr-crimes",
+            "kind": "debated",
+            "text": "Aslan says Rome reserved it for treason, rebellion, sedition and banditry.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-crucifixion"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "intro-thesis"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "cr-cross",
+            "kind": "context",
+            "text": "The usual procedure included flogging and carrying the crossbeam; Plutarch wrote that \"every wrongdoer who goes to execution carries his own cross.\"",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-death"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch12-arrest"
+              }
+            ]
+          },
+          {
+            "id": "cr-luke",
+            "kind": "context",
+            "text": "Mark and Matthew call the two men crucified with him lestai, \"bandits\"; Luke changes this to \"evildoers\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-crucifixion"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-2-arrest"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "blame",
+      "block": "Sequence",
+      "props": {
+        "heading": "Who is to blame? Gospel by gospel",
+        "intro": "Aslan traces a trend: each later gospel clears Rome a little more.",
+        "columns": [
+          {
+            "label": "Earliest to latest",
+            "steps": [
+              {
+                "id": "bl-mark",
+                "kind": "context",
+                "text": "Mark: Pilate offers the crowd Jesus or Barabbas, and they choose Barabbas",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch12-barabbas"
+                  }
+                ]
+              },
+              {
+                "id": "bl-matt",
+                "kind": "context",
+                "text": "Matthew adds Pilate's wife, Pilate washing his hands, and the crowd's \"May his blood be on our heads, and on our children!\"",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch12-blame-shift"
+                  }
+                ]
+              },
+              {
+                "id": "bl-luke",
+                "kind": "context",
+                "text": "Luke: Pilate finds no guilt three times, and Herod Antipas clears him too",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch12-blame-shift"
+                  }
+                ]
+              },
+              {
+                "id": "bl-john",
+                "kind": "context",
+                "text": "John: the crowd says \"We have no king but Caesar!\"",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch12-blame-shift"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "blame-claims",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it matters",
+        "claims": [
+          {
+            "id": "bc-aslan",
+            "kind": "debated",
+            "text": "Aslan: written after 70 for readers in the Roman world, the gospels shifted blame from Rome to the Jewish authorities, and this became \"the basis for two thousand years of Christian anti-Semitism\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-blame-shift"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "bc-martin",
+            "kind": "context",
+            "text": "Martin: \"His blood be upon us and our children\" became the basis of the Christian charge of deicide; Matthew is both the most Jewish gospel and the one most used in Christian anti-Semitism.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-anti-judaism"
+              }
+            ]
+          },
+          {
+            "id": "bc-pilate",
+            "kind": "debated",
+            "text": "Aslan calls the picture of a hesitant Pilate \"pure fiction\": other sources describe him as cruel and rigid, and he crucified many without trial.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch5-pilate"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "bc-rules",
+            "kind": "context",
+            "text": "The gospel night trial breaks later Mishnah rules (no trial at night, at Passover or in the high priest's courtyard), though Aslan notes those rules may be later.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-sanhedrin-trial"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "temple-debate",
+      "block": "Debate",
+      "props": {
+        "heading": "Why did he overturn the tables?",
+        "a": {
+          "label": "Psalm 69:9, as recalled in John 2:17",
+          "quote": {
+            "text": "Zeal for your house has consumed me",
+            "src": "aslan-zealot",
+            "at": "prologue-2-temple"
+          }
+        },
+        "b": {
+          "label": "Mark 11:17, quoting Jeremiah",
+          "quote": {
+            "text": "a den of thieves",
+            "src": "aslan-zealot",
+            "at": "prologue-2-temple"
+          }
+        },
+        "question": "What was Jesus doing in the Temple?",
+        "options": [
+          "An act of zeal that Rome would see as sedition",
+          "A prophet acting out God's coming judgement",
+          "A protest against trading in a holy place",
+          "It may not have happened"
+        ],
+        "notes": [
+          {
+            "id": "td-aslan",
+            "kind": "debated",
+            "text": "Aslan reads it as zealotry, an act Rome would count as sedition. S. G. F. Brandon argued an attack on the Temple was an attack on Rome.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-2-temple"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-prologue-2"
+              }
+            ],
+            "side": "Reza Aslan, S. G. F. Brandon"
+          },
+          {
+            "id": "td-martin",
+            "kind": "debated",
+            "text": "Martin reads it as a prophetic act enacting the Temple's coming destruction by God.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "td-roth",
+            "kind": "debated",
+            "text": "Cecil Roth read it as non-political, aimed at \"mercantile operations\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-prologue-2"
+              }
+            ],
+            "side": "Cecil Roth"
+          },
+          {
+            "id": "td-mack",
+            "kind": "debated",
+            "text": "Burton Mack doubted it happened at all.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-prologue-2"
+              }
+            ],
+            "side": "Burton Mack"
+          },
+          {
+            "id": "td-chilton",
+            "kind": "debated",
+            "text": "Bruce Chilton suggests the trigger was Caiaphas moving the sale of sacrificial animals into the Court of Gentiles around 30 CE.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-prologue-2"
+              }
+            ],
+            "side": "Bruce Chilton"
+          },
+          {
+            "id": "td-place",
+            "kind": "context",
+            "text": "John puts the incident at the start of Jesus's ministry; the other three put it in his last week.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-prologue-2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tribute",
+      "block": "Debate",
+      "props": {
+        "heading": "Give back to Caesar",
+        "a": {
+          "label": "Aslan, Zealot",
+          "quote": {
+            "text": "the zealot argument in its simplest, most concise form",
+            "src": "aslan-zealot",
+            "at": "prologue-2-tribute"
+          }
+        },
+        "b": {
+          "label": "Eduard Lohse (via Aslan's notes)",
+          "quote": {
+            "text": "neither allowed himself to be lured into conferring divine status on the existing power structure, nor concurred with the revolutionaries",
+            "src": "aslan-zealot",
+            "at": "n-tribute"
+          }
+        },
+        "question": "\"Give back to Caesar what is Caesar's, and to God what is God's.\" What was Jesus saying?",
+        "options": [
+          "Rome's coin goes back to Rome; the land belongs to God",
+          "Pay your taxes; faith is a separate matter",
+          "He avoided the trap without taking a side"
+        ],
+        "notes": [
+          {
+            "id": "tr-aslan",
+            "kind": "debated",
+            "text": "Aslan argues the verb means \"give back\" what belongs to its owner, so the saying implies the land belongs to God (Leviticus 25:23).",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-2-tribute"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "tr-others",
+            "kind": "debated",
+            "text": "J. D. M. Derrett, F. F. Bruce and Helmut Merkel read the answer as non-political or a non-answer.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-tribute"
+              }
+            ],
+            "side": "Derrett, Bruce and Merkel"
+          },
+          {
+            "id": "tr-usual",
+            "kind": "context",
+            "text": "Aslan notes the saying is usually read as setting worldly matters aside, or as a compromise.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-2-tribute"
+              }
+            ]
+          },
+          {
+            "id": "tr-charge",
+            "kind": "context",
+            "text": "Luke 23:2 has him charged with forbidding tribute to Rome.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-2-arrest"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-week",
+      "form": "order",
+      "prompt": "Put the events of the last week in order.",
+      "options": [
+        "He is handed to Pilate",
+        "He overturns the tables in the Temple",
+        "He enters Jerusalem on a donkey",
+        "He is arrested at Gethsemane",
+        "He is crucified"
+      ],
+      "answer": [
+        2,
+        1,
+        3,
+        0,
+        4
+      ],
+      "reason": [
+        {
+          "see": "lw-entry"
+        },
+        {
+          "see": "lw-temple"
+        },
+        {
+          "see": "lw-arrest"
+        },
+        {
+          "see": "lw-pilate"
+        },
+        {
+          "see": "lw-cross"
+        }
+      ],
+      "spot": {
+        "block": "last-week"
+      }
+    },
+    {
+      "id": "rb-blame",
+      "form": "order",
+      "prompt": "Aslan traces how each gospel tells Pilate's part. Put them in order, earliest first.",
+      "options": [
+        "\"We have no king but Caesar!\"",
+        "Pilate washes his hands",
+        "Jesus or Barabbas?",
+        "Pilate finds no guilt three times"
+      ],
+      "answer": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "reason": [
+        {
+          "see": "bl-mark"
+        },
+        {
+          "see": "bl-matt"
+        },
+        {
+          "see": "bl-luke"
+        },
+        {
+          "see": "bl-john"
+        }
+      ],
+      "spot": {
+        "block": "blame"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-sign",
+      "form": "choice",
+      "prompt": "Why do historians trust the sign \"King of the Jews\"?",
+      "options": [
+        "Pilate's records survive",
+        "It is in two independent gospels and is not a title Christians used",
+        "Josephus quotes it",
+        "It is only in John"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "su-sign"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-trial",
+      "form": "choice",
+      "prompt": "Why do most historians doubt the trial dialogues?",
+      "options": [
+        "They contradict Josephus",
+        "No follower, record or reporter could have known what was said",
+        "They are in Latin",
+        "Only Luke has them"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "su-trial"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-luke",
+      "form": "choice",
+      "prompt": "What does Luke call the two men crucified with Jesus?",
+      "options": [
+        "Bandits",
+        "Zealots",
+        "Evildoers",
+        "Disciples"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "cr-luke"
+        }
+      ],
+      "spot": {
+        "block": "crucifixion"
+      }
+    },
+    {
+      "id": "q-john-temple",
+      "form": "choice",
+      "prompt": "Where does John place the Temple incident?",
+      "options": [
+        "In the last week",
+        "At the start of Jesus's ministry",
+        "After the resurrection",
+        "He leaves it out"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "td-place"
+        }
+      ],
+      "spot": {
+        "block": "temple-debate"
+      }
+    },
+    {
+      "id": "q-kernel",
+      "form": "choice",
+      "prompt": "What is Aslan's likely kernel of the arrest and death?",
+      "options": [
+        "A mob stoned him",
+        "The Temple authorities arrested him and handed him to Rome, and Pilate crucified him",
+        "Herod Antipas executed him",
+        "The Sanhedrin crucified him"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "su-kernel"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what historians think happened in Jesus's last days, and why the gospels tell it the way they do.",
+    "checklist": [
+      "I named what historians are surest of: the Temple incident, the arrest, Roman crucifixion under the sign \"King of the Jews\"",
+      "I said why the trial dialogues are doubted",
+      "I described how later gospels shift blame from Rome",
+      "I gave two readings of the Temple incident or the tribute saying"
+    ],
+    "keyPoints": [
+      "su-temple",
+      "su-sign",
+      "su-kernel",
+      "su-trial",
+      "bc-aslan",
+      "td-aslan",
+      "td-martin"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-week",
+      "rb-blame",
+      "q-sign",
+      "q-trial",
+      "q-luke",
+      "q-john-temple",
+      "q-kernel"
+    ],
+    "extra": [
+      {
+        "id": "x-cross",
+        "form": "explain",
+        "prompt": "From memory: what is the most a historian can say about why and how Jesus died?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "su-kernel"
+          },
+          {
+            "see": "su-sign"
+          },
+          {
+            "see": "su-no-trial"
+          },
+          {
+            "see": "cr-rome"
+          }
+        ],
+        "spot": {
+          "block": "intro"
+        }
+      }
+    ]
+  }
+}
