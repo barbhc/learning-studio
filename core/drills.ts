@@ -1,4 +1,5 @@
-import { fnv1a } from "./fingerprint.ts";
+import { MAHJONG_DRILLS } from "./mahjong-drills.ts";
+import { ri, rngOf, shuffled, type Rng } from "./rng.ts";
 import { canStartRun, GROUPS, groupOf, isHonor, rankOf, readingName, readings, TILE_COUNT, tileName } from "./tiles.ts";
 
 /**
@@ -22,21 +23,8 @@ export type Step = { q: string; ans: number; options?: string[] };
  */
 export type Worked = { head: string; steps: Step[]; tape: TapeRow[]; answer: number; tiles?: number[]; answerText?: string };
 
-type Rng = () => number;
-type Drill = { make: (r: Rng) => [number, number]; work: (a: number, b: number) => Worked };
+export type Drill = { make: (r: Rng) => [number, number]; work: (a: number, b: number) => Worked };
 
-/** mulberry32, seeded from the FNV-1a hash of a string. The same on the server and in the browser. */
-export function rngOf(seed: string): Rng {
-  let s = parseInt(fnv1a(seed), 16) >>> 0;
-  return () => {
-    s = (s + 0x6d2b79f5) >>> 0;
-    let t = s;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-const ri = (r: Rng, lo: number, hi: number) => lo + Math.floor(r() * (hi - lo + 1));
 /** Keep drawing until the test passes. Every drill's test passes often, so this ends quickly. */
 function until(r: Rng, draw: (r: Rng) => [number, number], ok: (a: number, b: number) => boolean): [number, number] {
   for (;;) {
@@ -145,14 +133,6 @@ const noBorrow = (a: number, b: number) => {
 
 /* ------------------------------------------------------------- tile drills */
 
-function shuffled<T>(r: Rng, xs: T[]): T[] {
-  const a = [...xs];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(r() * (i + 1));
-    [a[i], a[j]] = [a[j]!, a[i]!];
-  }
-  return a;
-}
 const SEED_MAX = 999_999;
 /** The tiles learners mix up: the 1 of bamboo, the 1 of circles, and the three dragons. */
 const LOOK_ALIKES = [9, 0, 31, 32, 33];
@@ -370,8 +350,11 @@ export const DRILLS: Record<string, Drill> = {
   "set-kind": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => setKind(a) },
   "hand-win": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handWins(a) },
   "hand-pair": { make: (r) => [ri(r, 0, SEED_MAX), 0], work: (a) => handPair(a) },
+  // Mahjong lessons 4 to 11
+  ...MAHJONG_DRILLS,
 };
 
+export { rngOf };
 export const isDrill = (name: string) => Object.hasOwn(DRILLS, name);
 
 /** The problem a drill makes from a seed. */
