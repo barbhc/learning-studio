@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 1,
+  "id": "healer-exorcist",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "Healer and Exorcist",
+  "summary": "See what a historian can and cannot say about Jesus's wonders, meet other wonder-workers of his day, and weigh whether he looked like a magician or a prophet.",
+  "minutes": 30,
+  "goals": [
+    "Say why historians accept his reputation as a healer yet cannot confirm any single miracle",
+    "Name other wonder-workers of his time",
+    "Explain how the exorcisms connect to the Kingdom of God"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-fee",
+      "prompt": "Wonder-working was a paid trade in Jesus's world. What does Aslan say set Jesus apart?",
+      "options": [
+        "He charged more",
+        "He healed free of charge",
+        "He healed only priests",
+        "He refused to heal"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-fee-r",
+          "kind": "context",
+          "text": "Aslan says what set Jesus apart for Galileans was that he healed \"free of charge\". Matthew 10:8 has him tell his followers to do the same.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch9-free-healer"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "ch9-magical-techniques"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-john",
+      "prompt": "How many exorcisms are there in John's gospel?",
+      "options": [
+        "Dozens",
+        "About a dozen",
+        "One",
+        "None"
+      ],
+      "answer": 3,
+      "reveal": [
+        {
+          "id": "p-john-r",
+          "kind": "context",
+          "text": "Not one. John speaks of \"signs\" instead of miracles, starting with water into wine.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l11-themes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "What history can say about miracles",
+        "claims": [
+          {
+            "id": "mir-none",
+            "kind": "context",
+            "text": "Aslan: \"there is no evidence to support any particular miraculous action by Jesus\"; every story was retold and embellished, so none can be confirmed.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-miracles-history"
+              }
+            ]
+          },
+          {
+            "id": "mir-agreed",
+            "kind": "context",
+            "text": "Yet in his own time no one, follower or enemy, disputed that he was an exorcist and wonder worker. His enemies questioned where his power came from, not the deeds.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-miracles-history"
+              }
+            ]
+          },
+          {
+            "id": "mir-critics",
+            "kind": "context",
+            "text": "Later Jewish and pagan critics took the wonders for granted and called him a magician.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-miracles-history"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-magic-vs-miracle"
+              }
+            ]
+          },
+          {
+            "id": "mir-explain",
+            "kind": "context",
+            "text": "Aslan also calls efforts to explain the miracles away rationally \"equally senseless\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-miracles-history"
+              }
+            ]
+          },
+          {
+            "id": "mir-common",
+            "kind": "context",
+            "text": "Martin: Jesus was not famous in his lifetime; there were many miracle workers and prophets.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l17-pseudepigraphy"
+              }
+            ]
+          },
+          {
+            "id": "mir-illness",
+            "kind": "context",
+            "text": "People then saw illness as God's judgement or the work of demons.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-other-wonder-workers"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "share",
+      "block": "Facts",
+      "props": {
+        "heading": "How much of Mark",
+        "facts": [
+          {
+            "big": "a third",
+            "claim": {
+              "id": "fx-third",
+              "kind": "context",
+              "text": "Nearly a third of Mark is healings and exorcisms, and every gospel and Q include miracles.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch9-miracles-history"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "opening",
+      "block": "Sequence",
+      "props": {
+        "heading": "Mark's opening days in Capernaum",
+        "columns": [
+          {
+            "label": "In Mark's order",
+            "steps": [
+              {
+                "id": "op-1",
+                "kind": "context",
+                "text": "In the synagogue he silences a man with \"an unclean spirit\" (Mark 1:23-28)",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch8-first-exorcism"
+                  }
+                ]
+              },
+              {
+                "id": "op-2",
+                "kind": "context",
+                "text": "He heals Peter's mother-in-law",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch9-free-healer"
+                  }
+                ]
+              },
+              {
+                "id": "op-3",
+                "kind": "context",
+                "text": "Crowds gather at Simon's house",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch9-free-healer"
+                  }
+                ]
+              },
+              {
+                "id": "op-4",
+                "kind": "context",
+                "text": "A paralysed man is lowered through a roof (Mark 2)",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch9-free-healer"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "others",
+      "block": "Cast",
+      "props": {
+        "heading": "Other wonder-workers of the time",
+        "people": [
+          {
+            "name": "Honi the Circle-Drawer",
+            "role": "Rain-maker",
+            "claim": {
+              "id": "ww-honi",
+              "kind": "context",
+              "text": "Brought rain while standing inside a circle he drew; his grandsons were also credited with wonders.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch9-other-wonder-workers"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Hanina ben Dosa",
+            "role": "Rabbi",
+            "claim": {
+              "id": "ww-hanina",
+              "kind": "context",
+              "text": "A wonder-working rabbi from Arab, near Nazareth.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch9-other-wonder-workers"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Apollonius of Tyana",
+            "role": "Greek sage",
+            "claim": {
+              "id": "ww-apollonius",
+              "kind": "context",
+              "text": "A non-Jewish holy man also credited with wonders.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch9-other-wonder-workers"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Eleazar",
+            "role": "Exorcist",
+            "claim": {
+              "id": "ww-eleazar",
+              "kind": "context",
+              "text": "Used amulets, and once performed an exorcism for Vespasian.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch9-other-wonder-workers"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Other exorcists in the gospels",
+            "role": "Rivals",
+            "claim": {
+              "id": "ww-gospels",
+              "kind": "context",
+              "text": "The gospels themselves mention other exorcists (Matthew 12:27; Mark 9:38-40), and the Dead Sea Scrolls contain exorcism instructions.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch9-other-wonder-workers"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs",
+      "block": "Claims",
+      "props": {
+        "heading": "Signs of the kingdom",
+        "claims": [
+          {
+            "id": "sg-john",
+            "kind": "context",
+            "text": "In Q, the imprisoned John asks if Jesus is \"the one who is to come\". Jesus answers with a list of healings that echoes Isaiah.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-kingdom-sign"
+              }
+            ]
+          },
+          {
+            "id": "sg-finger",
+            "kind": "context",
+            "text": "\"If by the finger of God I cast out demons, then surely the Kingdom of God has come upon you\" (Matthew 12:28, Luke 11:20).",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-kingdom-sign"
+              }
+            ]
+          },
+          {
+            "id": "sg-aslan",
+            "kind": "debated",
+            "text": "Aslan reads the miracles as signs that God's reign had begun.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-kingdom-sign"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "sg-messiah",
+            "kind": "context",
+            "text": "Aslan notes that no biblical prophecy about the messiah describes him as a miracle worker or exorcist.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch9"
+              }
+            ]
+          },
+          {
+            "id": "sg-leper",
+            "kind": "debated",
+            "text": "Aslan argues healing challenged the priests, who decided who was pure enough to enter the Temple, and reads Jesus's \"Go show yourself to the priest\" as a jab at the priestly code.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-leper"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "sg-secret",
+            "kind": "context",
+            "text": "In Mark, Jesus keeps telling demons and healed people to stay silent, and they often tell anyway; scholars call this the \"messianic secret\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-messianic-secret"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "magic",
+      "block": "Debate",
+      "props": {
+        "heading": "Magician or prophet?",
+        "a": {
+          "label": "Mark 7:34, a healing word (via Aslan)",
+          "quote": {
+            "text": "ephphatha",
+            "src": "aslan-zealot",
+            "at": "ch9-magical-techniques"
+          }
+        },
+        "b": {
+          "label": "Irenaeus, defending Jesus (via Aslan)",
+          "quote": {
+            "text": "without any power of incantations",
+            "src": "aslan-zealot",
+            "at": "ch9-magic-vs-miracle"
+          }
+        },
+        "question": "Some healings in Mark use spitting, touch and a foreign word, as magicians did. Would people have seen Jesus as a magician?",
+        "options": [
+          "Yes, many would have",
+          "No, as a prophet of God",
+          "It depended on who was looking"
+        ],
+        "notes": [
+          {
+            "id": "mg-smith",
+            "kind": "debated",
+            "text": "Morton Smith, in Jesus the Magician (1978), argued he would have been seen as a magician; John Dominic Crossan agrees.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch9"
+              }
+            ],
+            "side": "Morton Smith and John Dominic Crossan"
+          },
+          {
+            "id": "mg-aslan",
+            "kind": "debated",
+            "text": "Aslan calls that case sound but disagrees. Magic and miracle differed in perception, not method: magic was what others did. And no gospel has Jesus charged with magic, a capital crime.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch9"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-magic-vs-miracle"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-magical-techniques"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "mg-fathers",
+            "kind": "debated",
+            "text": "Church writers of the second and third centuries, Justin Martyr, Origen and Irenaeus, denied that he was a magician.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-magic-vs-miracle"
+              }
+            ],
+            "side": "Justin Martyr, Origen and Irenaeus"
+          },
+          {
+            "id": "mg-techniques",
+            "kind": "context",
+            "text": "The techniques: fingers in a deaf man's ears, spitting and the Aramaic \"ephphatha\" (Mark 7); a blind man who first sees people \"like walking trees\" (Mark 8); a woman healed by touching his cloak (Mark 5), a detail Matthew leaves out.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch9-magical-techniques"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-opening",
+      "form": "order",
+      "prompt": "Put Mark's first scenes in Capernaum in order.",
+      "options": [
+        "A paralysed man is lowered through the roof",
+        "He heals Peter's mother-in-law",
+        "He silences an unclean spirit in the synagogue",
+        "Crowds gather at Simon's house"
+      ],
+      "answer": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "reason": [
+        {
+          "see": "op-1"
+        },
+        {
+          "see": "op-2"
+        },
+        {
+          "see": "op-3"
+        },
+        {
+          "see": "op-4"
+        }
+      ],
+      "spot": {
+        "block": "opening"
+      }
+    },
+    {
+      "id": "rb-enemies",
+      "form": "choice",
+      "prompt": "What did Jesus's enemies question about his wonders?",
+      "options": [
+        "Whether they happened",
+        "Where his power came from",
+        "Whether he charged for them",
+        "Nothing"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "mir-agreed"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-magic",
+      "form": "choice",
+      "prompt": "Aslan says magic and miracle differed mainly in what?",
+      "options": [
+        "Method",
+        "Price",
+        "Perception: magic was what others did",
+        "Language"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "mg-aslan"
+        }
+      ],
+      "spot": {
+        "block": "magic"
+      }
+    },
+    {
+      "id": "q-honi",
+      "form": "choice",
+      "prompt": "What was Honi the Circle-Drawer known for?",
+      "options": [
+        "Healing lepers",
+        "Bringing rain",
+        "Exorcism with amulets",
+        "Parting the Jordan"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ww-honi"
+        }
+      ],
+      "spot": {
+        "block": "others"
+      }
+    },
+    {
+      "id": "q-finger",
+      "form": "choice",
+      "prompt": "In the \"finger of God\" saying, what do the exorcisms show?",
+      "options": [
+        "That Jesus is a magician",
+        "That the Kingdom of God has come upon you",
+        "That the Temple is pure",
+        "That John is the messiah"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sg-finger"
+        }
+      ],
+      "spot": {
+        "block": "signs"
+      }
+    },
+    {
+      "id": "q-john-signs",
+      "form": "choice",
+      "prompt": "What does John's gospel call Jesus's wonders?",
+      "options": [
+        "Exorcisms",
+        "Signs",
+        "Magic",
+        "Parables"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "p-john-r"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-evidence",
+      "form": "choice",
+      "prompt": "What does Aslan conclude about the evidence for any one miracle?",
+      "options": [
+        "Josephus confirms several",
+        "None can be confirmed historically",
+        "All are fully reliable",
+        "Only the exorcisms are proven"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "mir-none"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what a historian can say about Jesus as a healer and exorcist.",
+    "checklist": [
+      "I said no single miracle can be confirmed, yet no one in his day disputed his reputation",
+      "I named other wonder-workers of the time",
+      "I said what the exorcisms meant in his own words about the Kingdom of God",
+      "I gave both sides of whether he looked like a magician"
+    ],
+    "keyPoints": [
+      "mir-none",
+      "mir-agreed",
+      "ww-honi",
+      "sg-finger",
+      "mg-smith",
+      "mg-aslan"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-opening",
+      "rb-enemies",
+      "q-magic",
+      "q-honi",
+      "q-finger",
+      "q-john-signs",
+      "q-evidence"
+    ],
+    "extra": [
+      {
+        "id": "x-healer",
+        "form": "explain",
+        "prompt": "From memory: why do historians accept that Jesus was known as a healer, while doubting any single miracle?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "mir-none"
+          },
+          {
+            "see": "mir-agreed"
+          },
+          {
+            "see": "fx-third"
+          }
+        ],
+        "spot": {
+          "block": "intro"
+        }
+      }
+    ]
+  }
+}

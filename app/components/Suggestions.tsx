@@ -4,7 +4,7 @@ import type { Suggestion } from "../../core/suggest.ts";
 import type { SuggestionsPayload } from "../../core/view.ts";
 import { api, ApiError } from "../api.ts";
 
-const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
+const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill", chapter: "Book chapter" };
 
 /** G5: the stage, in words that never claim more than has been done. */
 export const STAGE: Record<Suggestion["stage"], string> = {

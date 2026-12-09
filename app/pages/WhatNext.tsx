@@ -4,8 +4,9 @@ import { shortDay } from "../../core/dates.ts";
 import type { SuggestionsPayload } from "../../core/view.ts";
 import { api } from "../api.ts";
 import { SuggestionCard } from "../components/Suggestions.tsx";
+import { LeftPage, RightPage } from "../duo/Pages.tsx";
 
-const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
+const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill", chapter: "Book chapter" };
 const VERDICT: Record<string, string> = { worked: "worked", mixed: "was mixed", "did-not-work": "did not work" };
 
 /**
@@ -32,7 +33,8 @@ export function WhatNext() {
   };
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar" aria-label="What next">
         <Link to="/">Back to today</Link>
         <Link to="/topics">Topics</Link>
@@ -49,7 +51,6 @@ export function WhatNext() {
       )}
       {!data && !error && <p className="muted">Loading…</p>}
       {data && (
-        <>
           <section className="stack" aria-labelledby="h-sugg">
             <h2 id="h-sugg">Suggestions</h2>
             {data.suggestions.length === 0 ? (
@@ -75,6 +76,10 @@ export function WhatNext() {
               </p>
             )}
           </section>
+      )}
+      </LeftPage>
+      <RightPage>
+      {data && (
           <section className="stack" aria-labelledby="h-own">
             <h2 id="h-own">Your own list</h2>
             {data.own.length === 0 ? (
@@ -94,8 +99,8 @@ export function WhatNext() {
               <Link to="/add">Change your list</Link>
             </p>
           </section>
-        </>
       )}
+      </RightPage>
     </main>
   );
 }

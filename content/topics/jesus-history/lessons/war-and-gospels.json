@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "id": "war-and-gospels",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "The Jewish War and the Gospels",
+  "summary": "Follow the revolt from 66 to Masada, see how the Temple's fall reshaped Judaism, and how the gospels written around it tell the story.",
+  "minutes": 30,
+  "goals": [
+    "Retell the war with Rome in order",
+    "Say how the fall of the Temple changed Judaism and the Jesus movement",
+    "Explain how the gospels' dates relate to 70, and why it matters"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-date",
+      "prompt": "Martin calls one year \"probably the most important date for this course\". Which?",
+      "options": [
+        "30, the crucifixion",
+        "66, the revolt begins",
+        "70, Rome destroys Jerusalem and the Temple",
+        "325, the Council of Nicaea"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-date-r",
+          "kind": "context",
+          "text": "In 70 the Romans took Jerusalem and destroyed the Temple. Jews stopped sacrificing, and Torah study, prayer and synagogue took its place.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l4-jewish-war"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-gospels",
+      "prompt": "Were the four gospels written before or after the Temple fell?",
+      "options": [
+        "All before",
+        "All after",
+        "Mark around then; the other three after"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-gospels-r",
+          "kind": "context",
+          "text": "Martin dates Mark to just before or around 70, and Matthew and Luke after it. Aslan puts Mark just after 70, Matthew and Luke at 90 to 100, and John at 100 to 120.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l6-mark-13-date"
+            },
+            {
+              "src": "yale-nt-martin",
+              "at": "l7-date-sect"
+            },
+            {
+              "src": "yale-nt-martin",
+              "at": "l9-date"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "intro-two-source"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "war",
+      "block": "Sequence",
+      "props": {
+        "heading": "The war with Rome",
+        "columns": [
+          {
+            "label": "In order",
+            "steps": [
+              {
+                "id": "w-jonathan",
+                "kind": "context",
+                "text": "56: the high priest Jonathan son of Ananus is stabbed in the Temple crowd; Aslan opens the war's story here",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "prologue-1-jonathan"
+                  }
+                ]
+              },
+              {
+                "id": "w-florus",
+                "kind": "context",
+                "text": "66: the governor Florus takes money from the Temple treasury and lets soldiers kill in the upper city",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch5-revolt-begins"
+                  }
+                ]
+              },
+              {
+                "id": "w-sacrifice",
+                "kind": "context",
+                "text": "The rebels stop the daily sacrifices for the emperor, in effect declaring independence, and burn the debt records",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch5-revolt-begins"
+                  }
+                ]
+              },
+              {
+                "id": "w-coins",
+                "kind": "context",
+                "text": "They mint coins in Hebrew dated \"Year One\", with slogans like \"Freedom of Zion\"",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch6-year-one"
+                  }
+                ]
+              },
+              {
+                "id": "w-vespasian",
+                "kind": "context",
+                "text": "Nero sends Vespasian; by 68 Galilee and most regions are retaken",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch6-war"
+                  }
+                ]
+              },
+              {
+                "id": "w-siege",
+                "kind": "context",
+                "text": "70: Titus besieges and starves Jerusalem, storms it, and the Temple burns",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch6-siege"
+                  }
+                ]
+              },
+              {
+                "id": "w-masada",
+                "kind": "context",
+                "text": "73: Masada, the last rebel stronghold, falls",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch6-masada"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "after",
+      "block": "Claims",
+      "props": {
+        "heading": "What the fall changed",
+        "claims": [
+          {
+            "id": "af-tax",
+            "kind": "context",
+            "text": "Rome did not let the Jews rebuild the Temple, and made every Jew pay two drachmas a year, the old Temple tax, toward the Temple of Jupiter.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch6-aftermath"
+              }
+            ]
+          },
+          {
+            "id": "af-rabbis",
+            "kind": "context",
+            "text": "The rabbis built a Judaism without nationalism. Aslan: \"The Torah replaced the Temple in the center of Jewish life\", and rabbinic Judaism emerged.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-revolt"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch6-aftermath"
+              }
+            ]
+          },
+          {
+            "id": "af-barkokhba",
+            "kind": "context",
+            "text": "A second revolt (132 to 135) ended with Jerusalem renamed Aelia Capitolina and Jews barred from it.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-jewish-war"
+              }
+            ]
+          },
+          {
+            "id": "af-pella",
+            "kind": "context",
+            "text": "Eusebius says Jerusalem's Christians were warned to leave before the war and went to Pella. After 70 the movement's centre moved to cities such as Antioch, Ephesus and Rome.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-pella"
+              }
+            ]
+          },
+          {
+            "id": "af-gentiles",
+            "kind": "context",
+            "text": "Within a generation, Aslan says, non-Jewish followers outnumbered Jewish ones.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-pella"
+              }
+            ]
+          },
+          {
+            "id": "af-numbers",
+            "kind": "context",
+            "text": "Read Josephus with care: his figure of one million dead in Jerusalem \"is clearly an exaggeration\", and his picture of Titus trying to save the Temple flatters his patron.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch6"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "factions",
+      "block": "Cast",
+      "props": {
+        "heading": "Who held Jerusalem in the war",
+        "people": [
+          {
+            "name": "Menahem",
+            "role": "Sicarii leader",
+            "claim": {
+              "id": "cast-menahem",
+              "kind": "context",
+              "text": "Entered the Temple in purple robes as messiah and King of the Jews; Eleazar's men killed him, and the Sicarii fled to Masada.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch6-year-one"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The Zealot Party",
+            "role": "Held the Temple's inner court",
+            "claim": {
+              "id": "cast-zealots",
+              "kind": "context",
+              "text": "A coalition of peasants, lower priests, bandits and refugees; they chose a peasant as high priest by lot. Their leader was Eleazar son of Simon.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch6-factions"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "n-ch6"
+                }
+              ]
+            }
+          },
+          {
+            "name": "John of Gischala",
+            "role": "Held the outer courts",
+            "claim": {
+              "id": "cast-john",
+              "kind": "context",
+              "text": "Led about six thousand men, by Josephus's count.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch6-factions"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Simon son of Giora",
+            "role": "Supreme commander",
+            "claim": {
+              "id": "cast-simon",
+              "kind": "context",
+              "text": "Presented himself as messiah and king; taken to Rome and paraded in Titus's Triumph.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch6-factions"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch6-siege"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Titus",
+            "role": "Roman general, Vespasian's son",
+            "claim": {
+              "id": "cast-titus",
+              "kind": "context",
+              "text": "Finished the war for his father, who became emperor in 70; the Temple's Menorah and vessels were carried in his Triumph.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch6-war"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch6-siege"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "in-gospels",
+      "block": "Compare",
+      "props": {
+        "heading": "The fall in the gospels",
+        "a": {
+          "label": "Mark 13, as Martin summarises it",
+          "quote": {
+            "text": "the desolating sacrilege",
+            "src": "yale-nt-martin",
+            "at": "l6-mark-13-date"
+          }
+        },
+        "b": {
+          "label": "Luke 21:20-24",
+          "quote": {
+            "text": "Jerusalem surrounded by armies",
+            "src": "yale-nt-martin",
+            "at": "l9-date"
+          }
+        },
+        "claims": [
+          {
+            "id": "ig-mark",
+            "kind": "context",
+            "text": "Mark 13 predicts the Temple's destruction, wars and false messiahs, but does not narrate the destruction.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-mark-13-date"
+              }
+            ]
+          },
+          {
+            "id": "ig-luke",
+            "kind": "context",
+            "text": "Luke rewrites Mark 13 to add armies around Jerusalem, Jews taken captive, and Jerusalem \"trampled on by the Gentiles\", so Martin dates Luke after 70.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l9-date"
+              }
+            ]
+          },
+          {
+            "id": "ig-aslan",
+            "kind": "context",
+            "text": "Aslan likewise says Jesus's prediction of Jerusalem's ruin in Luke 19:43-44 was written in after 70.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "prologue-2-temple"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mark-date",
+      "block": "Debate",
+      "props": {
+        "heading": "Before or after the fall?",
+        "a": {
+          "label": "Martin, on Mark 13",
+          "quote": {
+            "text": "accepted by some, rejected by a whole lot of others",
+            "src": "yale-nt-martin",
+            "at": "l6-mark-13-date"
+          }
+        },
+        "b": {
+          "label": "Aslan, on the first gospel",
+          "quote": {
+            "text": "Tradition says",
+            "src": "aslan-zealot",
+            "at": "ch6-mark"
+          }
+        },
+        "question": "When and where was Mark written?",
+        "options": [
+          "During the siege, near Galilee",
+          "In Rome, soon after the Temple fell"
+        ],
+        "notes": [
+          {
+            "id": "md-martin",
+            "kind": "debated",
+            "text": "Martin dates Mark to just before or around 70, during the siege, perhaps in or near Galilee: it predicts the Temple's fall but does not describe it. He calls this one interpretation.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l6-mark-13-date"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "md-aslan",
+            "kind": "debated",
+            "text": "Aslan places Mark in Rome, soon after the Temple's destruction, following tradition.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch6-mark"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "intro-two-source"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "md-names",
+            "kind": "context",
+            "text": "Martin: all four gospels were published anonymously; the authors' names were attached later.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l2-gospel-names"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rome-readers",
+      "block": "Claims",
+      "props": {
+        "heading": "Writing for the Roman world",
+        "claims": [
+          {
+            "id": "rr-aslan",
+            "kind": "debated",
+            "text": "Aslan argues the gospel writers, writing after the revolt, softened Jesus \"from a revolutionary Jewish nationalist into a pacifistic spiritual leader\" to avoid Rome's anger and win Roman converts.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-thesis"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "rr-blame",
+            "kind": "debated",
+            "text": "He reads the later gospels as clearing Rome and blaming the Jewish authorities more and more.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch12-blame-shift"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "rr-matthew",
+            "kind": "context",
+            "text": "Martin: Matthew, probably from the 80s, presents not a new religion but \"a different Jewish sect\", in conflict with other Jews such as the Pharisees.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l7-date-sect"
+              }
+            ]
+          },
+          {
+            "id": "rr-john",
+            "kind": "context",
+            "text": "In John 9, believers are put out of the synagogue for confessing Jesus as Messiah. Martin calls this \"outright anachronistic\" for Jesus's lifetime; it reflects the writer's own day.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l11-sectarianism"
+              }
+            ]
+          },
+          {
+            "id": "rr-parting",
+            "kind": "context",
+            "text": "Martin: the first followers did not think they were starting a new religion. Separation from the synagogue grows clearer in places in the second century; Jewish followers of Jesus then fade from view.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l26-parting-of-ways"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "close",
+      "block": "Debate",
+      "props": {
+        "heading": "Back to the big question",
+        "a": {
+          "label": "Aslan, closing Zealot",
+          "quote": {
+            "text": "the Christ of Paul's creation has utterly subsumed the Jesus of history",
+            "src": "aslan-zealot",
+            "at": "epilogue-close"
+          }
+        },
+        "b": {
+          "label": "Martin, Yale lecture 13",
+          "quote": {
+            "text": "an apocalyptic Jewish prophet",
+            "src": "yale-nt-martin",
+            "at": "l13-portrait"
+          }
+        },
+        "question": "Having followed the whole story, who do you think Jesus of Nazareth was?",
+        "options": [
+          "A would-be revolutionary against Rome",
+          "A prophet announcing God's coming kingdom",
+          "Something of both",
+          "I still can't tell"
+        ],
+        "notes": [
+          {
+            "id": "cl-aslan",
+            "kind": "debated",
+            "text": "Aslan: a revolutionary Jewish nationalist, later softened by the gospel writers; he calls Jesus the man \"someone worth believing in\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-thesis"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "epilogue-close"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "cl-martin",
+            "kind": "debated",
+            "text": "Martin: an apocalyptic Jewish prophet preparing Israel for God's coming kingdom, executed by Rome as \"King of the Jews\".",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "cl-agree",
+            "kind": "context",
+            "text": "Both agree that Jesus was a Jew who led a movement, and that Rome executed him as a threat.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-two-facts"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-portrait"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-war",
+      "form": "order",
+      "prompt": "Put the war in order.",
+      "options": [
+        "Masada falls",
+        "The rebels stop the sacrifices for the emperor",
+        "Titus storms Jerusalem and the Temple burns",
+        "Jonathan son of Ananus is stabbed in the Temple",
+        "Vespasian retakes Galilee"
+      ],
+      "answer": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "w-jonathan"
+        },
+        {
+          "see": "w-sacrifice"
+        },
+        {
+          "see": "w-vespasian"
+        },
+        {
+          "see": "w-siege"
+        },
+        {
+          "see": "w-masada"
+        }
+      ],
+      "spot": {
+        "block": "war"
+      }
+    },
+    {
+      "id": "rb-luke-date",
+      "form": "choice",
+      "prompt": "Why does Martin date Luke after 70?",
+      "options": [
+        "Luke names the emperor Titus",
+        "Luke rewrites Mark 13 to describe armies around Jerusalem and captives",
+        "Luke says so in his preface",
+        "Josephus quotes Luke"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ig-luke"
+        }
+      ],
+      "spot": {
+        "block": "in-gospels"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-replace",
+      "form": "choice",
+      "prompt": "After 70, what took the Temple's place in Jewish life?",
+      "options": [
+        "A new temple at Pella",
+        "Torah study, prayer and synagogue",
+        "Sacrifice in Rome",
+        "Nothing"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "af-rabbis"
+        },
+        {
+          "see": "p-date-r"
+        }
+      ],
+      "spot": {
+        "block": "after"
+      }
+    },
+    {
+      "id": "q-tax",
+      "form": "choice",
+      "prompt": "What did Rome do with the old Temple tax?",
+      "options": [
+        "Abolished it",
+        "Sent it to the Temple of Jupiter",
+        "Gave it to the rabbis",
+        "Doubled it for Christians"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "af-tax"
+        }
+      ],
+      "spot": {
+        "block": "after"
+      }
+    },
+    {
+      "id": "q-pella",
+      "form": "choice",
+      "prompt": "Where does Eusebius say Jerusalem's Christians went before the war?",
+      "options": [
+        "Rome",
+        "Pella",
+        "Masada",
+        "Alexandria"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "af-pella"
+        }
+      ],
+      "spot": {
+        "block": "after"
+      }
+    },
+    {
+      "id": "q-war-numbers",
+      "form": "choice",
+      "prompt": "Why read Josephus's war numbers with care?",
+      "options": [
+        "He wrote in Hebrew",
+        "His figure of a million dead is clearly exaggerated, and he flatters Titus",
+        "He was not alive then",
+        "He was a Christian"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "af-numbers"
+        }
+      ],
+      "spot": {
+        "block": "after"
+      }
+    },
+    {
+      "id": "q-anon",
+      "form": "choice",
+      "prompt": "On Martin's account, how were the four gospels first published?",
+      "options": [
+        "Signed by apostles",
+        "Anonymously, with names attached later",
+        "Under false names",
+        "As one book"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "md-names"
+        }
+      ],
+      "spot": {
+        "block": "mark-date"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how the war with Rome and the fall of the Temple shaped both Judaism and the gospels.",
+    "checklist": [
+      "I described the revolt and the fall of Jerusalem in 70",
+      "I said how Judaism changed afterwards",
+      "I explained how the gospels' dates relate to 70, with the Mark 13 and Luke 21 evidence",
+      "I gave Aslan's view of how the gospels were shaped for Roman readers, and a counter-view"
+    ],
+    "keyPoints": [
+      "w-siege",
+      "af-rabbis",
+      "ig-luke",
+      "md-martin",
+      "rr-aslan",
+      "rr-matthew",
+      "af-gentiles"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-war",
+      "rb-luke-date",
+      "q-replace",
+      "q-tax",
+      "q-pella",
+      "q-war-numbers",
+      "q-anon"
+    ],
+    "extra": [
+      {
+        "id": "x-war",
+        "form": "explain",
+        "prompt": "From memory: why do historians call 70 CE a turning point for Jews and for Jesus's followers?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "af-rabbis"
+          },
+          {
+            "see": "af-pella"
+          },
+          {
+            "see": "af-gentiles"
+          },
+          {
+            "see": "ig-luke"
+          }
+        ],
+        "spot": {
+          "block": "after"
+        }
+      }
+    ]
+  }
+}

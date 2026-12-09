@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 1,
+  "id": "age-of-messiahs",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "An Age of Bandits, Prophets and Messiahs",
+  "summary": "Meet the rebels and prophets around Jesus's lifetime, sort fighters from sign-prophets, and weigh whether the whole land was waiting for the end.",
+  "minutes": 30,
+  "goals": [
+    "Name three rebels or prophets of the time and what happened to them",
+    "Explain what \"zeal\" and the \"Fourth Philosophy\" meant",
+    "Give two views on how widespread end-time hope was"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-zealots",
+      "prompt": "In Jesus's lifetime, were \"the Zealots\" an organised party?",
+      "options": [
+        "Yes, a well-known party",
+        "No, the Zealot Party formed later, after 66 CE",
+        "Yes, led by the high priest",
+        "There were no zealots at all"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-zealots-r",
+          "kind": "context",
+          "text": "Aslan: in Jesus's time \"zealotry did not signify a firm sectarian designation or political party\". The Zealot Party formed after the revolt of 66 CE.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch4-zeal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-egyptian",
+      "prompt": "A prophet called \"the Egyptian\" promised that Jerusalem's walls would fall. What happened?",
+      "options": [
+        "The walls fell",
+        "He was crowned king",
+        "Roman troops massacred his followers, but he escaped",
+        "He became high priest"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "p-egyptian-r",
+          "kind": "context",
+          "text": "He gathered followers on the Mount of Olives; Roman troops massacred them, but he escaped.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch5-prophets"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "An age of expectation",
+        "claims": [
+          {
+            "id": "age-expect",
+            "kind": "debated",
+            "text": "Aslan calls first-century Palestine \"an era of apocalyptic expectation\", crowded with would-be messiahs and prophets whom Rome killed.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "intro-messiahs"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "age-bandits",
+            "kind": "context",
+            "text": "Peasants who lost their land took up arms in Galilee against Rome and the Jewish aristocracy. Rome called them lestai, \"bandits\", which Aslan says was the usual word for any rebel.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-bandits"
+              }
+            ]
+          },
+          {
+            "id": "age-hezekiah",
+            "kind": "context",
+            "text": "The bandit chief Hezekiah claimed to be the messiah. Herod, then governor of Galilee, captured and beheaded him.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-bandits"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch2-herod-rise"
+              }
+            ]
+          },
+          {
+            "id": "age-fourth",
+            "kind": "context",
+            "text": "After Herod died, Judas the Galilean and a Pharisee named Zaddok started what Josephus calls the \"Fourth Philosophy\": no lord but God, and freedom from foreign rule.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-judas-galilean"
+              }
+            ]
+          },
+          {
+            "id": "age-census",
+            "kind": "context",
+            "text": "In 6 CE Judas's followers opposed the Roman census and the tribute to Rome as slavery.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-judas-galilean"
+              }
+            ]
+          },
+          {
+            "id": "age-zeal",
+            "kind": "context",
+            "text": "Zeal meant strict keeping of the Torah and refusing any human master but God, modelled on heroes such as Phinehas and Mattathias. Biblical zeal means \"jealous anger\".",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-zeal"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch4"
+              }
+            ]
+          },
+          {
+            "id": "age-signs",
+            "kind": "context",
+            "text": "Josephus also reports prophets who promised signs from God, such as walls falling as at Jericho.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l4-rome-herod"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "events",
+      "block": "Timeline",
+      "props": {
+        "heading": "Rebels and prophets, by Aslan's dates",
+        "from": -10,
+        "to": 70,
+        "rows": [
+          {
+            "from": -4,
+            "to": -4,
+            "claim": {
+              "id": "ev-armory",
+              "kind": "context",
+              "text": "Judas the Galilean's men raid the royal armory at Sepphoris",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch4-judas-galilean"
+                }
+              ]
+            }
+          },
+          {
+            "from": 6,
+            "to": 6,
+            "claim": {
+              "id": "ev-census",
+              "kind": "context",
+              "text": "Judas's followers resist the census and tribute",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch4-judas-galilean"
+                }
+              ]
+            }
+          },
+          {
+            "from": 26,
+            "to": 36,
+            "claim": {
+              "id": "ev-pilate",
+              "kind": "context",
+              "text": "Pilate and Caiaphas: \"the most stable period in the entire first century\"",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-caiaphas"
+                }
+              ]
+            }
+          },
+          {
+            "from": 36,
+            "to": 36,
+            "claim": {
+              "id": "ev-samaritan",
+              "kind": "context",
+              "text": "Pilate's soldiers cut down \"the Samaritan\" and his followers on Mount Gerizim",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-pilate-end"
+                }
+              ]
+            }
+          },
+          {
+            "from": 44,
+            "to": 44,
+            "claim": {
+              "id": "ev-theudas",
+              "kind": "context",
+              "text": "Theudas promises to part the Jordan; Rome beheads him",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-after-pilate"
+                }
+              ]
+            }
+          },
+          {
+            "from": 46,
+            "to": 46,
+            "claim": {
+              "id": "ev-sons",
+              "kind": "context",
+              "text": "Jacob and Simon, sons of Judas the Galilean, are crucified",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-after-pilate"
+                }
+              ]
+            }
+          },
+          {
+            "from": 56,
+            "to": 56,
+            "claim": {
+              "id": "ev-jonathan",
+              "kind": "context",
+              "text": "A Sicarii assassin kills the high priest Jonathan in the Temple",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-sicarii"
+                }
+              ]
+            }
+          },
+          {
+            "from": 66,
+            "to": 66,
+            "claim": {
+              "id": "ev-revolt",
+              "kind": "context",
+              "text": "The revolt against Rome begins",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "chronology"
+                },
+                {
+                  "src": "yale-nt-martin",
+                  "at": "l4-jewish-war"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "cast",
+      "block": "Cast",
+      "props": {
+        "heading": "Who rose up",
+        "people": [
+          {
+            "name": "Judas the Galilean",
+            "role": "Founder of the \"Fourth Philosophy\"",
+            "claim": {
+              "id": "cast-judas",
+              "kind": "context",
+              "text": "Raided Sepphoris in 4 BCE and resisted the census in 6 CE. Josephus speaks of his \"royal aspirations\". He was captured and killed.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch4-judas-galilean"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch4-sepphoris-burned"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Athronges",
+            "role": "Shepherd",
+            "claim": {
+              "id": "cast-athronges",
+              "kind": "context",
+              "text": "Crowned himself King of the Jews in 4 BCE, in the unrest after Herod's death, and was killed.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "intro-messiahs"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch2-herod-sons"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Theudas",
+            "role": "Prophet",
+            "claim": {
+              "id": "cast-theudas",
+              "kind": "context",
+              "text": "Led followers to the Jordan in 44 CE, promising to part it. Rome beheaded him.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-after-pilate"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "intro-messiahs"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The Egyptian",
+            "role": "Prophet",
+            "claim": {
+              "id": "cast-egyptian",
+              "kind": "context",
+              "text": "Gathered followers on the Mount of Olives, promising Jerusalem's walls would fall. Acts gives him four thousand followers; Josephus gives different numbers.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-prophets"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "n-ch5"
+                }
+              ]
+            }
+          },
+          {
+            "name": "The Sicarii",
+            "role": "\"Daggermen\"",
+            "claim": {
+              "id": "cast-sicarii",
+              "kind": "context",
+              "text": "Named for the short dagger, the sica. They mainly killed Jews of the priestly aristocracy who served Rome, striking in festival crowds. Their slogan: \"No lord but God!\"",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-sicarii"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Pontius Pilate",
+            "role": "Roman prefect, 26 to 36 CE",
+            "claim": {
+              "id": "cast-pilate",
+              "kind": "context",
+              "text": "Sources describe him as cruel and rigid; he brought the emperor's image into Jerusalem and took Temple money for an aqueduct, killing protesters.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch5-pilate"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-ways",
+      "block": "Sorter",
+      "props": {
+        "heading": "Fight, or wait for a sign?",
+        "prompt": "Sort each movement: did it take up arms, or promise a sign from God?",
+        "columns": [
+          "Took up arms",
+          "Promised a sign from God"
+        ],
+        "items": [
+          {
+            "id": "tw-armory",
+            "text": "Judas the Galilean's raid on Sepphoris",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "tw-armory-n",
+                "kind": "context",
+                "text": "Judas's men raided the royal armory at Sepphoris in 4 BCE.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch4-judas-galilean"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tw-jordan",
+            "text": "Theudas at the Jordan",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "tw-jordan-n",
+                "kind": "context",
+                "text": "Theudas promised to part the river.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch5-after-pilate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tw-walls",
+            "text": "The Egyptian on the Mount of Olives",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "tw-walls-n",
+                "kind": "context",
+                "text": "He promised the city walls would fall.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch5-prophets"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tw-dagger",
+            "text": "The Sicarii at festivals",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "tw-dagger-n",
+                "kind": "context",
+                "text": "They killed with short daggers in festival crowds.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch5-sicarii"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tw-gerizim",
+            "text": "The Samaritan on Mount Gerizim",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "tw-gerizim-n",
+                "kind": "context",
+                "text": "He promised to reveal vessels hidden by Moses; he raised no army, yet Pilate crucified him.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch5-pilate-end"
+                  },
+                  {
+                    "src": "aslan-zealot",
+                    "at": "intro-messiahs"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "note": {
+          "id": "tw-note",
+          "kind": "context",
+          "text": "Martin: apocalyptic thinking, as in the book of Daniel, expects God to break in and win, rather than armed revolt.",
+          "cite": [
+            {
+              "src": "yale-nt-martin",
+              "at": "l4-daniel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "debate",
+      "block": "Debate",
+      "props": {
+        "heading": "Was everyone waiting for the end?",
+        "a": {
+          "label": "Aslan, Zealot",
+          "quote": {
+            "text": "an era of apocalyptic expectation",
+            "src": "aslan-zealot",
+            "at": "intro-messiahs"
+          }
+        },
+        "b": {
+          "label": "Tessa Rajak, quoted in Aslan's notes",
+          "quote": {
+            "text": "was not the normal mindset of first-century Judaism",
+            "src": "aslan-zealot",
+            "at": "n-ch5"
+          }
+        },
+        "question": "Were these rebels and prophets the tip of a widespread hope for the end of the age, or a few movements on the margins?",
+        "options": [
+          "A widespread hope",
+          "A few movements on the margins",
+          "Somewhere in between"
+        ],
+        "notes": [
+          {
+            "id": "db-aslan",
+            "kind": "debated",
+            "text": "Aslan stresses end-time hopes as a cause of unrest, and he treats Judas the Galilean as having messianic aims, siding with Martin Hengel.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch5"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch4"
+              }
+            ],
+            "side": "Reza Aslan, with Martin Hengel"
+          },
+          {
+            "id": "db-rajak",
+            "kind": "debated",
+            "text": "Tessa Rajak cautions that expecting an imminent end was not the normal Jewish outlook of the time.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch5"
+              }
+            ],
+            "side": "Tessa Rajak"
+          },
+          {
+            "id": "db-horsley",
+            "kind": "debated",
+            "text": "Richard Horsley rejects messianic aims for Judas, and with John Hanson does not call the bandits a messianic movement.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch4"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch2"
+              }
+            ],
+            "side": "Richard Horsley"
+          },
+          {
+            "id": "db-loose",
+            "kind": "context",
+            "text": "Scholars also disagree on how to define the Sicarii and the Zealots; Aslan follows Morton Smith, who held the labels were loose.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch5"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-events",
+      "form": "order",
+      "prompt": "Put these events in order, earliest first.",
+      "options": [
+        "Theudas is beheaded",
+        "Judas the Galilean resists the census",
+        "The revolt against Rome begins",
+        "Pilate cuts down the Samaritan's followers",
+        "Sicarii kill the high priest Jonathan"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "reason": [
+        {
+          "see": "ev-census"
+        },
+        {
+          "see": "ev-samaritan"
+        },
+        {
+          "see": "ev-theudas"
+        },
+        {
+          "see": "ev-jonathan"
+        },
+        {
+          "see": "ev-revolt"
+        }
+      ],
+      "spot": {
+        "block": "events"
+      }
+    },
+    {
+      "id": "rb-fourth",
+      "form": "choice",
+      "prompt": "What did the \"Fourth Philosophy\" of Judas the Galilean stand for?",
+      "options": [
+        "Paying tribute in peace",
+        "No lord but God, and freedom from foreign rule",
+        "Leaving the Temple for the desert",
+        "Greek learning"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "age-fourth"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-lestai",
+      "form": "choice",
+      "prompt": "What did Rome call armed rebels such as the men in Galilee?",
+      "options": [
+        "Zealots",
+        "Lestai, \"bandits\"",
+        "Pharisees",
+        "Sicarii"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "age-bandits"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-sicarii",
+      "form": "choice",
+      "prompt": "Where does the name Sicarii come from?",
+      "options": [
+        "A town",
+        "Their leader",
+        "A short dagger, the sica",
+        "A Greek word for prophet"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "cast-sicarii"
+        }
+      ],
+      "spot": {
+        "block": "cast"
+      }
+    },
+    {
+      "id": "q-theudas",
+      "form": "choice",
+      "prompt": "What did Theudas promise his followers?",
+      "options": [
+        "To part the Jordan",
+        "To rebuild the Temple",
+        "To make the walls fall",
+        "To reveal Moses's vessels"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "cast-theudas"
+        }
+      ],
+      "spot": {
+        "block": "cast"
+      }
+    },
+    {
+      "id": "q-stable",
+      "form": "choice",
+      "prompt": "How does Aslan describe the years when Pilate and Caiaphas held power together?",
+      "options": [
+        "The bloodiest decade",
+        "The most stable period in the first century",
+        "A time without Roman troops",
+        "The start of the revolt"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ev-pilate"
+        }
+      ],
+      "spot": {
+        "block": "events"
+      }
+    },
+    {
+      "id": "q-zeal",
+      "form": "choice",
+      "prompt": "What did \"zeal\" mean for Jews of the time?",
+      "options": [
+        "Being a member of the Zealot Party",
+        "Strict keeping of the Torah and no master but God",
+        "Enthusiasm for Greek culture",
+        "Loyalty to the high priest"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "age-zeal"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why Jesus was not the only Jew of his day hailed as a king or prophet.",
+    "checklist": [
+      "I named at least two rebels or prophets and what happened to them",
+      "I said what the \"Fourth Philosophy\" and \"zeal\" meant",
+      "I said Rome treated such movements harshly, even unarmed ones",
+      "I gave both sides of whether end-time hope was widespread"
+    ],
+    "keyPoints": [
+      "age-bandits",
+      "age-fourth",
+      "age-zeal",
+      "cast-theudas",
+      "tw-gerizim-n",
+      "db-aslan",
+      "db-rajak"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-events",
+      "rb-fourth",
+      "q-lestai",
+      "q-sicarii",
+      "q-theudas",
+      "q-stable",
+      "q-zeal"
+    ],
+    "extra": [
+      {
+        "id": "x-age",
+        "form": "explain",
+        "prompt": "From memory: name three rebels or prophets of first-century Judea and what Rome did to them.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "cast-judas"
+          },
+          {
+            "see": "cast-theudas"
+          },
+          {
+            "see": "cast-egyptian"
+          },
+          {
+            "see": "tw-gerizim-n"
+          }
+        ],
+        "spot": {
+          "block": "cast"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1162 @@
+{
+  "schemaVersion": 1,
+  "id": "ch09-chasing-memory",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 9: Chasing Memory",
+  "summary": "Why Alzheimer's and related dementias can only be prevented, why the amyloid story is in doubt, and the plan Attia uses for high-risk patients.",
+  "minutes": 30,
+  "goals": [
+    "Explain what APOE e4 means, and doesn't.",
+    "Say why Attia doubts the amyloid theory.",
+    "Name the main levers for preventing dementia."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "vandyck-2023"
+  ],
+  "chapter": {
+    "n": 9,
+    "title": "Chasing Memory"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Genes as a head start",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch how a risky genotype becomes a reason to act early.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 9, part 1; Chapter 9, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Beyond amyloid",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch the blood-flow and metabolic theories.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 9, part 4"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Exercise",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch why it tops the prevention list.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 9, part 4; Chapter 9, part 5"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "APOE",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "A gene with three common forms; e4 raises Alzheimer's risk, e2 lowers it.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 9, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Amyloid",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "A misfolded protein fragment that forms plaques in Alzheimer's brains.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 9, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Cognitive reserve",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Spare brain networks, built by learning and skills, that help it compensate.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 9, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: which of these levers (exercise, sleep, metabolism) is your weakest?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How much higher is Alzheimer's risk with two copies of APOE e4?",
+      "options": [
+        "About double",
+        "Up to twelve times",
+        "No difference"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Up to twelve times that of e3/e3.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 9, part 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Is Alzheimer's more common in women or men?",
+      "options": [
+        "Men",
+        "Women, almost twice as common",
+        "Equal"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Women, almost twice as common, and not only because they live longer.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 9, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "What does Attia call the most powerful tool against cognitive decline?",
+      "options": [
+        "Brain-training games",
+        "Exercise",
+        "Supplements"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Exercise.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 9, part 5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 9 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With a forty-year-old patient who learned she carried two copies of the riskiest Alzheimer's gene.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 9, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Alzheimer's can't be cured once symptoms start and its main theory is shaky, but much of the risk runs through blood flow and metabolism, so prevention, starting early, with exercise at its core, is the strategy.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 9, part 1; Chapter 9, part 5"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "The most feared Horseman",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Alzheimer's may be the most intractable Horseman: little understood, and no treatment once symptoms begin.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "APOE e4/e4, found in 2 to 3 percent of people, carries up to twelve times the risk of e3/e3; e2 lowers it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "He tests every new patient's APOE, and treats it as a marker of risk, not a fait accompli.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 1; Chapter 9, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "With no cure for Alzheimer's, Lewy body dementia or Parkinson's, prevention is the only strategy.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Doubts about amyloid",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Since the 1980s the leading theory has been that amyloid plaques cause Alzheimer's.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "But several dozen anti-amyloid drugs failed to improve cognition, even when they cleared the amyloid.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Over a quarter of cognitively normal people die with large amyloid deposits; amyloid may be neither necessary nor sufficient.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "A 2015 Finnish trial found diet, exercise and brain training helped at-risk older adults keep their cognition.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Who is at risk",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "A known genotype gives a head start: symptoms rarely appear before sixty-five, which gave his patient about twenty-five years.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 2; Chapter 9, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Alzheimer's is almost twice as common in women, not only because they live longer; menopause may play a part.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Lewy body dementia and Parkinson's are twice as common in men.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "A long prologue, and reserve",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Changes begin long before mild cognitive impairment; tens of millions of Americans may be in the silent stage.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "His specialists test every domain of thinking, plus smell, gait, expression and eye movement.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Cognitive reserve, built by education and complex skills, lets the brain compensate; crosswords mostly improve crosswords.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Exercise is the only thing shown to slow Parkinson's; dancing beats walking.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Blood flow and fuel",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "The vascular theory: poor blood flow starves neurons of energy, and amyloid follows.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "The metabolic theory: type 2 diabetes doubles or triples Alzheimer's risk, about the same as one copy of e4.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "APOE is the brain's main cholesterol carrier, and e4 does the job worse and fuels inflammation.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "The prevention plan",
+            "figure": {
+              "kind": "curves",
+              "title": "Stronger grip, lower dementia risk",
+              "x": {
+                "label": "Grip strength (kg)",
+                "min": 10,
+                "max": 60,
+                "ticks": [
+                  10,
+                  20,
+                  30,
+                  40,
+                  50,
+                  60
+                ]
+              },
+              "y": {
+                "label": "Dementia risk compared with a 10 kg grip",
+                "min": 0,
+                "max": 1.2
+              },
+              "series": [
+                {
+                  "label": "Relative risk",
+                  "line": "solid",
+                  "points": [
+                    [
+                      10,
+                      1.0
+                    ],
+                    [
+                      20,
+                      0.8
+                    ],
+                    [
+                      30,
+                      0.58
+                    ],
+                    [
+                      40,
+                      0.44
+                    ],
+                    [
+                      50,
+                      0.34
+                    ],
+                    [
+                      57,
+                      0.26
+                    ]
+                  ]
+                }
+              ],
+              "notice": "Our own redrawing of the book's figure 8 (UK Biobank, 2022), with values read from its chart.",
+              "claims": [
+                {
+                  "id": "fg1",
+                  "kind": "text",
+                  "text": "In nearly half a million UK adults, dementia risk kept falling as grip strength rose, with no plateau.",
+                  "cite": [
+                    {
+                      "src": "attia-outlive",
+                      "at": "Chapter 9, part 4"
+                    }
+                  ]
+                }
+              ]
+            },
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Exercise is the most powerful tool: steady endurance work and strength both protect the brain.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4; Chapter 9, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "The weakest-grip quarter of UK adults had 72 percent more dementia than the strongest.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "Eat Mediterranean-style, with fewer refined carbohydrates and more fatty fish; ketones give the brain a backup fuel.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "Protect sleep, manage stress, treat hearing loss, care for your gums; frequent sauna is linked to lower risk.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s6e",
+                "kind": "text",
+                "text": "What's good for the heart and the metabolism is good for the brain; the worse your genes, the sooner you start.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 9, part 5"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "the APOE e4 allele, which is associated with a greater risk of Alzheimer’s disease—and not just one copy, but two (e4/e4), which meant her risk of developing Alzheimer’s disease was up to twelve times greater than that of someone with two copies of the common e3 allele. The e2 version of APOE appears to protect carriers against Alzheimer’s disease: 10 percent reduced risk for someone with e2/e3, and about 20 percent for e2/e2. Tags: stat, health",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 1"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "Alzheimer’s disease is the most common, but there are other neurodegenerative diseases that concern us. The most prevalent of these are Lewy body dementia and Parkinson’s disease, which are actually different forms of a related disorder known (confusingly) as “dementia with Lewy bodies.” The primary difference between them is that Lewy body dementia is primarily a dementing disorder, meaning it affects cognition, while Parkinson’s disease is considered primarily (but not entirely) a movement disorder, although it does also result in cognitive decline. In the United States, about 6 million people are diagnosed with Alzheimer’s disease, while about 1.4 million have Lewy body dementia, and 1 million have been diagnosed with Parkinson’s, which is the fastest-growing neurodegenerative disease. Beyond that, there are a variety of less common but also serious neurodegenerative conditions such as amyotrophic lateral sclerosis (ALS, or Lou Gehrig’s disease) and Huntington’s disease.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 2"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "While it is true that over one-half of people with Alzheimer’s disease have at least one copy of e4, merely possessing this risk gene is not the same as being diagnosed with dementia due to Alzheimer’s disease. There are e4/e4-carrying centenarians without any signs of dementia, likely because they have other genes that protect them from e4; for example, a certain variant of the gene Klotho (KL), called kl-vs, seems to protect carriers of e4 from developing dementia. And plenty of “normal” e3/e3 carriers will still go on to develop Alzheimer’s. Having the e4 gene variant merely signals increased risk. It’s",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 3"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "The notion that this might be a disease was first suggested by Dr. Alois Alzheimer, a psychiatrist who worked as medical director at the state asylum in Frankfurt, Germany. In 1906, while performing an autopsy on a patient named Auguste Deter, a woman in her midfifties who had suffered from memory loss, hallucinations, aggression, and confusion in her final years, he noticed that something was clearly wrong with her brain. Her neurons were entangled and spiderweb-like, coated with a strange white dental substance. He was so struck by their odd appearance that he made drawings of them.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 4"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "in the early 1980s, other researchers identified the substance in the plaques as a peptide called amyloid-beta.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 5"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "Amyloid-beta is a by-product that is created when a normally occurring substance called amyloid precursor protein, or APP, a membrane protein that is found in neuronal synapses, is cleaved into three pieces. Normally, APP is split into two pieces, and everything is fine. But when APP is cut in thirds, one of the resulting fragments then becomes “misfolded,” meaning it loses its normal structure (and thus its function) and becomes chemically stickier, prone to aggregating in clumps. This is amyloid-beta, and it is clearly bad stuff.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 6"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "At the same time, amyloid also triggers the aggregation of another protein called tau, which in turn leads to neuronal inflammation and, ultimately, brain shrinkage.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 7"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "Scientists have identified a handful of genetic mutations that promote very rapid amyloid-beta accumulation, all but ensuring that someone will develop the disease, often at a fairly young age. These mutations, the most common of which are called APP, PSEN1, and PSEN2, typically affect the APP cleavage.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 8"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "in June of 2021, the FDA gave approval to an amyloid-targeting drug called aducanumab (Aduhelm). The drug’s maker, Biogen, had submitted data for approval twice before and had been turned down. This was its third try. The agency’s expert advisory panel recommended against approving the drug this time as well, saying the evidence of a benefit was weak or conflicted, but the agency went ahead and approved it anyway. It has met a tepid reception in the marketplace, with Medicare and some insurers refusing to pay its \\$28,000 annual cost unless it is being used in a clinical trial at a university.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 9"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "Researchers from the Memory and Aging Center at University of California San Francisco found via PET scans that close to one in three patients with mild to moderate dementia had no evidence of amyloid in their brains.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 10"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "Lewy body dementia and Parkinson’s disease are associated with the accumulation of a neurotoxic protein called alpha-synuclein, which builds up in aggregates known as Lewy bodies (first observed by a colleague of Alois Alzheimer’s named Friedrich Lewy). The APOE e4 variant not only increases someone’s risk for Alzheimer’s but also significantly raises their risk of Lewy body dementia as well as Parkinson’s disease with dementia,",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 11"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "While those of African descent are at an overall increased risk of developing Alzheimer’s disease, for unclear reasons, APOE e4 seems to present less risk to them than to people of Caucasian, Asian, and Hispanic descent. Regardless of APOE genotype, however, Alzheimer’s disease is almost twice as common in women than in men.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 12"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "While female Alzheimer’s patients outnumber men by two to one, the reverse holds true for Lewy body dementia and Parkinson’s, both of which are twice as prevalent in men. Yet Parkinson’s also appears to progress more rapidly in women than in men, for reasons that are not clear. Parkinson’s is also tricky genetically: While we have identified several gene variants that increase risk for PD, such as LRRK2 and SNCA, about 15 percent of patients diagnosed have some family history of the disease—and are therefore presumed to have a genetic component—but do not have any known risk genes or SNPs.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 13"
+            },
+            "beside": "m3"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "dementia has an extremely long prologue. Its beginnings are so subtle that very often the disease isn’t recognized until someone is well into its early stages. This is when their symptoms go beyond occasional lapses and forgetfulness to noticeable memory problems such as forgetting common words and frequently losing important objects (forgetting passwords becomes a problem too). Friends and loved ones notice changes, and performance on cognitive tests begins to slip. Medicine 2.0 has begun to recognize this early clinical stage of Alzheimer’s, which is known as mild cognitive impairment (MCI). But MCI is not the first stage on the long road to dementia: a large 2011 analysis of data from the UK’s Whitehall II cohort study found that subtler signs of cognitive changes often become apparent well before patients meet the criteria for MCI. This is called stage I preclinical Alzheimer’s disease, and in the United States alone over forty-six million people are estimated to be in this stage, where the disease is slowly laying the pathological scaffolding in and around neurons but major symptoms are still largely absent.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 14"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h15",
+            "quote": {
+              "text": "The same is true of other neurodegenerative diseases, although they each have different early warning signs. Parkinson’s may show up as subtle changes in movement patterns, a frozen facial expression, stooped posture or shuffling gait, a mild tremor, or even changes in a person’s handwriting (which may become small and cramped). Someone in the early stages of Lewy body dementia may exhibit similar physical symptoms, but with slight cognitive changes as well; both may exhibit alterations in mood, such as depression or anxiety. Something seems “off,”",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 15"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h16",
+            "quote": {
+              "text": "Olfactory neurons are among the first to be affected by Alzheimer’s disease.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 16"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h17",
+            "quote": {
+              "text": "Frontal and vascular dementias primarily affect the frontal lobe, a region of the brain responsible for executive functioning such as attention, organization, processing speed, and problem solving. So these forms of dementia rob an individual of such higher-order cognitive features. Alzheimer’s disease, on the other hand, predominantly affects the temporal lobes, so the most distinct symptoms relate to memory, language, and auditory processing (forming and comprehending speech)—although researchers are beginning to identify different possible subtypes of Alzheimer’s disease, based on which brain regions are most affected. Parkinson’s is a bit different in that it manifests primarily as a movement disorder, resulting from (in part) a deficiency in producing dopamine, a key neurotransmitter. While Alzheimer’s can be confirmed by testing for amyloid in the cerebrospinal fluid, these other forms of neurodegeneration are largely clinical diagnoses, based on testing and interpretation. Thus, they can be more subjective, but with all these conditions it is critical to identify them as soon as possible, to allow more time for preventive strategies to work.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 17"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h18",
+            "quote": {
+              "text": "The more of these networks and subnetworks that we have built up over our lifetime, via education or experience, or by developing complex skills such as speaking a foreign language or playing a musical instrument, the more resistant to cognitive decline we will tend to be. The brain can continue functioning more or less normally, even as some of these networks begin to fail. This is called “cognitive reserve,” and it has been shown to help some patients to resist the symptoms of Alzheimer’s disease. It seems to take a longer time for the disease to affect their ability to function. Tags: key definition, health",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 18"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h19",
+            "quote": {
+              "text": "There is a parallel concept known as “movement reserve” that becomes relevant with Parkinson’s disease. People with better movement patterns, and a longer history of moving their bodies, such as trained or frequent athletes, tend to resist or slow the progression of the disease as compared to sedentary people. This is also why movement and exercise, not merely aerobic exercise but also more complex activities like boxing workouts, are a primary treatment/prevention strategy for Parkinson’s. Exercise is the only intervention shown to delay the progression of Parkinson’s.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 19"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h20",
+            "quote": {
+              "text": "The brain is a greedy organ. It makes up just 2 percent of our body weight, yet it accounts for about 20 percent of our total energy expenditure. Its eighty-six billion neurons each have between one thousand and ten thousand synapses connecting them to other neurons or target cells, creating our thoughts, our personalities, our memories, and the reasoning behind both our good and bad decisions.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 20"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h21",
+            "quote": {
+              "text": "the human brain depends on a steady supply of glucose and oxygen, delivered via a huge and delicate network of blood vessels. Even slight disruptions to this vascular network can result in a crippling or even fatal stroke. On top of this, brain cells metabolize glucose in a different way from the rest of the body; they do not depend on insulin, instead absorbing circulating glucose directly, via transporters that essentially open a gate in the cell membrane. This enables the brain to take top priority to fuel itself when blood glucose levels are low. If we lack new sources of glucose, the brain’s preferred fuel, the liver converts our fat into ketone bodies, as an alternative energy source that can sustain us for a very long time, depending on the extent of our fat stores. (Unlike muscle or liver, the brain itself does not store energy.) When our fat runs out, we will begin to consume our own muscle tissue, then our other organs, and even bone, all in order to keep the brain running at all costs. The brain is the last thing to shut off.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 21"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h22",
+            "quote": {
+              "text": "Alzheimer’s disease is primarily a vascular disorder of the brain. The dementia symptoms that we see result from a gradual reduction in blood flow, which eventually creates what he calls a “neuronal energy crisis,” which in turn triggers a cascade of unfortunate events that harms the neurons and ultimately causes neurodegeneration. The amyloid plaques and tangles come later, as a consequence rather than a cause. “We believed, and still do, that amyloid-beta is an important pathological product of neurodegeneration,” de la Torre wrote recently, “…[but] it is not the cause of Alzheimer’s disease.”",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 22"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h23",
+            "quote": {
+              "text": "Vascular disease is not the only culprit here either. In all, some two dozen known risk factors for Alzheimer’s disease also happen to reduce blood flow, including high blood pressure, smoking, head injury, and depression, among others.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 23"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h24",
+            "quote": {
+              "text": "Another compelling and perhaps parallel theory of Alzheimer’s disease says that it stems from abnormal glucose metabolism in the brain. Scientists and physicians have long noted a connection between Alzheimer’s disease and metabolic dysfunction. Having type 2 diabetes doubles or triples your risk of developing Alzheimer’s disease, about the same as having one copy of the APOE e4 gene. On a purely mechanistic level, chronically elevated blood glucose, as seen in type 2 diabetes and prediabetes/insulin resistance, can directly damage the vasculature of the brain. But insulin resistance alone is enough to elevate one’s risk. Insulin seems to play a key role in memory function. Insulin receptors are highly concentrated in the hippocampus, the memory center of the brain.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 24"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h25",
+            "quote": {
+              "text": "Just like reduced blood flow, reduced glucose metabolism essentially starves these neurons of energy, provoking a cascade of responses that include inflammation, increased oxidative stress, mitochondrial dysfunction—and ultimately neurodegeneration itself.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 25"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h26",
+            "quote": {
+              "text": "The Role of APOE e4 It is still not completely clear how or why, but e4 seems to accelerate other risk factors and driver mechanisms for Alzheimer’s—particularly metabolic factors such as reduced brain glucose metabolism, which we’ve just discussed. Simply put, it appears to make everything worse, including the Alzheimer’s gender gap: a woman with one copy of e4 is four times more likely to develop the disease than a man with the same genotype. The protein for which it codes, APOE (apolipoprotein E), plays an important role in both cholesterol transport and glucose metabolism. It serves as the main cholesterol carrier in the brain, moving cholesterol across the blood-brain barrier to supply the neurons with the large amounts of it they require.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 26"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h27",
+            "quote": {
+              "text": "The single most powerful item in our preventive tool kit is exercise, which has a two-pronged impact on Alzheimer’s disease risk: it helps maintain glucose homeostasis, and it improves the health of our vasculature.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 27"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h28",
+            "quote": {
+              "text": "the epidemiology linking strength and cardiorespiratory fitness to lower risk for neurodegeneration is so uniform in its direction and magnitude that my own skepticism of the power of exercise, circa 2012, has slowly melted away. I now tell patients that exercise is, full stop and hands down, the best tool we have in the neurodegeneration prevention tool kit.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 28"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h29",
+            "quote": {
+              "text": "There is a growing body of research linking oral health, particularly the state of one’s gum tissue, with overall health. Researchers have found that one pathogen in particular, a microbe called P. gingivalis that commonly causes gum disease, is responsible for large increases in levels of inflammatory markers such as IL-6.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 29"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h30",
+            "quote": {
+              "text": "The best interpretation I can draw from the literature suggests that at least four sessions per week, of at least twenty minutes per session, at 179 degrees Fahrenheit (82 degrees Celsius) or hotter seems to be the sweet spot to reduce the risk of Alzheimer’s by about 65 percent (and the risk of ASCVD by 50 percent). Other potential interventions that have shown some promise in studies include lowering homocysteine with B vitamins, while optimizing omega-3 fatty acids. Higher vitamin D levels have been correlated with better memory in e4/e4 patients but it’s difficult to know from the current literature if this means supplementing with vitamin D will reduce risk of AD. And as mentioned earlier, hormone replacement therapy for women during the transition from perimenopause to menopause seems promising, especially for women with at least one copy of e4.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 30"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h31",
+            "quote": {
+              "text": "comprehensive approach to preventing Alzheimer’s and other forms of neurodegenerative disease. Broadly, our strategy should be based on the following principles: WHAT’S GOOD FOR THE HEART IS GOOD FOR THE BRAIN. That is, vascular health (meaning low apoB, low inflammation, and low oxidative stress) is crucial to brain health. WHAT’S GOOD FOR THE LIVER (AND PANCREAS) IS GOOD FOR THE BRAIN. Metabolic health is crucial to brain health. TIME IS KEY. We need to think about prevention early, and the more the deck is stacked against you genetically, the harder you need to work and the sooner you need to start. As with cardiovascular disease, we need to play a very long game. OUR MOST POWERFUL TOOL FOR PREVENTING COGNITIVE DECLINE IS EXERCISE. We’ve talked a lot about diet and metabolism, but exercise appears to act in multiple ways (vascular, metabolic) to preserve brain health; we’ll get into more detail in Part III, but exercise—lots of it—is a foundation of our Alzheimer’s-prevention program.",
+              "src": "highlights",
+              "at": "Chapter 9, highlight 31"
+            },
+            "beside": "m6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Attia says several dozen anti-amyloid drugs failed to improve cognition, even when they cleared amyloid.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 9, part 2"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "In a 2023 trial of 1,795 people with early Alzheimer's, lecanemab moderately slowed decline over 18 months: 1.21 points worse on the main dementia scale, versus 1.66 on placebo.",
+                "cite": [
+                  {
+                    "src": "vandyck-2023",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It cleared amyloid, but caused brain swelling or bleeds on scans in some, most often in people with two copies of e4.",
+                "cite": [
+                  {
+                    "src": "vandyck-2023",
+                    "at": "safety"
+                  }
+                ]
+              },
+              {
+                "id": "fn1c",
+                "kind": "context",
+                "text": "For e4/e4 carriers, results were mixed and did not favor the drug on the main scale.",
+                "cite": [
+                  {
+                    "src": "vandyck-2023",
+                    "at": "results"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m2"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch9c1",
+      "form": "choice",
+      "prompt": "What does carrying APOE e4/e4 mean, in Attia's view?",
+      "options": [
+        "Alzheimer's is certain",
+        "A much higher risk, and a reason to start prevention early",
+        "Nothing useful"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1c"
+        },
+        {
+          "see": "s6e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch9c2",
+      "form": "choice",
+      "prompt": "Why does he doubt that amyloid alone causes Alzheimer's?",
+      "options": [
+        "Drugs cleared amyloid without helping cognition",
+        "Amyloid is never found in patients",
+        "Amyloid only appears in men"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2b"
+        },
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch9c3",
+      "form": "choice",
+      "prompt": "How much does type 2 diabetes raise Alzheimer's risk?",
+      "options": [
+        "Not at all",
+        "Two to three times",
+        "Ten times"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch9c4",
+      "form": "choice",
+      "prompt": "What does crossword practice mostly do?",
+      "options": [
+        "Builds broad cognitive reserve",
+        "Makes you better at crosswords",
+        "Prevents Parkinson's"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch9rc1",
+      "form": "recall",
+      "prompt": "What are the vascular and metabolic theories of Alzheimer's?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch9rc2",
+      "form": "recall",
+      "prompt": "What does Attia's plan for preventing dementia include?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s6c"
+        },
+        {
+          "see": "s6d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch9t1",
+      "form": "choice",
+      "prompt": "Your parent had Alzheimer's and you're 45. What would Attia do first?",
+      "options": [
+        "Wait for symptoms",
+        "Test APOE and start prevention now",
+        "Take a brain-training course"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1c"
+        },
+        {
+          "see": "s6e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch9t2",
+      "form": "choice",
+      "prompt": "You have time for one new habit to protect your brain. Which does the chapter rank highest?",
+      "options": [
+        "Daily crosswords",
+        "Exercise, including strength",
+        "A supplement stack"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch9t3",
+      "form": "choice",
+      "prompt": "Is every anti-amyloid drug a failure, as the book says?",
+      "options": [
+        "Yes, all have failed",
+        "No: lecanemab moderately slowed early Alzheimer's, with side effects",
+        "They cure it now"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn1"
+        },
+        {
+          "see": "fn1b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia say what's good for the heart and metabolism is good for the brain?",
+    "checklist": [
+      "Poor blood flow starves neurons",
+      "Insulin resistance and diabetes raise Alzheimer's risk"
+    ],
+    "keyPoints": [
+      "s5a",
+      "s5b"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch9c1",
+      "ch9c2",
+      "ch9c3",
+      "ch9c4",
+      "ch9t1",
+      "ch9t2",
+      "ch9t3"
+    ],
+    "extra": []
+  }
+}

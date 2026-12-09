@@ -84,6 +84,14 @@ export function blockClaims(b: Block): Claim[] {
       return [...b.props.facts.map((f) => f.claim), ...(b.props.note ? [b.props.note] : [])];
     case "WorkedExample":
       return [b.props.say];
+    case "TileTray":
+      return b.props.rows.map((r) => r.claim);
+    case "Primer":
+      return [...b.props.watchFor.map((w) => w.claim), ...(b.props.terms ?? []).map((t) => t.claim)];
+    case "ArgumentMap":
+      return [b.props.thesis, ...b.props.steps.flatMap((x) => [...x.claims, ...(x.figure?.claims ?? [])])];
+    case "FactCheck":
+      return [...(b.props.summary ? [b.props.summary] : []), ...b.props.rows.flatMap((r) => [r.claim, ...r.now])];
     default:
       return [];
   }
@@ -100,6 +108,12 @@ export function spotsIn(b: Block): string[] {
       return b.props.items.map((x) => x.id);
     case "SystemPicture":
       return b.props.parts.map((x) => x.id);
+    case "ArgumentMap":
+      return b.props.steps.map((x) => x.id);
+    case "FactCheck":
+      return b.props.rows.map((x) => x.id);
+    case "Highlights":
+      return b.props.items.map((x) => x.id);
     default:
       return [];
   }
@@ -136,6 +150,14 @@ export function checkContent(set: TopicContent[], opts: CheckOptions = {}): stri
       else if (n.hash !== s.notesHash) errors.push(`${T}: source ${s.id}: notesHash does not match its notes file; run npm run hash-notes after checking the notes`);
     }
 
+    // B1: a Book topic names its book among its sources, read in full; chapter lessons live only in Book topics
+    if (topic.book) {
+      const b = topic.sources.find((s) => s.id === topic.book!.source);
+      if (!b) errors.push(`${T}: the book ${topic.book.source} is not one of the topic's sources`);
+      else if (!b.readInFull) errors.push(`${T}: the book ${b.id} must be read in full before any chapter is written`);
+    }
+    for (const p of topic.path) if (p.type === "chapter" && !topic.book) errors.push(`${T}: path lesson ${p.lessonId} is a chapter, but the topic is not a Book topic`);
+
     for (const p of topic.path) {
       const l = lessons.find((x) => x.id === p.lessonId);
       if ((p.stage === "drafted" || p.stage === "ready") && !l) errors.push(`${T}: path lesson ${p.lessonId} is ${p.stage} but has no lesson file`);
@@ -169,9 +191,9 @@ export function checkContent(set: TopicContent[], opts: CheckOptions = {}): stri
           errors.push(`lesson ${lesson.id}: ready, but waiting on her approval of ${a.waiting.map((w) => `${w.source.id} (${w.status})`).join(", ")}`);
         if (!a.ok && a.reason === "plan") errors.push(`lesson ${lesson.id}: ready, but the plan she approved is not the current one`);
       }
-      // A7: lessons are written one or two ahead of her, not all at once
+      // A7: lessons are written one or two ahead of her, not all at once, unless she chose to open them all
       const ahead = writtenAhead({ topic, lessons, notes }, opts.record);
-      if (ahead.length > 2) errors.push(`topic ${topic.id}: ${ahead.length} lessons are written ahead of her (${ahead.join(", ")}); keep it to two`);
+      if (ahead.length > 2 && !topic.openAll) errors.push(`topic ${topic.id}: ${ahead.length} lessons are written ahead of her (${ahead.join(", ")}); keep it to two`);
     }
   }
 
@@ -325,8 +347,9 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
         if (!isDrill(b.props.drill)) errors.push(`${L}: ${B} names drill ${b.props.drill}, which is not registered`);
         else {
           // the example's final answer must be in the words she is told to say
-          const ans = String(work({ drill: b.props.drill, a: b.props.a, b: b.props.b }).answer);
-          if (!new RegExp(`\\b${ans}\\b`).test(b.props.say.text)) errors.push(`${L}: ${B}: the answer ${ans} is not in the words of claim ${b.props.say.id}`);
+          const w = work({ drill: b.props.drill, a: b.props.a, b: b.props.b });
+          const ans = w.answerText ?? String(w.answer);
+          if (!new RegExp(`\\b${ans.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(b.props.say.text)) errors.push(`${L}: ${B}: the answer ${ans} is not in the words of claim ${b.props.say.id}`);
         }
         break;
       case "Practice":
@@ -367,8 +390,9 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
       else problemOf(it.drill, "check"); // a drill that cannot make a problem throws here, not in front of her
       if (it.answer !== null) errors.push(`${I}: an exercise item's answer is worked out by its drill, so it is null`);
       if (it.options) errors.push(`${I}: an exercise item has no options; she types the answer`);
-    } else if (it.form === "explain") {
-      if (it.answer !== null) errors.push(`${I}: an explain item has no marked answer`);
+    } else if (it.form === "explain" || it.form === "recall") {
+      if (it.answer !== null) errors.push(`${I}: an ${it.form} item has no marked answer; she marks herself`);
+      if (it.options) errors.push(`${I}: an ${it.form} item has no options`);
     } else if (it.form === "order") {
       const a = Array.isArray(it.answer) ? it.answer : [];
       if (a.length !== n || new Set(a).size !== n || a.some((x) => x >= n)) errors.push(`${I}: an order answer must list every option once`);
@@ -391,5 +415,92 @@ function checkLesson(lesson: Lesson, topic: Topic, notes: Map<string, NotesFile>
   const allowed = FORMS_BY_TYPE[lesson.type];
   for (const it of reviewItemsOf(lesson)) if (!allowed.includes(it.form)) errors.push(`${L}: review item ${it.id} is a ${it.form} item, which a ${lesson.type} lesson does not ask in review`);
   for (const k of lesson.explain.keyPoints) if (!claimIds.has(k)) errors.push(`${L}: explain key point ${k} is not a claim in the lesson`);
+  errors.push(...checkChapter(lesson, topic, claims, checkQuote));
+  return errors;
+}
+
+/** The chapter a locator in a book's notes falls in, such as "Chapter 3, p. 41"; null for front and back matter. */
+export function chapterOf(at: string): number | null {
+  const m = /^(?:chapter|ch\.?)\s*(\d+)/i.exec(at.trim());
+  return m ? Number(m[1]) : null;
+}
+
+/** B1 to B5: the rules a chapter lesson keeps on top of every lesson's. */
+function checkChapter(lesson: Lesson, topic: Topic, claims: Claim[], checkQuote: (q: Quote, where: string) => void): string[] {
+  const errors: string[] = [];
+  const L = `lesson ${lesson.id}`;
+  const blocks = allBlocks(lesson);
+  const chapterOnly = ["Primer", "ArgumentMap", "Highlights", "FactCheck"];
+  if (lesson.type !== "chapter") {
+    for (const b of blocks) if (chapterOnly.includes(b.block)) errors.push(`${L}: a ${b.block} block belongs in a chapter lesson`);
+    if (lesson.chapter || lesson.primer) errors.push(`${L}: only a chapter lesson names a chapter or has a primer`);
+    return errors;
+  }
+  const book = topic.book?.source;
+  if (!book) return [`${L}: a chapter lesson must sit in a Book topic`];
+  if (!lesson.chapter) errors.push(`${L}: a chapter lesson must name its chapter`);
+  if (!lesson.primer) errors.push(`${L}: a chapter lesson needs a primer to read before the chapter (B2)`);
+  if (!lesson.sources.includes(book)) errors.push(`${L}: a chapter lesson must cite its book, ${book}`);
+  if (lesson.primer && [...lesson.learn, ...lesson.explore].some((b) => b.id === lesson.primer!.id)) errors.push(`${L}: the primer sits before the chapter, not in learn or explore`);
+
+  // B5: nothing past the chapter she is on
+  const n = lesson.chapter?.n ?? 0;
+  for (const c of claims)
+    for (const ct of c.cite)
+      if (ct.src === book)
+        for (const at of ct.at.split(/\s*;\s*/)) {
+          const ch = chapterOf(at);
+          if (ch !== null && ch > n) errors.push(`${L}: claim ${c.id} cites chapter ${ch} of the book, past chapter ${n} (no spoilers)`);
+        }
+
+  const steps = new Set(blocks.flatMap((b) => (b.block === "ArgumentMap" ? b.props.steps.map((s) => s.id) : [])));
+  const sources = new Map(topic.sources.map((s) => [s.id, s]));
+  for (const b of blocks) {
+    const B = `block ${b.id}`;
+    if (b.block === "ArgumentMap")
+      for (const st of b.props.steps) {
+        const f = st.figure;
+        if (!f) continue;
+        const F = `${L}: ${B} move ${st.id} figure`;
+        if (f.kind === "scale") {
+          if (f.min >= f.max) errors.push(`${F}: min must be below max`);
+          for (const x of f.bands) if (x.from >= x.to || x.from < f.min || x.to > f.max) errors.push(`${F}: band ${x.label} must run from low to high inside the scale`);
+          for (const m of f.marks) if (m.at < f.min || m.at > f.max) errors.push(`${F}: mark ${m.label} is off the scale`);
+        } else {
+          if (f.x.min >= f.x.max || f.y.min >= f.y.max) errors.push(`${F}: each axis must run from low to high`);
+          for (const se of f.series)
+            for (const [px, py] of se.points)
+              if (px < f.x.min || px > f.x.max || py < f.y.min || py > f.y.max) errors.push(`${F}: a point of ${se.label} is off the chart`);
+        }
+      }
+    if (b.block === "Highlights") {
+      for (const h of b.props.items) {
+        const src = sources.get(h.quote.src);
+        if (src?.kind !== "highlights") errors.push(`${L}: ${B} highlight ${h.id} must come from her highlights, not ${h.quote.src}`);
+        if (h.note && h.note.src !== h.quote.src) errors.push(`${L}: ${B} highlight ${h.id}: her note must come from the same export`);
+        if (!steps.has(h.beside)) errors.push(`${L}: ${B} highlight ${h.id} is placed beside ${h.beside}, which is not a move of the argument`);
+        checkQuote(h.quote, `${B} highlight ${h.id}`);
+        if (h.note) checkQuote(h.note, `${B} highlight ${h.id} note`);
+      }
+    }
+    if (b.block === "FactCheck") {
+      for (const r of b.props.rows) {
+        const R = `${L}: ${B} row ${r.id}`;
+        if (r.beside !== undefined && !steps.has(r.beside)) errors.push(`${R} is placed beside ${r.beside}, which is not a move of the argument`);
+        if (r.claim.kind !== "text" || !r.claim.cite.some((c) => c.src === book)) errors.push(`${R}: the claim checked must be the book's own (a text claim citing ${book})`);
+        const outside: Claim[] = r.now.filter((c) => c.kind !== "reasoning" && c.cite.some((ct) => ct.src !== book));
+        if (r.verdict !== "interpretation" && !outside.length) errors.push(`${R}: a ${r.verdict} verdict needs evidence from a source other than the book`);
+        for (const c of outside)
+          for (const ct of c.cite) {
+            const s = sources.get(ct.src);
+            if (s && ct.src !== book && !s.published) errors.push(`${R}: evidence from ${ct.src} needs a publication date, so she can see how current it is`);
+          }
+        if (r.verdict === "disputed") {
+          const sides = new Set(r.now.filter((c) => c.kind === "debated").map((c) => c.side));
+          if (sides.size < 2) errors.push(`${R}: a disputed claim shows at least two named views (S6)`);
+        }
+      }
+    }
+  }
   return errors;
 }

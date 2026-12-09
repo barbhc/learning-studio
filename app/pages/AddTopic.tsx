@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { shortDay } from "../../core/dates.ts";
 import { api, ApiError, type InboxPayload } from "../api.ts";
+import { LeftPage, RightPage } from "../duo/Pages.tsx";
 
 const FROM: Record<string, string> = { today: "From Today", add: "Added here", ask: "Ask could not answer it", suggestion: "From a suggestion" };
 const STATUS: Record<string, string> = { waiting: "On your list", planned: "Planned: check it under Topics", declined: "Taken off your list" };
@@ -30,7 +31,8 @@ export function AddTopic() {
   };
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar" aria-label="Add a topic">
         <Link to="/">Back to today</Link>
         <Link to="/topics">Topics</Link>
@@ -72,6 +74,8 @@ export function AddTopic() {
         </p>
       )}
 
+      </LeftPage>
+      <RightPage>
       {data && (
         <>
           <section className="stack" aria-labelledby="h-list">
@@ -123,6 +127,7 @@ export function AddTopic() {
           </section>
         </>
       )}
+      </RightPage>
     </main>
   );
 }

@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 1,
+  "id": "nazareth-and-birth",
+  "topicId": "jesus-history",
+  "rev": 1,
+  "type": "story",
+  "title": "Nazareth, Sepphoris and the Birth Stories",
+  "summary": "Compare the two birth stories side by side, test Luke's census, and see what can be said about the village and family Jesus grew up in.",
+  "minutes": 30,
+  "goals": [
+    "Say what is known about where and how Jesus grew up",
+    "Tell how Matthew's and Luke's birth stories differ",
+    "Give two scholars' reasons for the Bethlehem stories"
+  ],
+  "sources": [
+    "aslan-zealot",
+    "yale-nt-martin"
+  ],
+  "predict": [
+    {
+      "id": "p-which",
+      "prompt": "Which gospels tell the story of Jesus's birth?",
+      "options": [
+        "All four",
+        "Only Matthew and Luke",
+        "Only Mark",
+        "None of them"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-which-r",
+          "kind": "context",
+          "text": "Only Matthew and Luke. Mark says nothing about the birth, the sayings source Q begins at the baptism, and John shows no interest in it.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch3-early-silence"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "ch3-bethlehem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-naz",
+      "prompt": "What was Nazareth like?",
+      "options": [
+        "A Greek city of thousands",
+        "A small hill village",
+        "A Roman garrison town",
+        "The capital of Galilee"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-naz-r",
+          "kind": "context",
+          "text": "A hilltop village in lower Galilee of farmers and day labourers. Aslan estimates about a hundred Jewish families; scholars' estimates range from a couple of hundred people to a couple of thousand.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch3-nazareth"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "n-ch3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "path",
+      "block": "PathStrip",
+      "props": {
+        "heading": "Jesus in history"
+      }
+    },
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "What can be said about his early life",
+        "claims": [
+          {
+            "id": "early-naz",
+            "kind": "context",
+            "text": "Aslan calls Jesus's upbringing in Nazareth \"the only fact concerning Jesus's childhood about which we can be fairly confident\". He was known as Jesus of Nazareth.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-nazareth"
+              },
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-birth-narratives"
+              }
+            ]
+          },
+          {
+            "id": "early-martin",
+            "kind": "context",
+            "text": "Martin: \"Most of us think we don't know anything about the birth of Jesus.\"",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-birth-narratives"
+              }
+            ]
+          },
+          {
+            "id": "early-silence",
+            "kind": "context",
+            "text": "The earliest sources skip the birth: Mark begins with John the Baptist, and Q, a sayings collection Aslan dates to around 50 CE, begins at the baptism.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-early-silence"
+              }
+            ]
+          },
+          {
+            "id": "early-tekton",
+            "kind": "context",
+            "text": "One verse calls Jesus a tekton, a woodworker or builder (Mark 6:3). If so, Aslan says, he belonged to the lowest class of peasants, just above beggars and slaves.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-tekton"
+              }
+            ]
+          },
+          {
+            "id": "early-brothers",
+            "kind": "context",
+            "text": "Aslan calls it \"virtually indisputable\" that Jesus had brothers: the gospels name James, Joseph, Simon and Judas, and mention sisters. Paul and Josephus also know of James.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-brothers"
+              }
+            ]
+          },
+          {
+            "id": "early-joseph",
+            "kind": "context",
+            "text": "Joseph appears only in Matthew's and Luke's birth stories and then vanishes; the usual view is that he died while Jesus was young.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-joseph-virgin-birth"
+              }
+            ]
+          },
+          {
+            "id": "early-wife",
+            "kind": "context",
+            "text": "No source, friendly or hostile, mentions a wife or children.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-marriage"
+              }
+            ]
+          },
+          {
+            "id": "early-lang",
+            "kind": "context",
+            "text": "Aramaic was the peasants' language and the language of Jesus; Hebrew was for scribes and scholars; Greek was the empire's common tongue.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-languages"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stories",
+      "block": "Sequence",
+      "props": {
+        "heading": "Two birth stories",
+        "intro": "Read down each column, then across. Martin says the two cannot be fitted together.",
+        "columns": [
+          {
+            "label": "Matthew",
+            "steps": [
+              {
+                "id": "mt-1",
+                "kind": "context",
+                "text": "The family already lives in Bethlehem",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              },
+              {
+                "id": "mt-2",
+                "kind": "context",
+                "text": "Magi come from the East",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              },
+              {
+                "id": "mt-3",
+                "kind": "context",
+                "text": "The family flees to Egypt",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              },
+              {
+                "id": "mt-4",
+                "kind": "context",
+                "text": "They later settle in Galilee to avoid Herod's son",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Luke",
+            "steps": [
+              {
+                "id": "lk-1",
+                "kind": "context",
+                "text": "The family lives in Nazareth",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              },
+              {
+                "id": "lk-2",
+                "kind": "context",
+                "text": "A census takes them to Bethlehem",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  },
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch3-census"
+                  }
+                ]
+              },
+              {
+                "id": "lk-3",
+                "kind": "context",
+                "text": "Jesus is born; there is \"no room in the inn\"",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              },
+              {
+                "id": "lk-4",
+                "kind": "context",
+                "text": "He is presented in the Temple about a month later",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              },
+              {
+                "id": "lk-5",
+                "kind": "context",
+                "text": "The family returns to Nazareth",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "which",
+      "block": "Sorter",
+      "props": {
+        "heading": "Whose story is it?",
+        "prompt": "Sort each detail: is it in Matthew only, Luke only, or both?",
+        "columns": [
+          "Matthew only",
+          "Luke only",
+          "Both"
+        ],
+        "items": [
+          {
+            "id": "w-magi",
+            "text": "Magi from the East",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "w-magi-n",
+                "kind": "context",
+                "text": "Only Matthew has the Magi.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w-egypt",
+            "text": "Flight to Egypt",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "w-egypt-n",
+                "kind": "context",
+                "text": "Only Matthew has the flight to Egypt.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w-boys",
+            "text": "Herod kills the boys of Bethlehem",
+            "answer": 0,
+            "notes": [
+              {
+                "id": "w-boys-n",
+                "kind": "context",
+                "text": "Matthew's story; no Jewish, Christian or Roman record of the time mentions it, though Herod was much written about.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch3-massacre"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w-census",
+            "text": "The census of Quirinius",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "w-census-n",
+                "kind": "context",
+                "text": "Luke 2:1-4 links the journey to Bethlehem to a census.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch3-census"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w-inn",
+            "text": "No room in the inn",
+            "answer": 1,
+            "notes": [
+              {
+                "id": "w-inn-n",
+                "kind": "context",
+                "text": "Only Luke has it.",
+                "cite": [
+                  {
+                    "src": "yale-nt-martin",
+                    "at": "l13-birth-narratives"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w-beth",
+            "text": "Born in Bethlehem",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "w-beth-n",
+                "kind": "context",
+                "text": "Only Matthew and Luke place the birth in Bethlehem.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch3-bethlehem"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w-virgin",
+            "text": "Born of a virgin",
+            "answer": 2,
+            "notes": [
+              {
+                "id": "w-virgin-n",
+                "kind": "context",
+                "text": "Both tell of the virgin birth, apparently independently, which suggests an early tradition; no other New Testament writing mentions it.",
+                "cite": [
+                  {
+                    "src": "aslan-zealot",
+                    "at": "ch4-joseph-virgin-birth"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "census",
+      "block": "Claims",
+      "props": {
+        "heading": "Testing Luke's census",
+        "claims": [
+          {
+            "id": "cen-1",
+            "kind": "context",
+            "text": "Quirinius did hold a census in 6 CE, when Judea became a province, but only of Judea, Samaria and Idumea, not Galilee.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-census"
+              }
+            ]
+          },
+          {
+            "id": "cen-2",
+            "kind": "context",
+            "text": "Most scholars place the birth nearer 4 BCE, the date Matthew implies, ten years earlier.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-census"
+              }
+            ]
+          },
+          {
+            "id": "cen-3",
+            "kind": "context",
+            "text": "Roman tax censuses counted people where they lived, not where their ancestors came from.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-census"
+              }
+            ]
+          },
+          {
+            "id": "cen-4",
+            "kind": "context",
+            "text": "Martin adds that Roman censuses were local, not empire-wide as Luke describes.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l3-pax-romana"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-beth",
+      "block": "Debate",
+      "props": {
+        "heading": "Why tell a Bethlehem story?",
+        "a": {
+          "label": "John 7:42, a festival crowd (via Aslan)",
+          "quote": {
+            "text": "whether the messiah must come",
+            "src": "aslan-zealot",
+            "at": "ch3-bethlehem"
+          }
+        },
+        "b": {
+          "label": "Aslan on the infancy stories",
+          "quote": {
+            "text": "theological affirmations",
+            "src": "aslan-zealot",
+            "at": "ch3-prophecies"
+          }
+        },
+        "question": "Matthew and Luke both place the birth in Bethlehem, David's town. What do you make of that?",
+        "options": [
+          "It is history",
+          "It is a way of saying who Jesus was",
+          "Both could be true"
+        ],
+        "notes": [
+          {
+            "id": "wb-aslan",
+            "kind": "debated",
+            "text": "Aslan argues the gospel writers did not mean these stories as history in the modern sense; ancient readers were \"less interested in what actually happened than in what it meant\". Matthew's Egypt story echoes Hosea and Moses; Luke's Bethlehem echoes Micah and David.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-history-and-truth"
+              },
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-prophecies"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "wb-martin",
+            "kind": "debated",
+            "text": "Martin: Jesus was probably from Nazareth, and the Bethlehem stories are probably later traditions developed to fulfil prophecy.",
+            "cite": [
+              {
+                "src": "yale-nt-martin",
+                "at": "l13-birth-narratives"
+              }
+            ],
+            "side": "Dale Martin"
+          },
+          {
+            "id": "wb-john",
+            "kind": "context",
+            "text": "In John 7:42 a crowd asks whether the messiah must come from Bethlehem, and others answer that they know Jesus comes from Galilee.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch3-bethlehem"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sepphoris",
+      "block": "Facts",
+      "props": {
+        "heading": "Nazareth and its neighbour",
+        "facts": [
+          {
+            "big": "100",
+            "claim": {
+              "id": "fx-naz",
+              "kind": "context",
+              "text": "Aslan's estimate for Nazareth: about 100 Jewish families, with no roads or public buildings.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch3-nazareth"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "n-ch3"
+                }
+              ]
+            }
+          },
+          {
+            "big": "40,000",
+            "claim": {
+              "id": "fx-sep",
+              "kind": "context",
+              "text": "Sepphoris, a short walk away, was Galilee's wealthy capital with about 40,000 people, by Aslan's figure, paved streets and a theatre.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch4-sepphoris"
+                }
+              ]
+            }
+          },
+          {
+            "big": "97",
+            "claim": {
+              "id": "fx-lit",
+              "kind": "context",
+              "text": "An estimate Aslan cites: nearly 97 percent of Jewish peasants could not read or write.",
+              "cite": [
+                {
+                  "src": "aslan-zealot",
+                  "at": "ch4-languages"
+                },
+                {
+                  "src": "aslan-zealot",
+                  "at": "n-ch3"
+                }
+              ]
+            }
+          }
+        ],
+        "note": {
+          "id": "fx-note",
+          "kind": "debated",
+          "text": "Aslan argues Jesus, a builder, would have worked rebuilding Sepphoris after Rome burned it and seen the gap between rich and poor there. Archaeology by Eric Meyers casts doubt on how far Sepphoris was razed.",
+          "cite": [
+            {
+              "src": "aslan-zealot",
+              "at": "ch4-sepphoris-burned"
+            },
+            {
+              "src": "aslan-zealot",
+              "at": "n-ch4"
+            }
+          ],
+          "side": "Reza Aslan"
+        }
+      }
+    },
+    {
+      "id": "literate",
+      "block": "Debate",
+      "props": {
+        "heading": "Could Jesus read?",
+        "a": {
+          "label": "Aslan, Zealot",
+          "quote": {
+            "text": "could neither read nor write",
+            "src": "aslan-zealot",
+            "at": "ch4-languages"
+          }
+        },
+        "b": {
+          "label": "Aslan's note on John P. Meier",
+          "quote": {
+            "text": "actually believes that Jesus was not illiterate",
+            "src": "aslan-zealot",
+            "at": "n-ch4"
+          }
+        },
+        "question": "Luke shows the boy Jesus talking with Temple teachers and the grown Jesus reading Isaiah aloud. Could he read?",
+        "options": [
+          "Probably not",
+          "Probably yes",
+          "We can't know"
+        ],
+        "notes": [
+          {
+            "id": "lit-aslan",
+            "kind": "debated",
+            "text": "Aslan argues Jesus probably could not read or write, and calls Luke's Temple and synagogue scenes the evangelist's own creations.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "ch4-languages"
+              }
+            ],
+            "side": "Reza Aslan"
+          },
+          {
+            "id": "lit-meier",
+            "kind": "debated",
+            "text": "John P. Meier notes that Luke's Isaiah reading follows the Greek translation and splices verses together, yet still holds that Jesus could read.",
+            "cite": [
+              {
+                "src": "aslan-zealot",
+                "at": "n-ch4"
+              }
+            ],
+            "side": "John P. Meier"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "path",
+  "rebuild": [
+    {
+      "id": "rb-luke",
+      "form": "order",
+      "prompt": "Retell Luke's birth story in order.",
+      "options": [
+        "Jesus is presented in the Temple",
+        "A census takes the family to Bethlehem",
+        "The family lives in Nazareth",
+        "No room in the inn",
+        "They return to Nazareth"
+      ],
+      "answer": [
+        2,
+        1,
+        3,
+        0,
+        4
+      ],
+      "reason": [
+        {
+          "see": "lk-1"
+        },
+        {
+          "see": "lk-2"
+        },
+        {
+          "see": "lk-3"
+        },
+        {
+          "see": "lk-4"
+        },
+        {
+          "see": "lk-5"
+        }
+      ],
+      "spot": {
+        "block": "stories"
+      }
+    },
+    {
+      "id": "rb-mt",
+      "form": "choice",
+      "prompt": "Which of these is only in Matthew?",
+      "options": [
+        "The census",
+        "No room in the inn",
+        "The Magi",
+        "Born in Bethlehem"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "w-magi-n"
+        }
+      ],
+      "spot": {
+        "block": "which",
+        "item": "w-magi"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-mark",
+      "form": "choice",
+      "prompt": "How does Mark, the earliest gospel, deal with Jesus's birth?",
+      "options": [
+        "It tells it briefly",
+        "It says nothing about it",
+        "It places it in Nazareth",
+        "It tells of the Magi"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "early-silence"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-census",
+      "form": "choice",
+      "prompt": "Why does Aslan doubt Luke's census sent Joseph to Bethlehem?",
+      "options": [
+        "There was never a census",
+        "Quirinius's census was of Judea, not Galilee, and was ten years too late",
+        "Augustus never ruled Judea",
+        "Bethlehem did not exist"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "cen-1"
+        },
+        {
+          "see": "cen-2"
+        }
+      ],
+      "spot": {
+        "block": "census"
+      }
+    },
+    {
+      "id": "q-tekton",
+      "form": "choice",
+      "prompt": "What does the one verse calling Jesus a tekton say about him?",
+      "options": [
+        "He was a priest",
+        "He was a woodworker or builder",
+        "He was a fisherman",
+        "He was a scribe"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "early-tekton"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-lang",
+      "form": "choice",
+      "prompt": "What was Jesus's everyday language?",
+      "options": [
+        "Latin",
+        "Hebrew",
+        "Aramaic",
+        "Greek"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "early-lang"
+        }
+      ],
+      "spot": {
+        "block": "intro"
+      }
+    },
+    {
+      "id": "q-boys",
+      "form": "choice",
+      "prompt": "What do other records of the time say about Herod killing the boys of Bethlehem?",
+      "options": [
+        "Josephus describes it",
+        "Roman records confirm it",
+        "Nothing at all",
+        "Luke tells it too"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "w-boys-n"
+        }
+      ],
+      "spot": {
+        "block": "which",
+        "item": "w-boys"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what historians can and cannot say about Jesus's birth and childhood.",
+    "checklist": [
+      "I said he grew up in Nazareth, a small village near the city of Sepphoris",
+      "I said only Matthew and Luke tell the birth, and how their stories differ",
+      "I gave a reason to doubt Luke's census",
+      "I gave Aslan's and Martin's reasons for the Bethlehem stories"
+    ],
+    "keyPoints": [
+      "early-naz",
+      "early-silence",
+      "w-beth-n",
+      "cen-1",
+      "wb-aslan",
+      "wb-martin"
+    ]
+  },
+  "review": {
+    "use": [
+      "rb-luke",
+      "rb-mt",
+      "q-mark",
+      "q-census",
+      "q-tekton",
+      "q-lang",
+      "q-boys"
+    ],
+    "extra": [
+      {
+        "id": "x-birth",
+        "form": "explain",
+        "prompt": "From memory: how do Matthew's and Luke's birth stories differ, and why do historians doubt the Bethlehem birth?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "mt-1"
+          },
+          {
+            "see": "lk-1"
+          },
+          {
+            "see": "cen-1"
+          },
+          {
+            "see": "wb-martin"
+          }
+        ],
+        "spot": {
+          "block": "stories"
+        }
+      }
+    ]
+  }
+}

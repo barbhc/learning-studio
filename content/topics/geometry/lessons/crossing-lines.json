@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 1,
+  "id": "crossing-lines",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Where Lines Cross: Vertical Angles and Parallels",
+  "summary": "Two lines crossing, and one line crossing two parallels: see which angles must match, and why.",
+  "minutes": 20,
+  "goals": [
+    "Say why angles on a straight line add to 180°",
+    "Prove that vertical angles are equal",
+    "Say which angles match when a line crosses parallels, and which add to 180°"
+  ],
+  "sources": [
+    "joyce-euclid",
+    "joyce-i13",
+    "joyce-i15",
+    "joyce-i29",
+    "openstax-103"
+  ],
+  "predict": [
+    {
+      "id": "p-vert",
+      "prompt": "Two straight lines cross, making an X. One angle is 40°. What is the angle directly across from it?",
+      "options": [
+        "40°",
+        "140°",
+        "It depends how long the lines are"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-vert-r",
+          "kind": "context",
+          "text": "\"If two straight lines cut one another, then they make the vertical angles equal to one another.\"",
+          "cite": [
+            {
+              "src": "joyce-i15",
+              "at": "statement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-par",
+      "prompt": "A line crosses two parallel lines. Do the angles it makes at the two lines match?",
+      "options": [
+        "Yes, they match exactly",
+        "Only if it crosses at a right angle",
+        "No, they get smaller further along"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-par-r",
+          "kind": "context",
+          "text": "A line falling on parallel lines makes the alternate angles equal, and the exterior angle equal to the interior and opposite angle.",
+          "cite": [
+            {
+              "src": "joyce-i29",
+              "at": "statement"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The parts of the figure",
+        "parts": [
+          {
+            "id": "straight",
+            "name": "Straight line",
+            "claim": {
+              "id": "sys-straight",
+              "kind": "context",
+              "text": "A straight line standing on a straight line makes either two right angles or angles whose sum equals two right angles.",
+              "cite": [
+                {
+                  "src": "joyce-i13",
+                  "at": "statement"
+                }
+              ]
+            }
+          },
+          {
+            "id": "cross",
+            "name": "Crossing point",
+            "claim": {
+              "id": "sys-cross",
+              "kind": "context",
+              "text": "Where two lines cut one another, the vertical angles, the ones across the point from each other, are equal.",
+              "cite": [
+                {
+                  "src": "joyce-i15",
+                  "at": "statement; guide"
+                }
+              ]
+            }
+          },
+          {
+            "id": "parallels",
+            "name": "Parallel lines",
+            "claim": {
+              "id": "sys-par",
+              "kind": "context",
+              "text": "Parallel lines are lines in one plane that never meet however far they are extended.",
+              "cite": [
+                {
+                  "src": "joyce-euclid",
+                  "at": "definitions"
+                }
+              ]
+            }
+          },
+          {
+            "id": "transversal",
+            "name": "Line crossing them",
+            "claim": {
+              "id": "sys-trans",
+              "kind": "context",
+              "text": "A line falling on parallel lines makes the alternate angles equal.",
+              "cite": [
+                {
+                  "src": "joyce-i29",
+                  "at": "statement"
+                }
+              ]
+            }
+          },
+          {
+            "id": "inside",
+            "name": "Same-side inside angles",
+            "claim": {
+              "id": "sys-inside",
+              "kind": "context",
+              "text": "The interior angles on the same side together equal two right angles.",
+              "cite": [
+                {
+                  "src": "joyce-i29",
+                  "at": "statement"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "straight",
+      "block": "Claims",
+      "props": {
+        "heading": "Angles on a straight line",
+        "claims": [
+          {
+            "id": "deg",
+            "kind": "context",
+            "text": "Today two right angles are written as 180°: together they make a straight angle.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "angle-sum-proof"
+              }
+            ]
+          },
+          {
+            "id": "i13-proof",
+            "kind": "context",
+            "text": "If the two angles are equal, they are right angles by definition. If not, draw a perpendicular: both pairs of angles equal the same three smaller angles added up, so they equal each other.",
+            "cite": [
+              {
+                "src": "joyce-i13",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "straight-angle",
+            "kind": "context",
+            "text": "For Euclid a straight angle is not an angle but a sum equal to two right angles; only a sum less than two right angles can be a single angle.",
+            "cite": [
+              {
+                "src": "joyce-i13",
+                "at": "guide"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "vertical",
+      "block": "Claims",
+      "props": {
+        "heading": "Why vertical angles are equal",
+        "claims": [
+          {
+            "id": "i15-1",
+            "kind": "context",
+            "text": "Lines AB and CD cross at E. AE stands on CD, so angles CEA and AED together make two right angles (I.13).",
+            "cite": [
+              {
+                "src": "joyce-i15",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "i15-2",
+            "kind": "context",
+            "text": "DE stands on AB, so AED and DEB together also make two right angles. Take away the shared angle AED from both, and CEA equals DEB.",
+            "cite": [
+              {
+                "src": "joyce-i15",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "thales-vert",
+            "kind": "context",
+            "text": "Thales of Miletus is credited with finding that vertical angles are equal.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "thales"
+              }
+            ]
+          },
+          {
+            "id": "four",
+            "kind": "context",
+            "text": "The four angles at the crossing point together equal four right angles, 360°.",
+            "cite": [
+              {
+                "src": "joyce-i15",
+                "at": "corollary"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "parallel",
+      "block": "Claims",
+      "props": {
+        "heading": "A line crossing parallels",
+        "claims": [
+          {
+            "id": "i29-proof",
+            "kind": "context",
+            "text": "If the alternate angles were not equal, the two inside angles on one side would add to less than two right angles, and by the fifth postulate the lines would meet on that side. But they are parallel.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "i29-first",
+            "kind": "context",
+            "text": "I.29 is the first proposition that depends on the parallel postulate.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "guide"
+              }
+            ]
+          },
+          {
+            "id": "i29-use",
+            "kind": "context",
+            "text": "It is used very often in the rest of Book I, from I.30 on.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "use"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "crossing-lines",
+        "heading": "See it work: tilt the lines",
+        "controls": [
+          {
+            "id": "view",
+            "label": "What crosses",
+            "states": [
+              {
+                "id": "cross",
+                "label": "Two lines",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-cross",
+                    "kind": "context",
+                    "text": "Two crossing lines: each pair of angles across the point is equal.",
+                    "cite": [
+                      {
+                        "src": "joyce-i15",
+                        "at": "statement"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "parallels",
+                "label": "A line and two parallels",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-par",
+                    "kind": "context",
+                    "text": "At each parallel the line makes the same angles: the alternate angles are equal, and the exterior angle equals the interior opposite one.",
+                    "cite": [
+                      {
+                        "src": "joyce-i29",
+                        "at": "statement"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tilt",
+            "label": "How steeply they cross",
+            "states": [
+              {
+                "id": "shallow",
+                "label": "Shallow",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-shallow",
+                    "kind": "reasoning",
+                    "text": "A shallow crossing makes two small angles and two large ones. Each small angle and the large one beside it still add to 180°.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-straight",
+                      "deg"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mid",
+                "label": "Middle",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-mid",
+                    "kind": "reasoning",
+                    "text": "Tilting changes every angle, but the pairs across the point change together, so they stay equal.",
+                    "cite": [],
+                    "basedOn": [
+                      "i15-2"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "steep",
+                "label": "Steep",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-steep",
+                    "kind": "reasoning",
+                    "text": "However steep, all four angles at a crossing still add to 360°.",
+                    "cite": [],
+                    "basedOn": [
+                      "four"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-notpar",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "The line crosses two lines that are not parallel, and the inside angles on one side add to less than 180°. What happens?",
+        "options": [
+          "Nothing; they stay apart forever",
+          "The two lines meet on that side",
+          "They meet on the other side"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-notpar-r",
+            "kind": "context",
+            "text": "The fifth postulate: if the two inside angles on one side are less than two right angles, those two lines meet on that side.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "postulates"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "beyond",
+      "block": "Claims",
+      "props": {
+        "heading": "Beyond the flat plane",
+        "claims": [
+          {
+            "id": "three",
+            "kind": "context",
+            "text": "Geometries can be told apart by how many lines through a point are parallel to a given line: none in elliptic geometry, exactly one in Euclidean, infinitely many in hyperbolic.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "three-geometries"
+              }
+            ]
+          },
+          {
+            "id": "poincare",
+            "kind": "context",
+            "text": "In Poincaré's model of the hyperbolic plane the lines are arcs of circles inside a fixed circle, and infinitely many of them through a point miss a given line.",
+            "cite": [
+              {
+                "src": "joyce-i29",
+                "at": "poincare"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "cl-rb-proof",
+      "form": "order",
+      "prompt": "Put the steps of the proof that vertical angles are equal in order.",
+      "options": [
+        "Take away the shared angle AED from both",
+        "CEA and AED make two right angles",
+        "So CEA equals DEB",
+        "AED and DEB also make two right angles"
+      ],
+      "answer": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "i15-1"
+        },
+        {
+          "see": "i15-2"
+        }
+      ],
+      "spot": {
+        "block": "vertical"
+      }
+    },
+    {
+      "id": "cl-rb-inside",
+      "form": "choice",
+      "prompt": "A line crosses two parallels. The two inside angles on the same side:",
+      "options": [
+        "are equal",
+        "add to 180°",
+        "add to 90°"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-inside"
+        },
+        {
+          "see": "deg"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "inside"
+      }
+    },
+    {
+      "id": "cl-rb-alt",
+      "form": "choice",
+      "prompt": "Which angles are equal when a line crosses two parallels?",
+      "options": [
+        "The alternate angles",
+        "The two inside angles on the same side",
+        "None of them"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-trans"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "transversal"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "cl-q-140",
+      "form": "choice",
+      "prompt": "Two lines cross and one angle is 140°. What are the other three?",
+      "options": [
+        "140°, 140°, 140°",
+        "40°, 140°, 40°",
+        "40°, 40°, 40°"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-straight"
+        },
+        {
+          "see": "sys-cross"
+        },
+        {
+          "see": "deg"
+        }
+      ],
+      "spot": {
+        "block": "vertical"
+      }
+    },
+    {
+      "id": "cl-q-fifth",
+      "form": "what-if",
+      "prompt": "What if there were a world where parallel lines did not exist?",
+      "options": [
+        "I.29 and the facts that rest on it would no longer hold",
+        "Vertical angles would stop being equal",
+        "Straight lines could not be drawn"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "i29-first"
+        },
+        {
+          "see": "three"
+        }
+      ],
+      "spot": {
+        "block": "parallel"
+      }
+    },
+    {
+      "id": "cl-q-why",
+      "form": "choice",
+      "prompt": "How does Euclid show the alternate angles are equal?",
+      "options": [
+        "By measuring them",
+        "By showing that otherwise the lines would meet, by the fifth postulate",
+        "By folding the paper"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "i29-proof"
+        }
+      ],
+      "spot": {
+        "block": "parallel"
+      }
+    },
+    {
+      "id": "cl-q-tilt",
+      "form": "what-if",
+      "prompt": "You tilt one of two crossing lines. What happens to the vertical angles?",
+      "options": [
+        "They change together and stay equal",
+        "One grows and the other shrinks",
+        "They stay the same size"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-mid"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why the angles across from each other at a crossing must be equal.",
+    "checklist": [
+      "Did I say angles on a straight line add to 180°?",
+      "Did I say both angles make 180° with the same angle between them?",
+      "Did I say taking that shared angle away leaves them equal?"
+    ],
+    "keyPoints": [
+      "sys-straight",
+      "i15-1",
+      "i15-2"
+    ]
+  },
+  "review": {
+    "use": [
+      "cl-rb-proof",
+      "cl-rb-inside",
+      "cl-rb-alt",
+      "cl-q-140",
+      "cl-q-fifth",
+      "cl-q-why"
+    ],
+    "extra": [
+      {
+        "id": "cl-x-explain",
+        "form": "explain",
+        "prompt": "From memory: which angles match when a line crosses two parallels, and why does it need the fifth postulate?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-trans"
+          },
+          {
+            "see": "i29-proof"
+          }
+        ],
+        "spot": {
+          "block": "parallel"
+        }
+      }
+    ]
+  }
+}

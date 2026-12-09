@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "id": "circles",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Circles: Pi and Why the Area Is πr²",
+  "summary": "What π is, how Archimedes pinned it down, and why slicing a circle like a pizza turns its area into πr².",
+  "minutes": 25,
+  "goals": [
+    "Say what π is: circumference divided by diameter, the same for every circle",
+    "Describe how Archimedes squeezed π between two polygons",
+    "Explain why the area is πr² by laying slices into a rectangle"
+  ],
+  "sources": [
+    "openstax-104",
+    "openstax-106",
+    "amsi-circle-area"
+  ],
+  "predict": [
+    {
+      "id": "p-double",
+      "prompt": "Double a circle's radius. What happens to its area?",
+      "options": [
+        "It doubles",
+        "It becomes four times as big",
+        "It grows by π"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-double-r",
+          "kind": "context",
+          "text": "Doubling a circle's radius multiplies its area by four; tripling it multiplies the area by nine.",
+          "cite": [
+            {
+              "src": "amsi-circle-area",
+              "at": "scaling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-pizza",
+      "prompt": "An 8-inch pizza costs $7.99 and a 16-inch pizza $13.99. Which is better value?",
+      "options": [
+        "The 8-inch",
+        "The 16-inch",
+        "About the same"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-pizza-r",
+          "kind": "reasoning",
+          "text": "The 16-inch pizza has twice the diameter, so four times the area, for less than twice the price.",
+          "cite": [],
+          "basedOn": [
+            "pizza",
+            "double"
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The parts of a circle",
+        "parts": [
+          {
+            "id": "radius",
+            "name": "Radius",
+            "claim": {
+              "id": "sys-r",
+              "kind": "context",
+              "text": "The radius is half the diameter.",
+              "cite": [
+                {
+                  "src": "openstax-104",
+                  "at": "circumference"
+                }
+              ]
+            }
+          },
+          {
+            "id": "circ",
+            "name": "Circumference",
+            "claim": {
+              "id": "sys-c",
+              "kind": "context",
+              "text": "The perimeter of a circle is its circumference: C = πd or C = 2πr.",
+              "cite": [
+                {
+                  "src": "openstax-104",
+                  "at": "circumference"
+                }
+              ]
+            }
+          },
+          {
+            "id": "pi",
+            "name": "π",
+            "claim": {
+              "id": "sys-pi",
+              "kind": "context",
+              "text": "\"The symbol π=3.141592654… is the ratio of the circumference to the diameter.\"",
+              "cite": [
+                {
+                  "src": "openstax-104",
+                  "at": "circumference"
+                }
+              ]
+            }
+          },
+          {
+            "id": "area",
+            "name": "Area",
+            "claim": {
+              "id": "sys-a",
+              "kind": "context",
+              "text": "A circle's area is A = πr².",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-circle"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "pi",
+      "block": "Claims",
+      "props": {
+        "heading": "What π is",
+        "claims": [
+          {
+            "id": "same",
+            "kind": "context",
+            "text": "The ratio is the same for every circle, so the formula works for any size: a circle of radius 3.5 in has a circumference of about 21.99 in.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "circumference"
+              }
+            ]
+          },
+          {
+            "id": "irr",
+            "kind": "context",
+            "text": "π is irrational, so it cannot be written exactly; it is non-terminating and non-repeating.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "archimedes"
+              },
+              {
+                "src": "openstax-106",
+                "at": "area-circle"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "archimedes",
+      "block": "Claims",
+      "props": {
+        "heading": "How Archimedes pinned it down",
+        "claims": [
+          {
+            "id": "arch-1",
+            "kind": "context",
+            "text": "Archimedes was the first to find a valid approximation of π. In a circle of diameter 1 he drew one polygon inside and one outside.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "archimedes"
+              }
+            ]
+          },
+          {
+            "id": "arch-2",
+            "kind": "context",
+            "text": "The inside polygon's perimeter is less than the circumference, the outside one's more. Doubling the sides squeezes π between them: with 64 sides, between 3.1403 and 3.1441.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "archimedes"
+              }
+            ]
+          },
+          {
+            "id": "arch-3",
+            "kind": "context",
+            "text": "After 96 sides he settled on about 3.1416. His method of exhaustion anticipated limits and calculus.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "archimedes"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-area",
+      "block": "Claims",
+      "props": {
+        "heading": "Why the area is πr²",
+        "claims": [
+          {
+            "id": "double",
+            "kind": "context",
+            "text": "Doubling the radius multiplies the area by four, which suggests the area is tied to the square of the radius.",
+            "cite": [
+              {
+                "src": "amsi-circle-area",
+                "at": "scaling"
+              }
+            ]
+          },
+          {
+            "id": "slices",
+            "kind": "context",
+            "text": "Cut the circle into thin slices like pizza and lay them alternately point-up and point-down. They make roughly a rectangle of width r and length πr, half the circumference.",
+            "cite": [
+              {
+                "src": "amsi-circle-area",
+                "at": "sectors"
+              }
+            ]
+          },
+          {
+            "id": "slices-2",
+            "kind": "context",
+            "text": "So the area is about πr × r = πr², and the thinner the slices, the closer to a rectangle.",
+            "cite": [
+              {
+                "src": "amsi-circle-area",
+                "at": "sectors"
+              }
+            ]
+          },
+          {
+            "id": "strings",
+            "kind": "context",
+            "text": "Another picture: rings of string, cut and straightened, stack into roughly a triangle with base 2πr and height r, so ½ × 2πr × r = πr².",
+            "cite": [
+              {
+                "src": "amsi-circle-area",
+                "at": "strings"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "circle-slices",
+        "heading": "See it work: slice it finer",
+        "controls": [
+          {
+            "id": "slices",
+            "label": "Number of slices",
+            "states": [
+              {
+                "id": "s8",
+                "label": "8 slices",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-8",
+                    "kind": "reasoning",
+                    "text": "With few slices the edges are scalloped: the shape is only roughly a rectangle.",
+                    "cite": [],
+                    "basedOn": [
+                      "slices"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "s16",
+                "label": "16 slices",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-16",
+                    "kind": "reasoning",
+                    "text": "Thinner slices: the top and bottom straighten, each about half the circumference, πr, and the height is r.",
+                    "cite": [],
+                    "basedOn": [
+                      "slices-2"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "s32",
+                "label": "32 slices",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-32",
+                    "kind": "reasoning",
+                    "text": "The more slices, the closer to a rectangle of πr by r, like Archimedes' polygons closing in on the circle.",
+                    "cite": [],
+                    "basedOn": [
+                      "slices-2",
+                      "arch-2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-triple",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Triple a circle's radius. What happens to its area?",
+        "options": [
+          "Three times",
+          "Nine times",
+          "Six times"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-triple-r",
+            "kind": "context",
+            "text": "Tripling the radius multiplies the area by nine.",
+            "cite": [
+              {
+                "src": "amsi-circle-area",
+                "at": "scaling"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "facts",
+      "block": "Facts",
+      "props": {
+        "heading": "Circle numbers",
+        "facts": [
+          {
+            "big": "3.1416",
+            "claim": {
+              "id": "f-arch",
+              "kind": "context",
+              "text": "Archimedes, after 96 sides: about 3.1416.",
+              "cite": [
+                {
+                  "src": "openstax-104",
+                  "at": "archimedes"
+                }
+              ]
+            }
+          },
+          {
+            "big": "28.27 cm²",
+            "claim": {
+              "id": "f-area",
+              "kind": "context",
+              "text": "A circle of radius 3 cm has area 9π, about 28.27 cm².",
+              "cite": [
+                {
+                  "src": "openstax-106",
+                  "at": "area-circle"
+                }
+              ]
+            }
+          },
+          {
+            "big": "21.99 in",
+            "claim": {
+              "id": "f-circ",
+              "kind": "context",
+              "text": "A circle of radius 3.5 in: circumference about 21.99 in.",
+              "cite": [
+                {
+                  "src": "openstax-104",
+                  "at": "circumference"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "value",
+      "block": "Claims",
+      "props": {
+        "heading": "Pizza value",
+        "claims": [
+          {
+            "id": "pizza",
+            "kind": "context",
+            "text": "One example asks whether an 8-inch pizza for $7.99 or a 16-inch pizza for $13.99 is the better value.",
+            "cite": [
+              {
+                "src": "openstax-106",
+                "at": "area-circle"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "ci-rb-slices",
+      "form": "order",
+      "prompt": "Put the steps of the slicing argument in order.",
+      "options": [
+        "Read the area: πr × r",
+        "Cut the circle into thin slices",
+        "Lay them alternately up and down",
+        "The shape is nearly a rectangle, πr long and r high"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "reason": [
+        {
+          "see": "slices"
+        },
+        {
+          "see": "slices-2"
+        }
+      ],
+      "spot": {
+        "block": "why-area"
+      }
+    },
+    {
+      "id": "ci-rb-pi",
+      "form": "choice",
+      "prompt": "What is π?",
+      "options": [
+        "The circumference divided by the diameter, for any circle",
+        "Exactly 22/7",
+        "The area of a circle of radius 2"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-pi"
+        },
+        {
+          "see": "same"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "pi"
+      }
+    },
+    {
+      "id": "ci-rb-arch",
+      "form": "choice",
+      "prompt": "How did Archimedes trap π?",
+      "options": [
+        "Between the perimeters of polygons drawn inside and outside a circle",
+        "By measuring a wheel",
+        "By weighing a disk"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "arch-1"
+        },
+        {
+          "see": "arch-2"
+        }
+      ],
+      "spot": {
+        "block": "archimedes"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ci-q-triple",
+      "form": "what-if",
+      "prompt": "What if you triple a circle's radius?",
+      "options": [
+        "Its area is nine times as big",
+        "Its area is three times as big",
+        "Its circumference is nine times as big"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-triple-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-triple"
+      }
+    },
+    {
+      "id": "ci-q-pizza",
+      "form": "choice",
+      "prompt": "Why is the 16-inch pizza the better value?",
+      "options": [
+        "Twice the width means four times the area, for less than twice the price",
+        "Bigger pizzas have thicker crust",
+        "It's not; the 8-inch is cheaper"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "p-pizza-r"
+        }
+      ],
+      "spot": {
+        "block": "value"
+      }
+    },
+    {
+      "id": "ci-q-thin",
+      "form": "what-if",
+      "prompt": "What happens to the slices' shape as they get thinner?",
+      "options": [
+        "It gets closer to a rectangle",
+        "It gets closer to a triangle",
+        "Nothing changes"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "slices-2"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "ci-q-exact",
+      "form": "choice",
+      "prompt": "Why can't π be written exactly as a decimal?",
+      "options": [
+        "It is irrational: its digits never end or repeat",
+        "Nobody has measured it well enough",
+        "It changes with the size of the circle"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "irr"
+        }
+      ],
+      "spot": {
+        "block": "pi"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why a circle's area is π times the radius squared, without using the formula as a given.",
+    "checklist": [
+      "Did I slice the circle and lay the slices up and down?",
+      "Did I say the shape is about πr long and r high?",
+      "Did I say thinner slices make it closer to a rectangle?"
+    ],
+    "keyPoints": [
+      "slices",
+      "slices-2"
+    ]
+  },
+  "review": {
+    "use": [
+      "ci-rb-slices",
+      "ci-rb-pi",
+      "ci-rb-arch",
+      "ci-q-triple",
+      "ci-q-pizza",
+      "ci-q-exact"
+    ],
+    "extra": [
+      {
+        "id": "ci-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how did Archimedes pin down π?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "arch-1"
+          },
+          {
+            "see": "arch-2"
+          },
+          {
+            "see": "arch-3"
+          }
+        ],
+        "spot": {
+          "block": "archimedes"
+        }
+      }
+    ]
+  }
+}

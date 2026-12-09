@@ -13,7 +13,9 @@ export const PHASES: Record<number, string[]> = {
   4: ["L2", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "S10"],
   5: ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "R9", "R10"],
   6: ["L4"], // Skill lessons, with mental math as the first Skill prototype (Barb, 3 December)
-  7: ["A10"], // approvals in one place (Barb, 4 December)
+  7: ["A10", "A11"], // approvals in one place (Barb, 4 December)
+  8: ["B1", "B2", "B3", "B4", "B5", "B6"], // Book topics, piloted on Outlive (Barb, 6 December)
+  9: ["P1", "P2", "P3", "P4", "P5"], // the iPhone app, laid out for her Duo (Barb, 6 December; docs/phone-app.md)
 };
 
 const files = ["tests/unit", "tests/e2e"].flatMap((d) => {

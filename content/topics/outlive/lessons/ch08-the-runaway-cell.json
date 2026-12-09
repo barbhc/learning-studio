@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": 1,
+  "id": "ch08-the-runaway-cell",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 8: The Runaway Cell",
+  "summary": "Why cancer is so hard to treat once it spreads, how metabolism and the immune system offer new angles, and why early detection matters most.",
+  "minutes": 30,
+  "goals": [
+    "Explain why metastasis, not the first tumor, is the real danger.",
+    "Say how insulin and obesity feed cancer.",
+    "Name Attia's two rules and the screening he uses."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "siegel-2025",
+    "qmul-2026"
+  ],
+  "chapter": {
+    "n": 8,
+    "title": "The Runaway Cell"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Metabolism",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch how insulin and glucose connect cancer to chapter 6.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 8, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Immunotherapy",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch why it is dramatic when it works, and why it rarely does.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 8, part 4; Chapter 8, part 5"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Early detection",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch the same drugs fail late and succeed early.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 8, part 6"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Metastasis",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Cancer spreading from its first site to other organs; it causes most cancer deaths.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 8, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Immunotherapy",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Treatment that helps the patient's own immune system attack cancer.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 8, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Liquid biopsy",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "A blood test for DNA shed by tumors.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 8, part 6"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: which of your screenings are you due for, and at what age did you start?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "What share of US cancer research funding goes to metastasis, which causes most deaths?",
+      "options": [
+        "About half",
+        "About a quarter",
+        "5 to 8 percent"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Only about 5 to 8 percent.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 8, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "How much faster do cancer cells consume glucose?",
+      "options": [
+        "Twice as fast",
+        "Up to forty times",
+        "No faster"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Up to forty times faster, the Warburg effect.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 8, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How many cancers have agreed screening tests?",
+      "options": [
+        "Five",
+        "Twenty",
+        "Almost all"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Five: lung (for smokers), breast, prostate, colorectal and cervical.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 8, part 6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 8 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With a man sent home to die of stomach cancer whose own immune system seemed to cure him.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 8, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Cancer is hard to cure once it spreads, so the best odds come from prevention (no smoking, metabolic health), newer treatments that exploit its metabolism and the immune system, and above all catching it early.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 8, part 2; Chapter 8, part 7"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Fifty years of a losing war",
+            "figure": {
+              "kind": "curves",
+              "title": "Cancer rises steeply with age",
+              "x": {
+                "label": "Age",
+                "min": 30,
+                "max": 90,
+                "ticks": [
+                  30,
+                  40,
+                  50,
+                  60,
+                  70,
+                  80,
+                  90
+                ]
+              },
+              "y": {
+                "label": "New cancers a year per 100,000 people",
+                "min": 0,
+                "max": 2500
+              },
+              "series": [
+                {
+                  "label": "New cases",
+                  "line": "solid",
+                  "points": [
+                    [
+                      32,
+                      100
+                    ],
+                    [
+                      42,
+                      250
+                    ],
+                    [
+                      52,
+                      600
+                    ],
+                    [
+                      62,
+                      1200
+                    ],
+                    [
+                      72,
+                      2000
+                    ],
+                    [
+                      82,
+                      2300
+                    ],
+                    [
+                      87,
+                      2100
+                    ]
+                  ]
+                }
+              ],
+              "notice": "Our own redrawing of the book's figure 6, with values read from its chart (US data, 2021).",
+              "claims": [
+                {
+                  "id": "fg1",
+                  "kind": "text",
+                  "text": "New cancers rise from about 100 per 100,000 a year in the early thirties to about 2,300 in the early eighties.",
+                  "cite": [
+                    {
+                      "src": "attia-outlive",
+                      "at": "Chapter 8, part 2"
+                    }
+                  ]
+                }
+              ]
+            },
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Despite more than $100 billion since the War on Cancer began in 1971, cancer is the second leading cause of US death.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Heart disease death rates fell by two-thirds, while he says cancer kills at almost the same rate as fifty years ago.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Cancer rises steeply with age; the median age at diagnosis is sixty-six.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Cancer cells don't grow faster; they don't stop growing when told to, and they spread.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1e",
+                "kind": "text",
+                "text": "Each tumor carries over a hundred mostly random mutations, so no two are much alike.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Spread is what kills",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Solid tumors usually kill only when they metastasize, yet only 5 to 8 percent of research funding studies spread.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Killing cancer cells is easy; killing only cancer cells is the game.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Chemotherapy attacks all dividing cells, and the surviving cancer cells can become resistant.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Cancer feeds on glucose and insulin",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Cancer cells burn glucose up to forty times faster, the Warburg effect, to build new cells.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Excess weight is second only to smoking as a cancer risk; obesity is linked to thirteen cancers.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Insulin switches on PI3K, a growth pathway cancer mutations exploit, so insulin is a cancer enabler.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "In mice, a ketogenic diet made PI3K-inhibitor drugs work better; fasting may help chemotherapy, in an early trial.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Teach the immune system",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Immunotherapy trains the immune system to tell “bad self” from “good self”.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Checkpoint inhibitors unmask cancer; Keytruda cleared a friend's inoperable pancreatic cancer, at the cost of his pancreas.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Still, only about 8 percent of potential cancer deaths could be prevented by it today.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "When it works, it lasts: 80 to 90 percent of complete responders are disease-free fifteen years later.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 6"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Catch it early",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Ten-year survival with metastatic cancer is about zero; the same drugs work far better on early cancer.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "After surgery for stage III colon cancer, chemotherapy gives 67 percent ten-year survival; for metastatic disease, almost none.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Every colon cancer starts as a polyp; he starts colonoscopy at about forty, every two to three years.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Screening trades false positives against missed cancers, so he stacks tests such as MRI and ultrasound.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5e",
+                "kind": "text",
+                "text": "Blood tests like Galleri look for tumor DNA; specificity about 99.5 percent, sensitivity low for early stages.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 6"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Two rules",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Cancer is the hardest Horseman to prevent; bad luck plays the biggest role.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "The modifiable risks that stand out are smoking, and insulin resistance and obesity.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 7"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "Rule one: don't get cancer. Rule two: catch it as soon as possible.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 8, part 7"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "Cancer cells are different from normal cells in two important ways. Contrary to popular belief, cancer cells don’t grow faster than their noncancerous counterparts; they just don’t stop growing when they are supposed to. For some reason, they stop listening to the body’s signals that tell them when to grow and when to stop growing. This process is thought to begin when normal cells acquire certain genetic mutations. For example, a gene called PTEN, which normally stops cells from growing or dividing (and eventually becoming tumors), is often mutated or “lost” in people with cancer,",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 1"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "The second property that defines cancer cells is their ability to travel from one part of the body to a distant site where they should not be. This is called metastasis,",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 2"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "One of the biggest obstacles to a “cure” is the fact that cancer is not one single, simple, straightforward disease, but a condition with mind-boggling complexity.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 3"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "Most of our energy has been focused on treating metastatic cancer, which is an extremely difficult problem. Once cancer has spread, the entire game changes: we need to treat it systemically rather than locally.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 4"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "In 2011, two leading cancer researchers named Douglas Hanahan and Robert Weinberg identified two key hallmarks of cancer that may lead—and in fact have led—to new treatments, as well as potential methods of reducing cancer risk. The first such hallmark is the fact that many cancer cells have an altered metabolism, consuming huge amounts of glucose. Second, cancer cells seem to have an uncanny ability to evade the immune system, which normally hunts down damaged and dangerous cells—such as cancerous cells—and targets them for destruction.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 5"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "In the 1920s, a German physiologist named Otto Warburg discovered that cancer cells had a strangely gluttonous appetite for glucose, devouring it at up to forty times the rate of healthy tissues. But these cancer cells weren’t “respiring” the way normal cells do, consuming oxygen and producing lots of ATP, the energy currency of the cell, via the mitochondria. Rather, they appeared to be using a different pathway that cells normally use to produce energy under anaerobic conditions, meaning without sufficient oxygen, such as when we are sprinting. The strange thing was that these cancer cells were resorting to this inefficient metabolic pathway despite having plenty of oxygen available to them. This struck Warburg as a very strange choice. In normal aerobic respiration, a cell can turn one molecule of glucose into as many as thirty-six units of ATP. But under anaerobic conditions, that same amount of glucose yields only two net units of ATP. This phenomenon was dubbed the Warburg effect,",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 6"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "The Warburg effect, also known as anaerobic glycolysis, turns the same amount of glucose into a little bit of energy and a whole lot of chemical building blocks—which are then used to build new cells rapidly. Thus, the Warburg effect is how cancer cells fuel their own proliferation.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 7"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "I suspect that the association between obesity, diabetes, and cancer is primarily driven by inflammation and growth factors such as insulin. Obesity, especially when accompanied by accumulation of visceral fat (and other fat outside of subcutaneous storage depots), helps promote inflammation, as dying fat cells secrete an array of inflammatory cytokines into the circulation (see figure 4 in chapter 6). This chronic inflammation helps create an environment that could induce cells to become cancerous. It also contributes to the development of insulin resistance, causing insulin levels to creep upwards—and, as we’ll see shortly, insulin itself is a bad actor in cancer metabolism. This insight comes courtesy of further work by Lew Cantley. He and his colleagues discovered a family of enzymes called PI3-kinases, or PI3K, that play a major role in fueling the Warburg effect by speeding up glucose uptake into the cell. In effect, PI3K helps to open a gate in the cell wall, allowing glucose to flood in to fuel its growth. Cancer cells possess specific mutations that turn up PI3K activity while shutting down the tumor-suppressing protein PTEN, which we talked about earlier in this chapter. When PI3K is activated by insulin and IGF-1, the insulin-like growth factor, the cell is able to devour glucose at a great rate to fuel its growth. Thus, insulin acts as a kind of cancer enabler, accelerating its growth.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 8"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "the problem with PI3K inhibitors, he explained, is that by turning down the insulin-related PI3K pathway, they actually end up raising insulin and glucose levels. Because glucose is blocked from entering the cell, more of it stays in the bloodstream. The body then thinks it needs to produce more insulin to get rid of all that glucose, possibly negating some of the effects of the drug by activating PI3K. So what if we combined PI3K inhibitors with an insulin-minimizing or ketogenic diet? From that crude drawing on a napkin, a study was born. Published in Nature in 2018, with Mukherjee and Cantley as senior authors, the study found that a combination of a ketogenic diet and PI3K inhibitors improved the responses to treatment of mice that had been implanted with human cancer tumors. The results are important because they show not only that a cancer cell’s metabolism is a valid target for therapy but that a patient’s metabolic state can affect the efficacy of a drug.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 9"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "More studies need to be done, but the working hypothesis is that because cancer cells are so metabolically greedy, they are therefore more vulnerable than normal cells to a reduction in nutrients—or more likely, a reduction in insulin, which activates the PI3K pathway essential to the Warburg effect.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 10"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "The immune system is programmed to distinguish “nonself” from “self”—that is, to recognize invading pathogens and foreign bodies among our own healthy native cells, and then to kill or neutralize the harmful agents. An immunotherapy is any therapy that tries to boost or harness the patient’s immune system to fight an infection or other condition (example: vaccines). The problem with trying to treat cancer this way is that while cancer cells are abnormal and dangerous, they are technically still our cells (“self”). They have cleverly evolved to hide from the immune system and specifically our T cells, the immune system’s assassins that would ordinarily kill foreign cells. So for a cancer immunotherapy to succeed, we essentially need to teach the immune system to recognize and kill our own cells that have turned cancerous. It needs to be able to distinguish “bad self” (cancer) from “good self” (everything else).",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 11"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "Rosenberg and his team adapted a technique that had been developed in Israel that involved taking T cells from a patient’s blood, then using genetic engineering to add antigen receptors that were specifically targeted to the patient’s tumors. Now the T cells were programmed to attack the patient’s cancer. Known as chimeric antigen receptor T cells (or CAR-T), these modified T cells could be multiplied in the lab and then infused back into the patient.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 12"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "Now, a bit more than a decade later, a handful of immunotherapy-based cancer drugs have been approved. In addition to CAR-T, there is a class of drugs called “checkpoint inhibitors,” which take an opposite approach to the T cell–based therapies. Instead of activating T cells to go kill the cancer, the checkpoint inhibitors help make the cancer visible to the immune system.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 13"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "James Allison, who has been working on immunotherapy for almost as long as Steve Rosenberg, figured out how cancer cells hide from the immune system by exploiting so-called checkpoints that are normally supposed to regulate our T cells and keep them from going overboard and attacking our normal cells, which would lead to autoimmune disease. Essentially, the checkpoints ask the T cells, one last time, “Are you sure you want to kill this cell?” Allison found that if you blocked specific checkpoints, particularly one called CTLA-4, you effectively outed or unmasked the cancer cells, and the T cells would then destroy them.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 14"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h15",
+            "quote": {
+              "text": "In 2018, Allison shared the Nobel Prize with a Japanese scientist named Tasuku Honjo, who had been working on a slightly different checkpoint called PD-1. The work of these two scientists has led to two approved checkpoint-inhibiting drugs, ipilimumab (Yervoy) and pembrolizumab (Keytruda), targeting CTLA-4 and PD-1, respectively.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 15"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h16",
+            "quote": {
+              "text": "One very promising technique is called adoptive cell therapy (or adoptive cell transfer, ACT). ACT is a class of immunotherapy whereby supplemental T cells are transferred into a patient, like adding reinforcements to an army, to bolster their ability to fight their own tumor. These T cells have been genetically programmed with antigens specifically targeted at the patient’s individual tumor type. It is similar to CAR-T cell therapy, which we discussed earlier, but much broader in scope.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 16"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h17",
+            "quote": {
+              "text": "There are two ways to do ACT. First, we can take a sample of a patient’s tumor and isolate those T cells that do recognize the tumor as a threat. These are called tumor-infiltrating lymphocytes (TILs), but there may only be a few million of them, not enough to mount a complete response against the tumor. By removing the TILs from the body and multiplying them by a factor of 1,000 or so, and then reinfusing them into the patient, we can expect to see a much better response. Alternatively, T cells can be harvested from the patient’s blood and genetically modified to recognize his or her specific tumor. Each of these approaches has advantages and disadvantages, but the interesting part is that ACT effectively means designing a new, customized anticancer drug for each individual patient.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 17"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h18",
+            "quote": {
+              "text": "The purpose of the colonoscopy is to look not only for full-fledged tumors but also for polyps, which are growths that form in the lining of the colon. Most polyps remain small and harmless and never become cancerous, but some have the potential to become malignant and invade the wall of the colon. Not all polyps become cancer, but all colon cancers came from polyps. This is what makes a colonoscopy such a powerful tool. The endoscopist is able not only to spot potentially cancerous growths before they become dangerous but also to intervene on the spot, using instruments on the colonoscope to remove polyps for later examination. It combines screening and surgery into one procedure.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 18"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h19",
+            "quote": {
+              "text": "Why do I generally recommend a colonoscopy before the guidelines do? Mostly because, of all the major cancers, colorectal cancer is one of the easiest to detect, with the greatest payoff in terms of risk reduction. It remains one of the top five deadliest cancers in the United States, behind lung (#1) and breast/prostate (#2 for women/men), and just ahead of pancreas (#4) and liver (#5) cancers. Of these five, though, CRC is the one we have the best shot at catching early.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 19"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h20",
+            "quote": {
+              "text": "MRI has a distinct advantage over CT in that it does not produce any ionizing radiation but still provides good resolution. One newer technique that can enhance the ability of a screening MRI to differentiate between a cancer and noncancer is something called diffusion-weighted imaging with background subtraction, or DWI for short. The idea behind DWI is to look at water movement in and around tissue, at different points in time very close to each other (between ten and fifty microseconds, typically). If the water is held or trapped, then it could indicate the presence of a tightly packed cluster of cells, a possible tumor. So the higher the density of cells, the brighter the signal on the DWI phase of MRI, making DWI functionally a radiographic “lump detector.”",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 20"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h21",
+            "quote": {
+              "text": "Because cancer cells are growing constantly, they tend to shed cellular matter, including bits of tumor DNA, into the circulation. What if there were a blood test that could detect this so-called cell-free DNA? We would already know the genetic signature of the tumor from the surgery—that is, how the lung cancer cells differ from normal lung cells. Thus, it should be possible to screen for this cell-free DNA in a patient’s plasma and thereby determine the presence of cancer.",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 21"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h22",
+            "quote": {
+              "text": "One company leading the charge with this type of assay is called Grail, a subsidiary of the genetic-sequencing company Illumina. The Grail test, known as Galleri, looks at methylation patterns of the cell-free DNA, which are basically chemical changes to the DNA molecules that suggest the presence of cancer. Using very-high-throughput screening and a massive AI engine, the Galleri test can glean two crucial pieces of information from this sample of blood: Is cancer present? And if so, where is it? From what part of the body did it most likely originate?",
+              "src": "highlights",
+              "at": "Chapter 8, highlight 22"
+            },
+            "beside": "m4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Attia says cancer kills Americans at almost exactly the same rate as fifty years ago.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 8, part 2"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "The American Cancer Society reports that the US cancer death rate fell 34 percent from its 1991 peak through 2022.",
+                "cite": [
+                  {
+                    "src": "siegel-2025",
+                    "at": "mortality trends"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It credits less smoking, earlier detection for some cancers and better treatment, while incidence is rising in younger adults.",
+                "cite": [
+                  {
+                    "src": "siegel-2025",
+                    "at": "conclusion"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m1"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "Attia sees blood tests like Galleri as a way to catch cancer before it spreads.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 8, part 6"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "In a 2026 trial of 142,250 people in England, yearly Galleri testing did not reduce stage III and IV cancers combined.",
+                "cite": [
+                  {
+                    "src": "qmul-2026",
+                    "at": "main result"
+                  }
+                ]
+              },
+              {
+                "id": "fn2b",
+                "kind": "context",
+                "text": "Stage IV cancers were fewer and more early cancers were found; longer follow-up will show whether that saves lives.",
+                "cite": [
+                  {
+                    "src": "qmul-2026",
+                    "at": "main result"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m5"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch8c1",
+      "form": "choice",
+      "prompt": "What makes a cancer cell dangerous, according to Attia?",
+      "options": [
+        "It grows faster than normal cells",
+        "It doesn't stop growing and it spreads",
+        "It uses no glucose"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch8c2",
+      "form": "choice",
+      "prompt": "How does insulin help cancer?",
+      "options": [
+        "It switches on the PI3K growth pathway",
+        "It blocks the immune system",
+        "It damages DNA"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch8c3",
+      "form": "choice",
+      "prompt": "Why does he start colonoscopy around forty?",
+      "options": [
+        "Polyps can be found and removed before they become cancer",
+        "It is cheaper then",
+        "Guidelines say thirty"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch8c4",
+      "form": "choice",
+      "prompt": "What share of potential cancer deaths could immunotherapy prevent today?",
+      "options": [
+        "About half",
+        "About 8 percent",
+        "Almost all"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch8rc1",
+      "form": "recall",
+      "prompt": "Why do the same drugs work far better on early cancer?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch8rc2",
+      "form": "recall",
+      "prompt": "What are Attia's two rules for cancer?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s6c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch8t1",
+      "form": "choice",
+      "prompt": "A friend says cancer is just bad luck, so lifestyle doesn't matter. What does the chapter say?",
+      "options": [
+        "She's right",
+        "Luck matters most, but smoking and insulin resistance are real, modifiable risks",
+        "Only genes matter"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s6b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch8t2",
+      "form": "choice",
+      "prompt": "Has the US cancer death rate really stayed flat for fifty years?",
+      "options": [
+        "Yes, as the book says",
+        "No: it is down about a third since 1991",
+        "It has doubled"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn1"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    },
+    {
+      "id": "ch8t3",
+      "form": "choice",
+      "prompt": "What did the 2026 NHS trial of the Galleri blood test find?",
+      "options": [
+        "It halved cancer deaths",
+        "No fewer stage III and IV cancers combined, though fewer stage IV",
+        "It found no cancers at all"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn2"
+        },
+        {
+          "see": "fn2b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f2"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia put so much weight on catching cancer early?",
+    "checklist": [
+      "Spread cancer is almost never cured",
+      "The same treatments work far better on small, early tumors"
+    ],
+    "keyPoints": [
+      "s5a",
+      "s5b"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch8c1",
+      "ch8c2",
+      "ch8c3",
+      "ch8c4",
+      "ch8t1",
+      "ch8t2",
+      "ch8t3"
+    ],
+    "extra": []
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "id": "two-digit-multiplication",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Squaring and Multiplying Two-Digit Numbers",
+  "summary": "Square any two-digit number by going up and down to a round number, and multiply two different two-digit numbers by adding, subtracting or factoring.",
+  "minutes": 30,
+  "goals": [
+    "Square any two-digit number in your head",
+    "Multiply two two-digit numbers by the addition, subtraction or factoring method",
+    "Pick the method that makes the problem easiest"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "hmc-squaring"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "Try it in your head: 41².",
+      "options": [
+        "1,641",
+        "1,681",
+        "1,721"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "41²: go down 1 to 40 and up 1 to 42. 40 × 42 = 1680, then add 1²: 1681.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch2-squaring-method"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-way",
+      "prompt": "For 46 × 42, which number would you break into parts?",
+      "options": [
+        "42, into 40 + 2",
+        "46, into 40 + 6",
+        "Both"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-way-r",
+          "kind": "context",
+          "text": "40 × 46 = 1840 and 2 × 46 = 92 add easily to 1932. Breaking up 46 instead gives 6 × 42 and 1680 + 252, which are both harder.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch3-addition-method"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: up and down by the same amount",
+        "drill": "square-two",
+        "a": 77,
+        "b": 77,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: up 3 to 80, down 3 to 74. 80 × 74 is 5920, plus 9 is 5929.",
+          "cite": [],
+          "basedOn": [
+            "nearest"
+          ]
+        }
+      }
+    },
+    {
+      "id": "squares",
+      "block": "Claims",
+      "props": {
+        "heading": "Squares",
+        "claims": [
+          {
+            "id": "square",
+            "kind": "context",
+            "text": "To square a number, go up and down by the same amount to two numbers that are easy to multiply, multiply them, and add the square of that amount. 41²: down 1 to 40, up 1 to 42; 40 × 42 = 1680, plus 1² is 1681.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch2-squaring-method"
+              }
+            ]
+          },
+          {
+            "id": "nearest",
+            "kind": "context",
+            "text": "Round to the nearest multiple of 10: numbers ending in 6, 7, 8 or 9 go up, ending in 1, 2, 3 or 4 go down, and ending in 5 either way. Then the number added at the end is only 1, 4, 9, 16 or 25. 77² = 80 × 74 + 9 = 5929.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch2-squaring-method"
+              }
+            ]
+          },
+          {
+            "id": "high90",
+            "kind": "context",
+            "text": "Squares in the high 90s round up to 100: 96² = 100 × 92 + 16 = 9216. Say ninety-two hundred, then sixteen.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch2-squaring-fives"
+              }
+            ]
+          },
+          {
+            "id": "hmc",
+            "kind": "context",
+            "text": "The same trick, written up by Harvey Mudd College: 54² = 50 × 58 + 4² = 2916, and 37² = 34 × 40 + 3² = 1369.",
+            "cite": [
+              {
+                "src": "hmc-squaring",
+                "at": "trick"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "products",
+      "block": "Claims",
+      "props": {
+        "heading": "Two different numbers",
+        "claims": [
+          {
+            "id": "add",
+            "kind": "context",
+            "text": "The addition method works for every two-by-two: do two two-by-ones and add. 46 × 42: 40 × 46 = 1840, 2 × 46 = 92, and 1840 + 92 = 1932.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-addition-method"
+              }
+            ]
+          },
+          {
+            "id": "which",
+            "kind": "context",
+            "text": "Break up the number that gives the easier addition, usually the one with the smaller last digit. Numbers ending in 1 are especially good: 81 × 59 = 4720 + 59 = 4779.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-addition-method"
+              }
+            ]
+          },
+          {
+            "id": "sub",
+            "kind": "context",
+            "text": "The subtraction method helps when a number ends in 8 or 9: 59 × 17 = 60 × 17 − 17 = 1020 − 17 = 1003. Subtracting a small number is usually easier than adding a big one.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-subtraction-method"
+              }
+            ]
+          },
+          {
+            "id": "factor",
+            "kind": "context",
+            "text": "The factoring method needs no adding at all when one number splits into one-digit factors: 46 × 42 = 46 × 7 × 6 = 322 × 6 = 1932. Use the larger factor first.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-factoring-method"
+              }
+            ]
+          },
+          {
+            "id": "friendly",
+            "kind": "context",
+            "text": "Pick the order that makes a 0 in the middle: 67 × 42 = 67 × 6 × 7 = 402 × 7 = 2814, easier than 67 × 7 × 6 = 469 × 6.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-friendly-products"
+              }
+            ]
+          },
+          {
+            "id": "creative",
+            "kind": "context",
+            "text": "One problem, three ways: 73 × 49 is 3430 + 147 by addition, 3650 − 73 by subtraction, or 73 × 7 × 7 = 511 × 7 by factoring. All give 3577.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-creative"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "whysq",
+            "kind": "context",
+            "text": "Squaring rests on A² = (A + d)(A − d) + d², with d the distance to the nearest multiple of 10: 77² = 80 × 74 + 9.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch2-why"
+              },
+              {
+                "src": "hmc-squaring",
+                "at": "math"
+              }
+            ]
+          },
+          {
+            "id": "dist",
+            "kind": "context",
+            "text": "The distributive law, (b + c) × a = (b × a) + (c × a), lets a problem be broken into parts.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch2-why"
+              }
+            ]
+          },
+          {
+            "id": "whymeth",
+            "kind": "reasoning",
+            "text": "The addition and subtraction methods are that law: 46 × 42 = 46 × (40 + 2) = 1840 + 92, and 59 × 17 = (60 − 1) × 17 = 1020 − 17.",
+            "cite": [],
+            "basedOn": [
+              "dist",
+              "add",
+              "sub"
+            ]
+          },
+          {
+            "id": "assoc",
+            "kind": "context",
+            "text": "Shifting parentheses, as in 75 × 63 = 75 × 9 × 7 = 675 × 7, is the associative law, which is why factoring works.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-factoring-method"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "square-two",
+            "name": "Squares",
+            "note": "Up and down to the nearest ten, then add the square."
+          },
+          {
+            "drill": "mul-2x2-add",
+            "name": "Addition method",
+            "note": "Break up the second number into tens and ones."
+          },
+          {
+            "drill": "mul-2x2-sub",
+            "name": "Subtraction method",
+            "note": "Round the second number up, then take back the extra."
+          },
+          {
+            "drill": "mul-factor",
+            "name": "Factoring method",
+            "note": "Split the second number into two one-digit factors."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "two-rb-1",
+      "form": "exercise",
+      "drill": "square-two",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "square"
+        },
+        {
+          "see": "nearest"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "two-rb-2",
+      "form": "exercise",
+      "drill": "square-two",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "nearest"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "two-rb-3",
+      "form": "exercise",
+      "drill": "mul-2x2-add",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "add"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "two-rb-4",
+      "form": "exercise",
+      "drill": "mul-2x2-sub",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "sub"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "two-rb-5",
+      "form": "exercise",
+      "drill": "mul-factor",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "factor"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "two-q-1",
+      "form": "choice",
+      "prompt": "80 × 74 + 9 and 70 × 84 + 49 both give 77². Why prefer the first?",
+      "options": [
+        "The amount added at the end is smaller, 3² instead of 7²",
+        "80 × 74 is only an estimate",
+        "70 × 84 + 49 gives the wrong answer"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "nearest"
+        }
+      ],
+      "spot": {
+        "block": "squares"
+      }
+    },
+    {
+      "id": "two-q-2",
+      "form": "choice",
+      "prompt": "For 46 × 42, why break up 42 rather than 46?",
+      "options": [
+        "42 is the smaller number",
+        "2 × 46 and 1840 + 92 are easier than 6 × 42 and 1680 + 252",
+        "You must always break up the second number"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "add"
+        },
+        {
+          "see": "which"
+        }
+      ],
+      "spot": {
+        "block": "products"
+      }
+    },
+    {
+      "id": "two-q-3",
+      "form": "choice",
+      "prompt": "Which method suits 59 × 17 best?",
+      "options": [
+        "Subtraction: 60 × 17 − 17",
+        "Factoring 59",
+        "Squaring 59"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sub"
+        }
+      ],
+      "spot": {
+        "block": "products"
+      }
+    },
+    {
+      "id": "two-q-4",
+      "form": "choice",
+      "prompt": "Why does 40 × 42 + 1 equal 41²?",
+      "options": [
+        "41² = (41 − 1)(41 + 1) + 1²",
+        "It's a coincidence that works only for 41",
+        "Because 40 and 42 are both even"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "whysq"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "two-q-5",
+      "form": "choice",
+      "prompt": "67 × 42: why multiply by 6 before 7?",
+      "options": [
+        "6 is smaller",
+        "67 × 6 = 402 has a 0 in the middle, so × 7 is easy",
+        "The order doesn't change anything"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "friendly"
+        }
+      ],
+      "spot": {
+        "block": "products"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd square 63 in your head, and why it gives the exact answer.",
+    "checklist": [
+      "Did I go down 3 to 60 and up 3 to 66?",
+      "Did I work out 60 × 66 = 3960 and add 3² = 9, giving 3969?",
+      "Did I say why: 63² = (63 − 3)(63 + 3) + 3²?"
+    ],
+    "keyPoints": [
+      "square",
+      "nearest",
+      "whysq"
+    ]
+  },
+  "review": {
+    "use": [
+      "two-rb-1",
+      "two-q-1",
+      "two-rb-3",
+      "two-q-3",
+      "two-rb-5",
+      "two-q-4"
+    ],
+    "extra": [
+      {
+        "id": "two-x-explain",
+        "form": "explain",
+        "prompt": "From memory: name three ways to multiply two different two-digit numbers, and when each one is easiest.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "add"
+          },
+          {
+            "see": "sub"
+          },
+          {
+            "see": "factor"
+          }
+        ],
+        "spot": {
+          "block": "products"
+        }
+      }
+    ]
+  }
+}

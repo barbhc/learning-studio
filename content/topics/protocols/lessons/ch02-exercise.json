@@ -1,0 +1,951 @@
+{
+  "schemaVersion": 1,
+  "id": "ch02-exercise",
+  "topicId": "protocols",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 2: Protocols for Exercise",
+  "summary": "Huberman's weekly plan: daily walking, three lifting days, three cardio days and a little mobility, checked against newer studies.",
+  "minutes": 30,
+  "goals": [
+    "Lay out his foundational week: walking, three resistance days, three cardio days, mobility.",
+    "Say what makes a resistance set count in his plan: reps, failure, progressive overload.",
+    "Describe his three kinds of cardio and how intensity and duration trade off."
+  ],
+  "sources": [
+    "huberman-protocols",
+    "paluch-2022",
+    "singh-2023",
+    "refalo-2023"
+  ],
+  "chapter": {
+    "n": 2,
+    "title": "Protocols for Exercise"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Principles over methods",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "He borrows Andy Galpin's line: “The methods are many, the principles are few.”",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, opening, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Intensity",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "He calls intensity the key variable, for the brain and the body alike.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, opening, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Necessary but not sufficient",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Walking is the bedrock, like morning sunlight, but on its own it is not enough.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, Exercise Protocol 1"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Progressive overload",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Adding weight once you reach the top of your rep range; he calls it absolutely key.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, Exercise Protocol 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Failure",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "The point in a set where you can't do another rep in good form; most people's “failure” leaves one or two reps.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, Exercise Protocol 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Zone 2",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Long, easy cardio at 60 to 70 percent of max heart rate, a pace where you can just barely hold a conversation.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, Exercise Protocol 3"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, sketch what your own week would look like on his template, and which day you'd find hardest to keep."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How many resistance training sessions a week does he recommend?",
+      "options": [
+        "One long session",
+        "Three",
+        "Five or six"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "Three, of about an hour each, training each muscle group directly once a week.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 2, Exercise Protocol 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "What daily step goal does he give?",
+      "options": [
+        "7,000 is good, 10,000 even better",
+        "5,000 is enough",
+        "15,000 or more"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "“Seven thousand steps per day is a good goal, and ten thousand is even better.”",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 2, Exercise Protocol 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How much mobility work does he think is enough?",
+      "options": [
+        "An hour of yoga daily",
+        "About ten minutes, two to four times a week",
+        "None if you lift"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "About ten minutes, two to four times a week, his “minimal effective dose”.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 2, Exercise Protocol 4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How he learned to train",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "As a teenager he learned from Mike Mentzer: short, intense sessions, progressive overload, sets to failure, rest to grow.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, opening, part 1"
+              }
+            ]
+          },
+          {
+            "id": "i2",
+            "kind": "text",
+            "text": "He kept the principles but says Mentzer got something wrong: “There is not one best way to resistance train!”",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, opening, part 1"
+              }
+            ]
+          },
+          {
+            "id": "i3",
+            "kind": "text",
+            "text": "He has trained a three-day split for thirty-five years, about three hours a week, and ran on the other days.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, opening, part 1"
+              }
+            ]
+          },
+          {
+            "id": "i4",
+            "kind": "text",
+            "text": "The same principles apply to women and men, including training to or near failure.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 2, opening, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Walk every day, and on top of that train resistance three times a week, do three cardio sessions of different lengths, and add brief mobility work: intensity is the key variable.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 2, opening, part 2"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Why exercise",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Exercise is a stress the body answers with adaptations, and the benefits reach the brain, heart and mood.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, opening, part 1; Chapter 2, opening, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "He says exercise “can be as or even more effective” than antidepressants or talk therapy for mood and anxiety.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, opening, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "In a 2011 study of 120 older adults, a year of walking grew the hippocampus about 2 percent; stretching saw it shrink.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, opening, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Starting at fifty to sixty gave Swedish men the same benefit as lifelong exercise.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, opening, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1e",
+                "kind": "text",
+                "text": "“You will never feel worse for having exercised.”",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, opening, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Walk as much as you can",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Walk every day, at least an hour in total: seven thousand steps is a good goal, ten thousand better.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Walk five to ten minutes after meals; walking soon after eating lowers blood sugar more than walking before.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Take five minutes of walking for every thirty minutes of sitting; ten air squats every forty-five minutes also help.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Walking's side-to-side eye movements may calm the amygdala, but not if you stare at your phone.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Lift three times a week",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Resistance train three times a week: legs, torso, then shoulders and arms, about an hour each.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Do four to nine work sets per muscle group a week, two to three exercises, reps of about 6 to 10 for compound and 8 to 15 for isolation moves.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Take work sets to failure and add weight once you hit the top of the range: progressive overload.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Brad Schoenfeld's lab found five to thirty reps build about the same muscle, if sets are taken to failure.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3e",
+                "kind": "text",
+                "text": "Warm up with lighter sets, rest two to five minutes between work sets, and never bench heavy alone.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3f",
+                "kind": "text",
+                "text": "Soreness is no sign of a good workout, and fat loss comes mostly from eating fewer calories.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Recover, eat, take a week off",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "You get stronger while recovering, mostly in sleep, over two to four days; take a week off every twelve to sixteen weeks.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Eat about 1 gram of protein per pound of lean body weight a day; to gain muscle, 200 to 400 calories above maintenance.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Supplements aren't needed; creatine and whey protein help strength and muscle, and he takes five to ten grams of creatine a day.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Three kinds of cardio",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Do three cardio sessions a week, with intensity inverse to duration: one long and easy, one moderate, one short and hard.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Long: 45 to 75 minutes at a pace where you can just barely talk, 60 to 70 percent of max heart rate.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Moderate: 25 to 30 minutes at 75 to 85 percent of max heart rate.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Intense: six to sixteen minutes near all-out in total, such as thirty seconds hard and sixty easy, six to twelve rounds.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s5e",
+                "kind": "text",
+                "text": "Two studies found the fittest people had roughly five times lower mortality than the least fit.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s5f",
+                "kind": "text",
+                "text": "Cardio and lifting interfere little on separate days; if you miss one, skip long cardio rather than leg day.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Ten minutes of mobility",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Add about ten minutes of mobility work two to four times a week, his minimal effective dose.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "Full-range lifting with a controlled lowering phase can stretch you as well as static stretching.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "His four moves: a deep sumo squat with a twist, hip flexor stretches, reverse tabletop, and Founder pose.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 4"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Seven thousand steps per day is a good goal, and ten thousand is even better.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 2, Exercise Protocol 1"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "A 2022 meta-analysis of 47,471 adults found risk of death fell with more steps, levelling off at about 6,000 to 8,000 a day for people 60 and over and 8,000 to 10,000 for younger adults.",
+                "cite": [
+                  {
+                    "src": "paluch-2022",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It is observational, and the 10,000 figure itself began as a Japanese marketing campaign.",
+                "cite": [
+                  {
+                    "src": "paluch-2022",
+                    "at": "design"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m2"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "Exercise can be as or even more effective than antidepressants or talk therapy for mood and anxiety.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 2, opening, part 2"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "A 2023 umbrella review of 1,039 trials found medium effects on depression and anxiety, which the authors call comparable to or slightly greater than drugs and therapy.",
+                "cite": [
+                  {
+                    "src": "singh-2023",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn2b",
+                "kind": "context",
+                "text": "Most of the reviews were rated critically low in quality, and the comparison with drugs is indirect.",
+                "cite": [
+                  {
+                    "src": "singh-2023",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m1"
+          },
+          {
+            "id": "f3",
+            "claim": {
+              "id": "fb3",
+              "kind": "text",
+              "text": "With his low number of sets, take work sets all the way to failure.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 2, Exercise Protocol 2"
+                }
+              ]
+            },
+            "verdict": "disputed",
+            "now": [
+              {
+                "id": "fn3b",
+                "kind": "debated",
+                "side": "Refalo and colleagues",
+                "text": "Refalo and colleagues, 2022 meta-analysis: no evidence that training to failure builds more muscle than stopping a little short; getting close seems to matter more.",
+                "cite": [
+                  {
+                    "src": "refalo-2023",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn3a",
+                "kind": "debated",
+                "side": "Huberman",
+                "text": "Huberman: with this low volume, take work sets to failure; he cites Schoenfeld's lab finding that light and heavy sets build similar muscle only when taken to failure.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 2, Exercise Protocol 2"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m3"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch2c1",
+      "form": "choice",
+      "prompt": "What is his weekly template?",
+      "options": [
+        "Lift six days, no cardio",
+        "Walk daily, lift three days, three cardio sessions, some mobility",
+        "Cardio daily, lift once"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "thesis"
+        },
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s5a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch2c2",
+      "form": "choice",
+      "prompt": "What does he call absolutely key in resistance training?",
+      "options": [
+        "Muscle soreness",
+        "Progressive overload",
+        "Training every muscle twice a week"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch2c3",
+      "form": "choice",
+      "prompt": "How does he pair intensity and duration in cardio?",
+      "options": [
+        "Longer sessions are easier, shorter ones harder",
+        "All sessions at the same pace",
+        "Only short, hard sessions count"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch2c4",
+      "form": "choice",
+      "prompt": "When does he say to walk to blunt a rise in blood sugar?",
+      "options": [
+        "Before meals",
+        "Within thirty minutes after meals",
+        "Only in the morning"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch2rc1",
+      "form": "recall",
+      "prompt": "Describe his three cardio sessions: length and intensity of each.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5b"
+        },
+        {
+          "see": "s5c"
+        },
+        {
+          "see": "s5d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch2rc2",
+      "form": "recall",
+      "prompt": "What makes a resistance set count in his plan?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s3b"
+        },
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch2t1",
+      "form": "choice",
+      "prompt": "You can only manage one cardio day this week. Which fits the evidence he cites?",
+      "options": [
+        "Skip cardio, lift instead",
+        "A brief high-intensity session",
+        "Three easy 30-minute walks"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch2t2",
+      "form": "choice",
+      "prompt": "A 2022 meta-analysis on training to failure found what?",
+      "options": [
+        "Failure builds far more muscle",
+        "No clear extra muscle from going all the way to failure",
+        "Failure causes injury"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn3b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f3"
+      }
+    },
+    {
+      "id": "ch2t3",
+      "form": "choice",
+      "prompt": "You're 65. Where did the step-count benefit level off for people your age?",
+      "options": [
+        "About 6,000 to 8,000 a day",
+        "About 12,000 a day",
+        "It never levels off"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "fn1"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what does a week of exercise look like on Huberman's plan?",
+    "checklist": [
+      "Walking every day",
+      "Three resistance sessions, sets near failure, progressive overload",
+      "Three cardio sessions: long easy, moderate, short hard"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s2a",
+      "s3a",
+      "s5a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch2c1",
+      "ch2c2",
+      "ch2c3",
+      "ch2c4",
+      "ch2t1",
+      "ch2t2",
+      "ch2t3"
+    ],
+    "extra": []
+  }
+}

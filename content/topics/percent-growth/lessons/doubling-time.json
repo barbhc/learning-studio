@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "id": "doubling-time",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "skill",
+  "title": "Doubling Time and the Rule of 70",
+  "summary": "How long until money, or anything growing by a steady percent, doubles? Divide 70 by the rate. Then see why doublings pile up so fast.",
+  "minutes": 20,
+  "goals": [
+    "Estimate doubling time with the rule of 70",
+    "Grow an amount year by year at a steady percent",
+    "Say why repeated doubling gets huge so quickly"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "elwes-powers",
+    "elwes-percentages"
+  ],
+  "predict": [
+    {
+      "id": "p-double",
+      "prompt": "At 5% a year, about how long until savings double?",
+      "options": [
+        "About 5 years",
+        "About 14 years",
+        "About 20 years"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-double-r",
+          "kind": "context",
+          "text": "Rule of 70: divide 70 by the interest rate. At 5%, 70 ÷ 5 = 14 years; $1,000 × 1.05 to the power 14 is $1,979.93.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch5-interest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: the rule of 70",
+        "drill": "rule-70",
+        "a": 5,
+        "b": 0,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 70 divided by 5 is 14, so about 14 years.",
+          "cite": [],
+          "basedOn": [
+            "rule"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule-block",
+      "block": "Claims",
+      "props": {
+        "heading": "The rule of 70",
+        "claims": [
+          {
+            "id": "rule",
+            "kind": "context",
+            "text": "To find the years for money to double, divide 70 by the interest rate.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-interest"
+              }
+            ]
+          },
+          {
+            "id": "checks",
+            "kind": "context",
+            "text": "It is close: at 7% about 10 years ($1,967.15 from $1,000), at 2% about 35 years ($1,999.88).",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-interest"
+              }
+            ]
+          },
+          {
+            "id": "110",
+            "kind": "context",
+            "text": "A rule of 110 does the same for tripling: at 5%, 110 ÷ 5 = 22 years ($2,925.26 from $1,000).",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-interest"
+              }
+            ]
+          },
+          {
+            "id": "why-e",
+            "kind": "context",
+            "text": "Both rules rest on properties of the number e = 2.71828… and natural logarithms.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch5-interest"
+              }
+            ]
+          },
+          {
+            "id": "by-year",
+            "kind": "context",
+            "text": "Year by year, multiply by 1.05 for 5%: $100 becomes $105, then $110.25.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "interest"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "doublings",
+      "block": "Claims",
+      "props": {
+        "heading": "Doublings pile up",
+        "claims": [
+          {
+            "id": "sessa",
+            "kind": "context",
+            "text": "Legend says Sessa, inventor of chess, asked for 1 grain of wheat on the first square, 2 on the second, 4 on the next, doubling across all 64 squares.",
+            "cite": [
+              {
+                "src": "elwes-powers",
+                "at": "sessa"
+              }
+            ]
+          },
+          {
+            "id": "harvest",
+            "kind": "context",
+            "text": "By the 51st square the king would owe the entire global wheat harvest for 2007.",
+            "cite": [
+              {
+                "src": "elwes-powers",
+                "at": "sessa"
+              }
+            ]
+          },
+          {
+            "id": "fast",
+            "kind": "context",
+            "text": "This is exponential growth, which \"can be very fast indeed\".",
+            "cite": [
+              {
+                "src": "elwes-powers",
+                "at": "exponential-growth"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why-stack",
+            "kind": "reasoning",
+            "text": "Each doubling time multiplies by 2 again: at 7%, about 10 years doubles, 20 years quadruples, 30 years multiplies by 8.",
+            "cite": [],
+            "basedOn": [
+              "checks"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "rule-70",
+            "name": "Doubling time",
+            "note": "70 divided by the rate."
+          },
+          {
+            "drill": "compound-years",
+            "name": "Year by year",
+            "note": "Add the percent of this year's amount, each year."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "dt-rb-1",
+      "form": "exercise",
+      "drill": "rule-70",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "rule"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "dt-rb-2",
+      "form": "exercise",
+      "drill": "compound-years",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "by-year"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "dt-rb-3",
+      "form": "exercise",
+      "drill": "rule-70",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "rule"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dt-q-1",
+      "form": "choice",
+      "prompt": "At 7% a year, about how long until money is 4 times as big?",
+      "options": [
+        "About 10 years",
+        "About 20 years",
+        "About 28 years"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "why-stack"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "dt-q-2",
+      "form": "choice",
+      "prompt": "About how long to triple at 5%?",
+      "options": [
+        "14 years",
+        "22 years",
+        "30 years"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "110"
+        }
+      ],
+      "spot": {
+        "block": "rule-block"
+      }
+    },
+    {
+      "id": "dt-q-3",
+      "form": "choice",
+      "prompt": "What does Sessa's chessboard show?",
+      "options": [
+        "Doubling again and again grows far beyond what intuition expects",
+        "Chess is very old",
+        "Wheat is cheap"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sessa"
+        },
+        {
+          "see": "harvest"
+        }
+      ],
+      "spot": {
+        "block": "doublings"
+      }
+    },
+    {
+      "id": "dt-q-4",
+      "form": "choice",
+      "prompt": "The rule of 70 gives 35 years at 2%. Starting with $1,000, after 35 years you'd have about:",
+      "options": [
+        "$2,000",
+        "$1,700",
+        "$3,500"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "checks"
+        }
+      ],
+      "spot": {
+        "block": "rule-block"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to tell, in your head, how long money at 7% takes to double and to quadruple.",
+    "checklist": [
+      "Did I divide 70 by 7 to get about 10 years?",
+      "Did I say quadrupling is two doublings, about 20 years?",
+      "Did I say it is an estimate, close but not exact?"
+    ],
+    "keyPoints": [
+      "rule",
+      "checks",
+      "why-stack"
+    ]
+  },
+  "review": {
+    "use": [
+      "dt-rb-1",
+      "dt-rb-2",
+      "dt-rb-3",
+      "dt-q-1",
+      "dt-q-2"
+    ],
+    "extra": [
+      {
+        "id": "dt-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is the rule of 70, and what does it say at 5%?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "rule"
+          },
+          {
+            "see": "p-double-r"
+          }
+        ],
+        "spot": {
+          "block": "rule-block"
+        }
+      }
+    ]
+  }
+}

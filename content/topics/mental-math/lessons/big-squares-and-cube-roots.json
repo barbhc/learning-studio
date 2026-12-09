@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "id": "big-squares-and-cube-roots",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Three-Digit Squares and Cube Roots",
+  "summary": "Square three-digit numbers by rounding to the nearest hundred, and name the cube root of a perfect cube from its first and last digits.",
+  "minutes": 25,
+  "goals": [
+    "Square a three-digit number in your head",
+    "Find the other factor fast by doubling",
+    "Give the cube root of a perfect cube of a two-digit number"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "cornell-mec"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "193²: up 7 to 200 and down 7 to 186. What do you add to 200 × 186?",
+      "options": [
+        "7",
+        "49",
+        "14"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "193² = 200 × 186 + 7² = 37,200 + 49 = 37,249.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch3-three-digit-squares"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-cube",
+      "prompt": "314,432 is a two-digit number cubed. Which number?",
+      "options": [
+        "62",
+        "68",
+        "74"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cube-r",
+          "kind": "context",
+          "text": "314 lies between 6³ = 216 and 7³ = 343, so the 60s; only 8 has a cube ending in 2 (512), so 68.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch9-cube-roots"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: round to the nearest hundred",
+        "drill": "square-three",
+        "a": 193,
+        "b": 193,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: up 7 to 200, down 7 to 186. 200 × 186 is 37,200, plus 49 is 37249.",
+          "cite": [],
+          "basedOn": [
+            "sq3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "squares",
+      "block": "Claims",
+      "props": {
+        "heading": "Three-digit squares",
+        "claims": [
+          {
+            "id": "sq3",
+            "kind": "context",
+            "text": "Round to the nearest multiple of 100, both ways. 193²: up 7 to 200, down 7 to 186; 200 × 186 = 37,200, plus 7² is 37,249. 706² = 712 × 700 + 6² = 498,436. Near a hundred there's no real addition.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-three-digit-squares"
+              }
+            ]
+          },
+          {
+            "id": "far",
+            "kind": "context",
+            "text": "Further from a hundred is harder: 314² = 328 × 300 + 14² = 98,400 + 196 = 98,596. Repeat 98,400 to yourself while you square 14.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-three-digit-squares"
+              }
+            ]
+          },
+          {
+            "id": "double",
+            "kind": "context",
+            "text": "Find the other factor by doubling the last two digits. For 863², 2 × 63 = 126, so 826, and 863² = 900 × 826 + 37² = 743,400 + 1,369 = 744,769. It works because both factors are the same distance from 863, so they add to twice 863.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch3-three-digit-squares-863"
+              }
+            ]
+          },
+          {
+            "id": "c108",
+            "kind": "context",
+            "text": "Cornell's example: 108² = 116 × 100 + 8² = 11,664.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "squaring"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "roots",
+      "block": "Claims",
+      "props": {
+        "heading": "Cube roots of perfect cubes",
+        "claims": [
+          {
+            "id": "cubes",
+            "kind": "context",
+            "text": "Learn the cubes of 1 to 10: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-cube-roots"
+              }
+            ]
+          },
+          {
+            "id": "root",
+            "kind": "context",
+            "text": "For 314,432, look at the part before the comma, 314. It lies between 6³ = 216 and 7³ = 343, so the root is in the 60s. Only 8 has a cube ending in 2 (512), so the root is 68.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-cube-roots"
+              }
+            ]
+          },
+          {
+            "id": "unique",
+            "kind": "context",
+            "text": "Every digit 0 to 9 appears once among the last digits of the cubes, so the cube's last digit names the root's last digit. It works only for perfect cubes.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-cube-roots"
+              }
+            ]
+          },
+          {
+            "id": "sqroot",
+            "kind": "context",
+            "text": "Square roots of perfect squares take one more step. 7569: 75 lies between 8² = 64 and 9² = 81, so the 80s; squares ending in 9 come from 3 or 7, so 83 or 87; 7569 is more than 85² = 7225, so 87.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-square-roots"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "ident",
+            "kind": "context",
+            "text": "Squaring rests on A² = (A + d)(A − d) + d²; here d is the distance to the nearest hundred.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch2-why"
+              }
+            ]
+          },
+          {
+            "id": "whydouble",
+            "kind": "reasoning",
+            "text": "(A + d) + (A − d) = 2A, so once one factor is a round hundred, the other is 2A less that hundred, and its last two digits are the last two digits of twice A's.",
+            "cite": [],
+            "basedOn": [
+              "ident",
+              "double"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "square-three",
+            "name": "Three-digit squares",
+            "note": "Round to the nearest hundred both ways."
+          },
+          {
+            "drill": "cube-root",
+            "name": "Cube roots",
+            "note": "The part before the comma, then the last digit."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "big-rb-1",
+      "form": "exercise",
+      "drill": "square-three",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "sq3"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "big-rb-2",
+      "form": "exercise",
+      "drill": "square-three",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "sq3"
+        },
+        {
+          "see": "far"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "big-rb-3",
+      "form": "exercise",
+      "drill": "cube-root",
+      "prompt": "Type the cube root.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "root"
+        },
+        {
+          "see": "unique"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "big-rb-4",
+      "form": "exercise",
+      "drill": "cube-root",
+      "prompt": "Type the cube root.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "root"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "big-q-1",
+      "form": "choice",
+      "prompt": "For 863², why is the other factor 826?",
+      "options": [
+        "Both factors must add to twice 863, 1726",
+        "826 is 863 rounded down",
+        "It's 900 less 74"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "double"
+        },
+        {
+          "see": "whydouble"
+        }
+      ],
+      "spot": {
+        "block": "squares"
+      }
+    },
+    {
+      "id": "big-q-2",
+      "form": "choice",
+      "prompt": "19,683 is a perfect cube. What is its cube root?",
+      "options": [
+        "23",
+        "27",
+        "29"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "root"
+        },
+        {
+          "see": "unique"
+        }
+      ],
+      "spot": {
+        "block": "roots"
+      }
+    },
+    {
+      "id": "big-q-3",
+      "form": "choice",
+      "prompt": "Why does a cube's last digit tell you the root's last digit?",
+      "options": [
+        "Each digit 0 to 9 appears once among the last digits of the cubes",
+        "The last digits are always the same",
+        "Only for odd numbers"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "unique"
+        }
+      ],
+      "spot": {
+        "block": "roots"
+      }
+    },
+    {
+      "id": "big-q-4",
+      "form": "choice",
+      "prompt": "Why is 706² so much easier than 314²?",
+      "options": [
+        "706 is bigger",
+        "6² is tiny and 712 × 700 needs no real addition",
+        "314 is not a square"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sq3"
+        },
+        {
+          "see": "far"
+        }
+      ],
+      "spot": {
+        "block": "squares"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd square 412 in your head, and why it works.",
+    "checklist": [
+      "Did I go down 12 to 400 and up 12 to 424?",
+      "Did I work out 400 × 424 = 169,600 and add 12² = 144, giving 169,744?",
+      "Did I say why: 412² = (412 − 12)(412 + 12) + 12²?"
+    ],
+    "keyPoints": [
+      "sq3",
+      "ident"
+    ]
+  },
+  "review": {
+    "use": [
+      "big-rb-1",
+      "big-q-1",
+      "big-rb-3",
+      "big-q-3",
+      "big-rb-2"
+    ],
+    "extra": [
+      {
+        "id": "big-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you find the cube root of a perfect cube like 314,432?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "root"
+          },
+          {
+            "see": "unique"
+          }
+        ],
+        "spot": {
+          "block": "roots"
+        }
+      }
+    ]
+  }
+}

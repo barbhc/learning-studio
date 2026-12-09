@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "day-of-the-week",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "The Day of the Week for Any Date",
+  "summary": "Add a month code, the date and a year code, take away sevens, and the number left is the day of the week.",
+  "minutes": 25,
+  "goals": [
+    "Know the twelve month codes",
+    "Work out the year code for any year from 2000 to 2099",
+    "Find the day of the week for a date, and adjust for other centuries"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "cornell-mec"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "Your birthday was a Monday this year, and next year is not a leap year. What day is it next year?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "364 = 7 × 52, so a birthday's weekday shifts forward one day a year, and two across a leap day.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch9-day-of-week"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-jan",
+      "prompt": "January 1, 2030: 30 plus a 25% tip with no change is 37, less 35, is 2. What day is 2?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Sunday"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-jan-r",
+          "kind": "context",
+          "text": "Monday is 1 and Tuesday is 2, so January 1, 2030 is a Tuesday.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch0-memory-and-dates"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: month + date + year, less sevens",
+        "drill": "day-of-week",
+        "a": 2061,
+        "b": 319,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: March is 2, the date is 19, and 2061's code is 6. That makes 27, and less 21 that leaves 6, Saturday.",
+          "cite": [],
+          "basedOn": [
+            "formula",
+            "yearcode"
+          ]
+        }
+      }
+    },
+    {
+      "id": "codes",
+      "block": "Claims",
+      "props": {
+        "heading": "The codes",
+        "claims": [
+          {
+            "id": "days",
+            "kind": "context",
+            "text": "Number the days: Monday 1, Tuesday 2, Wednesday 3, Thursday 4, Friday 5, Saturday 6, and Sunday 7 or 0.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-day-intro"
+              }
+            ]
+          },
+          {
+            "id": "months",
+            "kind": "context",
+            "text": "Month codes: January 6, February 2, March 2, April 5, May 0, June 3, July 5, August 1, September 4, October 6, November 2, December 4. In a leap year January is 5 and February is 1.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-month-codes"
+              }
+            ]
+          },
+          {
+            "id": "hooks",
+            "kind": "context",
+            "text": "Hooks for the months: W-I-N-T-E-R has 6 letters; hold the May-0; A, the 1st letter, is for August; F-A-L-L has 4, for September; T-R-I-C-K-S has 6, for October; L-A-S-T has 4, for December.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-month-codes"
+              }
+            ]
+          },
+          {
+            "id": "yearcode",
+            "kind": "context",
+            "text": "For a year 2000 + x, the year code is x plus x ÷ 4 (ignoring the remainder), less any multiple of 7. 2061: 61 + 15 = 76, less 70, is 6.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-day-of-week"
+              }
+            ]
+          },
+          {
+            "id": "tip",
+            "kind": "context",
+            "text": "Another way to say it: treat the last two digits as a restaurant bill and add a 25% tip, keeping no change.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch0-memory-and-dates"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "day",
+      "block": "Claims",
+      "props": {
+        "heading": "The day",
+        "claims": [
+          {
+            "id": "formula",
+            "kind": "context",
+            "text": "Day = month code + date + year code, less the biggest multiple of 7. 2006 has year code 0, so December 3, 2006 = 4 + 3 + 0 = 7: a Sunday.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-day-of-week"
+              }
+            ]
+          },
+          {
+            "id": "cornell",
+            "kind": "context",
+            "text": "Cornell's version uses the same codes, with Sunday as 0: March 3, 2010 is 2 + 3 + 5 = 10, which leaves 3, a Wednesday.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "calendar"
+              }
+            ]
+          },
+          {
+            "id": "centuries",
+            "kind": "context",
+            "text": "For the 1900s add 1 to the year code, for the 1800s add 3, and for the 2100s add 5. December 3, 1998: 98 + 24 + 1 = 123, less 119, is 4; 4 + 3 + 4 = 11, less 7, is 4: a Thursday.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-day-of-week"
+              }
+            ]
+          },
+          {
+            "id": "gregorian",
+            "kind": "context",
+            "text": "Leap years come every four years, except years divisible by 100 unless they are divisible by 400: 2000 was a leap year, and 1900 and 2100 are not. The method needs the Gregorian calendar, which England and its American colonies adopted only in 1752.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-day-of-week"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why364",
+            "kind": "context",
+            "text": "364 is a multiple of 7, so a date moves one weekday later in a 365-day year and two in a 366-day year.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch9-day-of-week"
+              },
+              {
+                "src": "cornell-mec",
+                "at": "calendar"
+              }
+            ]
+          },
+          {
+            "id": "whyx",
+            "kind": "reasoning",
+            "text": "That is why the year code is x + x ÷ 4: one step for each year since 2000, and one more for each leap day along the way.",
+            "cite": [],
+            "basedOn": [
+              "why364",
+              "yearcode"
+            ]
+          },
+          {
+            "id": "whyleap",
+            "kind": "reasoning",
+            "text": "x ÷ 4 counts a leap year's own leap day, which hasn't come yet in January and February. So those two months' codes are one less in a leap year.",
+            "cite": [],
+            "basedOn": [
+              "whyx",
+              "months"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "year-code",
+            "name": "Year codes",
+            "note": "x plus x ÷ 4, less sevens."
+          },
+          {
+            "drill": "day-of-week",
+            "name": "Any date this century",
+            "note": "Month code + date + year code, less sevens."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "day-rb-1",
+      "form": "exercise",
+      "drill": "year-code",
+      "prompt": "Type the year code.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "yearcode"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "day-rb-2",
+      "form": "exercise",
+      "drill": "day-of-week",
+      "prompt": "Type the day's number: Sunday 0, Monday 1, up to Saturday 6.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "formula"
+        },
+        {
+          "see": "months"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "day-rb-3",
+      "form": "exercise",
+      "drill": "day-of-week",
+      "prompt": "Type the day's number: Sunday 0, Monday 1, up to Saturday 6.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "formula"
+        },
+        {
+          "see": "yearcode"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "day-q-1",
+      "form": "choice",
+      "prompt": "Why does a date fall one weekday later each year?",
+      "options": [
+        "365 days is 52 weeks and one day",
+        "Because the calendar was changed in 1752",
+        "Because of leap years"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "why364"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "day-q-2",
+      "form": "choice",
+      "prompt": "What is the year code for 2032?",
+      "options": [
+        "3",
+        "5",
+        "40"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "yearcode"
+        }
+      ],
+      "spot": {
+        "block": "codes"
+      }
+    },
+    {
+      "id": "day-q-3",
+      "form": "choice",
+      "prompt": "Why are January and February one less in a leap year?",
+      "options": [
+        "The year code already counts that year's leap day, which hasn't happened yet",
+        "Those months are shorter",
+        "It's a memory hook"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "whyleap"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "day-q-4",
+      "form": "choice",
+      "prompt": "Why can't the method be trusted for a date in London in 1700?",
+      "options": [
+        "England wasn't on the Gregorian calendar until 1752",
+        "1700 was a leap year",
+        "Year codes only go to 1800"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "gregorian"
+        }
+      ],
+      "spot": {
+        "block": "day"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd find the day of the week for July 4, 2076.",
+    "checklist": [
+      "Did I take July's code, 5, and the date, 4?",
+      "Did I find 2076's year code: 76 + 19 = 95, less 91, is 4?",
+      "Did I add 5 + 4 + 4 = 13, take away 7 to get 6, and say Saturday?"
+    ],
+    "keyPoints": [
+      "months",
+      "yearcode",
+      "formula"
+    ]
+  },
+  "review": {
+    "use": [
+      "day-rb-1",
+      "day-q-1",
+      "day-rb-2",
+      "day-q-2",
+      "day-rb-3"
+    ],
+    "extra": [
+      {
+        "id": "day-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you find the day of the week for a date in this century?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "formula"
+          },
+          {
+            "see": "yearcode"
+          }
+        ],
+        "spot": {
+          "block": "day"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "id": "triangle-angle-sum",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Why a Triangle's Angles Make a Straight Line",
+  "summary": "Follow one short proof that any triangle's angles add to 180°, then stretch it to squares, hexagons and any polygon.",
+  "minutes": 20,
+  "goals": [
+    "Prove that a triangle's angles add to 180°",
+    "Say why an exterior angle equals the two opposite inside angles",
+    "Work out the angle sum of any polygon"
+  ],
+  "sources": [
+    "joyce-euclid",
+    "joyce-i32",
+    "openstax-103",
+    "openstax-104"
+  ],
+  "predict": [
+    {
+      "id": "p-sum",
+      "prompt": "Draw any triangle, long and thin or nearly equal-sided. What do its three angles add to?",
+      "options": [
+        "Always 180°",
+        "It depends on the shape",
+        "Always 360°"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-sum-r",
+          "kind": "context",
+          "text": "In any triangle \"the sum of the interior angles equals 180°.\"",
+          "cite": [
+            {
+              "src": "openstax-103",
+              "at": "angle-sum-proof"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-hex",
+      "prompt": "What do the six angles of a hexagon add to?",
+      "options": [
+        "360°",
+        "720°",
+        "1,080°"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-hex-r",
+          "kind": "context",
+          "text": "The interior angles of a polygon with n sides add to (n − 2) × 180°: for six sides, 4 × 180° = 720°.",
+          "cite": [
+            {
+              "src": "openstax-104",
+              "at": "polygon-angles"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The proof in one picture",
+        "parts": [
+          {
+            "id": "triangle",
+            "name": "The triangle",
+            "claim": {
+              "id": "sys-tri",
+              "kind": "context",
+              "text": "Joining three points not on one line makes a triangle.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "triangle-kinds"
+                }
+              ]
+            }
+          },
+          {
+            "id": "parallel",
+            "name": "A parallel line",
+            "claim": {
+              "id": "sys-par",
+              "kind": "context",
+              "text": "Through the third vertex, draw a line parallel to the opposite side.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "angle-sum-proof"
+                }
+              ]
+            }
+          },
+          {
+            "id": "alternate",
+            "name": "Alternate angles",
+            "claim": {
+              "id": "sys-alt",
+              "kind": "context",
+              "text": "Alternate interior angles between parallel lines are equal, so the triangle's two base angles reappear at the top vertex.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "angle-sum-proof"
+                }
+              ]
+            }
+          },
+          {
+            "id": "straight",
+            "name": "Straight angle",
+            "claim": {
+              "id": "sys-straight",
+              "kind": "context",
+              "text": "Together with the top angle they make a straight angle, 180°.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "angle-sum-proof"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "euclid",
+      "block": "Claims",
+      "props": {
+        "heading": "Euclid's version, I.32",
+        "claims": [
+          {
+            "id": "i32-proof",
+            "kind": "context",
+            "text": "Euclid extends side BC to D and draws CE through C parallel to AB. By I.29, angle ACE equals BAC and ECD equals ABC.",
+            "cite": [
+              {
+                "src": "joyce-i32",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "i32-ext",
+            "kind": "context",
+            "text": "So the exterior angle ACD equals the two opposite interior angles, BAC and ABC, together.",
+            "cite": [
+              {
+                "src": "joyce-i32",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "i32-sum",
+            "kind": "context",
+            "text": "Add ACB to both: ACD and ACB together make two right angles (I.13), so the three interior angles do too.",
+            "cite": [
+              {
+                "src": "joyce-i32",
+                "at": "proof"
+              }
+            ]
+          },
+          {
+            "id": "i32-rests",
+            "kind": "context",
+            "text": "Euclid's dependency table shows I.32 rests on I.13, I.29 and I.31, so it needs the fifth postulate.",
+            "cite": [
+              {
+                "src": "joyce-euclid",
+                "at": "structure"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kinds",
+      "block": "Claims",
+      "props": {
+        "heading": "Kinds of triangle",
+        "claims": [
+          {
+            "id": "acute",
+            "kind": "context",
+            "text": "In an acute triangle every angle is less than 90°.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "triangle-kinds"
+              }
+            ]
+          },
+          {
+            "id": "right",
+            "kind": "context",
+            "text": "A right triangle has one 90° angle.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "triangle-kinds"
+              }
+            ]
+          },
+          {
+            "id": "obtuse",
+            "kind": "context",
+            "text": "An obtuse triangle has one angle between 90° and 180°.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "triangle-kinds"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "polygons",
+      "block": "Claims",
+      "props": {
+        "heading": "From triangles to any polygon",
+        "claims": [
+          {
+            "id": "poly",
+            "kind": "context",
+            "text": "A polygon is a closed shape with straight sides; a regular polygon has all sides and all angles equal.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "polygons"
+              }
+            ]
+          },
+          {
+            "id": "poly-sum",
+            "kind": "context",
+            "text": "The interior angles of a polygon with n sides add to (n − 2) × 180°: 360° for a quadrilateral, 900° for a heptagon.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "polygon-angles"
+              }
+            ]
+          },
+          {
+            "id": "proclus",
+            "kind": "context",
+            "text": "Proclus put it as a corollary of I.32: a convex figure's interior angles add to twice as many right angles as it has sides, less four.",
+            "cite": [
+              {
+                "src": "joyce-i32",
+                "at": "proclus"
+              }
+            ]
+          },
+          {
+            "id": "ext",
+            "kind": "context",
+            "text": "Its exterior angles add to four right angles, 360°, whatever the number of sides.",
+            "cite": [
+              {
+                "src": "joyce-i32",
+                "at": "proclus"
+              }
+            ]
+          },
+          {
+            "id": "regular",
+            "kind": "context",
+            "text": "Each interior angle of a regular n-sided polygon is (n − 2) × 180° ÷ n, about 128.6° for a regular heptagon.",
+            "cite": [
+              {
+                "src": "openstax-104",
+                "at": "polygon-angles"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "triangle-sum",
+        "heading": "See it work: change the triangle",
+        "controls": [
+          {
+            "id": "shape",
+            "label": "Kind of triangle",
+            "states": [
+              {
+                "id": "acute",
+                "label": "Acute",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-acute",
+                    "kind": "reasoning",
+                    "text": "Every angle is less than 90°, and the three still fill the straight line at the top.",
+                    "cite": [],
+                    "basedOn": [
+                      "acute",
+                      "sys-straight"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "right",
+                "label": "Right",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-right",
+                    "kind": "reasoning",
+                    "text": "One angle is 90°, so the other two share the remaining 90°.",
+                    "cite": [],
+                    "basedOn": [
+                      "right",
+                      "sys-straight"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "obtuse",
+                "label": "Obtuse",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-obtuse",
+                    "kind": "reasoning",
+                    "text": "One angle is over 90°, so the other two must be small: together they make less than 90°.",
+                    "cite": [],
+                    "basedOn": [
+                      "obtuse",
+                      "sys-straight"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-two-right",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Could a triangle have two right angles?",
+        "options": [
+          "Yes, if it is very tall",
+          "No: two right angles already make 180°, leaving nothing for the third",
+          "Only in a square"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-two-right-r",
+            "kind": "reasoning",
+            "text": "Two right angles already make 180°, so the third angle would have to be 0°, and there would be no triangle.",
+            "cite": [],
+            "basedOn": [
+              "sys-straight"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-split",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "Why does a polygon with n sides have (n − 2) × 180°?",
+        "options": [
+          "Lines from one corner split it into n − 2 triangles, each with 180°",
+          "Each side adds 180°",
+          "It is a rule to memorize"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "wi-split-r",
+            "kind": "reasoning",
+            "text": "From one corner, lines to the other corners split the polygon into triangles, two fewer than it has sides. Each triangle brings 180°.",
+            "cite": [],
+            "basedOn": [
+              "poly-sum",
+              "sys-straight"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "facts",
+      "block": "Facts",
+      "props": {
+        "heading": "Angle sums",
+        "facts": [
+          {
+            "big": "180°",
+            "claim": {
+              "id": "f-tri",
+              "kind": "context",
+              "text": "Triangle: 180°.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "angle-sum-proof"
+                }
+              ]
+            }
+          },
+          {
+            "big": "360°",
+            "claim": {
+              "id": "f-quad",
+              "kind": "context",
+              "text": "Quadrilateral: 360°.",
+              "cite": [
+                {
+                  "src": "openstax-104",
+                  "at": "polygon-angles"
+                }
+              ]
+            }
+          },
+          {
+            "big": "900°",
+            "claim": {
+              "id": "f-hept",
+              "kind": "context",
+              "text": "Heptagon: 900°.",
+              "cite": [
+                {
+                  "src": "openstax-104",
+                  "at": "polygon-angles"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "ts-rb-proof",
+      "form": "order",
+      "prompt": "Put the steps of the proof in order.",
+      "options": [
+        "The base angles reappear at the top as alternate angles",
+        "Draw a line through the top corner, parallel to the base",
+        "The three angles at the top make a straight angle, 180°"
+      ],
+      "answer": [
+        1,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "sys-par"
+        },
+        {
+          "see": "sys-alt"
+        },
+        {
+          "see": "sys-straight"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "parallel"
+      }
+    },
+    {
+      "id": "ts-rb-ext",
+      "form": "choice",
+      "prompt": "Extend one side of a triangle. The outside angle equals:",
+      "options": [
+        "the angle next to it",
+        "the two opposite inside angles together",
+        "90°"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "i32-ext"
+        }
+      ],
+      "spot": {
+        "block": "euclid"
+      }
+    },
+    {
+      "id": "ts-rb-poly",
+      "form": "choice",
+      "prompt": "A pentagon's angles add to:",
+      "options": [
+        "360°",
+        "540°",
+        "720°"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "poly-sum"
+        }
+      ],
+      "spot": {
+        "block": "polygons"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ts-q-why-par",
+      "form": "choice",
+      "prompt": "Why does the proof need a parallel line?",
+      "options": [
+        "To make alternate angles that copy the base angles to the top",
+        "To make the triangle bigger",
+        "To measure the sides"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-alt"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "alternate"
+      }
+    },
+    {
+      "id": "ts-q-obtuse",
+      "form": "what-if",
+      "prompt": "One angle of a triangle is 100°. What can you say about the other two?",
+      "options": [
+        "They add to 80°, so both are acute",
+        "One of them is also obtuse",
+        "They add to 100°"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-obtuse"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "ts-q-ext360",
+      "form": "choice",
+      "prompt": "What do the exterior angles of any convex polygon add to?",
+      "options": [
+        "180°",
+        "360°",
+        "It depends on the sides"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ext"
+        }
+      ],
+      "spot": {
+        "block": "polygons"
+      }
+    },
+    {
+      "id": "ts-q-fifth",
+      "form": "what-if",
+      "prompt": "What if the fifth postulate failed? Would a triangle's angles still have to add to 180°?",
+      "options": [
+        "Yes, always",
+        "Not necessarily: the proof rests on I.29, which needs it",
+        "They would add to 360°"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "i32-rests"
+        }
+      ],
+      "spot": {
+        "block": "euclid"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why every triangle's angles add to 180°, whatever its shape.",
+    "checklist": [
+      "Did I draw a line through one corner parallel to the opposite side?",
+      "Did I say the two other angles reappear there as alternate angles?",
+      "Did I say the three angles then make a straight line, 180°?"
+    ],
+    "keyPoints": [
+      "sys-par",
+      "sys-alt",
+      "sys-straight"
+    ]
+  },
+  "review": {
+    "use": [
+      "ts-rb-proof",
+      "ts-rb-ext",
+      "ts-rb-poly",
+      "ts-q-why-par",
+      "ts-q-ext360",
+      "ts-q-fifth"
+    ],
+    "extra": [
+      {
+        "id": "ts-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you get the angle sum of a polygon with n sides?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "poly-sum"
+          },
+          {
+            "see": "wi-split-r"
+          }
+        ],
+        "spot": {
+          "block": "polygons"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "id": "winds",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Round Wind and Seat Wind",
+  "summary": "Work out the round wind and your seat wind, and which wind sets are worth keeping.",
+  "minutes": 15,
+  "goals": [
+    "Name your seat wind from where the banker sits",
+    "Know how rounds and the banker move on",
+    "Know which wind sets earn doubles"
+  ],
+  "sources": [
+    "harr-pung-chow",
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-which",
+      "prompt": "In the East round you sit South. Which winds are worth collecting for you?",
+      "options": [
+        "Only South",
+        "Only East",
+        "East and South"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "seatwind",
+          "kind": "context",
+          "text": "Each player has a seat wind. In the East round in the South seat, both South and East are valuable.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "wind-positions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-loses",
+      "prompt": "The banker loses the hand. Who is banker next?",
+      "options": [
+        "The banker again",
+        "The player to the banker's right",
+        "The winner"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "moves",
+          "kind": "context",
+          "text": "If East loses, the player to East's right becomes East.",
+          "cite": [
+            {
+              "src": "harr-pung-chow",
+              "at": "p13-east-wind"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "winds",
+      "block": "TileTray",
+      "props": {
+        "heading": "The winds",
+        "rows": [
+          {
+            "name": "Table order",
+            "tiles": [
+              27,
+              28,
+              29,
+              30
+            ],
+            "claim": {
+              "id": "seats",
+              "kind": "context",
+              "text": "The banker sits East; South is to the banker's right, West across, and North to the banker's left.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "starting-banker"
+                },
+                {
+                  "src": "harr-pung-chow",
+                  "at": "p13-east-wind"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Double East",
+            "tiles": [
+              27,
+              27,
+              27
+            ],
+            "claim": {
+              "id": "doubleeast",
+              "kind": "context",
+              "text": "The East seat in the East round, Double East, is doubly rewarded; so is South in the South round, and so on.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "wind-positions"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rounds",
+      "block": "Claims",
+      "props": {
+        "heading": "Rounds",
+        "claims": [
+          {
+            "id": "rounds",
+            "kind": "context",
+            "text": "A game has four rounds, East, then South, West and North. In each round every player takes a turn as banker.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "rounds"
+              }
+            ]
+          },
+          {
+            "id": "roundwind",
+            "kind": "context",
+            "text": "Each round is named after a wind. The round wind adds value: in the East round, anyone with a pair or set of East scores points.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "wind-positions"
+              }
+            ]
+          },
+          {
+            "id": "sitsbank",
+            "kind": "context",
+            "text": "A banker who wins stays banker, and after a draw the banker does not change.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "full-game"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p13-east-wind"
+              }
+            ]
+          },
+          {
+            "id": "shift",
+            "kind": "context",
+            "text": "Every time someone who is not the banker wins, the seat winds shift and the round moves forward.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "wind-positions"
+              }
+            ]
+          },
+          {
+            "id": "newround",
+            "kind": "context",
+            "text": "After all four players have been banker a new round begins, and the starting banker is always the first banker of every new round.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "wind-positions"
+              },
+              {
+                "src": "harr-pung-chow",
+                "at": "p59-rounds"
+              }
+            ]
+          },
+          {
+            "id": "noseat",
+            "kind": "context",
+            "text": "Players do not change seats. The wind disc goes to each hand's banker and shows the round wind.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "wind-positions"
+              }
+            ]
+          },
+          {
+            "id": "sixteen",
+            "kind": "reasoning",
+            "text": "So a game has at least 16 hands: four rounds, each with every player as banker at least once.",
+            "cite": [],
+            "basedOn": [
+              "rounds",
+              "sitsbank"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "compass",
+      "block": "Claims",
+      "props": {
+        "heading": "Not a map",
+        "claims": [
+          {
+            "id": "compass",
+            "kind": "context",
+            "text": "Round the table the order is East, South, West, North, so the winds are not placed like a map: with North at the top and South at the bottom, East is on the left.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "compass"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "value",
+      "block": "Claims",
+      "props": {
+        "heading": "Which winds are worth keeping",
+        "claims": [
+          {
+            "id": "winddouble",
+            "kind": "context",
+            "text": "In Old Style scoring a wind set doubles the score when it matches the round or your seat wind, and doubles twice when it matches both.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "doubles"
+              }
+            ]
+          },
+          {
+            "id": "otherwind",
+            "kind": "context",
+            "text": "A wind set that is neither the round wind nor your seat wind earns no bonus double.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-value-tiles"
+              }
+            ]
+          },
+          {
+            "id": "holdround",
+            "kind": "context",
+            "text": "Players usually hold the round wind, since it is valuable to everyone. Letting go of other players' seat winds early is fairly safe.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-value-tiles"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Winds at the table",
+        "levels": [
+          {
+            "drill": "seat-wind",
+            "name": "Seat wind",
+            "note": "Where the banker sits tells you your seat wind."
+          },
+          {
+            "drill": "wind-value",
+            "name": "Wind doubles",
+            "note": "A wind pung in a given round and seat: how many doubles?"
+          },
+          {
+            "drill": "next-banker",
+            "name": "Next banker",
+            "note": "Who deals the next hand?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "winds",
+  "rebuild": [
+    {
+      "id": "wd-rb-1",
+      "form": "exercise",
+      "drill": "seat-wind",
+      "prompt": "From memory: your seat wind.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "seats"
+        }
+      ],
+      "spot": {
+        "block": "winds"
+      }
+    },
+    {
+      "id": "wd-rb-2",
+      "form": "exercise",
+      "drill": "wind-value",
+      "prompt": "Count the doubles.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "winddouble"
+        },
+        {
+          "see": "otherwind"
+        }
+      ],
+      "spot": {
+        "block": "value"
+      }
+    },
+    {
+      "id": "wd-rb-3",
+      "form": "exercise",
+      "drill": "wind-value",
+      "prompt": "And these.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "winddouble"
+        },
+        {
+          "see": "otherwind"
+        }
+      ],
+      "spot": {
+        "block": "value"
+      }
+    },
+    {
+      "id": "wd-rb-4",
+      "form": "exercise",
+      "drill": "next-banker",
+      "prompt": "Who deals next?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "sitsbank"
+        },
+        {
+          "see": "shift"
+        }
+      ],
+      "spot": {
+        "block": "rounds"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "wd-q-1",
+      "form": "choice",
+      "prompt": "At least how many hands make a full game?",
+      "options": [
+        "4",
+        "16",
+        "64"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sixteen"
+        }
+      ],
+      "spot": {
+        "block": "rounds"
+      }
+    },
+    {
+      "id": "wd-q-2",
+      "form": "choice",
+      "prompt": "Why do players often hold on to the round wind?",
+      "options": [
+        "It is worth points to everyone",
+        "It cannot be discarded",
+        "It ends the round"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "holdround"
+        },
+        {
+          "see": "roundwind"
+        }
+      ],
+      "spot": {
+        "block": "value"
+      }
+    },
+    {
+      "id": "wd-q-3",
+      "form": "choice",
+      "prompt": "Facing the table with North at the top, where is East?",
+      "options": [
+        "On the right, as on a map",
+        "On the left"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "compass"
+        }
+      ],
+      "spot": {
+        "block": "compass"
+      }
+    },
+    {
+      "id": "wd-q-4",
+      "form": "choice",
+      "prompt": "In the East round you sit South and hold a pung of West. How many doubles?",
+      "options": [
+        "None",
+        "One",
+        "Two"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "otherwind"
+        }
+      ],
+      "spot": {
+        "block": "value"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how the round wind and seat winds work, and which wind sets are worth keeping.",
+    "checklist": [
+      "Did I say four rounds named after the winds, each with every player as banker?",
+      "Did I say how to find your seat wind from the banker?",
+      "Did I say when the banker stays and when the role moves on?",
+      "Did I say a wind set doubles for the round wind, the seat wind, or twice for both?"
+    ],
+    "keyPoints": [
+      "rounds",
+      "seats",
+      "sitsbank",
+      "shift",
+      "winddouble"
+    ]
+  },
+  "review": {
+    "use": [
+      "wd-rb-1",
+      "wd-rb-2",
+      "wd-rb-4",
+      "wd-q-3",
+      "wd-q-4"
+    ],
+    "extra": [
+      {
+        "id": "wd-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you find your seat wind, and which wind sets earn doubles?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "seats"
+          },
+          {
+            "see": "winddouble"
+          }
+        ],
+        "spot": {
+          "block": "winds"
+        }
+      }
+    ]
+  }
+}

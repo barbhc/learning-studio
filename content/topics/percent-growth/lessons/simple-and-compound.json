@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "id": "simple-and-compound",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Simple and Compound Interest",
+  "summary": "Simple interest grows by the same amount every year; compound interest earns interest on its interest. Watch the two pull apart.",
+  "minutes": 25,
+  "goals": [
+    "Work out simple interest with I = P × r × t",
+    "Say why compound interest grows faster, year by year",
+    "Compare accounts with different compounding using the effective annual yield"
+  ],
+  "sources": [
+    "elwes-percentages",
+    "openstax-63",
+    "openstax-64"
+  ],
+  "predict": [
+    {
+      "id": "p-5",
+      "prompt": "$100 sits in an account at 5% a year for 10 years. How much is there at the end?",
+      "options": [
+        "$150",
+        "About $163",
+        "$500"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-5-r",
+          "kind": "context",
+          "text": "Multiplying by 1.05 each year gives 100 × 1.05 to the power 10, about $162.89; growing by $5 a year it would be only $150.",
+          "cite": [
+            {
+              "src": "elwes-percentages",
+              "at": "interest"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The parts of an interest problem",
+        "parts": [
+          {
+            "id": "principal",
+            "name": "Principal",
+            "claim": {
+              "id": "sys-p",
+              "kind": "context",
+              "text": "The principal is the amount borrowed or deposited; interest is the extra the borrower pays. A deposit is a loan to the bank.",
+              "cite": [
+                {
+                  "src": "openstax-63",
+                  "at": "interest"
+                }
+              ]
+            }
+          },
+          {
+            "id": "rate",
+            "name": "Rate",
+            "claim": {
+              "id": "sys-r",
+              "kind": "context",
+              "text": "The annual rate, written as a decimal in every formula: 5% is 0.05.",
+              "cite": [
+                {
+                  "src": "openstax-63",
+                  "at": "simple"
+                }
+              ]
+            }
+          },
+          {
+            "id": "time",
+            "name": "Time",
+            "claim": {
+              "id": "sys-t",
+              "kind": "context",
+              "text": "Time in years: a term in months is months ÷ 12, in days, days ÷ 365.",
+              "cite": [
+                {
+                  "src": "openstax-63",
+                  "at": "simple"
+                }
+              ]
+            }
+          },
+          {
+            "id": "simple",
+            "name": "Simple interest",
+            "claim": {
+              "id": "sys-simple",
+              "kind": "context",
+              "text": "Simple interest is calculated on the amount borrowed only: I = P × r × t.",
+              "cite": [
+                {
+                  "src": "openstax-63",
+                  "at": "simple"
+                }
+              ]
+            }
+          },
+          {
+            "id": "compound",
+            "name": "Compound interest",
+            "claim": {
+              "id": "sys-compound",
+              "kind": "context",
+              "text": "Compound interest is added to the account at regular intervals, and later interest is computed on the principal plus the interest already added.",
+              "cite": [
+                {
+                  "src": "openstax-64",
+                  "at": "compound"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "simple",
+      "block": "Claims",
+      "props": {
+        "heading": "Simple interest",
+        "claims": [
+          {
+            "id": "future",
+            "kind": "context",
+            "text": "The future value with simple interest is FV = P + P × r × t.",
+            "cite": [
+              {
+                "src": "openstax-63",
+                "at": "future-value"
+              }
+            ]
+          },
+          {
+            "id": "present",
+            "kind": "context",
+            "text": "Working backward, the present value needed now to reach a goal is PV = FV ÷ (1 + rt).",
+            "cite": [
+              {
+                "src": "openstax-63",
+                "at": "present-value"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "compound",
+      "block": "Claims",
+      "props": {
+        "heading": "Compound interest",
+        "claims": [
+          {
+            "id": "history",
+            "kind": "context",
+            "text": "When loans stretched over years, the interest was added to the principal each year, so the interest itself earned interest.",
+            "cite": [
+              {
+                "src": "openstax-64",
+                "at": "history"
+              }
+            ]
+          },
+          {
+            "id": "second-year",
+            "kind": "context",
+            "text": "$100 at 5% is $105 after a year. The second year adds 5% of $105, $5.25, making $110.25, not $110.",
+            "cite": [
+              {
+                "src": "elwes-percentages",
+                "at": "interest"
+              }
+            ]
+          },
+          {
+            "id": "formula",
+            "kind": "context",
+            "text": "Compounded n times a year: A = P(1 + r/n) to the power nt. Once a year, Elwes writes it as M × R to the power Y, with R = 1.05 for 5%.",
+            "cite": [
+              {
+                "src": "openstax-64",
+                "at": "formula"
+              },
+              {
+                "src": "elwes-percentages",
+                "at": "interest-formula"
+              }
+            ]
+          },
+          {
+            "id": "abena",
+            "kind": "context",
+            "text": "Abena's $1,000 CD at 4% compounded annually is worth $1,124.86 after 3 years.",
+            "cite": [
+              {
+                "src": "openstax-64",
+                "at": "abena"
+              }
+            ]
+          },
+          {
+            "id": "abena-simple",
+            "kind": "reasoning",
+            "text": "With simple interest it would earn 4% of $1,000, $40, each year: $1,120 after 3 years, $4.86 less.",
+            "cite": [],
+            "basedOn": [
+              "sys-simple",
+              "abena"
+            ]
+          },
+          {
+            "id": "faster",
+            "kind": "context",
+            "text": "Because more money earns interest each period, a compound account grows faster.",
+            "cite": [
+              {
+                "src": "openstax-64",
+                "at": "compound"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "interest-growth",
+        "heading": "See it work: simple and compound side by side",
+        "controls": [
+          {
+            "id": "rate",
+            "label": "Interest rate",
+            "states": [
+              {
+                "id": "r2",
+                "label": "2%",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-r2",
+                    "kind": "reasoning",
+                    "text": "At 2%, $1,000 becomes $1,200 with simple interest and about $1,219 compounded over 10 years: hardly any gap yet.",
+                    "cite": [],
+                    "basedOn": [
+                      "future",
+                      "formula"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "r5",
+                "label": "5%",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-r5",
+                    "kind": "context",
+                    "text": "At 5%, $100 compounded for 10 years is about $162.89, against $150 growing by a flat $5 a year.",
+                    "cite": [
+                      {
+                        "src": "elwes-percentages",
+                        "at": "interest"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "r10",
+                "label": "10%",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-r10",
+                    "kind": "reasoning",
+                    "text": "At 10% for 30 years, $1,000 reaches $4,000 with simple interest and about $17,449 compounded: more than four times as much.",
+                    "cite": [],
+                    "basedOn": [
+                      "future",
+                      "formula"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "years",
+            "label": "How long",
+            "states": [
+              {
+                "id": "y10",
+                "label": "10 years",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-y10",
+                    "kind": "reasoning",
+                    "text": "Early on the curve hugs the straight line: interest on interest is still small.",
+                    "cite": [],
+                    "basedOn": [
+                      "second-year"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "y20",
+                "label": "20 years",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-y20",
+                    "kind": "reasoning",
+                    "text": "Each year's interest is bigger than the last, so the curve bends further from the line.",
+                    "cite": [],
+                    "basedOn": [
+                      "faster"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "y30",
+                "label": "30 years",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-y30",
+                    "kind": "reasoning",
+                    "text": "By 30 years the compound curve is far above the line: most of the growth now comes from interest earned on earlier interest.",
+                    "cite": [],
+                    "basedOn": [
+                      "faster",
+                      "second-year"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-wait",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "To have $500,000 at 3.85% compounded quarterly, you can start with 40 years to go, or wait and start with 20. What happens to the deposit you need?",
+        "options": [
+          "It doubles, since the time halves",
+          "It more than doubles: about $108,000 at 40 years against about $232,000 at 20",
+          "It stays the same"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "pv-ex",
+            "kind": "context",
+            "text": "The present value needed to reach A is A ÷ (1 + r/n) to the power nt; an OpenStax exercise asks it for $500,000 at 3.85% compounded quarterly over 40 down to 15 years.",
+            "cite": [
+              {
+                "src": "openstax-64",
+                "at": "present-value"
+              }
+            ]
+          },
+          {
+            "id": "wi-wait-r",
+            "kind": "reasoning",
+            "text": "Worked out, that is about $107,983 with 40 years to go and about $232,361 with 20: waiting 20 years more than doubles the deposit needed.",
+            "cite": [],
+            "basedOn": [
+              "pv-ex"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yield",
+      "block": "Claims",
+      "props": {
+        "heading": "Comparing accounts",
+        "claims": [
+          {
+            "id": "eay",
+            "kind": "context",
+            "text": "Effective annual yield, (1 + r/n) to the power n, minus 1, turns any compounding into the equivalent simple annual rate, so different accounts can be compared directly, such as 2.08% compounded monthly against 2.09% yearly.",
+            "cite": [
+              {
+                "src": "openstax-64",
+                "at": "yield"
+              }
+            ]
+          },
+          {
+            "id": "payments",
+            "kind": "context",
+            "text": "Car loans and mortgages are paid in monthly payments; each payment first covers the interest owed since the last, and the rest reduces the principal.",
+            "cite": [
+              {
+                "src": "openstax-63",
+                "at": "payments"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "sc-rb-years",
+      "form": "order",
+      "prompt": "$100 at 5% compounded yearly. Put the amounts in order, year 0 to year 2.",
+      "options": [
+        "$110.25",
+        "$100",
+        "$105"
+      ],
+      "answer": [
+        1,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "second-year"
+        }
+      ],
+      "spot": {
+        "block": "compound"
+      }
+    },
+    {
+      "id": "sc-rb-simple",
+      "form": "choice",
+      "prompt": "Simple interest on $2,000 at 3% for 4 years is:",
+      "options": [
+        "$240",
+        "$60",
+        "$251.02"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-simple"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "simple"
+      }
+    },
+    {
+      "id": "sc-rb-which",
+      "form": "choice",
+      "prompt": "Which grows faster over the years?",
+      "options": [
+        "Simple interest",
+        "Compound interest",
+        "They grow the same"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "faster"
+        }
+      ],
+      "spot": {
+        "block": "compound"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sc-q-why",
+      "form": "choice",
+      "prompt": "Why does compound interest grow faster?",
+      "options": [
+        "Each year's interest is also earning interest",
+        "The bank raises the rate",
+        "It is taxed less"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-compound"
+        },
+        {
+          "see": "history"
+        }
+      ],
+      "spot": {
+        "block": "compound"
+      }
+    },
+    {
+      "id": "sc-q-wait",
+      "form": "what-if",
+      "prompt": "What if you wait twenty years before saving for a goal?",
+      "options": [
+        "You need to deposit much more to reach it",
+        "Nothing changes",
+        "You need less, since rates rise"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-wait-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-wait"
+      }
+    },
+    {
+      "id": "sc-q-compare",
+      "form": "choice",
+      "prompt": "Bank A pays 2.08% compounded monthly; Bank B 2.09% compounded yearly. How do you compare them?",
+      "options": [
+        "Pick the higher number",
+        "Work out each one's effective annual yield",
+        "They can't be compared"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "eay"
+        }
+      ],
+      "spot": {
+        "block": "yield"
+      }
+    },
+    {
+      "id": "sc-q-abena",
+      "form": "choice",
+      "prompt": "Abena's $1,000 at 4% compounded yearly is $1,124.86 after 3 years. With simple interest it would be:",
+      "options": [
+        "$1,120",
+        "$1,124.86",
+        "$1,040"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "abena-simple"
+        }
+      ],
+      "spot": {
+        "block": "compound"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why $100 at 5% a year for ten years ends up near $163 and not $150.",
+    "checklist": [
+      "Did I say simple interest adds the same $5 each year?",
+      "Did I say compound interest adds 5% of the growing balance?",
+      "Did I give the second year, $5.25 instead of $5?"
+    ],
+    "keyPoints": [
+      "sys-simple",
+      "sys-compound",
+      "second-year"
+    ]
+  },
+  "review": {
+    "use": [
+      "sc-rb-years",
+      "sc-rb-simple",
+      "sc-rb-which",
+      "sc-q-why",
+      "sc-q-wait",
+      "sc-q-compare"
+    ],
+    "extra": [
+      {
+        "id": "sc-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is the difference between simple and compound interest?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-simple"
+          },
+          {
+            "see": "sys-compound"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

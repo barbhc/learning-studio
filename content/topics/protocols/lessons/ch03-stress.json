@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "id": "ch03-stress",
+  "topicId": "protocols",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 3: Protocols for Stress Control",
+  "summary": "Huberman's tools to calm stress in the moment and raise your threshold for it, from the physiological sigh to cold water, checked against the studies.",
+  "minutes": 30,
+  "goals": [
+    "Explain his seesaw model of stress and why breathing is the lever.",
+    "Do a physiological sigh and say why the long exhale matters.",
+    "Say how he wants cortisol timed across the day, and what he says about supplements."
+  ],
+  "sources": [
+    "huberman-protocols",
+    "balban-2023",
+    "bjornsson-2020"
+  ],
+  "chapter": {
+    "n": 3,
+    "title": "Protocols for Stress Control"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Two goals",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Every tool serves one of two goals: turn down the stress response in the moment, or raise the level of stress you can take.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Real-time tools",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "He wanted tools that work “the first time and every time”, unlike drugs or therapy that take practice.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Stress isn't the enemy",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Short spikes of stress can help; the trouble is stress out of proportion, or lasting weeks.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, opening"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Physiological sigh",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Two inhales through the nose, the second topping up the lungs, then a long slow exhale through the mouth.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, Stress Control Protocol 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Autonomic seesaw",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "His picture of calm (parasympathetic) at one end and alert or stressed (sympathetic) at the other, with “alert but calm” in the middle.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, opening"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Cortisol awakening response",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "The rise in cortisol that peaks thirty to ninety minutes after waking.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, Stress Control Protocol 5"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, notice which tools work in the moment and which build resilience over weeks."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How many physiological sighs does he suggest to calm down?",
+      "options": [
+        "One to three",
+        "Ten in a row",
+        "Five minutes' worth"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "One to three: a double inhale through the nose and a long exhale through the mouth.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 3, Stress Control Protocol 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "What does he say about cortisol in the morning?",
+      "options": [
+        "Keep it as low as possible",
+        "Get it high in the morning and low at night",
+        "It doesn't matter when"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "“Strive to get your morning cortisol high (yes, high!) and your nighttime cortisol low.”",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 3, Stress Control Protocol 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How long does he suggest staying in cold water?",
+      "options": [
+        "One to three minutes",
+        "Ten to fifteen minutes",
+        "As long as you can"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "One to three minutes, three to seven times a week, never more than five minutes.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 3, Stress Control Protocol 2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "A different picture of stress",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "He calls “fight or flight” and the saber-toothed tiger story misleading, and says beliefs about stress change its effects.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, opening"
+              }
+            ]
+          },
+          {
+            "id": "i2",
+            "kind": "text",
+            "text": "Short spikes of stress can boost immunity and memory; daily stress for weeks or more harms health.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, opening"
+              }
+            ]
+          },
+          {
+            "id": "i3",
+            "kind": "text",
+            "text": "He pictures a seesaw, calm at one end and stressed at the other, with “alert but calm” in the middle.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 3, opening"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Stress is useful in short bursts; you can turn it down in real time with your breath and raise your threshold for it with chosen stress like cold, NSDR and meditation.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 3, opening"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "What stress is",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "The stress response is one solution for anything urgent, and it is adaptive; the problem is too much, too often.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, opening"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "It is the same whatever the stressor: adrenaline and cortisol rise, vision and attention narrow, thinking turns black and white.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, opening"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "It starts fast and switches off slowly, and “You can't out-think adrenaline.”",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, opening"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Breathing is the one autonomic function you can also control at will, so it is the bridge to calming down.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, opening"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Sigh to calm down fast",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "One to three physiological sighs are, he says, the fastest way he knows to calm yourself deliberately.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Exhales slow the heart through the vagus nerve; the double inhale reopens collapsed air sacs in the lungs.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "“Take a deep breath” is the wrong advice: the long exhale is what helps.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "In his study with David Spiegel of five-minute daily practices, most people improved, but cyclic sighing had a notably bigger effect, he writes.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Cold water raises your threshold",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Deliberate cold, one to three minutes three to seven times a week, trains you to stay calm while stressed.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Cold raises adrenaline, norepinephrine and dopamine and leaves you alert but calm for hours; one study saw dopamine more than double.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Avoid cold in the six to eight hours after lifting, since it can blunt strength and muscle gains.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Never jump into very cold water, and never combine it with deliberate hyperventilation: people have died.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "NSDR and a morning meditation",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "NSDR and a five-minute meditation on waking build a buffer against stress.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 3; Chapter 3, Stress Control Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Ten to thirty minutes of NSDR, daily in hard periods, replenishes energy and, he says, works the first time.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Before getting out of bed, stay still for five minutes, breathe slowly through your nose, and bring your mind back when it wanders.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Anxiety can rise in the first week of a new meditation practice, Richard Davidson's lab found.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Cortisol high in the morning, low at night",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Push cortisol high in the morning and keep it low at night: “Cortisol Is Not a Stress Hormone!”",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Stack morning triggers: bright light soon after waking, water and caffeine, exercise, cold or cyclic hyperventilation.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "A flat daily cortisol rhythm or evening spikes are linked to anxiety, poor sleep, depression and weight gain.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Licorice root or grapefruit in the morning prolongs cortisol, but can raise blood pressure and grapefruit interacts with drugs.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Supplements, after the basics",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Behaviour and sleep come first; supplements are a later step, one at a time, with a physician.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "Ashwagandha, 200 to 300 mg in the afternoon or evening, lowered stress and cortisol in trials; he advises cycling off it.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "L-theanine, phosphatidylserine and Rhodiola are his other options; Rhodiola was approved in Europe for short-term stress relief.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 3, Stress Control Protocol 6"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Cyclic sighing improved resting heart rate, sleep and well-being.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 3, Stress Control Protocol 1"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "The published study found cyclic sighing raised daily mood and slowed resting breathing most, but no change in resting heart rate or sleep in any group.",
+                "cite": [
+                  {
+                    "src": "balban-2023",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It was a small, exploratory one-month study, registered after the fact, and Huberman is a senior author.",
+                "cite": [
+                  {
+                    "src": "balban-2023",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m2"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "Ashwagandha's risks he names are adrenal effects and apathy at high doses; buy third-party tested brands.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 3, Stress Control Protocol 6"
+                }
+              ]
+            },
+            "verdict": "updated",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "Case reports add a risk he doesn't mention: liver injury with jaundice at 450 to 1,350 mg a day, which cleared within months of stopping.",
+                "cite": [
+                  {
+                    "src": "bjornsson-2020",
+                    "at": "cases; outcome"
+                  }
+                ]
+              },
+              {
+                "id": "fn2b",
+                "kind": "context",
+                "text": "Five cases show it can happen, not how often.",
+                "cite": [
+                  {
+                    "src": "bjornsson-2020",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m6"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch3c1",
+      "form": "choice",
+      "prompt": "What makes the physiological sigh calming, in his account?",
+      "options": [
+        "Holding your breath",
+        "The long exhale, which slows the heart",
+        "Breathing fast through the mouth"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2b"
+        },
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch3c2",
+      "form": "choice",
+      "prompt": "When should you avoid cold water if you lift weights?",
+      "options": [
+        "Before training",
+        "In the six to eight hours after training",
+        "On rest days"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch3c3",
+      "form": "choice",
+      "prompt": "What does he want your cortisol to do across the day?",
+      "options": [
+        "Stay low all day",
+        "Peak at night",
+        "Peak in the morning and fall by night"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s5a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch3c4",
+      "form": "choice",
+      "prompt": "What must never be combined with cold water?",
+      "options": [
+        "Deliberate hyperventilation",
+        "Caffeine",
+        "A warm-up"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch3rc1",
+      "form": "recall",
+      "prompt": "Describe how to do a physiological sigh.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "tm1"
+        },
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch3rc2",
+      "form": "recall",
+      "prompt": "Name three things he stacks in the morning to raise cortisol.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch3t1",
+      "form": "choice",
+      "prompt": "Before a hard conversation you feel your heart racing. Which tool fits?",
+      "options": [
+        "Two or three physiological sighs",
+        "Twenty minutes of meditation",
+        "An ice bath"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch3t2",
+      "form": "choice",
+      "prompt": "What did the published cyclic sighing study find?",
+      "options": [
+        "Better sleep and lower resting heart rate",
+        "Better mood and slower breathing, but no change in sleep or heart rate",
+        "No effect at all"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn1"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    },
+    {
+      "id": "ch3t3",
+      "form": "choice",
+      "prompt": "You take ashwagandha and notice yellowing skin. What do case reports suggest?",
+      "options": [
+        "Normal, keep going",
+        "Stop it and see a doctor: liver injury has been reported",
+        "Double the dose"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn2"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f2"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: how would you handle a stressful moment, and how would you build resilience over weeks, by his protocols?",
+    "checklist": [
+      "In the moment: one to three physiological sighs",
+      "Over weeks: deliberate cold, NSDR or a short morning meditation"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s2a",
+      "s3a",
+      "s4a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch3c1",
+      "ch3c2",
+      "ch3c3",
+      "ch3c4",
+      "ch3t1",
+      "ch3t2",
+      "ch3t3"
+    ],
+    "extra": []
+  }
+}

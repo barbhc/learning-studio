@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 1,
+  "id": "ch05-eat-less-live-longer",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 5: Eat Less, Live Longer?",
+  "summary": "How a molecule from Easter Island and decades of animal studies point to nutrients, mTOR and autophagy as levers on aging.",
+  "minutes": 30,
+  "goals": [
+    "Say what mTOR does when food is plentiful and when it is scarce.",
+    "Explain what caloric restriction shows, and why Attia doesn't prescribe it.",
+    "Say why rapamycin is not yet a longevity drug for people."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 5,
+    "title": "Eat Less, Live Longer?"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "mTOR",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch how one cellular switch connects food, growth and aging.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 5, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Animals versus people",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch what works in mice and why he hesitates to apply it to people.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 5, part 5; Chapter 5, part 6"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "mTOR",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "A protein complex in almost all life that drives growth when nutrients are plentiful and is turned down when they are scarce.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 5, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Autophagy",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "The cell recycling its own worn-out parts, from the Greek for “self-eating”.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 5, part 5"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: how could you get some of the benefit of eating less without starving?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "Where was rapamycin first found?",
+      "options": [
+        "In a rainforest plant",
+        "In soil from Easter Island",
+        "In a deep-sea sponge"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "In a soil sample from Easter Island, known to its people as Rapa Nui.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 5, part 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Does eating fewer calories extend lifespan in lab animals?",
+      "options": [
+        "Yes, in almost every species tested",
+        "Only in mice",
+        "No, it shortens it"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Yes: in rats, mice, yeast, worms, flies, fish, dogs and more, though oddly not houseflies.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 5, part 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "What else, besides fasting, turns on the cell's low-fuel signal, AMPK?",
+      "options": [
+        "Sugar",
+        "Exercise",
+        "Sleep"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Exercise, through the brief drop in nutrient levels it causes.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 5, part 5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 5 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With Attia's 2016 pilgrimage to Easter Island, the source of rapamycin, with three friends including the biologist David Sabatini.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 5, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Rapamycin and eating less both point to the same lesson: what we eat, and how our cells sense it through mTOR, plays an outsize role in how we age.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 5, part 3; Chapter 5, part 6"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "A molecule from Easter Island",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Rapamycin, found in a soil sample from Easter Island, was the first drug shown to extend maximum lifespan in a mammal.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 1; Chapter 5, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Suren Sehgal named it after Rapa Nui, the island's native name, and kept a jar in his home freezer when ordered to destroy it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "It went on to help transplant patients accept new organs, to coat heart stents and, as everolimus, to treat a kidney cancer.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "mTOR, the cell's general contractor",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Rapamycin works on mTOR, a switch found in almost all life that balances growth against the supply of nutrients.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "With plenty of food, mTOR drives growth: new proteins and cell division.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "When nutrients are scarce, mTOR is turned down and cells switch to recycling and cleaning house.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Longer-lived mice",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "In 2009 rapamycin made mice live longer, even when started late in life.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Started at the equivalent of a human's sixties, it raised remaining life expectancy by 28 percent in males and 38 percent in females.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Three labs, 1,901 mice, consistent results, since reproduced; resveratrol and nicotinamide riboside failed similar tests.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Eating less, and what it reveals",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Cutting calories by about 25 to 30 percent extends lifespan in almost every animal tested, but he doesn't recommend it for people.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "In mice and rats, caloric restriction adds 15 to 45 percent to lifespan and means fewer tumors.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "In people it is hard to sustain, and gains might be offset by infection, frailty and injury.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Its value is what it reveals: low nutrients trigger AMPK, the cell's low-fuel light, which turns down mTOR.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4e",
+                "kind": "text",
+                "text": "AMPK, also switched on by exercise, prompts new mitochondria and the release of stored fuel.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Autophagy: the cell takes out the trash",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "With mTOR down, cells recycle their own worn parts: autophagy, which declines with age.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Lysosomes break down old proteins, pathogens and the protein clumps linked to Alzheimer's and Parkinson's.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Fasting, exercise and rapamycin all trigger it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Rapamycin for healthy people?",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Rapamycin might one day be a longevity drug, but its effect on the immune system and regulators' rules stand in the way.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "A 2014 study found a weekly dose of everolimus improved older people's response to a flu vaccine: cyclical dosing may boost immunity rather than suppress it.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "When he wrote, the Dog Aging Project was testing weekly rapamycin in about 600 pet dogs, with results expected in 2026.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 6"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "Regulators don't yet accept slowing aging as a goal; the TAME trial instead tests whether metformin delays aging-related diseases.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 5, part 6"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "rapamycin had been demonstrated to do something that no other drug had ever done before: extend maximum lifespan in a mammal.",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 1"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "rapamycin acted directly on a very important intracellular protein complex called mTOR (pronounced “em-tor”), for “mechanistic target of rapamycin.” Why do we care about mTOR? Because this mechanism turns out to be one of the most important mediators of longevity at the cellular level.",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 2"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "The job of mTOR is basically to balance an organism’s need to grow and reproduce against the availability of nutrients. When food is plentiful, mTOR is activated and the cell (or the organism) goes into growth mode, producing new proteins and undergoing cell division, as with the ultimate goal of reproduction. When nutrients are scarce, mTOR is suppressed and cells go into a kind of “recycling” mode, breaking down cellular components and generally cleaning house. Cell division and growth slow down or stop, and reproduction is put on hold to allow the organism to conserve energy.",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 3"
+            },
+            "beside": "m1"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "Reducing the amount of nutrients available to a cell seems to trigger a group of innate pathways that enhance the cell’s stress resistance and metabolic efficiency—all of them related, in some way, to mTOR. The first of these is an enzyme called AMP-activated protein kinase, or AMPK for short. AMPK is like the low-fuel light on the dashboard of your car: when it senses low levels of nutrients (fuel), it activates, triggering a cascade of actions. While this typically happens as a response to lack of nutrients, AMPK is also activated when we exercise, responding to the transient drop in nutrient levels. Just as you would change your itinerary if your fuel light came on, heading for the nearest gas station rather than Grandma’s house, AMPK prompts the cell to conserve and seek alternative sources of energy. It does this first by stimulating the production of new mitochondria, the tiny organelles that produce energy in the cell, via a process called mitochondrial biogenesis. Over time—or with disuse—our mitochondria become vulnerable to oxidative stress and genomic damage, leading to dysfunction and failure. Restricting the amount of nutrients that are available, via dietary restriction or exercise, triggers the production of newer, more efficient mitochondria to replace old and damaged ones. These fresh mitochondria help the cell produce more ATP, the cellular energy currency, with the fuel it does have. AMPK also prompts the body to provide more fuel for these new mitochondria, by producing glucose in the liver (which we’ll talk about in the next chapter) and releasing energy stored in fat cells. More importantly, AMPK works to inhibit the activity of mTOR, the cellular growth regulator. Specifically, it seems to be a drop in amino acids that induces mTOR to shut down, and with it all the anabolic (growth) processes that mTOR controls. Instead of making new proteins and undergoing cell division, the cell goes into a more fuel-efficient and stress-resistant mode, activating an important cellular recycling process called autophagy, which means “self-eating”",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 4"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "Autophagy represents the catabolic side of metabolism, when the cell stops producing new proteins and instead begins to break down old proteins and other cellular structures into their amino acid components, using the scavenged materials to build new ones. It’s a form of cellular recycling, cleaning out the accumulated junk in the cell and repurposing it or disposing of it.",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 5"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "this cellular cleanup is carried out by specialized organelles called lysosomes, which package up the old proteins and other detritus, including pathogens, and grind them down (via enzymes) for reuse. In addition, the lysosomes also break up and destroy things called aggregates, which are clumps of damaged proteins that accumulate over time. Protein aggregates have been implicated in diseases such as Parkinson’s and Alzheimer’s disease,",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 6"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "This study suggested that rapamycin (and its derivatives) might actually be more of an immune modulator than an “immunosuppressor,” as it had almost always been described before this study: that is, under some dosing regimens it can enhance immunity, while under completely different dosing regimens it may inhibit immunity.",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 7"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "It seems odd that giving different doses of the same drug could have such disparate effects, but it makes sense if you understand the structure of mTOR, which is actually composed of two separate complexes, called mTOR complex 1 (mTORC1) and mTOR complex 2 (mTORC2). The two complexes have different jobs, but (at risk of oversimplifying) the longevity-related benefits seem to result from inhibiting complex 1. Giving the drug daily, as is typically done with transplant patients, appears to inhibit both complexes, while dosing the drug briefly or cyclically inhibits mainly mTORC1, unlocking its longevity-related benefits, with fewer unwanted side effects. (A rapamycin analog or “rapalog” that selectively inhibited mTORC1 but not mTORC2 would thus be more ideal for longevity purposes, but no one has successfully developed one yet.)",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 8"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "rapamycin seems to reduce systemic inflammation, perhaps by tamping down the activity of so-called senescent cells, which are “older” cells that have stopped dividing but have not died; these cells secrete a toxic cocktail of inflammatory cytokines, chemicals that can harm surrounding cells. Rapamycin seems to reduce these inflammatory cytokines. It also improves cancer surveillance, the ways in which our body, most likely the immune system, detects and eliminates cancer cells.",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 9"
+            },
+            "beside": "m6"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "The FDA has given the green light for a clinical trial of another drug with potential longevity benefits, the diabetes medication metformin. This trial is called TAME (Targeting Aging with Metformin), and it came about in a very different way. Metformin has been taken by millions of people for years. Over time, researchers noticed (and studies appeared to confirm) that patients on metformin appeared to have a lower incidence of cancer than the general population.",
+              "src": "highlights",
+              "at": "Chapter 5, highlight 10"
+            },
+            "beside": "m6"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch5c1",
+      "form": "choice",
+      "prompt": "What does mTOR do when nutrients are scarce?",
+      "options": [
+        "Speeds up growth",
+        "Is turned down, so cells recycle and clean house",
+        "Stores more fat"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch5c2",
+      "form": "choice",
+      "prompt": "What did the 2009 mouse study show?",
+      "options": [
+        "Rapamycin extended lifespan even when started late in life",
+        "Rapamycin caused cancer",
+        "Only young mice benefited"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch5c3",
+      "form": "choice",
+      "prompt": "Why doesn't Attia recommend severe caloric restriction?",
+      "options": [
+        "It doesn't work in any animal",
+        "It's hard to sustain and may raise risks from infection and frailty",
+        "It causes diabetes"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4a"
+        },
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch5c4",
+      "form": "choice",
+      "prompt": "Which of these does NOT trigger autophagy?",
+      "options": [
+        "Fasting",
+        "Exercise",
+        "Rapamycin",
+        "A large meal"
+      ],
+      "answer": 3,
+      "reason": [
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch5rc1",
+      "form": "recall",
+      "prompt": "What is mTOR's job?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch5rc2",
+      "form": "recall",
+      "prompt": "What is autophagy, and what triggers it?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch5t1",
+      "form": "choice",
+      "prompt": "A friend wants to start rapamycin for longevity. Based on this chapter, what is the honest status?",
+      "options": [
+        "Proven to extend human life",
+        "Promising in animals; not tested for aging in healthy people",
+        "Shown to be harmful"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s6c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch5t2",
+      "form": "choice",
+      "prompt": "Why might a weekly dose of rapamycin be safer than a daily one?",
+      "options": [
+        "Weekly dosing may boost immunity rather than suppress it",
+        "Weekly doses are larger",
+        "Daily doses don't work"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s6b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch5t3",
+      "form": "choice",
+      "prompt": "You want the benefits seen in caloric restriction without cutting a third of your food. What does the chapter point to?",
+      "options": [
+        "Sugar",
+        "Exercise, which also triggers AMPK",
+        "More protein"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4d"
+        },
+        {
+          "see": "s4e"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what links rapamycin and eating less, and why isn't rapamycin a longevity pill yet?",
+    "checklist": [
+      "Both work through nutrient sensing: mTOR is turned down",
+      "That shifts cells from growth to repair and recycling",
+      "Rapamycin's immune effects and regulators' rules block trials in healthy people"
+    ],
+    "keyPoints": [
+      "s2a",
+      "s5a",
+      "s6a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch5c1",
+      "ch5c2",
+      "ch5c3",
+      "ch5c4",
+      "ch5t1",
+      "ch5t2",
+      "ch5t3"
+    ],
+    "extra": []
+  }
+}

@@ -13,32 +13,212 @@
     {
       "id": "joyce-euclid",
       "publisher": "Clark University, Department of Mathematics and Computer Science",
-      "title": "Euclid's Elements",
+      "title": "Euclid's Elements, Book I",
       "author": "Euclid, edited with a guide by David E. Joyce",
-      "published": "1996–1998 (web edition)",
-      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html",
       "kind": "primary",
-      "usedFor": "The starting rules, the propositions themselves and their proofs, with Joyce's notes on history and other proofs",
-      "readInFull": false,
-      "limits": "Book I statements and guide, and the proofs of I.32 and I.47. Other proofs read as lessons need them.",
-      "retrievedOn": "2026-12-04",
+      "usedFor": "Euclid's definitions, postulates and common notions, all 48 proposition statements, and Joyce's guide",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
       "notesFile": "notes/joyce-euclid.md",
-      "notesHash": "4cc059e214780fde"
+      "notesHash": "2705d4b521eeb70b"
     },
     {
-      "id": "openstax-contemporary",
-      "publisher": "OpenStax, Rice University",
-      "title": "Contemporary Mathematics, Chapter 10: Geometry",
-      "author": "Donna Kirk and others",
-      "published": "22 March 2023 (web version updated 23 April 2026)",
-      "url": "https://openstax.org/books/contemporary-mathematics/pages/10-introduction",
-      "kind": "reference",
-      "usedFor": "Plain modern explanations, formulas, worked examples and practice problems",
-      "readInFull": false,
-      "limits": "Read 10.3, 10.4, 10.6, start of 10.8. Its dates for Euclid and Pythagoras are not used.",
+      "id": "joyce-i4",
+      "title": "Euclid's Elements, Book I, Proposition 4",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI4.html",
+      "usedFor": "Side-angle-side: two sides and the angle between them fix a triangle",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i4.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "f4bde7dc750d2cc6"
+    },
+    {
+      "id": "joyce-i8",
+      "title": "Euclid's Elements, Book I, Proposition 8",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI8.html",
+      "usedFor": "Side-side-side: three sides fix a triangle's angles",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i8.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "9f31daff83379e9b"
+    },
+    {
+      "id": "joyce-i13",
+      "title": "Euclid's Elements, Book I, Proposition 13",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI13.html",
+      "usedFor": "A line standing on a line makes angles adding to two right angles",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i13.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "5fb492a587e8842f"
+    },
+    {
+      "id": "joyce-i15",
+      "title": "Euclid's Elements, Book I, Proposition 15",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI15.html",
+      "usedFor": "Vertical angles are equal, with the proof",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i15.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "4228c5379343dfd7"
+    },
+    {
+      "id": "joyce-i26",
+      "title": "Euclid's Elements, Book I, Proposition 26",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI26.html",
+      "usedFor": "Angle-side-angle and angle-angle-side, and Joyce's note on all the congruence theorems",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i26.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "75fe9c63d4ce0663"
+    },
+    {
+      "id": "joyce-i29",
+      "title": "Euclid's Elements, Book I, Proposition 29",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI29.html",
+      "usedFor": "Angles made by a line crossing parallels, the first result to need the parallel postulate, and the three geometries",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i29.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "a5b8f2d863965122"
+    },
+    {
+      "id": "joyce-i32",
+      "title": "Euclid's Elements, Book I, Proposition 32",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI32.html",
+      "usedFor": "Why a triangle's angles make two right angles, with Proclus's corollary for polygons",
+      "readInFull": true,
       "retrievedOn": "2026-12-04",
-      "notesFile": "notes/openstax-contemporary.md",
-      "notesHash": "0dbdb7acdf60b312"
+      "notesFile": "notes/joyce-i32.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "7b65a6058308140a"
+    },
+    {
+      "id": "joyce-i35",
+      "title": "Euclid's Elements, Book I, Proposition 35",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI35.html",
+      "usedFor": "Parallelograms on the same base between the same parallels have equal area",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i35.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "475166f7f451e7be"
+    },
+    {
+      "id": "joyce-i41",
+      "title": "Euclid's Elements, Book I, Proposition 41",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI41.html",
+      "usedFor": "A parallelogram is double a triangle on the same base between the same parallels",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/joyce-i41.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "21b66a58c74df753"
+    },
+    {
+      "id": "joyce-i47",
+      "title": "Euclid's Elements, Book I, Proposition 47",
+      "published": "1996 (web edition)",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI47.html",
+      "usedFor": "Euclid's proof of the Pythagorean theorem, its history, the Chinese hypotenuse diagram and other proofs",
+      "readInFull": true,
+      "retrievedOn": "2026-12-04",
+      "notesFile": "notes/joyce-i47.md",
+      "publisher": "Clark University, Department of Mathematics and Computer Science",
+      "author": "Euclid, edited with a guide by David E. Joyce",
+      "kind": "primary",
+      "notesHash": "cbddf3984e048cfc"
+    },
+    {
+      "id": "openstax-103",
+      "title": "Contemporary Mathematics, 10.3 Triangles",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/10-3-triangles",
+      "usedFor": "Kinds of triangle, the angle sum, congruence tests, similarity and Thales' shadow method",
+      "notesFile": "notes/openstax-103.md",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesHash": "3d6f17d765b5599f"
+    },
+    {
+      "id": "openstax-104",
+      "title": "Contemporary Mathematics, 10.4 Polygons, Perimeter, and Circumference",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference",
+      "usedFor": "Polygon angle sums, circumference and Archimedes' estimate of pi",
+      "notesFile": "notes/openstax-104.md",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesHash": "086e9a42cceeb315"
+    },
+    {
+      "id": "openstax-106",
+      "title": "Contemporary Mathematics, 10.6 Area",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area",
+      "usedFor": "Area formulas for rectangles, triangles, parallelograms, trapezoids and circles",
+      "notesFile": "notes/openstax-106.md",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesHash": "f1a17b096ed764ca"
+    },
+    {
+      "id": "openstax-108",
+      "title": "Contemporary Mathematics, 10.8 Right Triangle Trigonometry",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/10-8-right-triangle-trigonometry",
+      "usedFor": "The Pythagorean theorem, distance, special right triangles, sine, cosine and tangent",
+      "notesFile": "notes/openstax-108.md",
+      "publisher": "OpenStax, Rice University",
+      "author": "Donna Kirk and others",
+      "published": "22 March 2023",
+      "kind": "reference",
+      "readInFull": true,
+      "retrievedOn": "2026-12-09",
+      "notesHash": "ddc41448e13fbd9c"
     },
     {
       "id": "amsi-circle-area",
@@ -90,7 +270,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see a whole subject built from five postulates, so one diagram of the system stays on screen.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "crossing-lines",
@@ -99,7 +279,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see why the angles must be equal, so you move the lines on one figure and watch which angles stay matched.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "triangle-angle-sum",
@@ -108,7 +288,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to follow one short proof and extend it to any polygon, so the figure and the proof stay side by side.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "missing-angles",
@@ -117,7 +297,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked figure, solve fresh ones, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "congruent-triangles",
@@ -126,7 +306,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see why three parts fix a triangle, so you try building triangles from given parts.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "similar-triangles",
@@ -135,7 +315,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see why same angles force same proportions, using Thales' shadow method on one figure.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "area-from-rectangles",
@@ -144,7 +324,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see each area formula come from cutting and moving pieces of a rectangle.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "pythagorean-theorem",
@@ -153,7 +333,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see why it is true, through the Chinese hypotenuse diagram and Euclid's squares, kept on screen.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "using-pythagoras",
@@ -162,7 +342,7 @@
       "type": "skill",
       "typeReason": "The aim is to do it, so you see a worked example, solve fresh triangles and map distances, compare, and try again.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "circles",
@@ -171,7 +351,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see the formula fall out of slicing a circle and laying the slices flat.",
       "onPath": true,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "compass-and-straightedge",
@@ -189,7 +369,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see why a right triangle's angle fixes its side ratios, which follows from similar triangles.",
       "onPath": false,
-      "stage": "outlined"
+      "stage": "ready"
     },
     {
       "lessonId": "parallel-postulate",
@@ -198,7 +378,7 @@
       "type": "mechanism",
       "typeReason": "The aim is to see which results lean on the parallel postulate and why it stood out.",
       "onPath": false,
-      "stage": "outlined"
+      "stage": "ready"
     }
   ]
 }

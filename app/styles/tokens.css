@@ -23,7 +23,17 @@
   --good: light-dark(#1b6b3a, #74d197);
   --bad: light-dark(#a12b2b, #f2a0a0);
 
-  /* fonts: two families, self-hosted (see app/main.tsx) */
+  /* mahjong tiles: ivory faces in both themes, like a real set; marks measured against the face */
+  --tile-face: #f3ecda;
+  --tile-edge: #b8ac92;
+  --tile-blue: #1f4e8c;
+  --tile-green: #1b6b3a;
+  --tile-red: #a12b2b;
+  --tile-index: #5e5245;
+
+  /* fonts: system sans for text; serif kept for mahjong tile faces; mono for labels outside reading pages */
+  /* Barb, 7 Dec 2026: text in the system sans (San Francisco on Mac and iPhone), like the Claude desktop app */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, "Helvetica Neue", Arial, sans-serif;
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
 

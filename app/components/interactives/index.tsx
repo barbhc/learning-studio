@@ -1,4 +1,8 @@
 import type { ComponentType } from "react";
+import { GrowthDecay, InterestGrowth } from "./growth.tsx";
+import { LineGraph, VerticalLineTest } from "./algebra.tsx";
+import { BarAxis, BellCurve, FairTrial, IntervalPlot, SampleIntervals, SpreadDots } from "./stats.tsx";
+import { CircleSlices, CrossingLines, ParallelogramArea, PythagorasSquares, SimilarShadows, TriangleSum } from "./geometry.tsx";
 
 /**
  * Drawings for the registered interactives (core/interactives.ts). A drawing shows the state she
@@ -42,4 +46,22 @@ function SlopeAndDepth({ state }: { state: Record<string, string> }) {
   );
 }
 
-export const INTERACTIVE_DRAWINGS: Record<string, Drawing> = { "slope-and-depth": SlopeAndDepth };
+export const INTERACTIVE_DRAWINGS: Record<string, Drawing> = {
+  "slope-and-depth": SlopeAndDepth,
+  "crossing-lines": CrossingLines,
+  "triangle-sum": TriangleSum,
+  "parallelogram-area": ParallelogramArea,
+  "pythagoras-squares": PythagorasSquares,
+  "circle-slices": CircleSlices,
+  "similar-shadows": SimilarShadows,
+  "interest-growth": InterestGrowth,
+  "growth-decay": GrowthDecay,
+  "line-graph": LineGraph,
+  "vertical-line-test": VerticalLineTest,
+  "spread-dots": SpreadDots,
+  "bar-axis": BarAxis,
+  "sample-intervals": SampleIntervals,
+  "fair-trial": FairTrial,
+  "bell-curve": BellCurve,
+  "interval-plot": IntervalPlot,
+};

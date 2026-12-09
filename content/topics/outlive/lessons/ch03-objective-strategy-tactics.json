@@ -1,0 +1,1087 @@
+{
+  "schemaVersion": 1,
+  "id": "ch03-objective-strategy-tactics",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 3: Objective, Strategy, Tactics",
+  "summary": "Attia's road map for the book: the goal, the strategy against aging, and five kinds of tactics, with your highlights and a check of his LDL claim.",
+  "minutes": 30,
+  "goals": [
+    "Explain the Marginal Decade and what squaring the longevity curve means.",
+    "Name the three ways healthspan declines and the five tactical domains.",
+    "Say why he works from evidence-informed odds rather than waiting for trials."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights",
+    "ference-2017"
+  ],
+  "chapter": {
+    "n": 3,
+    "title": "Objective, Strategy, Tactics"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Marginal Decade, Bonus Decade",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch for his picture of the last decade of life, and what he wants it to be instead.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 3, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Objective, strategy, tactics",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "He insists on the objective and the strategy before any tactics, using Ali against Foreman.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 3, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Five kinds of evidence",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch how he builds a case without decades-long trials, from five kinds of evidence.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 3, part 5"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Squaring the longevity curve",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Keeping physical and cognitive function high into old age, so the decline at the end is steep but brief.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 3, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Mendelian randomization",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "A method that uses random genetic differences between people as a natural experiment, to tell cause from mere association.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 3, part 5"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, ask: what do you want to be able to do at eighty-five, and what would it take to still do it?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "What does Attia call the last, diminished decade of most lives?",
+      "options": [
+        "The Marginal Decade",
+        "The Golden Decade",
+        "The Quiet Decade"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "The Marginal Decade: for most people, a period of diminishment and limitation, often with one of the Horsemen.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 3, part 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Which does Attia now rank as the most potent longevity “drug”?",
+      "options": [
+        "Nutrition",
+        "Exercise",
+        "Sleep"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Exercise. He used to put nutrition first.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 3, part 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How many broad domains do Attia's tactics fall into?",
+      "options": [
+        "Two",
+        "Five",
+        "Ten"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Five: exercise, nutrition, sleep, emotional health, and drugs, hormones or supplements.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 3, part 4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 3 is built",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "The chapter, like the book, goes from objective to strategy to tactics, in that order.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 3, part 2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "The objective is to live longer and better; the strategy is to delay the Horsemen and the decline of aging; the tactics come after, from five domains, chosen on the best odds the evidence gives.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 3, part 1; Chapter 3, part 3; Chapter 3, part 4"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "From a Marginal Decade to a Bonus Decade",
+            "figure": {
+              "kind": "curves",
+              "title": "Squaring the longevity curve",
+              "x": {
+                "label": "Age",
+                "min": 0,
+                "max": 100,
+                "ticks": [
+                  0,
+                  20,
+                  40,
+                  60,
+                  80,
+                  100
+                ]
+              },
+              "y": {
+                "label": "Physical and cognitive function",
+                "min": 0,
+                "max": 100
+              },
+              "series": [
+                {
+                  "label": "Natural course",
+                  "line": "dotted",
+                  "points": [
+                    [
+                      0,
+                      100
+                    ],
+                    [
+                      45,
+                      100
+                    ],
+                    [
+                      55,
+                      80
+                    ],
+                    [
+                      63,
+                      40
+                    ],
+                    [
+                      68,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "label": "Medicine 2.0",
+                  "line": "dashed",
+                  "points": [
+                    [
+                      0,
+                      100
+                    ],
+                    [
+                      45,
+                      100
+                    ],
+                    [
+                      55,
+                      86
+                    ],
+                    [
+                      65,
+                      68
+                    ],
+                    [
+                      73,
+                      50
+                    ],
+                    [
+                      78,
+                      28
+                    ],
+                    [
+                      88,
+                      20
+                    ],
+                    [
+                      90,
+                      0
+                    ]
+                  ]
+                },
+                {
+                  "label": "The ideal",
+                  "line": "solid",
+                  "points": [
+                    [
+                      0,
+                      100
+                    ],
+                    [
+                      50,
+                      100
+                    ],
+                    [
+                      70,
+                      98
+                    ],
+                    [
+                      85,
+                      88
+                    ],
+                    [
+                      90,
+                      80
+                    ],
+                    [
+                      93,
+                      30
+                    ],
+                    [
+                      95,
+                      0
+                    ]
+                  ]
+                }
+              ],
+              "guide": {
+                "y": 50,
+                "label": "Below this, you can no longer do what you want with ease"
+              },
+              "notice": "A schematic in our own style of the book's figure 2, not data.",
+              "claims": [
+                {
+                  "id": "fg1",
+                  "kind": "text",
+                  "text": "Medicine 2.0 delays death after function has already fallen; the ideal keeps function high into the seventies and eighties, then declines steeply but briefly.",
+                  "cite": [
+                    {
+                      "src": "attia-outlive",
+                      "at": "Chapter 3, part 1"
+                    }
+                  ]
+                }
+              ]
+            },
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Most people spend their last decade in decline; the objective is to turn that Marginal Decade into a Bonus Decade.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Sophie, a friend's active mother, fell while gardening in her early seventies, then had years of pain, depression and finally dementia before dying at eighty-three.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "He asks patients to sketch what they want to be doing in their later decades, to push back against our habit of trading future gains for comfort now.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Medicine 2.0 extends life after function has already fallen; the ideal is to keep function high and make the final decline steep but short: squaring the longevity curve.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Strategy before tactics",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Strategy comes before tactics: first the objective, then the strategy, then the tactics.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Most people jump straight to tactics: what to eat, how to exercise, which supplements to take.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Ali's objective was to beat Foreman; his strategy was to anger him and let him tire himself out; his tactics were the lead rights and the rope-a-dope.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Aging is the common enemy",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Age is the risk factor the Horsemen share, so the strategy has to deal with aging itself.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "As you get older, the risk that one of the Horsemen has taken hold grows exponentially.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "He quotes the 2013 “hallmarks of aging” paper: aging is a progressive loss of physiological integrity and the main risk factor for cancer, diabetes, heart disease and neurodegeneration.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "A heart attack is not a sudden illness: the disease worked silently for decades first.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Three ways healthspan declines",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Healthspan declines along three vectors: cognitive, physical and emotional.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Cognitive: slower processing, fading memory, less reliable executive function.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Physical: loss of muscle, strength, bone, stamina, stability and balance, until the basic activities of daily living get hard.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Emotional: largely independent of age; surveys put the low point of happiness around forty-seven.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4e",
+                "kind": "text",
+                "text": "A fifty-two-year-old's strength and VO2 max may already barely cover what they hope to do at eighty, and both will fall from here.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4f",
+                "kind": "text",
+                "text": "He believes the decline is largely optional, and that lifespan and healthspan are tightly linked: more strength and fitness cut the risk of death more than any cocktail of drugs.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Five tactical domains",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Medicine 3.0's tactics fall into five domains, woven into daily life.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Exercise, broken into strength, stability, aerobic efficiency and peak aerobic capacity, is now his most potent longevity “drug”.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Nutrition: what you eat matters, but the first-order term is how much you eat.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Sleep, which he long ignored; he now thinks his biggest problem when overweight was how little he slept.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5e",
+                "kind": "text",
+                "text": "Emotional health, as important as the rest; his therapist asked why he would want to live longer if he was so unhappy.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5f",
+                "kind": "text",
+                "text": "Drugs, hormones and supplements, which the book mostly leaves aside.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Evidence informed, not only evidence based",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Trials can't run for decades, so he triangulates five kinds of evidence and plays the odds.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "Randomized trials run months to about six years; there will never be a trial of heart disease prevention for a healthy forty-year-old.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "His five sources: centenarians, animal studies, human studies of the Horsemen, the molecular biology of aging, and Mendelian randomization.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "He takes an intervention seriously if it works across species, from worms to monkeys.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s6e",
+                "kind": "text",
+                "text": "Mendelian randomization shows low LDL cholesterol does not cause cancer, while higher LDL causes cardiovascular disease.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 5"
+                  }
+                ]
+              },
+              {
+                "id": "s6f",
+                "kind": "text",
+                "text": "Biology rarely proves anything; he looks for “longevity alpha”, an edge in the odds, and changes tactics as life and the science change.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 3, part 5"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "To achieve our objectives, we first need to have a strategy: an overall approach, a conceptual scaffolding or mental model that is informed by science, is tailored to our goals, and gives us options. Our specific tactics flow from our strategy, and the strategy derives from our objective. We know what the objective is by now, but the strategy is the key to victory.",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 1"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "I think about healthspan and its deterioration in terms of three categories, or vectors. The first vector of deterioration is cognitive decline. Our processing speed slows down. We can’t solve complex problems with the quickness and ease that we once did. Our memory begins to fade. Our executive function is less reliable.",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 2"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "The second vector of deterioration is the decline and eventual loss of function of our physical body. This may precede or follow cognitive decline; there is no predetermined order. But as we grow older, frailty stalks us. We lose muscle mass and strength, along with bone density, stamina, stability, and balance,",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 3"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "The third and final category of deterioration, I believe, has to do with emotional health. Unlike the others, this one is largely independent of age;",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 4"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "lifespan and healthspan are not independent variables; they are tightly intertwined. If you increase your muscle strength and improve your cardiorespiratory fitness, you have also reduced your risk of dying from all causes by a far greater magnitude than you could achieve by taking any cocktail of medications. The same goes for better cognitive and emotional health. The actions we take to improve our healthspan will almost always result in a longer lifespan. This is why our tactics are largely aimed at improving healthspan first; the lifespan benefits will follow.",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 5"
+            },
+            "beside": "m4"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "The key difference between Medicine 2.0 and Medicine 3.0 has to do with how and when we apply our tactics. Typically, Medicine 2.0 steps in only when something is acutely wrong, like an infection or a broken bone, with short-term fixes for the immediate problem. In Medicine 3.0, our tactics must become interwoven into our daily lives. We eat, breathe, and sleep them—literally. Medicine 2.0 relies on two types of tactics, broadly speaking: procedures (e.g., surgery) and medications. Our tactics in Medicine 3.0 fall into five broad domains: exercise, nutrition, sleep, emotional health, and exogenous molecules, meaning drugs, hormones, or supplements.",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 6"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "So we will break down this thing called exercise into its most important components: strength, stability, aerobic efficiency, and peak aerobic capacity. Increasing your limits in each of these areas is necessary if you are hoping to reach your limit of lifespan and healthspan.",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 7"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "A good strategy allows us to adopt new tactics and discard old ones in service of our objectives.",
+              "src": "highlights",
+              "at": "Chapter 3, highlight 8"
+            },
+            "beside": "m2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Mendelian randomization shows higher LDL cholesterol is causally linked to cardiovascular disease.",
+              "cite": [
+                {
+                  "src": "attia-outlive",
+                  "at": "Chapter 3, part 5"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "A 2017 consensus of lipid experts found gene variants in over 50 genes that lower LDL also lower heart disease risk in proportion, in studies of more than 300,000 people.",
+                "cite": [
+                  {
+                    "src": "ference-2017",
+                    "at": "Mendelian randomization"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It adds that lifelong lower LDL brings up to three times the benefit of a statin started late in life, which fits Attia's case for acting early.",
+                "cite": [
+                  {
+                    "src": "ference-2017",
+                    "at": "cumulative exposure"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-08",
+            "beside": "m6"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch3c1",
+      "form": "choice",
+      "prompt": "Which of these is NOT one of Attia's three ways healthspan declines?",
+      "options": [
+        "Cognitive",
+        "Physical",
+        "Financial",
+        "Emotional"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch3c2",
+      "form": "choice",
+      "prompt": "What does “squaring the longevity curve” mean?",
+      "options": [
+        "Living to exactly one hundred",
+        "Keeping function high into old age, with a short decline at the end",
+        "Adding years after function has fallen"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1d"
+        },
+        {
+          "see": "fg1"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch3c3",
+      "form": "choice",
+      "prompt": "Which is NOT one of his five tactical domains?",
+      "options": [
+        "Sleep",
+        "Emotional health",
+        "Genetic testing",
+        "Nutrition"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5b"
+        },
+        {
+          "see": "s5c"
+        },
+        {
+          "see": "s5d"
+        },
+        {
+          "see": "s5e"
+        },
+        {
+          "see": "s5f"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch3c4",
+      "form": "choice",
+      "prompt": "In what order does Attia say to plan?",
+      "options": [
+        "Tactics, then strategy",
+        "Objective, then strategy, then tactics",
+        "Strategy, then objective"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch3rc1",
+      "form": "recall",
+      "prompt": "What is squaring the longevity curve?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s1d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch3rc2",
+      "form": "recall",
+      "prompt": "Name the five tactical domains.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5b"
+        },
+        {
+          "see": "s5c"
+        },
+        {
+          "see": "s5d"
+        },
+        {
+          "see": "s5e"
+        },
+        {
+          "see": "s5f"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch3t1",
+      "form": "choice",
+      "prompt": "A friend wants to start by finding the perfect supplement stack. What would Attia say?",
+      "options": [
+        "Good idea: supplements are the fastest win",
+        "Start with your objective and strategy; tactics come after",
+        "Skip supplements and only diet"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch3t2",
+      "form": "choice",
+      "prompt": "Why can't a randomized trial tell a healthy forty-year-old how to prevent heart disease?",
+      "options": [
+        "Trials are too small",
+        "It would have to run for decades",
+        "Trials ignore heart disease"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s6b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m6"
+      }
+    },
+    {
+      "id": "ch3t3",
+      "form": "choice",
+      "prompt": "What do Mendelian randomization studies show about LDL and heart disease?",
+      "options": [
+        "Lower LDL from birth lowers risk, more than a statin started late",
+        "LDL has no effect on heart disease",
+        "Only very high LDL matters"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "fn1"
+        },
+        {
+          "see": "fn1b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what is Attia's objective, and why does he put strategy before tactics?",
+    "checklist": [
+      "Live longer and better: a Bonus Decade, not a Marginal one",
+      "The strategy is to delay the Horsemen and the decline of aging",
+      "Tactics only make sense once the strategy is clear"
+    ],
+    "keyPoints": [
+      "s1a",
+      "thesis",
+      "s2a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch3c1",
+      "ch3c2",
+      "ch3c3",
+      "ch3c4",
+      "ch3t1",
+      "ch3t2",
+      "ch3t3"
+    ],
+    "extra": []
+  }
+}

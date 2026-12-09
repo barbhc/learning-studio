@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "id": "correlation-causation",
+  "topicId": "statistics-risk",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Correlation, Causation and Trials",
+  "summary": "Two things rising together doesn't mean one causes the other. Look for a common cause, the arrow running backwards, or luck running out; a randomized trial is the fair test.",
+  "minutes": 25,
+  "goals": [
+    "Name three reasons a correlation can appear without causation",
+    "Say why random allocation makes a fair comparison",
+    "Spot regression to the mean in a before-and-after story"
+  ],
+  "sources": [
+    "spiegelhalter"
+  ],
+  "predict": [
+    {
+      "id": "p-waitrose",
+      "prompt": "Houses near a Waitrose supermarket sell for £36,000 more. Does opening a Waitrose push prices up?",
+      "options": [
+        "Probably not: Waitrose opens in wealthy areas",
+        "Yes, clearly",
+        "Only for new houses"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-waitrose-r",
+          "kind": "context",
+          "text": "It was just a correlation; Waitrose opens stores in wealthy areas, so the causation probably runs the other way.",
+          "cite": [
+            {
+              "src": "spiegelhalter",
+              "at": "ch4-reverse"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "Why things move together",
+        "parts": [
+          {
+            "id": "corr",
+            "name": "Correlation",
+            "claim": {
+              "id": "sys-corr",
+              "kind": "context",
+              "text": "A correlation from −1 to 1 says how close points fall to a straight line; it only summarizes association, and can't show why.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch2-correlation"
+                },
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch2-not-cause"
+                }
+              ]
+            }
+          },
+          {
+            "id": "confounder",
+            "name": "Common cause",
+            "claim": {
+              "id": "sys-conf",
+              "kind": "context",
+              "text": "A confounder influences both things: ice-cream sales and drownings both rise with warm weather.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch4-confounder"
+                }
+              ]
+            }
+          },
+          {
+            "id": "reverse",
+            "name": "Backwards arrow",
+            "claim": {
+              "id": "sys-rev",
+              "kind": "context",
+              "text": "Reverse causation: non-drinkers' higher death rates partly reflect ill people having stopped drinking.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch4-reverse"
+                }
+              ]
+            }
+          },
+          {
+            "id": "rtm",
+            "name": "Luck running out",
+            "claim": {
+              "id": "sys-rtm",
+              "kind": "context",
+              "text": "Speed cameras go where accidents recently peaked; when accidents fall, the cameras get the credit, but about two-thirds of the apparent benefit is regression to the mean.",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch5-speed-cameras"
+                }
+              ]
+            }
+          },
+          {
+            "id": "trial",
+            "name": "Fair test",
+            "claim": {
+              "id": "sys-trial",
+              "kind": "context",
+              "text": "A randomized trial allocates people at random, so the groups are alike in everything, \"including those factors that we don't know about\".",
+              "cite": [
+                {
+                  "src": "spiegelhalter",
+                  "at": "ch4-rct"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cause",
+      "block": "Claims",
+      "props": {
+        "heading": "What \"causes\" means",
+        "claims": [
+          {
+            "id": "cause",
+            "kind": "context",
+            "text": "\"X causes Y\" means that if we intervene to make X happen, Y tends to happen more often; most smokers don't get lung cancer, yet smoking causes it.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-causation"
+              }
+            ]
+          },
+          {
+            "id": "mozz",
+            "kind": "context",
+            "text": "US mozzarella consumption and civil engineering doctorates correlate at 0.96, presumably because both rose over the same years.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-mozzarella"
+              }
+            ]
+          },
+          {
+            "id": "lurking",
+            "kind": "context",
+            "text": "Unmeasured common causes are lurking factors. \"Fizzy drinks make teenagers violent\" might be a shared peer group, or violence working up a thirst.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-lurking"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "fair-trial",
+        "heading": "See it work: who ends up in which group",
+        "controls": [
+          {
+            "id": "allocate",
+            "label": "Allocation",
+            "states": [
+              {
+                "id": "chosen",
+                "label": "Chosen by hand",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-chosen",
+                    "kind": "context",
+                    "text": "When people are chosen for treatment, systematic differences between the groups creep in: allocation bias.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch3-biases"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "random",
+                "label": "At random",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-random",
+                    "kind": "context",
+                    "text": "Random allocation makes the groups alike in everything, including factors nobody knows about.",
+                    "cite": [
+                      {
+                        "src": "spiegelhalter",
+                        "at": "ch4-rct"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "look",
+            "label": "Hidden factor",
+            "states": [
+              {
+                "id": "hidden",
+                "label": "Hidden",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-hidden",
+                    "kind": "reasoning",
+                    "text": "If the healthier people go mostly into the treated group, it will look better even if the treatment does nothing.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-conf"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "shown",
+                "label": "Shown",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-shown",
+                    "kind": "reasoning",
+                    "text": "Showing the hidden factor reveals the imbalance by hand and the rough balance at random, including for factors nobody measured.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-trial"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-simpson",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if women's acceptance rate is higher in every subject, but lower overall?",
+        "options": [
+          "Women applied more to the competitive subjects",
+          "The numbers must be wrong",
+          "Men were favoured"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "simpson",
+            "kind": "context",
+            "text": "At Cambridge in 1996, 24% of men and 23% of women were accepted overall, yet women did better in each subject, because more women applied to competitive ones like medicine: Simpson's paradox.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-simpson"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "real",
+      "block": "Claims",
+      "props": {
+        "heading": "Stories to check",
+        "claims": [
+          {
+            "id": "examples",
+            "kind": "context",
+            "text": "Autism is often diagnosed soon after vaccination because both happen around the same age; popes live long because they are chosen from people who didn't die young.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-examples"
+              }
+            ]
+          },
+          {
+            "id": "rtm-more",
+            "kind": "context",
+            "text": "Football managers sacked after a losing run see their successors credited with the return to normal: regression to the mean.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch5-rtm-examples"
+              }
+            ]
+          },
+          {
+            "id": "placebo",
+            "kind": "context",
+            "text": "Much of the improvement in a trial's placebo group may be regression to the mean: people join when they have symptoms, and many would have got better anyway.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch5-placebo"
+              }
+            ]
+          },
+          {
+            "id": "hill",
+            "kind": "context",
+            "text": "Without a trial, Bradford Hill's guides help: an effect too big for plausible confounding, cause before effect, a dose response, a plausible mechanism, and replication.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-bradford-hill"
+              }
+            ]
+          },
+          {
+            "id": "trials-now",
+            "kind": "context",
+            "text": "Randomized trials now test policies too: students nominating a \"study supporter\" to get encouraging texts had a 27% higher pass rate.",
+            "cite": [
+              {
+                "src": "spiegelhalter",
+                "at": "ch4-other-rcts"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "cc-rb-conf",
+      "form": "choice",
+      "prompt": "Ice-cream sales and drownings rise together. Why?",
+      "options": [
+        "Warm weather drives both",
+        "Ice cream causes drowning",
+        "Drowning causes ice cream sales"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-conf"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "confounder"
+      }
+    },
+    {
+      "id": "cc-rb-trial",
+      "form": "choice",
+      "prompt": "Why allocate at random?",
+      "options": [
+        "The groups end up alike, even in factors nobody knows about",
+        "It's quicker",
+        "It guarantees the treatment works"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-trial"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "trial"
+      }
+    },
+    {
+      "id": "cc-rb-rtm",
+      "form": "choice",
+      "prompt": "Speed cameras go where accidents just peaked, and accidents then fall. What explains much of the fall?",
+      "options": [
+        "Regression to the mean",
+        "The cameras alone",
+        "Better weather"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-rtm"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "rtm"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "cc-q-chosen",
+      "form": "choice",
+      "prompt": "A doctor picks which patients get a new treatment. What can go wrong?",
+      "options": [
+        "Allocation bias: the groups differ from the start",
+        "Nothing, doctors know best",
+        "The placebo stops working"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-chosen"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "cc-q-simpson",
+      "form": "what-if",
+      "prompt": "What if women do better in every subject but worse overall?",
+      "options": [
+        "They applied more to competitive subjects",
+        "The data must be wrong",
+        "Men were favoured"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "simpson"
+        }
+      ],
+      "spot": {
+        "block": "wi-simpson"
+      }
+    },
+    {
+      "id": "cc-q-waitrose",
+      "form": "choice",
+      "prompt": "\"A nearby Waitrose adds £36,000 to house prices.\" What's the likely story?",
+      "options": [
+        "Reverse causation: Waitrose picks wealthy areas",
+        "Waitrose causes higher prices",
+        "A coincidence with no pattern"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "p-waitrose-r"
+        },
+        {
+          "see": "sys-rev"
+        }
+      ],
+      "spot": {
+        "block": "system"
+      }
+    },
+    {
+      "id": "cc-q-mozz",
+      "form": "choice",
+      "prompt": "Mozzarella eating and engineering doctorates correlate at 0.96. Why?",
+      "options": [
+        "Both simply rose over the same years",
+        "Cheese makes engineers",
+        "Engineers eat cheese"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "mozz"
+        }
+      ],
+      "spot": {
+        "block": "cause"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why \"people who do X are healthier\" doesn't prove X makes you healthier.",
+    "checklist": [
+      "Did I mention a common cause?",
+      "Did I mention the arrow running backwards?",
+      "Did I say a randomized trial is the fair test?"
+    ],
+    "keyPoints": [
+      "sys-conf",
+      "sys-rev",
+      "sys-trial"
+    ]
+  },
+  "review": {
+    "use": [
+      "cc-rb-conf",
+      "cc-rb-trial",
+      "cc-rb-rtm",
+      "cc-q-chosen",
+      "cc-q-simpson",
+      "cc-q-waitrose"
+    ],
+    "extra": [
+      {
+        "id": "cc-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is regression to the mean? Give one example.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "sys-rtm"
+          }
+        ],
+        "spot": {
+          "block": "system"
+        }
+      }
+    ]
+  }
+}

@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import type { Approvals, PendingTopic } from "../../core/approvals.ts";
-import { SourceCard } from "../components/SourceCard.tsx";
+import { SourceList } from "../components/SourceGroup.tsx";
 import { api, ApiError } from "../api.ts";
+import { LeftPage, RightPage, PageIndex } from "../duo/Pages.tsx";
+import { useDuoPose } from "../duo/useDuoPose.ts";
 
-const TYPE_NAMES: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill" };
+const TYPE_NAMES: Record<string, string> = { mechanism: "Mechanism", story: "Story", literature: "Literature", skill: "Skill", chapter: "Book chapter" };
 
 /** A10: the plan of one topic, shown in brief, with the one action that matters here. */
 function PlanCard({ t, onAccept }: { t: PendingTopic; onAccept: () => Promise<void> }) {
@@ -54,6 +56,7 @@ function PlanCard({ t, onAccept }: { t: PendingTopic; onAccept: () => Promise<vo
  * same as on each topic page: the same record, the same checks.
  */
 export function ApprovalsPage() {
+  const pose = useDuoPose();
   const [data, setData] = useState<({ seq: number } & Approvals) | null>(null);
   const [error, setError] = useState<string | null>(null);
   const load = () => api.approvals().then(setData, (e: Error) => setError(e.message));
@@ -73,7 +76,8 @@ export function ApprovalsPage() {
   };
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar">
         <Link to="/">Today</Link>
       </nav>
@@ -89,6 +93,14 @@ export function ApprovalsPage() {
           {error}
         </p>
       )}
+      {pose === "open" && data && (
+        <PageIndex
+          label="Topics waiting"
+          items={data.topics.map((t) => ({ id: `ap-${t.id}`, title: t.title, note: [t.plan ? "plan" : "", t.sources.length ? `${t.sources.length} source${t.sources.length === 1 ? "" : "s"}` : ""].filter(Boolean).join(", ") }))}
+        />
+      )}
+      </LeftPage>
+      <RightPage>
       {!data ? (
         <p className="muted">Loading…</p>
       ) : data.count === 0 ? (
@@ -106,18 +118,19 @@ export function ApprovalsPage() {
             {t.sources.length > 0 && (
               <>
                 <p className="small muted">
-                  {t.sources.length} {t.sources.length === 1 ? "source" : "sources"} to decide. Open each link before you approve it.
+                  {t.sources.length} {t.sources.length === 1 ? "source" : "sources"} to decide. Sources from the same site are grouped, so one tap approves them all. Open the links before you approve.
                 </p>
-                <ol className="stack plain">
-                  {t.sources.map((s) => (
-                    <SourceCard key={s.id} s={s} onDecide={(status, reason) => run((seq) => api.decide(t.id, s.id, seq, status, reason))} />
-                  ))}
-                </ol>
+                <SourceList
+                  sources={t.sources}
+                  onDecide={(id, status, reason) => run((seq) => api.decide(t.id, id, seq, status, reason))}
+                  onDecideMany={(ids, status) => run((seq) => api.decideMany(t.id, ids, seq, status))}
+                />
               </>
             )}
           </section>
         ))
       )}
+      </RightPage>
     </main>
   );
 }

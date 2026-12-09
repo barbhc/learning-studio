@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "id": "graphing-lines",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Graphs of Lines: Slope and Intercept",
+  "summary": "Every straight line is y = mx + c. Change m and the line tilts; change c and it slides up or down.",
+  "minutes": 25,
+  "goals": [
+    "Plot points from an equation and read coordinates",
+    "Say what the slope m and the intercept c each do to a line",
+    "Read the slope and intercept of a real-world rule, such as a cost per mile plus a fee"
+  ],
+  "sources": [
+    "elwes-graphs",
+    "openstax-55",
+    "openstax-58"
+  ],
+  "predict": [
+    {
+      "id": "p-steep",
+      "prompt": "Which line is steeper: y = 2x − 1 or y = x?",
+      "options": [
+        "y = 2x − 1",
+        "y = x",
+        "They are equally steep"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-steep-r",
+          "kind": "context",
+          "text": "y = x has gradient 1 and y = 2x − 1 has gradient 2, and the steeper line has the larger gradient.",
+          "cite": [
+            {
+              "src": "elwes-graphs",
+              "at": "gradient-examples"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "The parts of a line's graph",
+        "parts": [
+          {
+            "id": "axes",
+            "name": "Axes",
+            "claim": {
+              "id": "sys-axes",
+              "kind": "context",
+              "text": "Two number lines cross at the origin, where both are 0: the horizontal x-axis and the vertical y-axis.",
+              "cite": [
+                {
+                  "src": "elwes-graphs",
+                  "at": "axes"
+                }
+              ]
+            }
+          },
+          {
+            "id": "point",
+            "name": "A point",
+            "claim": {
+              "id": "sys-point",
+              "kind": "context",
+              "text": "A point (4, 5) is 4 across and 5 up; muddling (4, 5) with (5, 4) is the commonest mistake.",
+              "cite": [
+                {
+                  "src": "elwes-graphs",
+                  "at": "coordinates"
+                }
+              ]
+            }
+          },
+          {
+            "id": "graph",
+            "name": "The line",
+            "claim": {
+              "id": "sys-graph",
+              "kind": "context",
+              "text": "\"Every point on the line is a solution of the equation. Every solution of this equation is a point on this line.\"",
+              "cite": [
+                {
+                  "src": "openstax-55",
+                  "at": "graph"
+                }
+              ]
+            }
+          },
+          {
+            "id": "slope",
+            "name": "Slope",
+            "claim": {
+              "id": "sys-slope",
+              "kind": "context",
+              "text": "The slope, or gradient, is how far the line rises for each step across: rise ÷ run.",
+              "cite": [
+                {
+                  "src": "openstax-58",
+                  "at": "slope"
+                }
+              ]
+            }
+          },
+          {
+            "id": "intercept",
+            "name": "Intercept",
+            "claim": {
+              "id": "sys-int",
+              "kind": "context",
+              "text": "The y-intercept c is the value of y when x = 0, where the line cuts the y-axis.",
+              "cite": [
+                {
+                  "src": "elwes-graphs",
+                  "at": "y-mx-c"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "plot",
+      "block": "Claims",
+      "props": {
+        "heading": "From equation to line",
+        "claims": [
+          {
+            "id": "plotting",
+            "kind": "context",
+            "text": "To draw y = 2x − 1, put in values of x: x = 1 gives (1, 1), x = 0 gives (0, −1), x = 4 gives (4, 7).",
+            "cite": [
+              {
+                "src": "elwes-graphs",
+                "at": "plotting"
+              }
+            ]
+          },
+          {
+            "id": "three",
+            "kind": "context",
+            "text": "Two points fix a line, but use three: with two, one wrong point still gives a line, just the wrong one; with three, a mistake shows because they don't line up.",
+            "cite": [
+              {
+                "src": "openstax-55",
+                "at": "three-points"
+              }
+            ]
+          },
+          {
+            "id": "rate",
+            "kind": "context",
+            "text": "\"Slope is a rate of change.\" Between (2, 3) and (7, 6) the rise is 3 and the run is 5, so the slope is 3/5.",
+            "cite": [
+              {
+                "src": "openstax-58",
+                "at": "two-points"
+              }
+            ]
+          },
+          {
+            "id": "same",
+            "kind": "context",
+            "text": "\"A straight line has the same steepness, wherever you calculate it.\"",
+            "cite": [
+              {
+                "src": "elwes-graphs",
+                "at": "gradient-examples"
+              }
+            ]
+          },
+          {
+            "id": "mc",
+            "kind": "context",
+            "text": "In y = mx + c the slope is m, the number x is multiplied by, so y = 5x + 2 has slope 5 and crosses the y-axis at 2.",
+            "cite": [
+              {
+                "src": "elwes-graphs",
+                "at": "y-mx-c"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "line-graph",
+        "heading": "See it work: tilt and slide one line",
+        "controls": [
+          {
+            "id": "slope",
+            "label": "Slope m",
+            "states": [
+              {
+                "id": "sm1",
+                "label": "−1",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-neg",
+                    "kind": "context",
+                    "text": "A negative slope goes downhill: y = −x drops 1 for every 1 across.",
+                    "cite": [
+                      {
+                        "src": "elwes-graphs",
+                        "at": "downhill"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "s05",
+                "label": "½",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-half",
+                    "kind": "context",
+                    "text": "y = ½x + 3 rises 1 for a run of 2, a slope of ½.",
+                    "cite": [
+                      {
+                        "src": "openstax-58",
+                        "at": "slope-intercept"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "s1",
+                "label": "1",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-one",
+                    "kind": "context",
+                    "text": "y = x rises at 45°: 1 up for each 1 across.",
+                    "cite": [
+                      {
+                        "src": "elwes-graphs",
+                        "at": "line-equation"
+                      },
+                      {
+                        "src": "elwes-graphs",
+                        "at": "gradient-examples"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "s2",
+                "label": "2",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-two",
+                    "kind": "context",
+                    "text": "On y = 2x − 1, 1 across means 2 up: slope 2, steeper than y = x.",
+                    "cite": [
+                      {
+                        "src": "elwes-graphs",
+                        "at": "gradient-examples"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "intercept",
+            "label": "Intercept c",
+            "states": [
+              {
+                "id": "cm2",
+                "label": "−2",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-cm2",
+                    "kind": "reasoning",
+                    "text": "With c = −2 the whole line slides down to cross the y-axis at −2; its tilt does not change.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-int"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "c0",
+                "label": "0",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-c0",
+                    "kind": "context",
+                    "text": "With c = 0 the line passes through the origin, like y = x.",
+                    "cite": [
+                      {
+                        "src": "elwes-graphs",
+                        "at": "line-equation"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "c2",
+                "label": "2",
+                "tone": "ok",
+                "claims": [
+                  {
+                    "id": "wm-c2",
+                    "kind": "context",
+                    "text": "Lines with the same slope and different intercepts, like y = 2x + 1 and y = 2x + 2, are parallel.",
+                    "cite": [
+                      {
+                        "src": "elwes-graphs",
+                        "at": "parallel"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-flat",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "What if the line is perfectly flat, like y = 4?",
+        "options": [
+          "Its slope is 0",
+          "Its slope is undefined",
+          "Its slope is 4"
+        ],
+        "answer": 0,
+        "reason": [
+          {
+            "id": "flat",
+            "kind": "context",
+            "text": "y = 4 is a horizontal line; between (2, 4) and (4, 4) the rise is 0, so its slope is 0. A vertical line's slope is undefined, since the run is 0.",
+            "cite": [
+              {
+                "src": "openstax-58",
+                "at": "horizontal-vertical"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "real",
+      "block": "Claims",
+      "props": {
+        "heading": "Reading a real rule",
+        "claims": [
+          {
+            "id": "van",
+            "kind": "context",
+            "text": "Sam's van costs C = 0.5d + 60 dollars a week for d miles.",
+            "cite": [
+              {
+                "src": "openstax-58",
+                "at": "van"
+              }
+            ]
+          },
+          {
+            "id": "van-r",
+            "kind": "reasoning",
+            "text": "So the slope 0.5 is 50 cents a mile and the intercept 60 is $60 a week even at 0 miles; 250 miles costs 0.5 × 250 + 60 = $185.",
+            "cite": [],
+            "basedOn": [
+              "van",
+              "sys-slope"
+            ]
+          },
+          {
+            "id": "celsius",
+            "kind": "context",
+            "text": "Celsius to Fahrenheit, y = 1.8x + 32, is a straight line with slope 1.8 and intercept 32.",
+            "cite": [
+              {
+                "src": "elwes-graphs",
+                "at": "celsius"
+              }
+            ]
+          },
+          {
+            "id": "read",
+            "kind": "context",
+            "text": "Reading a graph, what its intercepts and slope mean, is called \"a real-world skill\", more useful than drawing one.",
+            "cite": [
+              {
+                "src": "openstax-58",
+                "at": "read-graphs"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "gl-rb-order",
+      "form": "order",
+      "prompt": "Put the points of y = 2x − 1 in order from left to right.",
+      "options": [
+        "(4, 7)",
+        "(0, −1)",
+        "(1, 1)"
+      ],
+      "answer": [
+        1,
+        2,
+        0
+      ],
+      "reason": [
+        {
+          "see": "plotting"
+        }
+      ],
+      "spot": {
+        "block": "plot"
+      }
+    },
+    {
+      "id": "gl-rb-slope",
+      "form": "choice",
+      "prompt": "What is the slope of y = 5x + 2?",
+      "options": [
+        "5",
+        "2",
+        "7"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "mc"
+        }
+      ],
+      "spot": {
+        "block": "plot"
+      }
+    },
+    {
+      "id": "gl-rb-int",
+      "form": "choice",
+      "prompt": "Where does y = 5x + 2 cross the y-axis?",
+      "options": [
+        "At 2",
+        "At 5",
+        "At 0"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sys-int"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "intercept"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "gl-q-par",
+      "form": "choice",
+      "prompt": "Which line is parallel to y = 2x + 1?",
+      "options": [
+        "y = 2x + 2",
+        "y = 3x + 1",
+        "y = x + 1"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wm-c2"
+        }
+      ],
+      "spot": {
+        "block": "model"
+      }
+    },
+    {
+      "id": "gl-q-flat",
+      "form": "what-if",
+      "prompt": "What if the line is flat, like y = 4?",
+      "options": [
+        "Its slope is 0",
+        "Its slope is undefined",
+        "It has no intercept"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "flat"
+        }
+      ],
+      "spot": {
+        "block": "wi-flat"
+      }
+    },
+    {
+      "id": "gl-q-van",
+      "form": "choice",
+      "prompt": "In C = 0.5d + 60, what does the 60 mean?",
+      "options": [
+        "$60 a week even at 0 miles",
+        "60 cents a mile",
+        "60 miles a week"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "van-r"
+        }
+      ],
+      "spot": {
+        "block": "real"
+      }
+    },
+    {
+      "id": "gl-q-three",
+      "form": "choice",
+      "prompt": "Why plot three points, not two?",
+      "options": [
+        "A wrong point shows up when they don't line up",
+        "Two points can't make a line",
+        "It looks nicer"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "three"
+        }
+      ],
+      "spot": {
+        "block": "plot"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what the m and the c in y = mx + c do to a line.",
+    "checklist": [
+      "Did I say m is the slope, rise over run?",
+      "Did I say c is where it crosses the y-axis?",
+      "Did I say changing c slides the line without tilting it?"
+    ],
+    "keyPoints": [
+      "sys-slope",
+      "sys-int",
+      "mc"
+    ]
+  },
+  "review": {
+    "use": [
+      "gl-rb-order",
+      "gl-rb-slope",
+      "gl-rb-int",
+      "gl-q-par",
+      "gl-q-flat",
+      "gl-q-van"
+    ],
+    "extra": [
+      {
+        "id": "gl-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you find the slope between two points?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "rate"
+          }
+        ],
+        "spot": {
+          "block": "plot"
+        }
+      }
+    ]
+  }
+}

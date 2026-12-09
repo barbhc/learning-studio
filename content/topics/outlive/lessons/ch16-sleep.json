@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "id": "ch16-sleep",
+  "topicId": "outlive",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 16: The Awakening",
+  "summary": "How Attia went from bragging about little sleep to treating it as a wonder drug for metabolism, heart and brain, and his rules for sleeping well.",
+  "minutes": 30,
+  "goals": [
+    "Say how much sleep most adults need.",
+    "Explain how poor sleep harms metabolism and the brain.",
+    "List Attia's main rules for better sleep."
+  ],
+  "sources": [
+    "attia-outlive",
+    "highlights"
+  ],
+  "chapter": {
+    "n": 16,
+    "title": "The Awakening"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Evolution's answer",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Watch the question that changed his mind.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 16, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Insulin",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Watch what four short nights did to healthy people.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 16, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "name": "The brain's cleanup",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "Watch what happens in deep sleep.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 16, part 3"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Deep sleep",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "The slowest-wave stage of non-REM sleep, mostly in the first half of the night.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 16, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "REM sleep",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Dreaming sleep, with the body paralysed, mostly later in the night.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 16, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "CBT-I",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Cognitive behavioural therapy for insomnia.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 16, part 4"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, count how many hours you actually slept last night."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "How much sleep do most of us need?",
+      "options": [
+        "Five to six hours",
+        "Seven and a half to eight and a half hours",
+        "Ten hours or more"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "About seven and a half to eight and a half hours.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 16, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "What did four nights of 4.5 hours do to healthy young people?",
+      "options": [
+        "Nothing measurable",
+        "Gave them insulin levels like obese diabetics",
+        "Made them lose weight"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Insulin levels like obese middle-aged diabetics.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 16, part 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "What works best for long-term insomnia?",
+      "options": [
+        "Cognitive behavioural therapy",
+        "Sleeping pills",
+        "A nightcap"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Cognitive behavioural therapy for insomnia.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 16, part 4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How chapter 16 opens",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "With him lying down in a Baltimore park for thirty minutes and waking six hours later.",
+            "cite": [
+              {
+                "src": "attia-outlive",
+                "at": "Chapter 16, part 1"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Sleep is non-negotiable: too little wrecks insulin, appetite, heart and memory, and may help cause Alzheimer's, so measure it and protect it with darkness, cool, no alcohol and a fixed schedule.",
+          "cite": [
+            {
+              "src": "attia-outlive",
+              "at": "Chapter 16, part 1; Chapter 16, part 4"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "A sleepless doctor",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "As a resident working nearly 120 hours a week, he fell asleep at traffic lights.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Averaging under seven hours a night is linked to everything from colds to fatal heart attacks, and to type 2 diabetes.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Fixing a patient's sleep makes every other tactic work better.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Why evolution kept sleep",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "A former SEAL doctor asked him: if sleep is unimportant, why hasn't evolution got rid of it?",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Every animal studied sleeps, despite the danger; sleep is non-negotiable.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Most of us need about seven and a half to eight and a half hours.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Sleep, metabolism and the heart",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Four nights of 4.5 hours gave healthy young people the insulin levels of obese middle-aged diabetics.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Short sleep lowers the fullness hormone and raises the hunger hormone; short sleepers ate about 300 extra calories the next day.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "A genetic study found under six hours carried about 20 percent higher heart attack risk.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "Young athletes sleeping under six hours were more than two and a half times likelier to be injured.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Sleep and the brain",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Deep sleep moves important memories into long-term storage; REM helps creativity and separates emotions from memories.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "In deep sleep the brain flushes out amyloid-beta and tau, the proteins tied to Alzheimer's.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Poor sleep may be a cause of Alzheimer's, not only an early symptom.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "Common sleeping pills such as Ambien and benzodiazepines bring unconsciousness without real deep or REM sleep.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "How to sleep better",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Measure first: a tracker and questionnaires, and screen for sleep apnea.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Darkness, a cool room around 65°F, and no stimulating screens for two hours before bed.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Cut alcohol, which disrupts REM, and stop caffeine early; its half-life can be up to six hours.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Allow eight to nine hours in bed and keep a fixed wake-up time, even at weekends.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5e",
+                "kind": "text",
+                "text": "For lasting insomnia, cognitive behavioural therapy (CBT-I) works better than sleeping pills.",
+                "cite": [
+                  {
+                    "src": "attia-outlive",
+                    "at": "Chapter 16, part 4"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "hl",
+      "block": "Highlights",
+      "props": {
+        "heading": "Your highlights",
+        "items": [
+          {
+            "id": "h1",
+            "quote": {
+              "text": "No fewer than nine different studies have found that sleep deprivation increases insulin resistance by up to a third.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 1"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h2",
+            "quote": {
+              "text": "Both poor sleep and high stress activate the sympathetic nervous system, which—despite its name—is the opposite of calming. It is part of our fight-or-flight response, prompting the release of hormones called glucocorticoids, including the stress hormone cortisol. Cortisol raises blood pressure; it also causes glucose to be released from the liver, while inhibiting the uptake and utilization of glucose in the muscle and fat tissues, perhaps in order to prioritize glucose delivery to the brain. In the body, this manifests as elevated glucose due to stress-induced insulin resistance.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 2"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h3",
+            "quote": {
+              "text": "Compounding the problem, poor sleep also changes the way we behave around food. Studies by Eve van Cauter’s group have found that limiting subjects’ sleep to four or five hours a night suppresses their levels of leptin, the hormone that signals to us that we are fed, while increasing levels of ghrelin, the “hunger” hormone.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 3"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h4",
+            "quote": {
+              "text": "Researchers now know that we sleep in a series of well-defined stages, each of which has a specific function and a specific electrical brain wave “signature,” which is how researchers initially identified the different sleep stages. To visualize these stages, imagine that when you go to bed and close your eyes, you are embarking on a deep-ocean dive in a submarine. As your body relaxes, you fall asleep, hopefully within a few minutes, and your metaphorical vessel slips beneath the waves and begins its descent. Normally, our descent is quite rapid: we plunge into the depths, passing through a period of light sleep before dropping into deep sleep. This sleep stage is called non-REM, or NREM, sleep, and it comes in two strengths, light NREM and deep NREM. The latter is the more important of the two, especially for neurological health. In our submersible analogy, this is when we descend into the lightless depths of the sea, where our brain is immune from external stimuli. But that does not mean that there is nothing going on. As we descend into deep sleep, our brain waves slow until they reach an extremely low frequency, a chanting rhythm of about one to four cycles per second. This deep sleep dominates the first half of the night, although we typically cycle back and forth between deep and lighter NREM. Later in the night, typically, our “submersible” rises back up toward the surface, into a zone called rapid eye movement (REM) sleep. In this state, our eyeballs really will dart around behind our eyelids. We are “seeing” things, but only in our mind. This is where most of our dreaming occurs, as our mind processes images and events that seem familiar but are also strange or dislocated from their typical context. Interestingly, the electrical signature of REM sleep is very similar to that when we are awake; the main difference is that our body is paralyzed, which is probably not accidental, since it prevents us from acting on our bizarre dream thoughts. It wouldn’t be good if we could just get up and run around while we were in REM sleep.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 4"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h5",
+            "quote": {
+              "text": "During a typical night, we will cycle between these sleep stages. These sleep cycles last about ninety minutes, and we may even wake up momentarily in between them—which",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 5"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h6",
+            "quote": {
+              "text": "Deep sleep is when the brain clears out its cache of short-term memories in the hippocampus and selects the important ones for long-term storage in the cortex, helping us to store and reinforce our most important memories of the day. Researchers have observed a direct, linear relationship between how much deep sleep we…",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 6"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h7",
+            "quote": {
+              "text": "In adulthood, our REM sleep time tends to plateau, but it remains important, especially for creativity and problem solving. By generating seemingly random associations between facts and memories, and by sorting out the promising connections from the meaningless ones, the brain can often come up with solutions to problems that stumped us the previous day. Research has also found that REM sleep is especially helpful with what is called procedural memory, learning new ways of moving the body, for athletes and for musicians. Another very important function of REM sleep is to help us…",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 7"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h8",
+            "quote": {
+              "text": "Perhaps most intriguing, REM sleep helps us maintain our emotional awareness. When we are deprived of REM, studies have found, we have a more difficult time reading others’ facial expressions. REM-deprived study subjects interpreted even friendly or neutral expressions as menacing. This is not trivial: our ability to function as social animals depends on our ability to understand and navigate the feelings of others. In short, REM sleep seems to protect our emotional equilibrium, while helping us process memories and information.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 8"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h9",
+            "quote": {
+              "text": "while we are in deep sleep, the brain activates a kind of internal waste disposal system that allows cerebrospinal fluid to flood in between the neurons and sweep away intercellular junk; while this happens, the neurons themselves pull back to allow this to happen, the way city residents are sometimes required to move their cars to allow street sweepers to pass through. This cleansing process flushes out detritus, including both amyloid-beta and tau, the two proteins linked to neurodegeneration. But if we do not spend enough time in deep sleep, the system cannot work as effectively, and amyloid and tau build up among the neurons.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 9"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h10",
+            "quote": {
+              "text": "More research points to the forties and sixties as the decades of life when deep sleep is especially important for the prevention of Alzheimer’s disease. People who have slept less during those decades seem to be at higher risk of developing dementia later on.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 10"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h11",
+            "quote": {
+              "text": "One drug that we do find helpful for assisting with sleep is trazodone, a fairly old anti-depressant (approved in 1981) that never really took off. At the doses used to treat depression, two hundred to three hundred milligrams per day, it had the unwanted side effect of causing users to fall asleep. But one man’s trash is another man’s treasure. That side effect is what we want in a sleep medication, especially if it also improves sleep architecture, which is exactly what trazodone does—and most other sleep meds do not. We typically use it at much lower doses, from one hundred milligrams down to fifty milligrams or even less; the optimal dosing depends on the individual, but the goal is to find the amount that improves their sleep quality without next-day grogginess. (We have also had good results with the supplement ashwagandha.)",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 11"
+            },
+            "beside": "m2"
+          },
+          {
+            "id": "h12",
+            "quote": {
+              "text": "Most people think of caffeine as a stimulant that somehow gives us energy, but actually it functions more as a sleep blocker. It works by inhibiting the receptor for a chemical called adenosine, which normally helps us go to sleep every night. Over the course of the day, adenosine builds up in our brain, creating what scientists call “sleep pressure,” or the drive to sleep. We may be tired and needing sleep, but if we ingest caffeine it effectively takes the phone off the hook, so our brain never gets the message. Tags: health, key definition",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 12"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h13",
+            "quote": {
+              "text": "Another way to help cultivate sleep pressure is via exercise, particularly sustained endurance exercise (e.g., zone 2), ideally not within two or three hours of bedtime. My patients often find that a thirty-minute zone 2 session can do wonders for their ability to fall asleep. Even better is exercise that entails some exposure to sunlight (i.e., outdoors).",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 13"
+            },
+            "beside": "m5"
+          },
+          {
+            "id": "h14",
+            "quote": {
+              "text": "How to Improve Your Sleep The following are some rules or suggestions that I try to follow to help me sleep better. These are not magic bullets but are mostly about creating better conditions for sleeping and letting your brain and body do the rest. The closer you can come to these operating conditions, the better your sleep will be. Of course, I’m not suggesting that it’s necessary to do all these things—in general, it’s best not to obsess over sleep. But the more of these you can check off, the better your odds of a good night of sleep. Don’t drink any alcohol, period—and if you absolutely, positively must, limit yourself to one drink before about 6 p.m. Alcohol probably impairs sleep quality more than any other factor we can control. Don’t confuse the drowsiness it produces with quality sleep. Don’t eat anything less than three hours before bedtime—and ideally longer. It’s best to go to bed with just a little bit of hunger (although being ravenous can be distracting.) Abstain from stimulating electronics, beginning two hours before bed. Try to avoid anything involving a screen if you’re having trouble falling asleep. If you must, use a setting that reduces the blue light from your screen. For at least one hour before bed, if not more, avoid doing anything that is anxiety-producing or stimulating, such as reading work email or, God help you, checking social media. These get the ruminative, worry-prone areas of our brain humming, which is not what you want. For folks who have access, spend time in a sauna or hot tub prior to bed. Once you get into the cool bed, your lowering body temperature will signal to your brain that it’s time to sleep. (A hot bath or shower works too.) The room should be cool, ideally in the midsixties. The bed should be cool too. Use a “cool” mattress or one of the many bed-cooling devices out there. These are also great tools for couples who prefer different temperatures at night, since both sides of the mattress can be controlled individually. Darken the room completely. Make it dark enough that you can’t see your hand in front of your face with your eyes open, if possible. If that is not achievable, use an eye shade. I use a silky one called Alaska Bear that costs about \\$8 and works better than the fancier versions I’ve tried. Give yourself enough time to sleep—what sleep scientists call a sleep opportunity. This means going to bed at least eight hours before you need to wake up, preferably nine. If you don’t even give yourself a chance to get adequate sleep, then the rest of this chapter is moot. Fix your wake-up time—and don’t deviate from it, even on weekends. If you need flexibility, you can vary your bedtime, but make it a priority to budget for at least eight hours in bed each night. Don’t obsess over your sleep, especially if you’re having problems. If you need an alarm clock, make sure it’s turned away from you so you can’t see the numbers. Clock-watching makes it harder to fall asleep. And if you find… The Pittsburgh Sleep Quality Index questionnaire is available at www.sleep.pitt.edu/instruments/#psqi; for a detailed guide to scoring, see Buysse et al. (1989). *6 The Epworth Sleepiness Scale and its scoring can be viewed at www.cdc.gov/niosh/emres/longhourstraining/scale.html. *7 The Insomnia Severity Index and information on its scoring and interpretation are available at www.ons.org/sites/default/files/InsomniaSeverityIndex_ISI.pdf. *8 To figure out your sleep chronotype, take the Morningness/Eveningness Questionnaire (MEQ) at https://reference.medscape.com/calculator/829/morningness-eveningness-questionnaire-meq. *9 The STOP-BANG Questionnaire is available at www.stopbang.ca/osa/screening.php.",
+              "src": "highlights",
+              "at": "Chapter 16, highlight 14"
+            },
+            "beside": "m5"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch16c1",
+      "form": "choice",
+      "prompt": "Why does Attia think sleep must matter?",
+      "options": [
+        "Doctors say so",
+        "It saves energy",
+        "Evolution kept it despite the danger"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch16c2",
+      "form": "choice",
+      "prompt": "What does the brain clear during deep sleep?",
+      "options": [
+        "Amyloid-beta and tau",
+        "Glucose",
+        "Cholesterol"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch16c3",
+      "form": "choice",
+      "prompt": "What's wrong with common sleeping pills?",
+      "options": [
+        "They're too weak",
+        "Nothing",
+        "They bring unconsciousness without real deep or REM sleep"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch16c4",
+      "form": "choice",
+      "prompt": "What bedroom temperature does he suggest?",
+      "options": [
+        "About 65°F",
+        "About 75°F",
+        "About 55°F"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch16rc1",
+      "form": "recall",
+      "prompt": "How does short sleep push you toward weight gain?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch16rc2",
+      "form": "recall",
+      "prompt": "What are Attia's main rules for a good night?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5b"
+        },
+        {
+          "see": "s5c"
+        },
+        {
+          "see": "s5d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch16t1",
+      "form": "choice",
+      "prompt": "You sleep six hours and plan to fix your diet instead. What would Attia say?",
+      "options": [
+        "Diet first",
+        "Fix sleep too; it drives insulin and hunger",
+        "Sleep doesn't affect weight"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3b"
+        },
+        {
+          "see": "s1c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch16t2",
+      "form": "choice",
+      "prompt": "A glass of wine helps you fall asleep. Why does Attia advise against it?",
+      "options": [
+        "It sedates but disrupts REM and later sleep",
+        "It has too much sugar",
+        "It keeps you awake at first"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch16t3",
+      "form": "choice",
+      "prompt": "You're fifty and worried about dementia. Where does sleep fit?",
+      "options": [
+        "It doesn't",
+        "Only after seventy",
+        "Good sleep may help prevent it, as the brain clears amyloid in deep sleep"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4b"
+        },
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: why does Attia call sleep a wonder drug?",
+    "checklist": [
+      "It protects insulin and appetite",
+      "It clears waste from the brain"
+    ],
+    "keyPoints": [
+      "s3a",
+      "s4b"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch16c1",
+      "ch16c2",
+      "ch16c3",
+      "ch16c4",
+      "ch16t1",
+      "ch16t2",
+      "ch16t3"
+    ],
+    "extra": []
+  }
+}

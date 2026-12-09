@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "id": "similar-triangles",
+  "topicId": "geometry",
+  "rev": 1,
+  "type": "mechanism",
+  "title": "Similar Triangles: Measuring What You Cannot Reach",
+  "summary": "Same angles force the same proportions. Use that, as Thales did, to measure a tower from its shadow and a ship from the shore.",
+  "minutes": 25,
+  "goals": [
+    "Say what makes two triangles similar",
+    "Set up a proportion between matching sides",
+    "Measure a height from shadows, the way Thales is said to have done"
+  ],
+  "sources": [
+    "openstax-103",
+    "joyce-i47",
+    "joyce-i26"
+  ],
+  "predict": [
+    {
+      "id": "p-tower",
+      "prompt": "A 9-foot truck casts a 15-foot shadow. At the same moment a radio tower casts a 180-foot shadow. How tall is the tower?",
+      "options": [
+        "108 feet",
+        "150 feet",
+        "300 feet"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "p-tower-r",
+          "kind": "reasoning",
+          "text": "The shadow is 15 ÷ 9, five thirds of the height, for both. 180 is 12 × 15, so the tower is 12 × 9 = 108 feet.",
+          "cite": [],
+          "basedOn": [
+            "shadows",
+            "prop"
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "system",
+      "block": "SystemPicture",
+      "props": {
+        "heading": "Two similar triangles",
+        "parts": [
+          {
+            "id": "angles",
+            "name": "Equal angles",
+            "claim": {
+              "id": "sys-angles",
+              "kind": "context",
+              "text": "Similar triangles have the same angles and the same shape, but differ in size.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "similarity"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sides",
+            "name": "Proportional sides",
+            "claim": {
+              "id": "sys-sides",
+              "kind": "context",
+              "text": "Their corresponding sides are proportional.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "similarity"
+                }
+              ]
+            }
+          },
+          {
+            "id": "factor",
+            "name": "Scaling factor",
+            "claim": {
+              "id": "sys-factor",
+              "kind": "context",
+              "text": "The idea applies to all shapes, through a scaling factor: the ratio of corresponding measurements.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "similarity"
+                }
+              ]
+            }
+          },
+          {
+            "id": "sun",
+            "name": "The sun's rays",
+            "claim": {
+              "id": "sys-sun",
+              "kind": "context",
+              "text": "Thales is credited with measuring a pyramid's height by its shadow, at the moment his own shadow matched his height.",
+              "cite": [
+                {
+                  "src": "openstax-103",
+                  "at": "thales"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ratios",
+      "block": "Claims",
+      "props": {
+        "heading": "Ratios and proportions",
+        "claims": [
+          {
+            "id": "ratio",
+            "kind": "context",
+            "text": "A ratio is one fraction; a proportion is two equal fractions.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "similarity"
+              }
+            ]
+          },
+          {
+            "id": "cond",
+            "kind": "context",
+            "text": "To be similar, all corresponding angles must be equal and corresponding sides in proportion.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "thales"
+              }
+            ]
+          },
+          {
+            "id": "uses",
+            "kind": "context",
+            "text": "Triangles have long been used to find heights too tall to measure and distances too far to reach; similar triangles in particular have countless uses.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "intro"
+              }
+            ]
+          },
+          {
+            "id": "prop",
+            "kind": "reasoning",
+            "text": "So for two similar triangles, height ÷ shadow in one equals height ÷ shadow in the other: knowing three of the four numbers gives the fourth.",
+            "cite": [],
+            "basedOn": [
+              "sys-sides",
+              "ratio"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shadows",
+      "block": "Claims",
+      "props": {
+        "heading": "Shadow problems",
+        "claims": [
+          {
+            "id": "shadows",
+            "kind": "context",
+            "text": "Worked problems: a 9-foot truck casts a 15-foot shadow while a radio tower casts a 180-foot shadow; a 10-foot garage casts a 30-foot shadow while a tree casts a 180-foot shadow. Find the heights.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "shadow-problems"
+              }
+            ]
+          },
+          {
+            "id": "garage",
+            "kind": "reasoning",
+            "text": "The garage's shadow is three times its height, so the tree's is too: 180 ÷ 3 = 60 feet.",
+            "cite": [],
+            "basedOn": [
+              "shadows",
+              "prop"
+            ]
+          },
+          {
+            "id": "pyramid",
+            "kind": "context",
+            "text": "Thales matched the pyramid's height, shadow and slant to his own, and so is credited with finding the properties of similar right triangles.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "thales"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "model",
+      "block": "WorkingModel",
+      "props": {
+        "interactive": "similar-shadows",
+        "heading": "See it work: move the sun",
+        "controls": [
+          {
+            "id": "sun",
+            "label": "How high the sun is",
+            "states": [
+              {
+                "id": "low",
+                "label": "Low",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-low",
+                    "kind": "reasoning",
+                    "text": "Low sun, long shadows: like the garage, whose 30-foot shadow is three times its 10-foot height. A tree's shadow is then three times its height too.",
+                    "cite": [],
+                    "basedOn": [
+                      "garage"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mid",
+                "label": "Middle",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-mid",
+                    "kind": "reasoning",
+                    "text": "Like the truck, 9 feet tall with a 15-foot shadow: the tower's 180-foot shadow means a 108-foot tower.",
+                    "cite": [],
+                    "basedOn": [
+                      "p-tower-r"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "high",
+                "label": "High",
+                "tone": "plain",
+                "claims": [
+                  {
+                    "id": "wm-high",
+                    "kind": "reasoning",
+                    "text": "High sun, short shadows. The shadows change, but at any one moment the sun's rays make the same angle for every post and tree, so the triangles stay similar.",
+                    "cite": [],
+                    "basedOn": [
+                      "sys-angles",
+                      "sys-sun"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wi-time",
+      "block": "WhatIf",
+      "props": {
+        "prompt": "You measure the truck's shadow at 9 a.m. and the tower's at noon. Does the method still work?",
+        "options": [
+          "Yes, shadows are shadows",
+          "No: the sun's angle has changed, so the triangles are no longer similar",
+          "Only on a cloudy day"
+        ],
+        "answer": 1,
+        "reason": [
+          {
+            "id": "wi-time-r",
+            "kind": "reasoning",
+            "text": "The method needs the same angles in both triangles, and the shadows are compared at the same time for that reason. Hours apart, the sun's angle differs.",
+            "cite": [],
+            "basedOn": [
+              "cond",
+              "shadows"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ship",
+      "block": "Claims",
+      "props": {
+        "heading": "Thales and the ship",
+        "claims": [
+          {
+            "id": "ship-1",
+            "kind": "context",
+            "text": "Thales is also credited with finding a ship's distance from shore: walk the shore until a stick points at the ship at 90° to the shore, plant a stick further along, and keep walking.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "thales-ship"
+              }
+            ]
+          },
+          {
+            "id": "ship-2",
+            "kind": "context",
+            "text": "Then turn away from the shore at 90° until the planted stick lines up with the ship. The two triangles are similar, and proportions give the distance.",
+            "cite": [
+              {
+                "src": "openstax-103",
+                "at": "thales-ship"
+              }
+            ]
+          },
+          {
+            "id": "pyth",
+            "kind": "context",
+            "text": "Older proofs of Pythagoras probably used similar triangles: drop a perpendicular from the right angle, and the two small triangles are similar to the whole.",
+            "cite": [
+              {
+                "src": "joyce-i47",
+                "at": "other-proofs"
+              }
+            ]
+          },
+          {
+            "id": "ssa-sim",
+            "kind": "context",
+            "text": "Euclid also has a similarity theorem from two sides and an angle not between them, VI.7.",
+            "cite": [
+              {
+                "src": "joyce-i26",
+                "at": "congruence-theorems"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "system",
+  "rebuild": [
+    {
+      "id": "st-rb-steps",
+      "form": "order",
+      "prompt": "Put the steps of a shadow measurement in order.",
+      "options": [
+        "Set height ÷ shadow equal for both",
+        "Measure a post's height and shadow, and the tower's shadow, at the same moment",
+        "Solve for the tower's height"
+      ],
+      "answer": [
+        1,
+        0,
+        2
+      ],
+      "reason": [
+        {
+          "see": "shadows"
+        },
+        {
+          "see": "prop"
+        }
+      ],
+      "spot": {
+        "block": "shadows"
+      }
+    },
+    {
+      "id": "st-rb-sim",
+      "form": "choice",
+      "prompt": "What must be true for two triangles to be similar?",
+      "options": [
+        "Equal angles, and sides in proportion",
+        "Equal sides",
+        "Equal areas"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "cond"
+        }
+      ],
+      "spot": {
+        "block": "ratios"
+      }
+    },
+    {
+      "id": "st-rb-garage",
+      "form": "choice",
+      "prompt": "A 10-foot garage casts a 30-foot shadow. A tree casts a 180-foot shadow. The tree is:",
+      "options": [
+        "30 feet",
+        "60 feet",
+        "540 feet"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "garage"
+        }
+      ],
+      "spot": {
+        "block": "shadows"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "st-q-time",
+      "form": "what-if",
+      "prompt": "What if the two shadows were measured hours apart?",
+      "options": [
+        "The triangles would no longer be similar, so the answer would be wrong",
+        "It would not matter",
+        "The answer would be exactly double"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "wi-time-r"
+        }
+      ],
+      "spot": {
+        "block": "wi-time"
+      }
+    },
+    {
+      "id": "st-q-factor",
+      "form": "choice",
+      "prompt": "A photo is enlarged so every length doubles. What happens to the angles?",
+      "options": [
+        "They double",
+        "They stay the same",
+        "They halve"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sys-angles"
+        },
+        {
+          "see": "sys-factor"
+        }
+      ],
+      "spot": {
+        "block": "system",
+        "item": "factor"
+      }
+    },
+    {
+      "id": "st-q-ship",
+      "form": "choice",
+      "prompt": "In Thales' ship method, why is the walk on land useful?",
+      "options": [
+        "It builds a small triangle similar to the big one out to the ship",
+        "It tires out the ship's crew",
+        "It measures the sea's depth"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "ship-2"
+        }
+      ],
+      "spot": {
+        "block": "ship"
+      }
+    },
+    {
+      "id": "st-q-prop",
+      "form": "choice",
+      "prompt": "Which is a proportion?",
+      "options": [
+        "9/15",
+        "9/15 = 108/180",
+        "9 + 15"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "ratio"
+        }
+      ],
+      "spot": {
+        "block": "ratios"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you could measure a tall tree with a tape measure and a sunny day.",
+    "checklist": [
+      "Did I measure a post and its shadow, and the tree's shadow, at the same time?",
+      "Did I say the sun makes the same angle for both, so the triangles are similar?",
+      "Did I set height ÷ shadow equal and solve?"
+    ],
+    "keyPoints": [
+      "shadows",
+      "sys-angles",
+      "prop"
+    ]
+  },
+  "review": {
+    "use": [
+      "st-rb-steps",
+      "st-rb-sim",
+      "st-rb-garage",
+      "st-q-time",
+      "st-q-factor",
+      "st-q-ship"
+    ],
+    "extra": [
+      {
+        "id": "st-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how did Thales find a ship's distance from shore?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "ship-1"
+          },
+          {
+            "see": "ship-2"
+          }
+        ],
+        "spot": {
+          "block": "ship"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "id": "ch06-learning",
+  "topicId": "protocols",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 6: Protocols for Focus, Motivation and Learning",
+  "summary": "Huberman's six steps for learning on purpose: get alert, focus, create urgency, embrace errors, rest and sleep, then test yourself.",
+  "minutes": 30,
+  "goals": [
+    "List his six steps for self-directed learning, in order.",
+    "Say why errors and rest are part of learning, not a failure of it.",
+    "Describe mental contrasting (WOOP) and self-testing."
+  ],
+  "sources": [
+    "huberman-protocols",
+    "wilson-2019"
+  ],
+  "chapter": {
+    "n": 6,
+    "title": "Protocols for Focus, Motivation and Learning"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Limbic friction",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "He calls the agitation at the start of focused work “limbic friction”, his own term, and says it is normal.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Action before motivation",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "Action can produce motivation, not only the reverse.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Myths he rejects",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "He rejects “21 days to form a habit” and the idea that plasticity ends at 25.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, opening"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "SDAP",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "Self-directed adaptive plasticity, his term for learning on purpose: get alert, focus, urgency, errors, rest, repeat.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, opening"
+              }
+            ]
+          }
+        },
+        {
+          "term": "WOOP",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Gabriele Oettingen's mental contrasting: Wish, Outcome, Obstacles, Plan.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, Learning Protocol 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Micro rests",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Short pauses during practice, 5 to 30 seconds for motor skills, in which the brain replays what you just did.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, Learning Protocol 5"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, pick one skill you're learning now and note which step you usually skip."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "What error rate does he suggest aiming for while practising?",
+      "options": [
+        "None at all",
+        "About 15 to 30 percent",
+        "Over half"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "15 to 30 percent: about 30 for motor skills and 15 for cognitive ones; never make errors on purpose.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 6, Learning Protocol 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "Where should your phone be while you study?",
+      "options": [
+        "Face down on the desk",
+        "In your bag",
+        "In another room"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "In another room: a phone on the desk or in a bag reduced working memory compared with one in another room.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 6, Learning Protocol 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "Which sleep does he say matters most the night after learning?",
+      "options": [
+        "REM sleep",
+        "Napping the next day",
+        "None, sleep doesn't affect memory"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "REM sleep the first night after learning matters most, though deep sleep may matter more for some skills.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 6, Learning Protocol 4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "How he learned to learn",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "He fell behind in high school, then as a college sophomore decided to “study as if my life depended on it”.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, opening"
+              }
+            ]
+          },
+          {
+            "id": "i2",
+            "kind": "text",
+            "text": "Learning changes existing circuits; he says barely any new neurons are added after puberty, except for smell.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, opening"
+              }
+            ]
+          },
+          {
+            "id": "i3",
+            "kind": "text",
+            "text": "Adaptive plasticity is slow and fades at first; trauma, by contrast, can wire in after one event.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 6, opening"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Learning on purpose follows six steps in order: get alert, focus, create urgency, embrace errors, rest, and repeat with self-testing.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 6, opening"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Get alert and focused",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Be alert but not stressed, and put your phone in another room.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Arousal and learning follow an inverted U: too little or too much hurts.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Sleep, NSDR, stress control, water and stable blood sugar come first; then tools like exercise, cold, meditation or caffeine.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Prescription stimulants are “the heavy guns”: useful for skills you have, poor for learning new ones, and habit forming.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1e",
+                "kind": "text",
+                "text": "Focus is not flow: in flow you perform what you already know and don't learn.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "A state of urgency",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Think “state of urgency” rather than motivation, and build it with mental contrasting.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "WOOP: name a specific Wish, how the Outcome will feel, the honest Obstacles, and an if-then Plan; about ten minutes, written down.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Visualising only the goal can undermine effort; dwelling only on obstacles also fails; the contrast creates energy.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Embrace errors",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Practise just beyond your ability, aiming for 15 to 30 percent errors; never make errors on purpose.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "No gap, no change: the cerebellum compares what you tried with what happened and drives the fix.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "A 2019 modelling study found learning fastest at about 85 percent accuracy.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "The moments right after an error are primed for learning.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Sleep and rest",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Rest is where learning sets: sleep well the night after learning and take short pauses while practising.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 4; Chapter 6, Learning Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "During sleep the brain replays the day's firing sequences; after a bad night, do NSDR and don't fret.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Pause 5 to 30 seconds between motor repetitions and 5 to 10 minutes during cognitive learning.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "In NIH studies, most of the gain in a keyboard skill came during ten-second rests, when the brain replayed the sequence about twenty times faster.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 5"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Test yourself",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "After a learning bout, spend one to five minutes testing what you do and don't remember: “All of learning is anti-forgetting.”",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Reading once and recalling beat rereading for retention (Roediger and Karpicke, 2006).",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Highlighting helps only if you later write out what you highlighted.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 6"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "A friend or ChatGPT can quiz you; for motor skills, recall where you made errors.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 6, Learning Protocol 6"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "A 2019 modelling study found learning was fastest at about 85 percent accuracy.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 6, Learning Protocol 3"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "The Nature Communications study derived an optimal error rate of about 15.87 percent, so about 85 percent accuracy, and confirmed it in simulated learners.",
+                "cite": [
+                  {
+                    "src": "wilson-2019",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It studied algorithms on two-choice tasks, not people, and the authors call testing it in people future work; his 15 to 30 percent is a looser rule of thumb.",
+                "cite": [
+                  {
+                    "src": "wilson-2019",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-09",
+            "beside": "m3"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch6c1",
+      "form": "choice",
+      "prompt": "What is the first step of his learning sequence?",
+      "options": [
+        "Rest",
+        "Get alert",
+        "Test yourself"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "thesis"
+        },
+        {
+          "see": "s1a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch6c2",
+      "form": "choice",
+      "prompt": "What does WOOP stand for?",
+      "options": [
+        "Wish, Outcome, Obstacles, Plan",
+        "Work, Organise, Observe, Practise",
+        "Wake, Orient, Open, Proceed"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch6c3",
+      "form": "choice",
+      "prompt": "How long should you pause between motor repetitions?",
+      "options": [
+        "5 to 30 seconds",
+        "An hour",
+        "Never pause"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch6c4",
+      "form": "choice",
+      "prompt": "What does he say about highlighting?",
+      "options": [
+        "It's the best study method",
+        "It helps only if you later write out what you highlighted",
+        "It harms memory"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch6rc1",
+      "form": "recall",
+      "prompt": "List his six learning steps in order.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "thesis"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch6rc2",
+      "form": "recall",
+      "prompt": "Why does he say errors help learning?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s3b"
+        },
+        {
+          "see": "s3d"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch6t1",
+      "form": "choice",
+      "prompt": "You get every practice item right. What would he suggest?",
+      "options": [
+        "Keep going, it's working",
+        "Make it harder until you miss some",
+        "Make errors on purpose"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch6t2",
+      "form": "choice",
+      "prompt": "You've just finished an hour of language study. What's his best next step?",
+      "options": [
+        "Reread the chapter",
+        "Spend a few minutes testing yourself on it",
+        "Start a new topic"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s5a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch6t3",
+      "form": "choice",
+      "prompt": "What did the 85 percent study actually test?",
+      "options": [
+        "Students in classrooms",
+        "Learning algorithms in simulations",
+        "Athletes in training"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn1b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: how would you set up one study session by his six steps?",
+    "checklist": [
+      "Get alert and remove the phone",
+      "Work at a level where you make some errors, with short pauses",
+      "Test yourself after, and sleep well that night"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s1a",
+      "s3a",
+      "s5a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch6c1",
+      "ch6c2",
+      "ch6c3",
+      "ch6c4",
+      "ch6t1",
+      "ch6t2",
+      "ch6t3"
+    ],
+    "extra": []
+  }
+}

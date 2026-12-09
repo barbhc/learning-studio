@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "id": "discounts-markups-tax",
+  "topicId": "percent-growth",
+  "rev": 1,
+  "type": "skill",
+  "title": "Discounts, Markups and Sales Tax",
+  "summary": "Sale prices, store markups and sales tax are the same percent move, down or up. Work them forward, and backward to the price before.",
+  "minutes": 20,
+  "goals": [
+    "Find a sale price in one step",
+    "Work back from a sale price to the original",
+    "See markup and sales tax as the same calculation"
+  ],
+  "sources": [
+    "openstax-62"
+  ],
+  "predict": [
+    {
+      "id": "p-back",
+      "prompt": "After 10% off, two tires cost $189. Was the original price $207.90?",
+      "options": [
+        "Yes: add 10% back",
+        "No: $189 is 90% of the original, so it was $210",
+        "Yes, near enough"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-back-r",
+          "kind": "reasoning",
+          "text": "The sale price is the original × 0.9, so the original is 189 ÷ 0.9 = $210. Adding 10% of $189 measures against the wrong number.",
+          "cite": [],
+          "basedOn": [
+            "one-step",
+            "back"
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: a sale price",
+        "drill": "sale-price",
+        "a": 80,
+        "b": 30,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 30% of 80 is 24, and 80 minus 24 is 56.",
+          "cite": [],
+          "basedOn": [
+            "one-step"
+          ]
+        }
+      }
+    },
+    {
+      "id": "down",
+      "block": "Claims",
+      "props": {
+        "heading": "Discounts",
+        "claims": [
+          {
+            "id": "discount",
+            "kind": "context",
+            "text": "discount = percent discount × original price, and sale price = original price − discount.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "discount"
+              }
+            ]
+          },
+          {
+            "id": "one-step",
+            "kind": "context",
+            "text": "In one step: sale price = original price × (1 − percent discount). 30% off leaves 70% of the price.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "discount"
+              }
+            ]
+          },
+          {
+            "id": "back",
+            "kind": "context",
+            "text": "Knowing the sale price and the percent discount, the original price is found by solving that same equation for it.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "discount"
+              }
+            ]
+          },
+          {
+            "id": "stack",
+            "kind": "context",
+            "text": "Stacked discounts are applied one after the other, not added.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "two-discounts"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "up",
+      "block": "Claims",
+      "props": {
+        "heading": "Markups and sales tax",
+        "claims": [
+          {
+            "id": "markup",
+            "kind": "context",
+            "text": "A store pays the cost and adds a markup: retail price = cost × (1 + percent markup), the same as a discount with addition in place of subtraction.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "markup"
+              }
+            ]
+          },
+          {
+            "id": "tax",
+            "kind": "context",
+            "text": "Sales tax works the same way: total price = purchase price × (1 + tax rate). In the U.S. it is set by states and localities, and the rates add up.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "sales-tax"
+              }
+            ]
+          },
+          {
+            "id": "round",
+            "kind": "context",
+            "text": "Half a penny or more of tax rounds up.",
+            "cite": [
+              {
+                "src": "openstax-62",
+                "at": "sales-tax"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why-one",
+            "kind": "reasoning",
+            "text": "Taking 30% off leaves 100% − 30% = 70% of the price, so multiplying by 0.70 does both steps at once.",
+            "cite": [],
+            "basedOn": [
+              "one-step"
+            ]
+          },
+          {
+            "id": "why-back",
+            "kind": "reasoning",
+            "text": "Working backward divides by what was left: if $56 is 70% of the price, the price is 56 ÷ 0.70 = $80.",
+            "cite": [],
+            "basedOn": [
+              "back",
+              "one-step"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "sale-price",
+            "name": "Sale price",
+            "note": "Take the percent off, or keep what's left."
+          },
+          {
+            "drill": "original-price",
+            "name": "Original price",
+            "note": "Divide by the percent that is left."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "dm-rb-1",
+      "form": "exercise",
+      "drill": "sale-price",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "one-step"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "dm-rb-2",
+      "form": "exercise",
+      "drill": "original-price",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "back"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "dm-rb-3",
+      "form": "exercise",
+      "drill": "sale-price",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "discount"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dm-q-1",
+      "form": "choice",
+      "prompt": "A bus pass is $240; the student price is $168. The student discount is:",
+      "options": [
+        "30%",
+        "72%",
+        "42%"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "discount"
+        }
+      ],
+      "spot": {
+        "block": "down"
+      }
+    },
+    {
+      "id": "dm-q-2",
+      "form": "choice",
+      "prompt": "A phone costs the store $480 and sells for $840. The markup is:",
+      "options": [
+        "43%",
+        "75%",
+        "360%"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "markup"
+        }
+      ],
+      "spot": {
+        "block": "up"
+      }
+    },
+    {
+      "id": "dm-q-3",
+      "form": "choice",
+      "prompt": "Why is sales tax \"the same calculation as a markup\"?",
+      "options": [
+        "Both multiply a price by (1 + a rate)",
+        "Both are set by the government",
+        "Both are always 7%"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "markup"
+        },
+        {
+          "see": "tax"
+        }
+      ],
+      "spot": {
+        "block": "up"
+      }
+    },
+    {
+      "id": "dm-q-4",
+      "form": "choice",
+      "prompt": "To undo 25% off, you should:",
+      "options": [
+        "add 25% of the sale price",
+        "divide the sale price by 0.75",
+        "multiply by 1.25"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "why-back"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend why adding 10% back to a sale price does not give the original price.",
+    "checklist": [
+      "Did I say the sale price is 90% of the original?",
+      "Did I divide by 0.9 to go back?",
+      "Did I say 10% of the sale price is smaller than 10% of the original?"
+    ],
+    "keyPoints": [
+      "one-step",
+      "back"
+    ]
+  },
+  "review": {
+    "use": [
+      "dm-rb-1",
+      "dm-rb-2",
+      "dm-rb-3",
+      "dm-q-1",
+      "dm-q-2",
+      "dm-q-4"
+    ],
+    "extra": [
+      {
+        "id": "dm-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how are a discount, a markup and sales tax the same calculation?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "one-step"
+          },
+          {
+            "see": "markup"
+          },
+          {
+            "see": "tax"
+          }
+        ],
+        "spot": {
+          "block": "up"
+        }
+      }
+    ]
+  }
+}

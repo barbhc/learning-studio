@@ -5,17 +5,21 @@ import { shortDay } from "../../core/dates.ts";
 import type { ReviewAnswerPayload, ReviewCard, ReviewSessionPayload } from "../../core/view.ts";
 import { api, ApiError } from "../api.ts";
 import { ClaimContext, Claims } from "../components/Claim.tsx";
+import { RecallItem } from "../components/RecallItem.tsx";
 import { Options } from "../components/Options.tsx";
 import { OrderItem } from "../components/OrderItem.tsx";
 import { Sources } from "../components/Sources.tsx";
 import { ExerciseAnswer } from "../components/SkillBlocks.tsx";
+import { LeftPage, RightPage } from "../duo/Pages.tsx";
+import { useDuoPose } from "../duo/useDuoPose.ts";
 
-const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill" };
+const TYPE: Record<string, string> = { literature: "Literature", story: "Story", mechanism: "Mechanism", skill: "Skill", chapter: "Book chapter" };
 const spotLink = (c: ReviewCard) =>
   `/lessons/${c.topicId}/${c.lessonId}?block=${encodeURIComponent(c.item.spot.block)}${c.item.spot.item ? `&item=${encodeURIComponent(c.item.spot.item)}` : ""}`;
 
 /** A review session (R1 to R8, R11): one item at a time, each answer saved at once. */
 export function Review() {
+  const pose = useDuoPose();
   const [data, setData] = useState<ReviewSessionPayload | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [i, setI] = useState(0);
@@ -51,7 +55,8 @@ export function Review() {
   const finished = stopped || i >= data.cards.length;
 
   return (
-    <main className="wrap">
+    <main className="wrap paged">
+      <LeftPage>
       <nav className="topbar" aria-label="Review">
         <Link to="/">Back to today</Link>
         <Link to="/review/calendar">Calendar</Link>
@@ -75,6 +80,24 @@ export function Review() {
           </p>
         )}
       </header>
+      {pose === "open" && data.cards.length > 0 && (
+        <section className="stack-s" aria-labelledby="h-in-review">
+          <h2 id="h-in-review" className="lead">In this review</h2>
+          <ol className="plain stack-s review-list">
+            {data.cards.map((c, n) => {
+              const r = results[`${c.topicId}/${c.item.id}`];
+              return (
+                <li key={`${c.topicId}/${c.item.id}`} aria-current={n === i && !finished ? "step" : undefined}>
+                  <span className="micro">{r ? "Done" : n === i && !finished ? "Now" : "Waiting"}</span>
+                  <span className="small">{c.lessonTitle} · {c.topicTitle}</span>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )}
+      </LeftPage>
+      <RightPage>
       {data.cards.length === 0 ? (
         <p className="card">Nothing is due today. Finished lessons send their items back here after two days.</p>
       ) : finished ? (
@@ -95,6 +118,7 @@ export function Review() {
         />
       )}
       {done > 0 && !finished && <p className="small muted">Each answer is saved as you go. Stopping leaves the rest for tomorrow, with nothing lost.</p>}
+      </RightPage>
     </main>
   );
 }
@@ -154,7 +178,9 @@ function CardView({
           <h2 className="lead">{it.prompt}</h2>
         )}
 
-        {it.form === "explain" ? (
+        {it.form === "recall" ? (
+          <RecallItem id={it.id} answer={it.reason} marked={result ? result.result : undefined} onMark={(m) => void send({ mark: m })} />
+        ) : it.form === "explain" ? (
           <div className="stack">
             <label htmlFor="recall" className="small muted">
               Write it from memory first.

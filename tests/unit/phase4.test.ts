@@ -72,7 +72,7 @@ describe("the plan", () => {
   it("A5 decisions that shape a whole topic are shown on its page", async () => {
     const s = server();
     const page = await s.get<TopicPayload>("/api/topics/bible");
-    expect(page.topic.decisions.map((d) => d.id)).toEqual(["translation", "canon", "framing", "video"]);
+    expect(page.topic.decisions.map((d) => d.id)).toEqual(["translation", "canon", "framing", "video", "open-all"]);
   });
 });
 
@@ -144,6 +144,8 @@ describe("placement and pace", () => {
       t.topic.path.find((e) => e.lessonId === id)!.stage = "ready";
     }
     expect(checkContent(set, { record: r }).join("\n")).toMatch(/3 lessons are written ahead of her/);
+    t.topic.openAll = true; // she chose to open them all as they are written
+    expect(checkContent(set, { record: r })).toEqual([]);
   });
 });
 

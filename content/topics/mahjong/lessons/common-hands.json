@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "id": "common-hands",
+  "topicId": "mahjong",
+  "rev": 1,
+  "type": "skill",
+  "title": "Common Winning Hands",
+  "summary": "Recognise the five common winning hands, from the chicken hand to the purity hand, and what each is worth.",
+  "minutes": 20,
+  "goals": [
+    "Name a chicken hand, peaceful hand, all sets, mixed one-suit and purity hand",
+    "Know the doubles each one earns",
+    "Weigh a quick cheap win against a slow big one"
+  ],
+  "sources": [
+    "harr-pung-chow",
+    "wong"
+  ],
+  "predict": [
+    {
+      "id": "p-flush",
+      "prompt": "Which is worth more: one suit with some dragons, or one suit and nothing else?",
+      "options": [
+        "One suit with dragons",
+        "One suit and nothing else",
+        "The same"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "purity",
+          "kind": "context",
+          "text": "A purity hand is every tile in one suit with no winds or dragons. It is harder than mixed one-suit, so it earns 3 doubles: eight times the base.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "purity-hand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-runs",
+      "prompt": "A hand of four runs and a pair: worth more or less than a hand with no doubles?",
+      "options": [
+        "More: it earns a double",
+        "Less: runs score nothing",
+        "The same"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "peaceful",
+          "kind": "context",
+          "text": "A peaceful hand is all runs plus a pair. Runs earn no base points, but an all-runs hand gets one double.",
+          "cite": [
+            {
+              "src": "wong",
+              "at": "peaceful-hand"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "hands",
+      "block": "TileTray",
+      "props": {
+        "heading": "Examples of each hand",
+        "rows": [
+          {
+            "name": "Chicken hand",
+            "tiles": [
+              2,
+              2,
+              2,
+              18,
+              19,
+              20,
+              11,
+              12,
+              13,
+              30,
+              30,
+              30,
+              1,
+              1
+            ],
+            "claim": {
+              "id": "chicken",
+              "kind": "context",
+              "text": "A chicken hand mixes sets and runs of any suits, plus a pair. It is usually the easiest hand, and some house rules don't allow winning with it.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "chicken-hand"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Peaceful hand",
+            "tiles": [
+              0,
+              1,
+              2,
+              12,
+              13,
+              14,
+              20,
+              21,
+              22,
+              5,
+              6,
+              7,
+              16,
+              16
+            ],
+            "claim": {
+              "id": "peacefulrow",
+              "kind": "context",
+              "text": "All runs and a pair: the peaceful hand, also called all chows.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "peaceful-hand"
+                }
+              ]
+            }
+          },
+          {
+            "name": "All sets",
+            "tiles": [
+              2,
+              2,
+              2,
+              12,
+              12,
+              12,
+              26,
+              26,
+              26,
+              22,
+              22,
+              22,
+              14,
+              14
+            ],
+            "claim": {
+              "id": "allsets",
+              "kind": "context",
+              "text": "All sets is pungs or kongs plus a pair, with no winds or dragons. It earns one double, and another if every set stayed concealed.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "all-sets"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Mixed one-suit",
+            "tiles": [
+              31,
+              31,
+              31,
+              9,
+              10,
+              11,
+              13,
+              13,
+              13,
+              15,
+              16,
+              17,
+              12,
+              12
+            ],
+            "claim": {
+              "id": "mixed",
+              "kind": "context",
+              "text": "Mixed one-suit is one suit plus winds or dragons, with at least one set of them. It earns one double, plus the doubles for its dragon or wind sets.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "mixed-one-suit"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Purity hand",
+            "tiles": [
+              0,
+              0,
+              0,
+              1,
+              2,
+              3,
+              4,
+              4,
+              4,
+              6,
+              7,
+              8,
+              5,
+              5
+            ],
+            "claim": {
+              "id": "purityrow",
+              "kind": "context",
+              "text": "Every tile in one suit and no honors: the purity hand, also called a full flush.",
+              "cite": [
+                {
+                  "src": "wong",
+                  "at": "purity-hand"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "worth",
+      "block": "Claims",
+      "props": {
+        "heading": "What they are worth",
+        "claims": [
+          {
+            "id": "chickenex",
+            "kind": "context",
+            "text": "Wong's chicken hand scores 30 + 4 + 2 = 36. It has no double, so it rounds up to 40.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "chicken-hand"
+              }
+            ]
+          },
+          {
+            "id": "whyruns",
+            "kind": "context",
+            "text": "Runs score nothing because they are easier to put together than sets.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "peaceful-hand"
+              }
+            ]
+          },
+          {
+            "id": "mixedex",
+            "kind": "context",
+            "text": "Wong's mixed one-suit: 30 + 4 + 2 + 4 = 40, doubled for the red dragons to 80, and doubled for mixed one-suit to 160.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "mixed-one-suit"
+              }
+            ]
+          },
+          {
+            "id": "purityex",
+            "kind": "context",
+            "text": "Wong's purity hand: 36 doubled three times is 288, which rounds up to 290.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "purity-hand"
+              }
+            ]
+          },
+          {
+            "id": "harrsuit",
+            "kind": "context",
+            "text": "Harr's 1923 score card also doubles once for one suit with honors, and three times for all one suit.",
+            "cite": [
+              {
+                "src": "harr-pung-chow",
+                "at": "p6-score-card"
+              }
+            ]
+          },
+          {
+            "id": "lucky",
+            "kind": "context",
+            "text": "One more double if you win before 15 tiles have been played, win with the only remaining tile of its kind, or draw the last tile and win on it.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "situational-bonuses"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "choosing",
+      "block": "Claims",
+      "props": {
+        "heading": "Choosing a hand",
+        "claims": [
+          {
+            "id": "cheap",
+            "kind": "context",
+            "text": "Harder hands earn more, but sometimes a faster, cheaper win is better, for example to cut short someone else's big hand.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "strategy-difficult-vs-cheap"
+              }
+            ]
+          },
+          {
+            "id": "handout",
+            "kind": "context",
+            "text": "Wong's hands come from her grandfather's printed handout for his night-school mahjong class in Dunedin.",
+            "cite": [
+              {
+                "src": "wong",
+                "at": "hands-intro"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Name the hand",
+        "levels": [
+          {
+            "drill": "name-hand",
+            "name": "Which hand?",
+            "note": "A winning hand, sorted: chicken, peaceful, all sets, mixed one-suit or purity?"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "hands",
+  "rebuild": [
+    {
+      "id": "ch-rb-1",
+      "form": "exercise",
+      "drill": "name-hand",
+      "prompt": "From memory: name the hand.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "chicken"
+        },
+        {
+          "see": "peaceful"
+        },
+        {
+          "see": "allsets"
+        },
+        {
+          "see": "mixed"
+        },
+        {
+          "see": "purity"
+        }
+      ],
+      "spot": {
+        "block": "hands"
+      }
+    },
+    {
+      "id": "ch-rb-2",
+      "form": "exercise",
+      "drill": "name-hand",
+      "prompt": "And this one.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "chicken"
+        },
+        {
+          "see": "peaceful"
+        },
+        {
+          "see": "allsets"
+        },
+        {
+          "see": "mixed"
+        },
+        {
+          "see": "purity"
+        }
+      ],
+      "spot": {
+        "block": "hands"
+      }
+    },
+    {
+      "id": "ch-rb-3",
+      "form": "exercise",
+      "drill": "name-hand",
+      "prompt": "And this one.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "chicken"
+        },
+        {
+          "see": "peaceful"
+        },
+        {
+          "see": "allsets"
+        },
+        {
+          "see": "mixed"
+        },
+        {
+          "see": "purity"
+        }
+      ],
+      "spot": {
+        "block": "hands"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch-q-1",
+      "form": "choice",
+      "prompt": "Why do runs score no base points?",
+      "options": [
+        "They are easier to put together than sets",
+        "They can't be concealed",
+        "They use three different tiles"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "whyruns"
+        }
+      ],
+      "spot": {
+        "block": "worth"
+      }
+    },
+    {
+      "id": "ch-q-2",
+      "form": "choice",
+      "prompt": "How many doubles does a purity hand earn?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "purity"
+        }
+      ],
+      "spot": {
+        "block": "hands"
+      }
+    },
+    {
+      "id": "ch-q-3",
+      "form": "choice",
+      "prompt": "When might a quick chicken hand be the better play?",
+      "options": [
+        "Never: always build the biggest hand",
+        "To cut short someone else's big hand",
+        "Only when you are the banker"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "cheap"
+        }
+      ],
+      "spot": {
+        "block": "choosing"
+      }
+    },
+    {
+      "id": "ch-q-4",
+      "form": "choice",
+      "prompt": "What separates mixed one-suit from a purity hand?",
+      "options": [
+        "Mixed one-suit has winds or dragons; purity has none",
+        "Purity allows runs; mixed one-suit does not",
+        "Nothing: they are names for the same hand"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "mixed"
+        },
+        {
+          "see": "purity"
+        }
+      ],
+      "spot": {
+        "block": "hands"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend the five common winning hands and roughly what each is worth.",
+    "checklist": [
+      "Did I describe the chicken hand and say it is the easiest?",
+      "Did I say the peaceful hand is all runs and earns a double although runs score nothing?",
+      "Did I describe all sets, mixed one-suit and purity, with their doubles?",
+      "Did I say when a cheap win can be the better choice?"
+    ],
+    "keyPoints": [
+      "chicken",
+      "peaceful",
+      "allsets",
+      "mixed",
+      "purity",
+      "cheap"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch-rb-1",
+      "ch-rb-2",
+      "ch-q-1",
+      "ch-q-2",
+      "ch-q-4"
+    ],
+    "extra": [
+      {
+        "id": "ch-x-explain",
+        "form": "explain",
+        "prompt": "From memory: the five common hands, and which earns the most doubles.",
+        "answer": null,
+        "reason": [
+          {
+            "see": "chicken"
+          },
+          {
+            "see": "purity"
+          }
+        ],
+        "spot": {
+          "block": "hands"
+        }
+      }
+    ]
+  }
+}
