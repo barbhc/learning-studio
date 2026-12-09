@@ -23,4 +23,8 @@ export const INTERACTIVES: Record<string, { controls: Record<string, string[]> }
   "interest-growth": { controls: { rate: ["r2", "r5", "r10"], years: ["y10", "y20", "y30"] } },
   // twenty-two multiplications by 0.9, 1 or 1.1
   "growth-decay": { controls: { factor: ["f09", "f1", "f11"] } },
+  // algebra: the line y = mx + c, with its slope and intercept picked
+  "line-graph": { controls: { slope: ["sm1", "s05", "s1", "s2"], intercept: ["cm2", "c0", "c2"] } },
+  // algebra: a vertical line at x = 2 against three graphs
+  "vertical-line-test": { controls: { shape: ["line", "parabola", "sideways"] } },
 };

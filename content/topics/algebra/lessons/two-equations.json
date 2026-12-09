@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "two-equations",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "skill",
+  "title": "Two Equations, Two Unknowns",
+  "summary": "Two unknowns need two facts. Combine the equations so one unknown drops out, solve for the other, then go back.",
+  "minutes": 25,
+  "goals": [
+    "Say what a solution to a system of two equations is",
+    "Solve by elimination and by substitution",
+    "Find where two pay offers or prices meet"
+  ],
+  "sources": [
+    "openstax-59",
+    "elwes-equations"
+  ],
+  "predict": [
+    {
+      "id": "p-market",
+      "prompt": "Andrea buys 2 tomatoes and 4 cucumbers for $2.00. Bart buys 4 tomatoes and 5 cucumbers for $2.95. Could one of those facts alone give the price of a tomato?",
+      "options": [
+        "Yes",
+        "No, you need both"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-market-r",
+          "kind": "reasoning",
+          "text": "One equation with two unknowns has infinitely many solutions; only the pair that fits both facts gives the prices.",
+          "cite": [],
+          "basedOn": [
+            "system"
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: add to eliminate",
+        "drill": "system-add",
+        "a": 10,
+        "b": 4,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: add the two, the ys cancel, 2x is 14 so x is 7; then 7 plus y is 10, so y is 3. The answer is x = 7, y = 3.",
+          "cite": [],
+          "basedOn": [
+            "elim",
+            "back"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "block": "Claims",
+      "props": {
+        "heading": "What you are looking for",
+        "claims": [
+          {
+            "id": "system",
+            "kind": "context",
+            "text": "Each equation alone has infinitely many solutions, its whole line; the solution of the system is the pair (x, y) that makes both true.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "system"
+              }
+            ]
+          },
+          {
+            "id": "check",
+            "kind": "context",
+            "text": "To test a pair, put it into each equation; it solves the system only if both come out true.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "check-pair"
+              }
+            ]
+          },
+          {
+            "id": "graph",
+            "kind": "context",
+            "text": "On a graph, the solution is where the two lines cross.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "graphing"
+              }
+            ]
+          },
+          {
+            "id": "cases",
+            "kind": "context",
+            "text": "Lines that cross give one solution; parallel lines give none; the same line twice gives infinitely many.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "three-cases"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "methods",
+      "block": "Claims",
+      "props": {
+        "heading": "Two ways to solve",
+        "claims": [
+          {
+            "id": "elim",
+            "kind": "context",
+            "text": "Elimination: make the numbers in front of one letter opposites, then add the equations so that letter drops out. 3x + y = 5 plus 2x − y = 0 gives 5x = 5.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "elimination"
+              }
+            ]
+          },
+          {
+            "id": "mult",
+            "kind": "context",
+            "text": "If no letter cancels yet, multiply every term of one equation first: x + 4y = −2 times −2 is −2x − 8y = 4, ready to add to 2x + 5y = −2.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "elimination"
+              }
+            ]
+          },
+          {
+            "id": "subst",
+            "kind": "context",
+            "text": "Substitution: solve one equation for one letter, put that into the other equation, and solve the one-letter equation that is left.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "substitution"
+              }
+            ]
+          },
+          {
+            "id": "back",
+            "kind": "context",
+            "text": "Then put the value back into an original equation to find the other letter, and check the pair in both.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "substitution"
+              }
+            ]
+          },
+          {
+            "id": "balance",
+            "kind": "context",
+            "text": "Both methods rest on the golden rule: keep each equation balanced.",
+            "cite": [
+              {
+                "src": "elwes-equations",
+                "at": "balance"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "use",
+      "block": "Claims",
+      "props": {
+        "heading": "Where two lines meet",
+        "claims": [
+          {
+            "id": "heather",
+            "kind": "context",
+            "text": "Heather's pay: option A is $25,000 a year plus $15 per training session, option B $10,000 plus $40 per session.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "heather"
+              }
+            ]
+          },
+          {
+            "id": "heather-r",
+            "kind": "reasoning",
+            "text": "25,000 + 15n = 10,000 + 40n, so 15,000 = 25n and n = 600: at 600 sessions they pay the same; above that, B pays more.",
+            "cite": [],
+            "basedOn": [
+              "heather",
+              "subst"
+            ]
+          },
+          {
+            "id": "easier",
+            "kind": "context",
+            "text": "\"Some people find setting up word problems with two variables easier than setting them up with just one variable.\"",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "applications"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "The market answer",
+        "claims": [
+          {
+            "id": "market",
+            "kind": "context",
+            "text": "Andrea: 2 tomatoes and 4 cucumbers for $2.00. Bart: 4 tomatoes and 5 cucumbers for $2.95.",
+            "cite": [
+              {
+                "src": "openstax-59",
+                "at": "market"
+              }
+            ]
+          },
+          {
+            "id": "market-r",
+            "kind": "reasoning",
+            "text": "Double Andrea's: 4 tomatoes and 8 cucumbers cost $4.00. Take away Bart's: 3 cucumbers cost $1.05, so a cucumber is 35¢, and a tomato is 30¢.",
+            "cite": [],
+            "basedOn": [
+              "market",
+              "mult"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "system-add",
+            "name": "Add to eliminate",
+            "note": "The ys cancel; find x, then y."
+          },
+          {
+            "drill": "two-offers",
+            "name": "When two offers meet",
+            "note": "Difference in base ÷ difference per sale."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "te-rb-1",
+      "form": "exercise",
+      "drill": "system-add",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "elim"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "te-rb-2",
+      "form": "exercise",
+      "drill": "two-offers",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "heather-r"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "te-rb-3",
+      "form": "exercise",
+      "drill": "system-add",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "back"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "te-q-1",
+      "form": "choice",
+      "prompt": "Two lines on a graph are parallel. How many solutions does the system have?",
+      "options": [
+        "One",
+        "None",
+        "Infinitely many"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "cases"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "te-q-2",
+      "form": "choice",
+      "prompt": "In 3x + y = 5 and 2x − y = 0, what happens when you add them?",
+      "options": [
+        "The ys cancel, leaving 5x = 5",
+        "The xs cancel",
+        "Nothing useful"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "elim"
+        }
+      ],
+      "spot": {
+        "block": "methods"
+      }
+    },
+    {
+      "id": "te-q-3",
+      "form": "choice",
+      "prompt": "Heather's two offers pay the same at:",
+      "options": [
+        "600 sessions",
+        "25 sessions",
+        "15,000 sessions"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "heather-r"
+        }
+      ],
+      "spot": {
+        "block": "use"
+      }
+    },
+    {
+      "id": "te-q-4",
+      "form": "choice",
+      "prompt": "How do you check a pair like x = 7, y = 3?",
+      "options": [
+        "Put it into both equations",
+        "Put it into one equation",
+        "Add 7 and 3"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "check"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how to find two unknown prices from two shopping receipts.",
+    "checklist": [
+      "Did I say each receipt is one equation?",
+      "Did I say make one item's numbers match, then subtract or add?",
+      "Did I say go back for the second price and check both?"
+    ],
+    "keyPoints": [
+      "system",
+      "elim",
+      "back"
+    ]
+  },
+  "review": {
+    "use": [
+      "te-rb-1",
+      "te-rb-2",
+      "te-rb-3",
+      "te-q-1",
+      "te-q-2",
+      "te-q-3"
+    ],
+    "extra": [
+      {
+        "id": "te-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what is a solution to a system of two equations?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "system"
+          },
+          {
+            "see": "graph"
+          }
+        ],
+        "spot": {
+          "block": "rule"
+        }
+      }
+    ]
+  }
+}

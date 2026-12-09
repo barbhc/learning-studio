@@ -823,6 +823,206 @@ function ruleOf70(a: number, _b: number): Worked {
   };
 }
 
+// ---- algebra ----
+const signed = (n: number) => (n < 0 ? `− ${-n}` : `+ ${n}`);
+
+/** Evaluate mx + c at x = a, with b = m × 100 + c. */
+function evalLinear(a: number, b: number): Worked {
+  const m = Math.floor(b / 100), c = b % 100, mx = m * a;
+  return {
+    head: `What is ${m}x + ${c} when x = ${a}?`,
+    steps: [{ q: `${m} × ${a} =`, ans: mx }, { q: `${mx} + ${c} =`, ans: mx + c }],
+    tape: [{ line: `${m} × ${a} + ${c}`, note: "put the number in for x" }, { line: `${mx} + ${c}`, note: "multiply first" }, { line: `${mx + c}`, final: true }],
+    answer: mx + c,
+  };
+}
+
+/** Collect like terms: px + qx + rx, with a = p × 100 + q and b = r. */
+function collectTerms(a: number, b: number): Worked {
+  const p = Math.floor(a / 100), q = a % 100, r = b;
+  return {
+    head: `Simplify ${p}x + ${q}x + ${r}x. How many xs is that?`,
+    steps: [{ q: `${p} + ${q} =`, ans: p + q }, { q: `${p + q} + ${r} =`, ans: p + q + r }],
+    tape: [{ line: `${p}x + ${q}x + ${r}x`, note: "all the same kind of term" }, { line: `${p + q}x + ${r}x` }, { line: `${p + q + r}x`, note: "how many xs:" }, { line: `${p + q + r}`, final: true }],
+    answer: p + q + r,
+    answerText: `${p + q + r}x`,
+  };
+}
+
+/** Expand a(x + b): the number term is a × b. */
+function expandBracket(a: number, b: number): Worked {
+  return {
+    head: `Expand ${a}(x + ${b}). It is ${a}x + what?`,
+    steps: [{ q: `${a} × ${b} =`, ans: a * b }],
+    tape: [{ line: `${a} × x + ${a} × ${b}`, note: "multiply each term inside" }, { line: `${a}x + ${a * b}`, note: "the number term:" }, { line: `${a * b}`, final: true }],
+    answer: a * b,
+    answerText: `${a}x + ${a * b}`,
+  };
+}
+
+/** Solve mx + c = r, with a = m × 100 + c and b = r. */
+function solveTwoStep(a: number, b: number): Worked {
+  const m = Math.floor(a / 100), c = a % 100, x = (b - c) / m;
+  return {
+    head: `Solve ${m}x + ${c} = ${b}.`,
+    steps: [{ q: `Take ${c} from both sides: ${b} − ${c} =`, ans: b - c }, { q: `Divide both sides by ${m}: ${b - c} ÷ ${m} =`, ans: x }],
+    tape: [{ line: `${m}x = ${b - c}`, note: "undo the + first" }, { line: `check: ${m} × ${x} + ${c} = ${b}`, note: "then undo the ×, and check" }, { line: `${x}`, final: true }],
+    answer: x,
+    answerText: `x = ${x}`,
+  };
+}
+
+/** Solve px − q = sx + t (p > s), with a = p × 100 + q and b = s × 100 + t. */
+function solveBothSides(a: number, b: number): Worked {
+  const p = Math.floor(a / 100), q = a % 100, s = Math.floor(b / 100), t = b % 100;
+  const k = p - s, x = (t + q) / k;
+  return {
+    head: `Solve ${p}x − ${q} = ${s}x + ${t}.`,
+    steps: [
+      { q: `Take ${s}x from both sides: ${p} − ${s} =`, ans: k },
+      { q: `Add ${q} to both sides: ${t} + ${q} =`, ans: t + q },
+      { q: `Divide both sides by ${k}: ${t + q} ÷ ${k} =`, ans: x },
+    ],
+    tape: [{ line: `${k === 1 ? "" : k}x − ${q} = ${t}`, note: "xs on the left" }, { line: `${k === 1 ? "" : k}x = ${t + q}`, note: "numbers on the right" }, { line: `${x}`, final: true }],
+    answer: x,
+    answerText: `x = ${x}`,
+  };
+}
+
+/** d = r × t solved for t: with a = d and b = r, t = d ÷ r. */
+function solveForT(a: number, b: number): Worked {
+  return {
+    head: `Distance = rate × time. You drive ${a} miles at ${b} miles an hour. How many hours?`,
+    steps: [{ q: `t = d ÷ r = ${a} ÷ ${b} =`, ans: a / b }],
+    tape: [{ line: "d = r × t", note: "divide both sides by r" }, { line: `t = ${a} ÷ ${b}` }, { line: `${a / b}`, final: true }],
+    answer: a / b,
+  };
+}
+
+/** F = 9/5 C + 32 turned around: C = (F − 32) × 5 ÷ 9. a is the Fahrenheit temperature. */
+function fToC(a: number, _b: number): Worked {
+  const d = a - 32, n = d / 9;
+  return {
+    head: `It is ${a}°F. What is that in °C? (F = 9/5 × C + 32)`,
+    steps: [{ q: `Take 32 from both sides: ${a} − 32 =`, ans: d }, { q: `Divide by 9: ${d} ÷ 9 =`, ans: n }, { q: `Multiply by 5: ${n} × 5 =`, ans: n * 5 }],
+    tape: [{ line: "C = (F − 32) × 5 ÷ 9", note: "undo + 32, then × 9/5" }, { line: `(${a} − 32) × 5 ÷ 9` }, { line: `${n * 5}`, final: true }],
+    answer: n * 5,
+  };
+}
+
+/** P = 2L + 2W solved for L: with a = P and b = W, L = (P − 2W) ÷ 2. */
+function perimeterLength(a: number, b: number): Worked {
+  const d = a - 2 * b;
+  return {
+    head: `A rectangle has perimeter ${a} and width ${b}. How long is it? (P = 2L + 2W)`,
+    steps: [{ q: `Take 2W from both sides: ${a} − ${2 * b} =`, ans: d }, { q: `Divide by 2: ${d} ÷ 2 =`, ans: d / 2 }],
+    tape: [{ line: "L = (P − 2W) ÷ 2", note: "solve for L first" }, { line: `(${a} − ${2 * b}) ÷ 2` }, { line: `${d / 2}`, final: true }],
+    answer: d / 2,
+  };
+}
+
+/** Solve px − q < sx + t (p > s): the answer is x < k. a = p × 100 + q, b = s × 100 + t. */
+function solveInequality(a: number, b: number): Worked {
+  const p = Math.floor(a / 100), q = a % 100, s = Math.floor(b / 100), t = b % 100;
+  const k = p - s, x = (t + q) / k;
+  return {
+    head: `Solve ${p}x − ${q} < ${s}x + ${t}.`,
+    steps: [
+      { q: `Take ${s}x from both sides: ${p} − ${s} =`, ans: k },
+      { q: `Add ${q} to both sides: ${t} + ${q} =`, ans: t + q },
+      { q: `Divide by ${k} (positive, so < stays): x < ?`, ans: x },
+    ],
+    tape: [{ line: `${k === 1 ? "" : k}x − ${q} < ${t}` }, { line: `${k === 1 ? "" : k}x < ${t + q}` }, { line: `x < ${x}`, note: "so x is less than" }, { line: `${x}`, final: true }],
+    answer: x,
+    answerText: `x < ${x}`,
+  };
+}
+
+/** Solve −mx < −r: dividing by −m reverses the sign, so x > r ÷ m. a = m, b = r. */
+function flipInequality(a: number, b: number): Worked {
+  return {
+    head: `Solve −${a}x < −${b}.`,
+    steps: [{ q: `Divide both sides by −${a} and reverse the sign: x > ?`, ans: b / a }],
+    tape: [{ line: `−${a}x < −${b}`, note: "dividing by a negative" }, { line: `x > ${b} ÷ ${a}`, note: "the sign turns round" }, { line: `x > ${b / a}`, note: "so x is more than" }, { line: `${b / a}`, final: true }],
+    answer: b / a,
+    answerText: `x > ${b / a}`,
+  };
+}
+
+/** A fee plus a rate per item within a budget: the most whole items. a = budget, b = fee × 100 + rate. */
+function budgetCount(a: number, b: number): Worked {
+  const fee = Math.floor(b / 100), rate = b % 100, left = a - fee, n = Math.floor(left / rate);
+  return {
+    head: `A gym costs $${fee} a month plus $${rate} a class. Your budget is $${a}. At most how many classes?`,
+    steps: [{ q: `${fee} + ${rate}n ≤ ${a}, so ${rate}n ≤ ${a} − ${fee} =`, ans: left }, { q: `Whole classes in ${left} ÷ ${rate}:`, ans: n }],
+    tape: [{ line: `${fee} + ${rate}n ≤ ${a}` }, { line: `n ≤ ${left} ÷ ${rate}`, note: "round down: whole classes" }, { line: `${n}`, final: true }],
+    answer: n,
+  };
+}
+
+/** Slope between (x1, y1) and (x2, y2), each packed as x × 10 + y. */
+function slopeTwoPoints(a: number, b: number): Worked {
+  const x1 = Math.floor(a / 10), y1 = a % 10, x2 = Math.floor(b / 10), y2 = b % 10;
+  const rise = y2 - y1, run = x2 - x1;
+  return {
+    head: `What is the slope of the line through (${x1}, ${y1}) and (${x2}, ${y2})?`,
+    steps: [{ q: `Rise: ${y2} − ${y1} =`, ans: rise }, { q: `Run: ${x2} − ${x1} =`, ans: run }, { q: `Slope: ${rise} ÷ ${run} =`, ans: rise / run }],
+    tape: [{ line: "slope = rise ÷ run" }, { line: `(${y2} − ${y1}) ÷ (${x2} − ${x1})` }, { line: `${rise / run}`, final: true }],
+    answer: rise / run,
+  };
+}
+
+/** Where two pay offers meet: base A + rate A × n = base B + rate B × n. a = baseA − baseB (in $), b = rateB × 100 + rateA. */
+function twoOffers(a: number, b: number): Worked {
+  const rb = Math.floor(b / 100), ra = b % 100, baseB = 10000, baseA = baseB + a, n = a / (rb - ra);
+  return {
+    head: `Job A pays $${baseA.toLocaleString("en-US")} plus $${ra} a sale; job B pays $${baseB.toLocaleString("en-US")} plus $${rb} a sale. At how many sales do they pay the same?`,
+    steps: [
+      { q: `Difference in base pay: ${baseA} − ${baseB} =`, ans: a },
+      { q: `Difference per sale: ${rb} − ${ra} =`, ans: rb - ra },
+      { q: `${a} ÷ ${rb - ra} =`, ans: n },
+    ],
+    tape: [{ line: `${baseA} + ${ra}n = ${baseB} + ${rb}n` }, { line: `${a} = ${rb - ra}n`, note: "collect like terms" }, { line: `${n}`, final: true }],
+    answer: n,
+  };
+}
+
+/** x + y = s and x − y = d: add to eliminate y. a = s, b = d. The answer is y. */
+function systemAdd(a: number, b: number): Worked {
+  const x = (a + b) / 2, y = a - x;
+  return {
+    head: `x + y = ${a} and x − y = ${b}. Find x, then y.`,
+    steps: [{ q: `Add the equations, the ys cancel: 2x = ${a} + ${b} =`, ans: a + b }, { q: `x = ${a + b} ÷ 2 =`, ans: x }, { q: `y = ${a} − ${x} =`, ans: y }],
+    tape: [{ line: `2x = ${a + b}`, note: "add: y − y is 0" }, { line: `x = ${x}`, note: "put x back in the first" }, { line: `${y}`, final: true }],
+    answer: y,
+    answerText: `x = ${x}, y = ${y}`,
+  };
+}
+
+/** x² − (m + n)x + mn = 0 by factoring, with a = m × 100 + n and m < n. The answer is the larger solution. */
+function factorQuadratic(a: number, _b: number): Worked {
+  const m = Math.floor(a / 100), n = a % 100;
+  return {
+    head: `Solve x² − ${m + n}x + ${m * n} = 0. Find two numbers that multiply to ${m * n} and add to ${m + n}.`,
+    steps: [{ q: "The smaller number:", ans: m }, { q: "The larger number:", ans: n }],
+    tape: [{ line: `(x − ${m})(x − ${n}) = 0`, note: "check: multiply back" }, { line: `x − ${m} = 0 or x − ${n} = 0`, note: "one factor must be 0" }, { line: `x = ${m} or x = ${n}`, note: "the larger:" }, { line: `${n}`, final: true }],
+    answer: n,
+    answerText: `x = ${m} or x = ${n}`,
+  };
+}
+
+/** x² = k with k a perfect square: x = ±√k. a = k. */
+function squareRootSolve(a: number, _b: number): Worked {
+  const r = Math.round(Math.sqrt(a));
+  return {
+    head: `Solve x² = ${a}.`,
+    steps: [{ q: `What number times itself is ${a}?`, ans: r }],
+    tape: [{ line: `x² = ${a}` }, { line: `x = ${r} or x = −${r}`, note: "both square to " + a }, { line: `x = ±${r}` }, { line: `${r}`, final: true }],
+    answer: r,
+    answerText: `x = ±${r}`,
+  };
+}
+
 export const DRILLS: Record<string, Drill> = {
   // lesson 1, adding left to right
   "add-two": { make: (r) => [ri(r, 21, 89), ri(r, 12, 89)], work: addPlaces },
@@ -892,6 +1092,23 @@ export const DRILLS: Record<string, Drill> = {
   "simple-interest": { make: (r) => [ri(r, 1, 50) * 100, ri(r, 1, 9) * 100 + ri(r, 1, 10)], work: simpleInterest },
   "compound-years": { make: (r) => [ri(r, 1, 5) * 1000, [10, 20][ri(r, 0, 1)]! * 10 + ri(r, 2, 3)], work: compoundYears },
   "rule-70": { make: (r) => [[1, 2, 5, 7, 10, 14, 35][ri(r, 0, 6)]!, 0], work: ruleOf70 },
+  // algebra
+  "eval-linear": { make: (r) => [ri(r, 2, 12), ri(r, 2, 9) * 100 + ri(r, 1, 20)], work: evalLinear },
+  "collect-terms": { make: (r) => [ri(r, 2, 9) * 100 + ri(r, 2, 9), ri(r, 1, 9)], work: collectTerms },
+  "expand-bracket": { make: (r) => [ri(r, 2, 9), ri(r, 2, 12)], work: expandBracket },
+  "solve-two-step": { make: (r) => { const m = ri(r, 2, 9), c = ri(r, 1, 30), x = ri(r, 2, 15); return [m * 100 + c, m * x + c]; }, work: solveTwoStep },
+  "solve-both-sides": { make: (r) => until(r, (r) => { const s = ri(r, 1, 6), k = ri(r, 1, 4), q = ri(r, 1, 20), x = ri(r, 2, 12); return [(s + k) * 100 + q, s * 100 + (k * x - q)]; }, (a, b) => { const q = a % 100, k = Math.floor(a / 100) - Math.floor(b / 100); return b % 100 >= 1 && (b % 100 + q) % k === 0 && Math.floor(b / 100) >= 1; }), work: solveBothSides },
+  "solve-for-t": { make: (r) => { const rate = ri(r, 3, 14) * 5, t = ri(r, 2, 9); return [rate * t, rate]; }, work: solveForT },
+  "f-to-c": { make: (r) => [32 + 9 * ri(r, 1, 20), 0], work: fToC },
+  "perimeter-length": { make: (r) => { const w = ri(r, 2, 20), l = ri(r, w + 1, 40); return [2 * l + 2 * w, w]; }, work: perimeterLength },
+  "solve-inequality": { make: (r) => until(r, (r) => { const s = ri(r, 1, 6), k = ri(r, 1, 4), q = ri(r, 1, 20), x = ri(r, 2, 12); return [(s + k) * 100 + q, s * 100 + (k * x - q)]; }, (a, b) => { const q = a % 100, k = Math.floor(a / 100) - Math.floor(b / 100); return b % 100 >= 1 && (b % 100 + q) % k === 0 && Math.floor(b / 100) >= 1; }), work: solveInequality },
+  "flip-inequality": { make: (r) => { const m = ri(r, 2, 9); return [m, m * ri(r, 2, 12)]; }, work: flipInequality },
+  "budget-count": { make: (r) => [ri(r, 6, 20) * 10 + ri(r, 0, 9), ri(r, 1, 5) * 1000 + ri(r, 3, 12)], work: budgetCount },
+  "slope-points": { make: (r) => until(r, (r) => { const x1 = ri(r, 0, 4), y1 = ri(r, 0, 3), run = ri(r, 1, 3), m = ri(r, 1, 3); return [x1 * 10 + y1, (x1 + run) * 10 + y1 + m * run]; }, (a, b) => { const rise = (b % 10) - (a % 10), run = Math.floor(b / 10) - Math.floor(a / 10); return rise > 0 && run > 0 && rise % run === 0 && b < 100; }), work: slopeTwoPoints },
+  "two-offers": { make: (r) => { const ra = ri(r, 1, 6) * 5, d = ri(r, 1, 6) * 5; return [d * ri(r, 4, 60) * 10, (ra + d) * 100 + ra]; }, work: twoOffers },
+  "system-add": { make: (r) => { const x = ri(r, 4, 15), y = ri(r, 1, x - 1); return [x + y, x - y]; }, work: systemAdd },
+  "factor-quadratic": { make: (r) => { const m = ri(r, 1, 8); return [m * 100 + ri(r, m + 1, 12), 0]; }, work: factorQuadratic },
+  "square-root-solve": { make: (r) => { const k = ri(r, 2, 15); return [k * k, 0]; }, work: squareRootSolve },
   // Mahjong lesson 1, know the tiles
   "tile-group": { make: (r) => [ri(r, 0, TILE_COUNT - 1), 0], work: tileGroup },
   "tile-name": { make: (r) => [ri(r, 0, TILE_COUNT - 1), ri(r, 0, SEED_MAX)], work: tileNameOf },

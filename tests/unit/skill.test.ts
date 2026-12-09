@@ -86,6 +86,21 @@ function expectedAnswer(name: string, a: number, b: number): number {
   if (name === "simple-interest") return (a * Math.floor(b / 100) * (b % 100)) / 100;
   if (name === "compound-years") return Math.round(a * (1 + Math.floor(b / 10) / 100) ** (b % 10));
   if (name === "rule-70") return 70 / a;
+  if (name === "eval-linear") return Math.floor(b / 100) * a + (b % 100);
+  if (name === "collect-terms") return Math.floor(a / 100) + (a % 100) + b;
+  if (name === "expand-bracket") return a * b;
+  if (name === "solve-two-step") return (b - (a % 100)) / Math.floor(a / 100);
+  if (name === "solve-both-sides" || name === "solve-inequality") return ((b % 100) + (a % 100)) / (Math.floor(a / 100) - Math.floor(b / 100));
+  if (name === "solve-for-t") return a / b;
+  if (name === "f-to-c") return ((a - 32) * 5) / 9;
+  if (name === "perimeter-length") return (a - 2 * b) / 2;
+  if (name === "flip-inequality") return b / a;
+  if (name === "budget-count") return Math.floor((a - Math.floor(b / 100)) / (b % 100));
+  if (name === "slope-points") return ((b % 10) - (a % 10)) / (Math.floor(b / 10) - Math.floor(a / 10));
+  if (name === "two-offers") return a / (Math.floor(b / 100) - (b % 100));
+  if (name === "system-add") return (a - b) / 2;
+  if (name === "factor-quadratic") return a % 100;
+  if (name === "square-root-solve") return Math.sqrt(a);
   throw new Error(`no expected answer for ${name}`);
 }
 

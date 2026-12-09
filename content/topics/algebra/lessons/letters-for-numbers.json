@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "id": "letters-for-numbers",
+  "topicId": "algebra",
+  "rev": 1,
+  "type": "skill",
+  "title": "Letters for Numbers: Expressions",
+  "summary": "A letter stands for a number you don't know yet. Write a rule once, put numbers in, and tidy it up.",
+  "minutes": 20,
+  "goals": [
+    "Turn an everyday rule into a formula with letters",
+    "Put numbers in for the letters and work it out",
+    "Collect like terms and expand brackets, and know what can't be simplified"
+  ],
+  "sources": [
+    "elwes-algebra",
+    "openstax-51"
+  ],
+  "predict": [
+    {
+      "id": "p-potato",
+      "prompt": "Each adult eats 2 potatoes, each child 1, and you cook 5 spare. With 5 adults and 3 children, how many potatoes?",
+      "options": [
+        "13",
+        "18",
+        "21"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-potato-r",
+          "kind": "context",
+          "text": "Potatoes = 2 × Adults + Children + 5, so 2 × 5 + 3 + 5 = 18 potatoes.",
+          "cite": [
+            {
+              "src": "elwes-algebra",
+              "at": "potatoes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-bb",
+      "prompt": "Can b + b² be simplified to 2b²?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-bb-r",
+          "kind": "context",
+          "text": "b + b² cannot be simplified: with b = 10 it is 110, while 2b² is 200.",
+          "cite": [
+            {
+              "src": "elwes-algebra",
+              "at": "warning"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: put a number in",
+        "drill": "eval-linear",
+        "a": 4,
+        "b": 305,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 3 times 4 is 12, and 12 plus 5 is 17.",
+          "cite": [],
+          "basedOn": [
+            "subst",
+            "order"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rule",
+      "block": "Claims",
+      "props": {
+        "heading": "Letters stand for numbers",
+        "claims": [
+          {
+            "id": "same-calc",
+            "kind": "context",
+            "text": "A $40 bill split 8 ways and a $140 bill split 6 ways are the same calculation: the total bill divided by the number of diners.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "why"
+              }
+            ]
+          },
+          {
+            "id": "letters",
+            "kind": "context",
+            "text": "With a adults, c children and p potatoes, the cook's rule is p = 2a + c + 5. The × sign is left out, so 2a means 2 × a.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "letters"
+              }
+            ]
+          },
+          {
+            "id": "variable",
+            "kind": "context",
+            "text": "Ages that change are variables; the 3 years between Xavier and Yasenia stay the same, a constant. If Xavier is x, Yasenia is x + 3.",
+            "cite": [
+              {
+                "src": "openstax-51",
+                "at": "variable"
+              }
+            ]
+          },
+          {
+            "id": "subst",
+            "kind": "context",
+            "text": "To get a number out of a formula, substitute values for the letters and work it out.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "substitution"
+              }
+            ]
+          },
+          {
+            "id": "order",
+            "kind": "context",
+            "text": "Work it out in order: parentheses, then exponents, then multiplication and division, then addition and subtraction. 2 + 7 • 3 is 23, not 27.",
+            "cite": [
+              {
+                "src": "openstax-51",
+                "at": "order"
+              }
+            ]
+          },
+          {
+            "id": "plank",
+            "kind": "context",
+            "text": "Translating between formulas and English sentences is \"one of the central planks of mathematical thinking\".",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "translate"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tidy",
+      "block": "Claims",
+      "props": {
+        "heading": "Tidying up",
+        "claims": [
+          {
+            "id": "like",
+            "kind": "context",
+            "text": "Like terms are constants, or terms with the same letter and power. Combine them by adding the numbers in front: 2x + 3x = 5x.",
+            "cite": [
+              {
+                "src": "openstax-51",
+                "at": "terms"
+              }
+            ]
+          },
+          {
+            "id": "collect",
+            "kind": "context",
+            "text": "2 + 3x + 5x + 2 + 2x tidies to 4 + 10x: the plain numbers together, the xs together.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "like-terms"
+              }
+            ]
+          },
+          {
+            "id": "warn",
+            "kind": "context",
+            "text": "b + 2b is 3b, but b + b² and a + b + ab cannot be simplified at all.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "warning"
+              }
+            ]
+          },
+          {
+            "id": "brackets",
+            "kind": "context",
+            "text": "Expanding brackets: a(b + c) = ab + ac, whatever a, b and c are. So 2(x + 3y) = 2x + 6y.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "brackets"
+              }
+            ]
+          },
+          {
+            "id": "dist",
+            "kind": "context",
+            "text": "\"To multiply a sum, first you multiply each term in the sum and then you add the products\": 5(x + 3) = 5x + 15.",
+            "cite": [
+              {
+                "src": "openstax-51",
+                "at": "distributive"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why-like",
+            "kind": "reasoning",
+            "text": "2x + 3x = 5x is just counting: double a number, add the number tripled, and you have five of it, whatever the number.",
+            "cite": [],
+            "basedOn": [
+              "like"
+            ]
+          },
+          {
+            "id": "trick",
+            "kind": "context",
+            "text": "Think of a number, add 4, double, add 2, halve, take away your number: always 5. As algebra, 2(x + 4) + 2 = 2x + 10, halved is x + 5, minus x is 5.",
+            "cite": [
+              {
+                "src": "elwes-algebra",
+                "at": "trick"
+              }
+            ]
+          },
+          {
+            "id": "name",
+            "kind": "context",
+            "text": "Al-jabr, \"completion\", from al-Khwarizmi's book written in Baghdad, became our word algebra.",
+            "cite": [
+              {
+                "src": "openstax-51",
+                "at": "al-khwarizmi"
+              }
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "eval-linear",
+            "name": "Put a number in",
+            "note": "Multiply first, then add."
+          },
+          {
+            "drill": "collect-terms",
+            "name": "Collect like terms",
+            "note": "Add the numbers in front of the xs."
+          },
+          {
+            "drill": "expand-bracket",
+            "name": "Expand a bracket",
+            "note": "Multiply each term inside."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "lf-rb-1",
+      "form": "exercise",
+      "drill": "eval-linear",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "subst"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "lf-rb-2",
+      "form": "exercise",
+      "drill": "collect-terms",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "like"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "lf-rb-3",
+      "form": "exercise",
+      "drill": "expand-bracket",
+      "prompt": "Work it out in your head and type only the answer.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "brackets"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lf-q-1",
+      "form": "choice",
+      "prompt": "Yasenia is 3 years older than Xavier. If Xavier is x, Yasenia is:",
+      "options": [
+        "3x",
+        "x + 3",
+        "x − 3"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "variable"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "lf-q-2",
+      "form": "choice",
+      "prompt": "Which of these can be simplified?",
+      "options": [
+        "b + b²",
+        "a + b + ab",
+        "b + 2b"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "warn"
+        }
+      ],
+      "spot": {
+        "block": "tidy"
+      }
+    },
+    {
+      "id": "lf-q-3",
+      "form": "choice",
+      "prompt": "2 + 7 • 3 is:",
+      "options": [
+        "27",
+        "23",
+        "13"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "order"
+        }
+      ],
+      "spot": {
+        "block": "rule"
+      }
+    },
+    {
+      "id": "lf-q-4",
+      "form": "choice",
+      "prompt": "Why does the think-of-a-number trick always give 5?",
+      "options": [
+        "The x cancels out at the end",
+        "Because 5 is half of 10 by luck",
+        "It only works for small numbers"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "trick"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend what 2a + c + 5 means and how to use it.",
+    "checklist": [
+      "Did I say each letter stands for a number?",
+      "Did I say 2a means 2 times a?",
+      "Did I put numbers in and work it out?"
+    ],
+    "keyPoints": [
+      "letters",
+      "subst"
+    ]
+  },
+  "review": {
+    "use": [
+      "lf-rb-1",
+      "lf-rb-2",
+      "lf-rb-3",
+      "lf-q-1",
+      "lf-q-2",
+      "lf-q-4"
+    ],
+    "extra": [
+      {
+        "id": "lf-x-explain",
+        "form": "explain",
+        "prompt": "From memory: what can you simplify, and what can't you?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "like"
+          },
+          {
+            "see": "warn"
+          }
+        ],
+        "spot": {
+          "block": "tidy"
+        }
+      }
+    ]
+  }
+}

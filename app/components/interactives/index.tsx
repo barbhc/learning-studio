@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import { GrowthDecay, InterestGrowth } from "./growth.tsx";
+import { LineGraph, VerticalLineTest } from "./algebra.tsx";
 import { CircleSlices, CrossingLines, ParallelogramArea, PythagorasSquares, SimilarShadows, TriangleSum } from "./geometry.tsx";
 
 /**
@@ -54,4 +55,6 @@ export const INTERACTIVE_DRAWINGS: Record<string, Drawing> = {
   "similar-shadows": SimilarShadows,
   "interest-growth": InterestGrowth,
   "growth-decay": GrowthDecay,
+  "line-graph": LineGraph,
+  "vertical-line-test": VerticalLineTest,
 };
