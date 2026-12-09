@@ -210,6 +210,36 @@
       "retrievedOn": "2026-12-09",
       "notesFile": "notes/shinhmar-2021.md",
       "notesHash": "3c090065072b86e9"
+    },
+    {
+      "id": "wilson-2019",
+      "publisher": "Nature Communications",
+      "title": "The Eighty Five Percent Rule for optimal learning",
+      "author": "Robert C. Wilson and others",
+      "published": "5 November 2019",
+      "url": "https://doi.org/10.1038/s41467-019-12552-4",
+      "kind": "scholar",
+      "usedFor": "Fact check: the best error rate for learning (chapter 6)",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. A mathematical and simulation study; no people tested.",
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/wilson-2019.md",
+      "notesHash": "05e6b0e402ac419c"
+    },
+    {
+      "id": "killingsworth-2023",
+      "publisher": "Proceedings of the National Academy of Sciences",
+      "title": "Income and emotional well-being: a conflict resolved",
+      "author": "Matthew A. Killingsworth, Daniel Kahneman, Barbara Mellers",
+      "published": "1 March 2023",
+      "url": "https://doi.org/10.1073/pnas.2208661120",
+      "kind": "scholar",
+      "usedFor": "Fact check: whether happiness stops rising with income (chapter 7)",
+      "readInFull": true,
+      "limits": "Read in full, from PubMed Central. Correlational; the income link is weak.",
+      "retrievedOn": "2026-12-09",
+      "notesFile": "notes/killingsworth-2023.md",
+      "notesHash": "32592011eeae3e77"
     }
   ],
   "path": [
@@ -252,6 +282,24 @@
     {
       "lessonId": "ch05-light",
       "title": "Chapter 5: Protocols for Light",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its protocols as an argument, and a check of its claims against the studies.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch06-learning",
+      "title": "Chapter 6: Protocols for Focus, Motivation and Learning",
+      "minutes": 30,
+      "type": "chapter",
+      "typeReason": "One chapter of the book: its protocols as an argument, and a check of its claims against the studies.",
+      "onPath": true,
+      "stage": "ready"
+    },
+    {
+      "lessonId": "ch07-growth",
+      "title": "Chapter 7: Protocols for Personal Growth",
       "minutes": 30,
       "type": "chapter",
       "typeReason": "One chapter of the book: its protocols as an argument, and a check of its claims against the studies.",
