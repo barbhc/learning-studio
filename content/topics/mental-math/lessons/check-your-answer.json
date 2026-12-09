@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "id": "check-your-answer",
+  "topicId": "mental-math",
+  "rev": 1,
+  "type": "skill",
+  "title": "Checking an Answer by Casting Out Nines",
+  "summary": "Reduce a number to one digit by adding its digits, and use those mod sums to catch a wrong sum, difference or product.",
+  "minutes": 20,
+  "goals": [
+    "Find a number's mod sum quickly",
+    "Check a sum, a difference or a product with mod sums",
+    "Say what a passed check does and doesn't prove"
+  ],
+  "sources": [
+    "benjamin-shermer",
+    "cornell-mec"
+  ],
+  "predict": [
+    {
+      "id": "p-cold",
+      "prompt": "Add the digits of 4328, and keep adding until one digit is left. What do you get?",
+      "options": [
+        "7",
+        "8",
+        "17"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-cold-r",
+          "kind": "context",
+          "text": "4 + 3 + 2 + 8 = 17, and 1 + 7 = 8.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch6-mod-sums"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-catch",
+      "prompt": "If an answer passes this check, is it sure to be right?",
+      "options": [
+        "Yes",
+        "No, a wrong answer can slip past",
+        "Only for sums"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "p-catch-r",
+          "kind": "context",
+          "text": "A wrong answer matches by accident about 1 time in 9, so the check catches a mistake 8 times out of 9.",
+          "cite": [
+            {
+              "src": "benjamin-shermer",
+              "at": "ch6-mod-sums"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "worked",
+      "block": "WorkedExample",
+      "props": {
+        "heading": "Worked example: checking a product",
+        "drill": "check-product",
+        "a": 47,
+        "b": 34,
+        "say": {
+          "id": "say",
+          "kind": "reasoning",
+          "text": "Said aloud: 47 reduces to 2 and 34 to 7. 2 × 7 is 14, which reduces to 5, and 1598 reduces to 5 too.",
+          "cite": [],
+          "basedOn": [
+            "mulcheck"
+          ]
+        }
+      }
+    },
+    {
+      "id": "modsums",
+      "block": "Claims",
+      "props": {
+        "heading": "Mod sums",
+        "claims": [
+          {
+            "id": "mod",
+            "kind": "context",
+            "text": "A mod sum (also called a digital root): add a number's digits, and again, until one digit is left. 4328: 4 + 3 + 2 + 8 = 17, and 1 + 7 = 8.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-mod-sums"
+              }
+            ]
+          },
+          {
+            "id": "rem",
+            "kind": "context",
+            "text": "The mod sum is the remainder when you divide by 9: 8651 ÷ 9 = 961 remainder 2, and 8651 reduces to 2. The exception is a multiple of 9, whose mod sum is 9.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-mod-sums"
+              }
+            ]
+          },
+          {
+            "id": "rem2",
+            "kind": "context",
+            "text": "Another example: 67 = 9 × 7 + 4, and 6 + 7 = 13, which leaves 4.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "casting-out-nines"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "checks",
+      "block": "Claims",
+      "props": {
+        "heading": "Checking sums, differences and products",
+        "claims": [
+          {
+            "id": "addcheck",
+            "kind": "context",
+            "text": "To check a sum, add the mod sums of the parts, reduce, and compare with the answer's mod sum. A column whose parts' mod sums total 29 reduces to 11, then 2, and its sum, 8651, reduces to 2 as well.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-mod-sums"
+              }
+            ]
+          },
+          {
+            "id": "subcheck",
+            "kind": "context",
+            "text": "For a difference, subtract the mod sums; if you get 0 or less, add 9. 65,717 − 38,491 = 27,226: 8 − 7 = 1, and 27,226 reduces to 1. 42,689 − 18,764 = 23,925: 2 − 8 = −6, plus 9 is 3, and 23,925 reduces to 3.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-subtracting"
+              }
+            ]
+          },
+          {
+            "id": "mulcheck",
+            "kind": "context",
+            "text": "For a product, multiply the mod sums and reduce: 853 × 762 gives 7 × 6 = 42, which reduces to 6, and the answer 649,986 reduces to 6 too.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-criss-cross"
+              }
+            ]
+          },
+          {
+            "id": "sure",
+            "kind": "context",
+            "text": "If the mod sums differ, there is definitely a mistake. If they match, a wrong answer still matches by accident about 1 time in 9, so the check catches mistakes 8 times out of 9.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-mod-sums"
+              }
+            ]
+          },
+          {
+            "id": "sure2",
+            "kind": "context",
+            "text": "Passing the check is not proof the answer is right, but failing it shows for certain there is a mistake.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "casting-out-nines"
+              }
+            ]
+          },
+          {
+            "id": "reorder",
+            "kind": "context",
+            "text": "Another check for a column of numbers: add it again from the bottom up. Adding in a different order makes the same mistake twice less likely.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-columns"
+              }
+            ]
+          },
+          {
+            "id": "elevens",
+            "kind": "context",
+            "text": "Casting out elevens is a second check that catches a mistake 10 times out of 11. With both checks, a mistake slips past only 1 time in 99.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch6-casting-out-elevens"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-it-works",
+      "block": "Claims",
+      "props": {
+        "heading": "Why it works",
+        "claims": [
+          {
+            "id": "why9",
+            "kind": "context",
+            "text": "1, 10, 100 and 1,000 are each 1 more than a multiple of 9.",
+            "cite": [
+              {
+                "src": "benjamin-shermer",
+                "at": "ch4-divisibility"
+              }
+            ]
+          },
+          {
+            "id": "expansion",
+            "kind": "context",
+            "text": "A number is a sum of its places: 246 is 2 × 100 + 4 × 10 + 6.",
+            "cite": [
+              {
+                "src": "cornell-mec",
+                "at": "intro"
+              }
+            ]
+          },
+          {
+            "id": "whymod",
+            "kind": "reasoning",
+            "text": "So 4328 = 4 × 1000 + 3 × 100 + 2 × 10 + 8 is a multiple of 9 plus 4 + 3 + 2 + 8. That is why the digit sum leaves the same remainder on division by 9 as the number does.",
+            "cite": [],
+            "basedOn": [
+              "why9",
+              "expansion",
+              "mod"
+            ]
+          },
+          {
+            "id": "whymiss",
+            "kind": "reasoning",
+            "text": "It also shows the check's blind spot: any wrong answer whose digits add up the same passes. 1958 written for 1598 has the same digits, so it would pass.",
+            "cite": [],
+            "basedOn": [
+              "mod",
+              "sure"
+            ]
+          }
+        ],
+        "folded": true
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "practice",
+      "block": "Practice",
+      "props": {
+        "heading": "Try it step by step",
+        "levels": [
+          {
+            "drill": "mod-sum",
+            "name": "Mod sums",
+            "note": "Add the digits until one is left."
+          },
+          {
+            "drill": "check-product",
+            "name": "Check a product",
+            "note": "Multiply the mod sums and reduce."
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "worked",
+  "rebuild": [
+    {
+      "id": "chk-rb-1",
+      "form": "exercise",
+      "drill": "mod-sum",
+      "prompt": "Add the digits, again and again, and type the one digit left.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "mod"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "chk-rb-2",
+      "form": "exercise",
+      "drill": "mod-sum",
+      "prompt": "Add the digits, again and again, and type the one digit left.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "mod"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "chk-rb-3",
+      "form": "exercise",
+      "drill": "check-product",
+      "prompt": "Type the mod sum the answer must have.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "mulcheck"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    },
+    {
+      "id": "chk-rb-4",
+      "form": "exercise",
+      "drill": "check-product",
+      "prompt": "Type the mod sum the answer must have.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "mulcheck"
+        }
+      ],
+      "spot": {
+        "block": "practice"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "chk-q-1",
+      "form": "choice",
+      "prompt": "The parts of a sum reduce to 6, but your answer reduces to 4. What do you know?",
+      "options": [
+        "There is definitely a mistake",
+        "The answer is probably right",
+        "Nothing yet"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "sure"
+        },
+        {
+          "see": "addcheck"
+        }
+      ],
+      "spot": {
+        "block": "checks"
+      }
+    },
+    {
+      "id": "chk-q-2",
+      "form": "choice",
+      "prompt": "The mod sums match. Is the answer right?",
+      "options": [
+        "Certainly",
+        "Very likely, but a wrong answer slips past about 1 time in 9",
+        "Only if it was a product"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "sure"
+        },
+        {
+          "see": "sure2"
+        }
+      ],
+      "spot": {
+        "block": "checks"
+      }
+    },
+    {
+      "id": "chk-q-3",
+      "form": "choice",
+      "prompt": "For 42,689 − 18,764 the mod sums give 2 − 8 = −6. What should the answer reduce to?",
+      "options": [
+        "−6",
+        "3, after adding 9",
+        "6"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "subcheck"
+        }
+      ],
+      "spot": {
+        "block": "checks"
+      }
+    },
+    {
+      "id": "chk-q-4",
+      "form": "choice",
+      "prompt": "Why does adding the digits give the same remainder as dividing by 9?",
+      "options": [
+        "Each place value (1, 10, 100…) is 1 more than a multiple of 9",
+        "Because 9 is the largest digit",
+        "It only works for numbers under 1,000"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "why9"
+        },
+        {
+          "see": "whymod"
+        }
+      ],
+      "spot": {
+        "block": "why-it-works"
+      }
+    },
+    {
+      "id": "chk-q-5",
+      "form": "choice",
+      "prompt": "Why add a column again from the bottom up?",
+      "options": [
+        "A different order makes the same mistake twice less likely",
+        "Bottom-up is more accurate",
+        "It gives the mod sum"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "reorder"
+        }
+      ],
+      "spot": {
+        "block": "checks"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "Explain to a friend how you'd check 76 × 38 = 2888 with mod sums, and what the check can and can't tell you.",
+    "checklist": [
+      "Did I reduce 76 to 4 and 38 to 2, and multiply: 8?",
+      "Did I reduce 2888 to 8 (2 + 8 + 8 + 8 = 26, then 8) and see they match?",
+      "Did I say a match is likely but not certain, and a mismatch is a sure mistake?"
+    ],
+    "keyPoints": [
+      "mod",
+      "mulcheck",
+      "sure"
+    ]
+  },
+  "review": {
+    "use": [
+      "chk-rb-3",
+      "chk-q-2",
+      "chk-rb-1",
+      "chk-q-4",
+      "chk-rb-4",
+      "chk-q-3"
+    ],
+    "extra": [
+      {
+        "id": "chk-x-explain",
+        "form": "explain",
+        "prompt": "From memory: how do you check a product by casting out nines, and why can a wrong answer still pass?",
+        "answer": null,
+        "reason": [
+          {
+            "see": "mulcheck"
+          },
+          {
+            "see": "whymiss"
+          }
+        ],
+        "spot": {
+          "block": "checks"
+        }
+      }
+    ]
+  }
+}
