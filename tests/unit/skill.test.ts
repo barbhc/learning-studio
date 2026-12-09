@@ -49,6 +49,38 @@ function setup() {
   return { at, store, get, send, seq, open, act, finish };
 }
 
+/** What each drill's answer must be, worked out here the plain way, independent of the drill's steps. */
+function expectedAnswer(name: string, a: number, b: number): number {
+  if (name.startsWith("add")) return a + b;
+  if (name.startsWith("sub") || name === "comp-100") return a - b;
+  if (/^(mul|square-two|square-five|same-first)/.test(name)) return a * b;
+  if (name === "times-11") return a * 11;
+  if (name.startsWith("div")) return a / b;
+  if (name === "tip-15") return (a * 15) / 100;
+  if (name === "tip-20") return (a * 20) / 100;
+  if (name === "tip-25") return a / 4;
+  if (name === "est-product") {
+    const big = Math.max(a, b);
+    const r = Math.round(big / 10) * 10;
+    return r * (Math.min(a, b) - (r - big));
+  }
+  if (name === "mod-sum") return 1 + ((a - 1) % 9);
+  if (name === "check-product") return 1 + ((a * b - 1) % 9);
+  if (name === "square-three") return a * a;
+  if (name === "cube-root") return Math.round(Math.cbrt(a));
+  if (name === "year-code") return yearCodeByCalendar(a);
+  if (name === "word-number") return [1, 2, 10, 32, 42, 74, 86, 67, 93, 55, 826, 951, 367, 17, 82, 741, 805, 922, 746, 9205, 362, 793, 12, 97, 8261][a]!;
+  if (name === "day-of-week") return new Date(Date.UTC(a, Math.floor(b / 100) - 1, b % 100)).getUTCDay();
+  throw new Error(`no expected answer for ${name}`);
+}
+
+/**
+ * May's month code is 0 in every year, so May 7 falls on the weekday of the year code (7 is 0).
+ */
+function yearCodeByCalendar(y: number): number {
+  return new Date(Date.UTC(y, 4, 7)).getUTCDay();
+}
+
 describe("Skill lessons (L4)", () => {
   it("L4 every drill makes the same problem from the same seed, and its steps arrive at the answer", () => {
     for (const name of Object.keys(DRILLS).filter((n) => !/^(tile|hand)-/.test(n))) {
@@ -56,8 +88,7 @@ describe("Skill lessons (L4)", () => {
         const p = problemOf(name, `seed-${i}`);
         expect(problemOf(name, `seed-${i}`)).toEqual(p);
         const w = work(p);
-        const sub = name.startsWith("sub") || name === "comp-100";
-        expect(w.answer).toBe(sub ? p.a - p.b : p.a + p.b);
+        expect(w.answer).toBe(expectedAnswer(name, p.a, p.b));
         expect(w.answer).toBeGreaterThanOrEqual(0);
         expect(w.steps.at(-1)!.ans).toBe(w.answer);
         expect(w.tape.at(-1)).toMatchObject({ final: true, line: String(w.answer) });

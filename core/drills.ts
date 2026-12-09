@@ -218,6 +218,378 @@ function handOddSuit(seed: number): Worked {
   };
 }
 
+
+/* --------------------------------------------------- multiplying and dividing */
+
+/** Multiply by one digit from the left: each place of a times b, then add as you go. */
+function mulPlaces(a: number, b: number): Worked {
+  const ps = placesOf(a);
+  const steps: Worked["steps"] = [];
+  const tape: TapeRow[] = [{ line: `${a} × ${b}` }];
+  let run = 0;
+  ps.forEach((p, i) => {
+    const part = p * b;
+    if (i === 0) steps.push({ q: `${p} × ${b} =`, ans: part });
+    else {
+      steps.push({ q: `${p} × ${b} =`, ans: part });
+      steps.push({ q: `${run} + ${part} =`, ans: run + part });
+    }
+    run += part;
+    tape.push(i === ps.length - 1 ? { line: `${run}`, note: `+ ${p} × ${b}`, final: true } : { line: `${run} + …`, note: i === 0 ? `${p} × ${b}` : `+ ${p} × ${b}` });
+  });
+  return { head: `${a} × ${b}`, steps, tape, answer: a * b };
+}
+
+/** A two-digit number times 11: put the sum of its digits between them, carrying if it is 10 or more. */
+function timesEleven(a: number, _b: number): Worked {
+  const t = Math.floor(a / 10);
+  const u = a % 10;
+  const s = t + u;
+  return {
+    head: `${a} × 11`,
+    steps: [{ q: `${t} + ${u} =`, ans: s }, { q: `${a} × 11 =`, ans: a * 11 }],
+    tape: [
+      { line: `${a} × 11` },
+      { line: `${t} _ ${u}`, note: `${t} + ${u} = ${s}` },
+      { line: `${a * 11}`, note: s >= 10 ? `put ${s % 10} in the middle, carry 1` : `put ${s} in the middle`, final: true },
+    ],
+    answer: a * 11,
+  };
+}
+
+/** Same first digit, last digits adding to 10 (a number ending in 5 squared is one case). */
+function sameFirst(a: number, b: number): Worked {
+  const d = Math.floor(a / 10);
+  const front = d * (d + 1);
+  const back = (a % 10) * (b % 10);
+  const head = a === b ? `${a}²` : `${a} × ${b}`;
+  return {
+    head,
+    steps: [{ q: `${d} × ${d + 1} =`, ans: front }, { q: `${a % 10} × ${b % 10} =`, ans: back }, { q: `${head} =`, ans: a * b }],
+    tape: [
+      { line: head },
+      { line: `${front} | …`, note: `${d} × ${d + 1}` },
+      { line: `${a * b}`, note: `then ${String(back).padStart(2, "0")}`, final: true },
+    ],
+    answer: a * b,
+  };
+}
+
+/** Square a two-digit number: go up and down to the nearest ten, multiply, add the distance squared. */
+function squareTwo(a: number, _b: number): Worked {
+  const near = Math.round(a / 10) * 10;
+  const d = Math.abs(a - near);
+  const other = a + (a - near);
+  const lo = Math.min(near, other);
+  const hi = Math.max(near, other);
+  return {
+    head: `${a}²`,
+    steps: [{ q: `${hi} × ${lo} =`, ans: hi * lo }, { q: `${d}² =`, ans: d * d }, { q: `${hi * lo} + ${d * d} =`, ans: a * a }],
+    tape: [
+      { line: `${a}²`, note: `${near > a ? "up" : "down"} ${d} to ${near}, ${near > a ? "down" : "up"} ${d} to ${other}` },
+      { line: `${hi} × ${lo} + ${d}²` },
+      { line: `${hi * lo} + ${d * d}` },
+      { line: `${a * a}`, final: true },
+    ],
+    answer: a * a,
+  };
+}
+
+/** Two-digit times two-digit by addition: break up b into tens and ones. */
+function mulAdd(a: number, b: number): Worked {
+  const t = b - (b % 10);
+  const u = b % 10;
+  return {
+    head: `${a} × ${b}`,
+    steps: [{ q: `${t} × ${a} =`, ans: t * a }, { q: `${u} × ${a} =`, ans: u * a }, { q: `${t * a} + ${u * a} =`, ans: a * b }],
+    tape: [
+      { line: `${a} × ${b}`, note: `(${t} + ${u})` },
+      { line: `${t * a} + ${u * a}` },
+      { line: `${a * b}`, final: true },
+    ],
+    answer: a * b,
+  };
+}
+
+/** Two-digit times two-digit by subtraction: b ends in 8 or 9, so round it up and take back the extra. */
+function mulSub(a: number, b: number): Worked {
+  const up = Math.ceil(b / 10) * 10;
+  const back = up - b;
+  return {
+    head: `${a} × ${b}`,
+    steps: [{ q: `${up} × ${a} =`, ans: up * a }, { q: `${back} × ${a} =`, ans: back * a }, { q: `${up * a} − ${back * a} =`, ans: a * b }],
+    tape: [
+      { line: `${a} × ${b}`, note: `(${up} − ${back})` },
+      { line: `${up * a} − ${back * a}` },
+      { line: `${a * b}`, final: true },
+    ],
+    answer: a * b,
+  };
+}
+
+/** Pairs of one-digit factors for the factoring method, larger first. */
+const FACTORS: Record<number, [number, number]> = {
+  12: [6, 2], 14: [7, 2], 15: [5, 3], 16: [8, 2], 18: [9, 2], 21: [7, 3], 24: [8, 3], 27: [9, 3], 28: [7, 4], 32: [8, 4],
+  35: [7, 5], 36: [9, 4], 42: [7, 6], 45: [9, 5], 48: [8, 6], 54: [9, 6], 56: [8, 7], 63: [9, 7], 64: [8, 8], 72: [9, 8], 81: [9, 9],
+};
+const FACTORABLE = Object.keys(FACTORS).map(Number);
+
+/** Two-digit times two-digit by factoring b into two one-digit numbers. */
+function mulFactor(a: number, b: number): Worked {
+  const [f, g] = FACTORS[b]!;
+  return {
+    head: `${a} × ${b}`,
+    steps: [{ q: `${a} × ${f} =`, ans: a * f }, { q: `${a * f} × ${g} =`, ans: a * b }],
+    tape: [
+      { line: `${a} × ${b}`, note: `(${f} × ${g})` },
+      { line: `${a * f} × ${g}`, note: `${a} × ${f}` },
+      { line: `${a * b}`, final: true },
+    ],
+    answer: a * b,
+  };
+}
+
+/** Divide by one digit, left to right: how many hundreds, tens and ones of b fit. a divides exactly. */
+function divOne(a: number, b: number): Worked {
+  const q = a / b;
+  const steps: Worked["steps"] = [];
+  const tape: TapeRow[] = [{ line: `${a} ÷ ${b}` }];
+  let left = a;
+  let got = 0;
+  for (const p of placesOf(q)) {
+    steps.push({ q: `${b} × ${p} =`, ans: b * p });
+    left -= b * p;
+    got += p;
+    tape.push(left ? { line: `${got} and ${left} ÷ ${b} left`, note: `${b} × ${p} = ${b * p}` } : { line: `${q}`, note: `${b} × ${p} = ${b * p}`, final: true });
+    if (left) steps.push({ q: `${left + b * p} − ${b * p} =`, ans: left });
+  }
+  steps.push({ q: `${a} ÷ ${b} =`, ans: q });
+  if (!tape.at(-1)!.final) tape.push({ line: `${q}`, final: true });
+  return { head: `${a} ÷ ${b}`, steps, tape, answer: q };
+}
+
+/** Divide by a two-digit number: find the tens of the answer, take them away, then the ones. a divides exactly. */
+function divTwo(a: number, b: number): Worked {
+  const q = a / b;
+  const t = q - (q % 10);
+  const rest = a - b * t;
+  return {
+    head: `${a} ÷ ${b}`,
+    steps: [{ q: `${b} × ${t} =`, ans: b * t }, { q: `${a} − ${b * t} =`, ans: rest }, { q: `${rest} ÷ ${b} =`, ans: q - t }, { q: `${a} ÷ ${b} =`, ans: q }],
+    tape: [
+      { line: `${a} ÷ ${b}` },
+      { line: `${t} and ${rest} ÷ ${b} left`, note: `${b} × ${t} = ${b * t}` },
+      { line: `${q}`, note: `${b} × ${q - t} = ${rest}`, final: true },
+    ],
+    answer: q,
+  };
+}
+
+/** Divide by halving both numbers until the divisor is one digit. a divides exactly. */
+function divHalve(a: number, b: number): Worked {
+  const steps: Worked["steps"] = [];
+  const tape: TapeRow[] = [{ line: `${a} ÷ ${b}` }];
+  let x = a;
+  let y = b;
+  while (y >= 10 && y % 2 === 0 && x % 2 === 0) {
+    steps.push({ q: `half of ${x} =`, ans: x / 2 });
+    x /= 2;
+    y /= 2;
+    tape.push({ line: `${x} ÷ ${y}`, note: "halve both" });
+  }
+  steps.push({ q: `${x} ÷ ${y} =`, ans: a / b });
+  tape.push({ line: `${a / b}`, final: true });
+  return { head: `${a} ÷ ${b}`, steps, tape, answer: a / b };
+}
+
+/* ----------------------------------------------------------- estimating */
+
+/** A tip in whole dollars: 10% by moving the point, then half of it for 15%, or double it for 20%. */
+function tip(pct: 15 | 20) {
+  return (a: number, _b: number): Worked => {
+    const ten = a / 10;
+    const add = pct === 15 ? ten / 2 : ten;
+    return {
+      head: `A ${pct}% tip on $${a}`,
+      steps: [{ q: `10% of $${a} =`, ans: ten }, { q: pct === 15 ? `half of $${ten} =` : `double $${ten} =`, ans: pct === 15 ? add : ten * 2 }, ...(pct === 15 ? [{ q: `$${ten} + $${add} =`, ans: ten + add }] : [])],
+      tape: [
+        { line: `${pct}% of $${a}` },
+        { line: pct === 15 ? `$${ten} + $${add}` : `2 × $${ten}`, note: pct === 15 ? "10% and half of it" : "double the 10%" },
+        { line: `${(a * pct) / 100}`, final: true },
+      ],
+      answer: (a * pct) / 100,
+    };
+  };
+}
+
+/** 25%: halve twice. */
+function quarter(a: number, _b: number): Worked {
+  return {
+    head: `25% of $${a}`,
+    steps: [{ q: `half of $${a} =`, ans: a / 2 }, { q: `half of $${a / 2} =`, ans: a / 4 }],
+    tape: [{ line: `25% of $${a}` }, { line: `half of $${a / 2}`, note: "halve once" }, { line: `${a / 4}`, note: "halve again", final: true }],
+    answer: a / 4,
+  };
+}
+
+/** Guesstimate a product: move a and b the same amount in opposite directions so one is a multiple of ten. */
+function estProduct(a: number, b: number): Worked {
+  const big = Math.max(a, b);
+  const small = Math.min(a, b);
+  const r = Math.round(big / 10) * 10;
+  const d = r - big;
+  const other = small - d;
+  return {
+    head: `About how much is ${a} × ${b}?`,
+    steps: [{ q: `${big} ${d >= 0 ? "up" : "down"} to ${r}, so ${small} ${d >= 0 ? "down" : "up"} to`, ans: other }, { q: `${r} × ${other} =`, ans: r * other }],
+    tape: [
+      { line: `${a} × ${b}` },
+      { line: `≈ ${r} × ${other}`, note: `move both by ${Math.abs(d)}` },
+      { line: `${r * other}`, final: true },
+    ],
+    answer: r * other,
+  };
+}
+
+/* ------------------------------------------------------------- checking */
+
+const modSum = (n: number): number => (n === 0 ? 0 : 1 + ((n - 1) % 9));
+/** Add a number's digits, and again, until one digit is left. a is the number; b is unused. */
+function modSumOf(a: number, _b: number): Worked {
+  const steps: Worked["steps"] = [];
+  const tape: TapeRow[] = [{ line: `${a}` }];
+  let x = a;
+  while (x >= 10) {
+    const s = [...String(x)].reduce((n, d) => n + +d, 0);
+    steps.push({ q: `${[...String(x)].join(" + ")} =`, ans: s });
+    tape.push({ line: `${s}`, note: "add the digits", final: s < 10 });
+    x = s;
+  }
+  return { head: `The mod sum of ${a}`, steps, tape, answer: x };
+}
+
+/** The mod sum check for a product: multiply the mod sums, reduce, and that is what the answer must reduce to. */
+function checkProduct(a: number, b: number): Worked {
+  const ma = modSum(a);
+  const mb = modSum(b);
+  const m = modSum(ma * mb);
+  return {
+    head: `${a} × ${b} = ${a * b}: what must the answer's mod sum be?`,
+    steps: [{ q: `mod sum of ${a} =`, ans: ma }, { q: `mod sum of ${b} =`, ans: mb }, { q: `mod sum of ${ma} × ${mb} =`, ans: m }],
+    tape: [
+      { line: `${a} × ${b}`, note: `mod sums ${ma} and ${mb}` },
+      { line: `${ma} × ${mb} = ${ma * mb}` },
+      { line: `${m}`, note: `${a * b} reduces to ${modSum(a * b)} too`, final: true },
+    ],
+    answer: m,
+  };
+}
+
+/* ------------------------------------------------------------- deep dives */
+
+/** Three-digit square: round to the nearest hundred both ways, multiply, add the distance squared. */
+function squareThree(a: number, _b: number): Worked {
+  const near = Math.round(a / 100) * 100;
+  const d = Math.abs(a - near);
+  const other = a + (a - near);
+  return {
+    head: `${a}²`,
+    steps: [{ q: `${near} × ${other} =`, ans: near * other }, { q: `${d}² =`, ans: d * d }, { q: `${near * other} + ${d * d} =`, ans: a * a }],
+    tape: [
+      { line: `${a}²`, note: `${near > a ? "up" : "down"} ${d} to ${near}, ${near > a ? "down" : "up"} ${d} to ${other}` },
+      { line: `${near * other} + ${d * d}` },
+      { line: `${a * a}`, final: true },
+    ],
+    answer: a * a,
+  };
+}
+
+const CUBE_LAST = [0, 1, 8, 7, 4, 5, 6, 3, 2, 9]; // the digit whose cube ends in i
+/** The cube root of a perfect cube of a two-digit number. a is the cube. */
+function cubeRoot(a: number, _b: number): Worked {
+  const k = Math.floor(a / 1000);
+  let t = 1;
+  while ((t + 1) ** 3 <= k) t++;
+  const u = CUBE_LAST[a % 10]!;
+  return {
+    head: `The cube root of ${a.toLocaleString("en-US")}`,
+    steps: [{ q: `Tens digit (${k} lies between ${t}³ and ${t + 1}³)`, ans: t }, { q: `Last digit (the cube ends in ${a % 10})`, ans: u }, { q: "Cube root =", ans: t * 10 + u }],
+    tape: [
+      { line: `${k} | ${String(a % 1000).padStart(3, "0")}`, note: `${t}³ = ${t ** 3}, ${t + 1}³ = ${(t + 1) ** 3}` },
+      { line: `${t}_`, note: `ends in ${a % 10}, so ${u}` },
+      { line: `${t * 10 + u}`, final: true },
+    ],
+    answer: t * 10 + u,
+  };
+}
+
+/** Year code for a year 2000 + x: x plus x ÷ 4 (dropping the remainder), less multiples of 7. */
+function yearCode(a: number, _b: number): Worked {
+  const x = a - 2000;
+  const q = Math.floor(x / 4);
+  const c = (x + q) % 7;
+  return {
+    head: `The year code for ${a}`,
+    steps: [{ q: `${x} ÷ 4, dropping the remainder =`, ans: q }, { q: `${x} + ${q} =`, ans: x + q }, { q: `${x + q} less multiples of 7 =`, ans: c }],
+    tape: [{ line: `${x} + ${q}`, note: "add a 25% tip, no change" }, { line: `${x + q}` }, { line: `${c}`, note: "take off sevens", final: true }],
+    answer: c,
+  };
+}
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const MONTH_CODE = [6, 2, 2, 5, 0, 3, 5, 1, 4, 6, 2, 4];
+const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const MONTH_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+/** The day of the week, 0 Sunday to 6 Saturday, for a date in 2001 to 2099. a = year, b = month × 100 + day. */
+function dayOfWeek(a: number, b: number): Worked {
+  const m = Math.floor(b / 100) - 1;
+  const d = b % 100;
+  const leap = a % 4 === 0;
+  const mc = leap && m < 2 ? MONTH_CODE[m]! - 1 : MONTH_CODE[m]!;
+  const x = a - 2000;
+  const yc = (x + Math.floor(x / 4)) % 7;
+  const day = (mc + d + yc) % 7;
+  return {
+    head: `${MONTHS[m]} ${d}, ${a}: type the day's number (Sunday 0, Monday 1 … Saturday 6)`,
+    steps: [{ q: `Month code for ${MONTHS[m]}${leap && m < 2 ? " (leap year)" : ""}`, ans: mc }, { q: `Year code for ${a}`, ans: yc }, { q: `${mc} + ${d} + ${yc}, less multiples of 7 =`, ans: day }],
+    tape: [{ line: `${mc} + ${d} + ${yc}`, note: "month + date + year" }, { line: `${mc + d + yc}` }, { line: `${day}`, note: DAYS[day], final: true }],
+    answer: day,
+    answerText: `${day}, ${DAYS[day]}`,
+  };
+}
+
+
+/**
+ * Words from Secrets of Mental Math, Chapter 7, with the consonant sounds the phonetic code reads in
+ * them (silent letters drop out: chalk is ch-k). a is the word's place in this list.
+ */
+const PHONETIC_WORDS: [string, string[], number][] = [
+  ["tie", ["t"], 1], ["knee", ["n"], 2], ["dice", ["d", "s"], 10], ["moon", ["m", "n"], 32], ["rain", ["r", "n"], 42],
+  ["car", ["k", "r"], 74], ["fish", ["f", "sh"], 86], ["chalk", ["ch", "k"], 67], ["bomb", ["b", "m"], 93], ["lily", ["l", "l"], 55],
+  ["finish", ["f", "n", "sh"], 826], ["pilot", ["p", "l", "t"], 951], ["magic", ["m", "j", "k"], 367], ["dog", ["d", "g"], 17],
+  ["oven", ["v", "n"], 82], ["cart", ["k", "r", "t"], 741], ["fossil", ["f", "s", "l"], 805], ["banana", ["b", "n", "n"], 922],
+  ["garage", ["g", "r", "j"], 746], ["pencil", ["p", "n", "s", "l"], 9205], ["machine", ["m", "sh", "n"], 362],
+  ["kaboom", ["k", "b", "m"], 793], ["tiny", ["t", "n"], 12], ["book", ["b", "k"], 97], ["finished", ["f", "n", "sh", "d"], 8261],
+];
+/** A word back into its number, one consonant sound at a time. b is unused. */
+function wordToNumber(a: number, _b: number): Worked {
+  const [word, sounds, n] = PHONETIC_WORDS[a]!;
+  const digits = String(n);
+  return {
+    head: `What number is "${word}"?`,
+    steps: [{ q: `"${word}" as a number =`, ans: n }],
+    tape: [{ line: word }, { line: sounds.join(" · "), note: sounds.map((x, i) => `${x} is ${digits[i]}`).join(", ") }, { line: digits, final: true }],
+    answer: n,
+  };
+}
+
+/** Exact multiples for division drills: draw the answer, multiply up. */
+const exact = (r: Rng, qlo: number, qhi: number, blo: number, bhi: number): [number, number] => {
+  const b = ri(r, blo, bhi);
+  return [b * ri(r, qlo, qhi), b];
+};
+const notRound = (n: number) => n % 10 !== 0;
+
 export const DRILLS: Record<string, Drill> = {
   // lesson 1, adding left to right
   "add-two": { make: (r) => [ri(r, 21, 89), ri(r, 12, 89)], work: addPlaces },
@@ -236,6 +608,35 @@ export const DRILLS: Record<string, Drill> = {
     make: (r) => until(r, (r) => [ri(r, 1100, 2999), ri(r, 211, 989)], (a, b) => b % 10 !== 0 && b % 100 > a % 100 && Math.ceil(b / 100) * 100 <= a),
     work: subOvershoot(100),
   },
+  // lesson 3, multiplying by one digit
+  "mul-2x1": { make: (r) => until(r, (r) => [ri(r, 12, 98), ri(r, 3, 9)], (a) => notRound(a)), work: mulPlaces },
+  "mul-3x1": { make: (r) => until(r, (r) => [ri(r, 112, 988), ri(r, 3, 9)], (a) => notRound(a) && a % 100 >= 10), work: mulPlaces },
+  "times-11": { make: (r) => until(r, (r) => [ri(r, 12, 98), 11], (a) => notRound(a)), work: timesEleven },
+  "square-five": { make: (r) => { const a = ri(r, 1, 9) * 10 + 5; return [a, a]; }, work: sameFirst },
+  "same-first": { make: (r) => { const d = ri(r, 1, 9); const u = ri(r, 1, 9); return [d * 10 + u, d * 10 + 10 - u]; }, work: sameFirst },
+  // lesson 4, dividing
+  "div-one": { make: (r) => until(r, (r) => exact(r, 12, 299, 3, 9), (a) => a >= 100), work: divOne },
+  "div-two": { make: (r) => until(r, (r) => exact(r, 12, 89, 12, 39), (a, b) => notRound(b) && (a / b) % 10 !== 0), work: divTwo },
+  "div-halve": { make: (r) => until(r, (r) => exact(r, 12, 99, 12, 36), (a, b) => b % 4 === 0 && a % 4 === 0), work: divHalve },
+  // lesson 5, estimating
+  "tip-15": { make: (r) => [ri(r, 2, 19) * 20, 0], work: tip(15) },
+  "tip-20": { make: (r) => [ri(r, 2, 19) * 10, 0], work: tip(20) },
+  "tip-25": { make: (r) => [ri(r, 3, 49) * 4, 0], work: quarter },
+  "est-product": { make: (r) => until(r, (r) => [ri(r, 41, 98), ri(r, 41, 98)], (a, b) => { const big = Math.max(a, b); const d = Math.round(big / 10) * 10 - big; return a !== b && notRound(big) && Math.abs(d) <= 3; }), work: estProduct },
+  // lesson 6, two-digit products
+  "square-two": { make: (r) => until(r, (r) => { const a = ri(r, 11, 99); return [a, a]; }, (a) => notRound(a)), work: squareTwo },
+  "mul-2x2-add": { make: (r) => until(r, (r) => [ri(r, 21, 98), ri(r, 21, 98)], (a, b) => notRound(a) && notRound(b) && b % 10 <= 3), work: mulAdd },
+  "mul-2x2-sub": { make: (r) => until(r, (r) => [ri(r, 12, 98), ri(r, 18, 99)], (a, b) => notRound(a) && b % 10 >= 8), work: mulSub },
+  "mul-factor": { make: (r) => until(r, (r) => [ri(r, 12, 98), FACTORABLE[ri(r, 0, FACTORABLE.length - 1)]!], (a) => notRound(a)), work: mulFactor },
+  // lesson 7, checking an answer
+  "mod-sum": { make: (r) => [ri(r, 1000, 99999), 0], work: modSumOf },
+  "check-product": { make: (r) => [ri(r, 12, 98), ri(r, 12, 98)], work: checkProduct },
+  // deep dives
+  "square-three": { make: (r) => until(r, (r) => { const a = ri(r, 101, 999); return [a, a]; }, (a) => Math.abs(a - Math.round(a / 100) * 100) <= 30 && notRound(a)), work: squareThree },
+  "cube-root": { make: (r) => { const n = ri(r, 11, 99); return [n ** 3, 0]; }, work: cubeRoot },
+  "year-code": { make: (r) => [ri(r, 2001, 2099), 0], work: yearCode },
+  "word-number": { make: (r) => [ri(r, 0, PHONETIC_WORDS.length - 1), 0], work: wordToNumber },
+  "day-of-week": { make: (r) => { const m = ri(r, 1, 12); const y = ri(r, 2001, 2099); return [y, m * 100 + ri(r, 1, MONTH_DAYS[m - 1]!)]; }, work: dayOfWeek },
   // Mahjong lesson 1, know the tiles
   "tile-group": { make: (r) => [ri(r, 0, TILE_COUNT - 1), 0], work: tileGroup },
   "tile-name": { make: (r) => [ri(r, 0, TILE_COUNT - 1), ri(r, 0, SEED_MAX)], work: tileNameOf },
