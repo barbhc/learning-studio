@@ -1,0 +1,880 @@
+{
+  "schemaVersion": 1,
+  "id": "ch04-nutrition",
+  "topicId": "protocols",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 4: Protocols for Nutrition",
+  "summary": "Huberman's Clean Omnivore approach: calories count, mostly unprocessed food, protein at each meal, fibre, good fats and fermented foods, checked against studies.",
+  "minutes": 30,
+  "goals": [
+    "Say why he thinks calories settle the weight debate, and what he aims for instead of weight loss.",
+    "Name the seven nutrition protocols in his order.",
+    "Say how much protein, fibre and fermented food a day he recommends."
+  ],
+  "sources": [
+    "huberman-protocols",
+    "morton-2018",
+    "wastyk-2021"
+  ],
+  "chapter": {
+    "n": 4,
+    "title": "Protocols for Nutrition"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Calories first",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "Experts he has hosted disagree on much, but agree that calories matter.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Body composition, not weight",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "He aims for body composition, not weight loss: resistance training plus maintenance calories or a little less.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 1"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Diet trends",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "He warns that “A clever way to start a diet trend is to demonize one type of food”.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 1"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "CP:C ratio",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "His complete-protein-to-calorie ratio: grams of complete protein per 150 calories, high for chicken and fish, low for nut butter or bacon.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 2"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Clean starches",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Starchy foods like rice, potatoes, beans and bread with little added fat or sugar.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 3"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Fermented foods",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Foods such as sauerkraut, kimchi, kefir, miso and low-sugar kombucha; shelf-stable sauerkraut doesn't count.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, Nutrition Protocol 6"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, think of one meal you eat often and how it scores on his rules."
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "What share of your food does he want unprocessed or minimally processed?",
+      "options": [
+        "About half",
+        "75 percent",
+        "90 percent or more"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "90 percent or more: cook with single-ingredient foods and avoid ready-to-eat packaged ones.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 4, Nutrition Protocol 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "How much protein per meal does he suggest?",
+      "options": [
+        "30 to 50 grams",
+        "10 to 15 grams",
+        "80 grams or more"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "30 to 50 grams per meal, adding up to about 1 gram per pound of body weight a day.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 4, Nutrition Protocol 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "How many servings of fermented food a day?",
+      "options": [
+        "One a week",
+        "Two to four",
+        "Eight or more"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Two to four servings a day, such as sauerkraut, kimchi, kefir or miso.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 4, Nutrition Protocol 6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "Where he stands",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "He says GLP-1 drugs settled the debate for body weight: calories eaten versus burned matter.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 1"
+              }
+            ]
+          },
+          {
+            "id": "i2",
+            "kind": "text",
+            "text": "Calories in, calories out is “not a matter for debate; it's a matter of thermodynamics.”",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 3"
+              }
+            ]
+          },
+          {
+            "id": "i3",
+            "kind": "text",
+            "text": "His framework is the Clean Omnivore Diet; he is not anti-vegan, and says vegans can get enough protein with care.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 4, opening, part 1; Chapter 4, opening, part 2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Calories decide weight, but what you eat decides health: eat mostly unprocessed food, protein at every meal, plenty of fibre, healthy fats and fermented foods.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 4, opening, part 1; Chapter 4, Nutrition Protocol 1"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Calories and timing",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Calories decide body weight; meal timing matters little on its own.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, opening, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "Time-restricted eating helps mainly because people eat less; a yearlong trial found an eight-hour window added nothing to calorie restriction.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, opening, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Dieting with resistance training spares muscle; without it you lose roughly equal fat and muscle.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, opening, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "Avoid eating in the two to three hours before bed, and eat at fairly consistent times.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, opening, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Mostly unprocessed food",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Make 90 percent or more of your food unprocessed or minimally processed.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Processed foods are linked to obesity, high blood pressure, heart disease and cancer, and he calls them “genuinely bad for us”.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 1; Chapter 4, opening, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "Gut cells sense sugar and fat and trigger dopamine below awareness, which is why processed food is easy to overeat.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s2d",
+                "kind": "text",
+                "text": "Whole fruit is fine; fruit juice is best avoided; refined sugar should be rare, about one dessert a week.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 1; Chapter 4, opening, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Water through the day",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "Drink 18 to 24 oz of water on waking, about 80 oz across the first ten hours, and less before bed.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "During exercise, the Galpin Equation: body weight in pounds divided by 30 gives ounces every 15 to 20 minutes.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Losing 2 percent of body mass to dehydration worsens mood, fatigue and alertness.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Protein at every meal",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Eat 30 to 50 grams of high-quality protein at each meal, about 1 gram per pound of body weight a day.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "Eat the protein first, then starch, then vegetables.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "Nut butters and cheese are not quality protein sources; chicken, lean beef and scallops have a high protein-to-calorie ratio.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 3; Chapter 4, opening, part 2"
+                  }
+                ]
+              },
+              {
+                "id": "s4d",
+                "kind": "text",
+                "text": "He says there's no evidence in humans that low protein to suppress mTOR extends life.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, opening, part 2; Chapter 4, Nutrition Protocol 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Fibre, vegetables and fruit",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Eat at least 35 grams of fibre a day for men and 25 for women, mostly from vegetables, plus some fruit.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "About 95 percent of Americans fall short on fibre; low fibre is linked to more heart disease and some cancers.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "Keep starch to a third or less of daily calories unless you are very lean, very active or growing.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, opening, part 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m6",
+            "name": "Healthy fats and fish",
+            "claims": [
+              {
+                "id": "s6a",
+                "kind": "text",
+                "text": "Favour olive oil, avocado and fatty fish; keep saturated fat to 10 percent or less of the diet.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 5; Chapter 4, Nutrition Protocol 7"
+                  }
+                ]
+              },
+              {
+                "id": "s6b",
+                "kind": "text",
+                "text": "He cooks with olive or avocado oil and avoids seed oils, while calling the seed oil evidence contentious.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, opening, part 3"
+                  }
+                ]
+              },
+              {
+                "id": "s6c",
+                "kind": "text",
+                "text": "Eat fatty cold-water fish once or twice a week, or take about 1,000 mg of EPA a day.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 7"
+                  }
+                ]
+              },
+              {
+                "id": "s6d",
+                "kind": "text",
+                "text": "In a trial of 60 people with depression, 1,000 mg of EPA matched fluoxetine, and the two together did better.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 7"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m7",
+            "name": "Fermented foods",
+            "claims": [
+              {
+                "id": "s7a",
+                "kind": "text",
+                "text": "Eat two to four servings of low-sugar fermented foods a day.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 6"
+                  }
+                ]
+              },
+              {
+                "id": "s7b",
+                "kind": "text",
+                "text": "In Sonnenburg's Stanford study, fermented foods lowered 19 inflammatory markers and raised microbial diversity, more than a high-fibre diet did.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 6"
+                  }
+                ]
+              },
+              {
+                "id": "s7c",
+                "kind": "text",
+                "text": "Shelf-stable sauerkraut is not fermented; look for refrigerated versions.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 4, Nutrition Protocol 6"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "Most people should eat about 1 gram of protein per pound of body weight a day.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 4, opening, part 2"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "A 2018 meta-analysis of 49 trials found muscle gains plateaued, on average, at about 1.6 g/kg a day (about 0.7 g per pound).",
+                "cite": [
+                  {
+                    "src": "morton-2018",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "Its authors suggest about 2.2 g/kg, roughly his 1 g per pound, for anyone trying to maximise gains, so his figure sits at the safe top end.",
+                "cite": [
+                  {
+                    "src": "morton-2018",
+                    "at": "results"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-09",
+            "beside": "m4"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "Fermented foods lowered 19 inflammatory markers and raised gut microbial diversity, more than a high-fibre diet.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 4, Nutrition Protocol 6"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "The Stanford trial, published in Cell in 2021 (not 2022), found exactly that: 19 of 93 inflammatory proteins fell on fermented foods, none on fibre.",
+                "cite": [
+                  {
+                    "src": "wastyk-2021",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn2b",
+                "kind": "context",
+                "text": "It had 18 people per diet and no control group.",
+                "cite": [
+                  {
+                    "src": "wastyk-2021",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-09",
+            "beside": "m7"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch4c1",
+      "form": "choice",
+      "prompt": "What does he say decides body weight?",
+      "options": [
+        "Meal timing",
+        "Calories eaten versus burned",
+        "Carbohydrates alone"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch4c2",
+      "form": "choice",
+      "prompt": "In what order does he suggest eating a meal?",
+      "options": [
+        "Vegetables, starch, protein",
+        "Starch first",
+        "Protein first, then starch, then vegetables"
+      ],
+      "answer": 2,
+      "reason": [
+        {
+          "see": "s4b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch4c3",
+      "form": "choice",
+      "prompt": "How much fibre a day does he suggest for men?",
+      "options": [
+        "At least 35 grams",
+        "About 10 grams",
+        "Over 80 grams"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s5a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    },
+    {
+      "id": "ch4c4",
+      "form": "choice",
+      "prompt": "Which is NOT a quality protein source in his view?",
+      "options": [
+        "Eggs",
+        "Nut butter",
+        "Chicken"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s4c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m4"
+      }
+    },
+    {
+      "id": "ch4rc1",
+      "form": "recall",
+      "prompt": "Name four of his seven nutrition protocols.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s4a"
+        },
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s6a"
+        },
+        {
+          "see": "s7a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch4rc2",
+      "form": "recall",
+      "prompt": "Why does he think processed food is easy to overeat?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s2c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch4t1",
+      "form": "choice",
+      "prompt": "A friend says eating only between noon and 8 p.m. will make them lose weight on its own. What does he say?",
+      "options": [
+        "Yes, timing is the key",
+        "It helps mostly by making people eat less",
+        "It makes you gain weight"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch4t2",
+      "form": "choice",
+      "prompt": "Where did a 2018 meta-analysis find protein's extra muscle gains levelled off, on average?",
+      "options": [
+        "About 0.8 g per kg",
+        "About 1.6 g per kg",
+        "About 3 g per kg"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn1"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    },
+    {
+      "id": "ch4t3",
+      "form": "choice",
+      "prompt": "What held back the Stanford fermented food trial?",
+      "options": [
+        "It was only in mice",
+        "It had 18 people per diet and no control group",
+        "It found no effect"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn2b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f2"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: what would a day of eating look like on his Clean Omnivore approach?",
+    "checklist": [
+      "Mostly unprocessed food",
+      "Protein at each meal",
+      "Fibre and vegetables, plus fermented foods"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s2a",
+      "s4a",
+      "s7a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch4c1",
+      "ch4c2",
+      "ch4c3",
+      "ch4c4",
+      "ch4t1",
+      "ch4t2",
+      "ch4t3"
+    ],
+    "extra": []
+  }
+}

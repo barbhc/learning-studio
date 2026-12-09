@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "id": "ch05-light",
+  "topicId": "protocols",
+  "rev": 1,
+  "type": "chapter",
+  "title": "Chapter 5: Protocols for Light",
+  "summary": "Huberman's light day: bright light after waking, sun in the late afternoon, dim nights, sun on the skin and red light, checked against newer studies.",
+  "minutes": 30,
+  "goals": [
+    "Describe his “day in the light”, from waking to sleep.",
+    "Say why the type, timing and intensity of light matter.",
+    "Say what red and near-infrared light are claimed to do, and how strong the evidence is."
+  ],
+  "sources": [
+    "huberman-protocols",
+    "windred-2024",
+    "shinhmar-2021"
+  ],
+  "chapter": {
+    "n": 5,
+    "title": "Protocols for Light"
+  },
+  "primer": {
+    "id": "primer",
+    "block": "Primer",
+    "props": {
+      "watchFor": [
+        {
+          "name": "Timing",
+          "claim": {
+            "id": "w1",
+            "kind": "text",
+            "text": "The effect of light depends on its type, intensity, duration and timing.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Repeats",
+          "claim": {
+            "id": "w2",
+            "kind": "text",
+            "text": "The first three protocols repeat advice from the sleep and stress chapters, with new detail.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          }
+        },
+        {
+          "name": "His own story",
+          "claim": {
+            "id": "w3",
+            "kind": "text",
+            "text": "He opens with his own experience of indoor LED light, which he labels an anecdote; Glen Jeffery ran the controlled studies.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "Lux",
+          "claim": {
+            "id": "tm1",
+            "kind": "text",
+            "text": "A measure of light intensity; a 10,000 lux light box can stand in for early sunlight before sunrise.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, Light Protocol 1"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Long wavelengths",
+          "claim": {
+            "id": "tm2",
+            "kind": "text",
+            "text": "Red, near-infrared and infrared light, lower in energy than blue, violet or UV.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          }
+        },
+        {
+          "term": "Photobiomodulation",
+          "claim": {
+            "id": "tm3",
+            "kind": "text",
+            "text": "Using light as treatment, cited for acne, wound healing, hair growth, pain and vision loss.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          }
+        }
+      ],
+      "carry": "As you read, map your own day: where do you get bright light, and where are you lit up at night?"
+    }
+  },
+  "predict": [
+    {
+      "id": "p1",
+      "prompt": "On a very overcast morning, how long does he want you outside?",
+      "options": [
+        "About 30 minutes",
+        "Two minutes",
+        "No need on cloudy days"
+      ],
+      "answer": 0,
+      "reveal": [
+        {
+          "id": "pr1",
+          "kind": "text",
+          "text": "About 30 minutes when very overcast, 20 when partly cloudy and 10 when clear.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 5, Light Protocol 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": "What light does he say is fine in the last hour before bed?",
+      "options": [
+        "Overhead LEDs",
+        "Low lamps, or amber or red bulbs",
+        "Your phone at full brightness"
+      ],
+      "answer": 1,
+      "reveal": [
+        {
+          "id": "pr2",
+          "kind": "text",
+          "text": "Low lamps rather than overhead lights, amber or red bulbs; moonlight and firelight are fine.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 5, Light Protocol 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": "When does he say red light for the eyes works?",
+      "options": [
+        "Any time",
+        "Only at night",
+        "In the morning, within three hours of waking"
+      ],
+      "answer": 2,
+      "reveal": [
+        {
+          "id": "pr3",
+          "kind": "text",
+          "text": "Within three hours of waking, five to ten minutes once or twice a week, for people about forty and older.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 5, Light Protocol 5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "id": "intro",
+      "block": "Claims",
+      "props": {
+        "heading": "Why light",
+        "claims": [
+          {
+            "id": "i1",
+            "kind": "text",
+            "text": "Of everything he has studied, light is the subject that “thrilled and surprised me the most”.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          },
+          {
+            "id": "i2",
+            "kind": "text",
+            "text": "Light as medicine is old: Niels Finsen won a 1903 Nobel Prize for treating skin tuberculosis with light.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          },
+          {
+            "id": "i3",
+            "kind": "text",
+            "text": "Some UV is needed for vitamin D, but too much burns and ages the skin.",
+            "cite": [
+              {
+                "src": "huberman-protocols",
+                "at": "Chapter 5, opening"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "block": "ArgumentMap",
+      "props": {
+        "heading": "The chapter's argument",
+        "thesis": {
+          "id": "thesis",
+          "kind": "text",
+          "text": "Get bright light early and late in the day, keep nights dim, get sun on your skin, and consider long-wavelength light: light's effects depend on its type, intensity and timing.",
+          "cite": [
+            {
+              "src": "huberman-protocols",
+              "at": "Chapter 5, opening; Chapter 5, Light Protocol 3"
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "m1",
+            "name": "Bright light in the first hour",
+            "claims": [
+              {
+                "id": "s1a",
+                "kind": "text",
+                "text": "Get sunlight in your eyes within the first hour after waking: 10 minutes clear, 20 partly cloudy, 30 overcast.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1b",
+                "kind": "text",
+                "text": "No sunglasses or window glass, and never stare; before sunrise, use a 10,000 lux light for about ten minutes.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1c",
+                "kind": "text",
+                "text": "Early light lifts the morning cortisol peak; a flattened cortisol curve brings anxiety, poor sleep and low energy.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 1"
+                  }
+                ]
+              },
+              {
+                "id": "s1d",
+                "kind": "text",
+                "text": "In one study 20, 40 or 60 minutes of 10,000 lux morning light all relieved seasonal depression.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m2",
+            "name": "Sun in the late afternoon",
+            "claims": [
+              {
+                "id": "s2a",
+                "kind": "text",
+                "text": "Get 5 to 30 minutes of sunlight in your eyes between midday and sunset.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2b",
+                "kind": "text",
+                "text": "Small studies found daytime bright light partly protects against the melatonin drop from light at night.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 2"
+                  }
+                ]
+              },
+              {
+                "id": "s2c",
+                "kind": "text",
+                "text": "One study found adolescents were not protected this way.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 2"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m3",
+            "name": "Dim nights",
+            "claims": [
+              {
+                "id": "s3a",
+                "kind": "text",
+                "text": "In the last hour before bed and overnight, use as little light as you need.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3b",
+                "kind": "text",
+                "text": "Avoid bright white LEDs, fluorescents and screens; use low lamps and amber or red bulbs.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3c",
+                "kind": "text",
+                "text": "Even a dim 100 lux overhead light during sleep alters next-morning blood sugar.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 3"
+                  }
+                ]
+              },
+              {
+                "id": "s3d",
+                "kind": "text",
+                "text": "In 88,905 UK adults, the brightest nights were linked to up to 34 percent higher risk of death, and the brightest days to up to 34 percent lower.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m4",
+            "name": "Sun on your skin",
+            "claims": [
+              {
+                "id": "s4a",
+                "kind": "text",
+                "text": "Get 20 to 30 minutes of outdoor sun on as much skin as is comfortable, at least three times a week, and never burn.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4b",
+                "kind": "text",
+                "text": "He uses physical cover or zinc oxide sunscreen, and discloses he part-owns a sunscreen company.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 4"
+                  }
+                ]
+              },
+              {
+                "id": "s4c",
+                "kind": "text",
+                "text": "A Swedish study of 29,518 women found the least sun exposure had nearly double the death risk over twenty years; he notes other factors play a part.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 4"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "m5",
+            "name": "Red and near-infrared light",
+            "claims": [
+              {
+                "id": "s5a",
+                "kind": "text",
+                "text": "Red or near-infrared light, 10 to 30 minutes three to seven days a week, is claimed to help mitochondria make energy.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5b",
+                "kind": "text",
+                "text": "Pick devices emitting about 600 nm or longer; costs run from about $500 to over $100,000.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5c",
+                "kind": "text",
+                "text": "In Jeffery's studies, a few minutes of 670 nm light improved colour vision in people around forty and over, but only in the morning.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 5"
+                  }
+                ]
+              },
+              {
+                "id": "s5d",
+                "kind": "text",
+                "text": "Everyone should still get annual eye exams.",
+                "cite": [
+                  {
+                    "src": "huberman-protocols",
+                    "at": "Chapter 5, Light Protocol 5"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "explore": [
+    {
+      "id": "fc",
+      "block": "FactCheck",
+      "props": {
+        "heading": "Fact check, December 2026",
+        "rows": [
+          {
+            "id": "f1",
+            "claim": {
+              "id": "fb1",
+              "kind": "text",
+              "text": "The brightest nights were linked to up to 34 percent higher risk of death, and the brightest days to up to 34 percent lower.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 5, Light Protocol 3"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn1",
+                "kind": "context",
+                "text": "The 2024 PNAS study of 88,905 people found 21 to 34 percent higher risk for the brightest nights and 17 to 34 percent lower for the brightest days.",
+                "cite": [
+                  {
+                    "src": "windred-2024",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn1b",
+                "kind": "context",
+                "text": "It is correlational, with one week of light data per person, so other factors may explain part of the link.",
+                "cite": [
+                  {
+                    "src": "windred-2024",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-09",
+            "beside": "m3"
+          },
+          {
+            "id": "f2",
+            "claim": {
+              "id": "fb2",
+              "kind": "text",
+              "text": "Red light improved colour vision in people around forty and over, and worked only in the morning.",
+              "cite": [
+                {
+                  "src": "huberman-protocols",
+                  "at": "Chapter 5, Light Protocol 5"
+                }
+              ]
+            },
+            "verdict": "holds-up",
+            "now": [
+              {
+                "id": "fn2",
+                "kind": "context",
+                "text": "Jeffery's 2021 study found one three-minute morning dose improved colour contrast by about 17 percent, still 10 percent a week later; afternoon light did nothing.",
+                "cite": [
+                  {
+                    "src": "shinhmar-2021",
+                    "at": "results"
+                  }
+                ]
+              },
+              {
+                "id": "fn2b",
+                "kind": "context",
+                "text": "The groups were small (6 to 20 people) and the authors say the data are noisy and need caution.",
+                "cite": [
+                  {
+                    "src": "shinhmar-2021",
+                    "at": "limitations"
+                  }
+                ]
+              }
+            ],
+            "checkedOn": "2026-12-09",
+            "beside": "m5"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor": "map",
+  "rebuild": [
+    {
+      "id": "ch5c1",
+      "form": "choice",
+      "prompt": "How long should you be outside on a clear morning, by his rule?",
+      "options": [
+        "About 10 minutes",
+        "An hour",
+        "One minute"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s1a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch5c2",
+      "form": "choice",
+      "prompt": "What does he say about sunglasses for morning light?",
+      "options": [
+        "Wear them",
+        "Skip them, though glasses and contacts are fine",
+        "Only wear them when cloudy"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch5c3",
+      "form": "choice",
+      "prompt": "Why get sunlight in the late afternoon?",
+      "options": [
+        "It partly protects against light at night",
+        "It makes vitamin C",
+        "It replaces morning light"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "s2b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m2"
+      }
+    },
+    {
+      "id": "ch5c4",
+      "form": "choice",
+      "prompt": "What kind of light does he recommend in the last hour before bed?",
+      "options": [
+        "Bright overhead LEDs",
+        "As little as you need: low, amber or red",
+        "Blue light"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s3a"
+        },
+        {
+          "see": "s3b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch5rc1",
+      "form": "recall",
+      "prompt": "Walk through his “day in the light” from waking to sleep.",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s1a"
+        },
+        {
+          "see": "s2a"
+        },
+        {
+          "see": "s3a"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m3"
+      }
+    },
+    {
+      "id": "ch5rc2",
+      "form": "recall",
+      "prompt": "What does long-wavelength light claim to do, and for whom did it help vision?",
+      "answer": null,
+      "reason": [
+        {
+          "see": "s5a"
+        },
+        {
+          "see": "s5c"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m5"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ch5t1",
+      "form": "choice",
+      "prompt": "You wake at 5 a.m. in winter. What fits his advice?",
+      "options": [
+        "Wait until noon for light",
+        "A 10,000 lux light for about ten minutes, then sunlight later",
+        "Skip light that day"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "s1b"
+        }
+      ],
+      "spot": {
+        "block": "map",
+        "item": "m1"
+      }
+    },
+    {
+      "id": "ch5t2",
+      "form": "choice",
+      "prompt": "What can't the UK light study show?",
+      "options": [
+        "That light at night causes earlier death",
+        "That light was linked to risk at all",
+        "Anything about daytime light"
+      ],
+      "answer": 0,
+      "reason": [
+        {
+          "see": "fn1b"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f1"
+      }
+    },
+    {
+      "id": "ch5t3",
+      "form": "choice",
+      "prompt": "In Jeffery's study, what happened with red light in the afternoon?",
+      "options": [
+        "It worked best",
+        "No effect on colour vision",
+        "It harmed vision"
+      ],
+      "answer": 1,
+      "reason": [
+        {
+          "see": "fn2"
+        }
+      ],
+      "spot": {
+        "block": "fc",
+        "item": "f2"
+      }
+    }
+  ],
+  "explain": {
+    "prompt": "In your own words: how would you use light across a day, by Huberman's protocols?",
+    "checklist": [
+      "Bright light soon after waking",
+      "Sun again late in the day",
+      "Dim, warm light in the last hour and overnight"
+    ],
+    "keyPoints": [
+      "thesis",
+      "s1a",
+      "s2a",
+      "s3a"
+    ]
+  },
+  "review": {
+    "use": [
+      "ch5c1",
+      "ch5c2",
+      "ch5c3",
+      "ch5c4",
+      "ch5t1",
+      "ch5t2",
+      "ch5t3"
+    ],
+    "extra": []
+  }
+}
