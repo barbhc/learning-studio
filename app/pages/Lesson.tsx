@@ -317,6 +317,12 @@ export function LessonPage() {
               </li>
             ))}
           </ol>
+          {/* Ask sits here, with the steps, so it never covers the reading (Barb, 10 Dec). */}
+          <Ask
+            topicId={topicId}
+            lessonId={lessonId}
+            onSeq={(n) => (seq.current = Math.max(seq.current, n))}
+          />
           {/* On the open phone the lesson's picture sits on the left page, beside the step it goes with. */}
           {pinnedLeft && <PinnedSystem data={data} act={act} focus={spot.item} step={current} />}
           </div>
@@ -395,11 +401,6 @@ export function LessonPage() {
           <Sources sources={data.sources} folded={lesson.type === "chapter"} />
           </div>
         </main>
-        <Ask
-          topicId={topicId}
-          lessonId={lessonId}
-          onSeq={(n) => (seq.current = Math.max(seq.current, n))}
-        />
       </MovesContext.Provider>
     </ClaimContext.Provider>
   );

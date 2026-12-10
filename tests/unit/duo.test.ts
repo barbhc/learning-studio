@@ -36,7 +36,7 @@ describe("iPhone Duo pose", () => {
     const css = readFileSync("app/styles/app.css", "utf8");
     const rule = (sel: string) => new RegExp(`(^|\\n|\\s)${sel.replace(/[.]/g, "\\.")} \\{([^}]*)\\}`).exec(css)?.[2] ?? "";
     expect(rule(".ask")).toMatch(/padding-right: max\(16px, env\(safe-area-inset-right/);
-    expect(rule(".ask-fab")).toMatch(/right: max\(16px, env\(safe-area-inset-right/);
+    expect(rule(".ask-open")).not.toMatch(/position: fixed/); // Ask sits with the steps, never over the text
     for (const s of [".path-strip", ".system"]) expect(rule(s), s).toMatch(/top: env\(safe-area-inset-top/);
     expect(rule(".wrap")).toMatch(/padding-block: max\(24px, env\(safe-area-inset-top/);
     expect(rule(".wrap")).toMatch(/env\(safe-area-inset-right/);
