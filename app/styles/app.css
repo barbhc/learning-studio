@@ -120,7 +120,7 @@ th { font-family: var(--font-mono); font-size: var(--t-micro); text-transform: u
 .notice { border-left: 3px solid var(--gold); padding-left: 12px; }
 
 /* ask box */
-.ask-fab { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 5; }
+.ask-open { align-self: flex-start; justify-self: start; } /* in the page with the steps, never floating over the text */
 .ask { position: fixed; right: 0; bottom: 0; z-index: 6; width: min(440px, 100%); max-height: min(82%, 680px); overflow-y: auto; background: var(--panel); border: 1px solid var(--accent); border-radius: var(--radius) var(--radius) 0 0; padding: 16px; padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; }
 .ask textarea { min-height: 76px; }
 .plain { list-style: none; margin: 0; padding: 0; }

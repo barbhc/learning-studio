@@ -36,7 +36,7 @@ export function Ask({ topicId, lessonId, onSeq }: { topicId: string; lessonId: s
   };
   if (!open)
     return (
-      <button type="button" className="btn ask-fab" onClick={() => setOpen(true)}>
+      <button type="button" className="btn ghost ask-open" onClick={() => setOpen(true)}>
         Ask a question
       </button>
     );
