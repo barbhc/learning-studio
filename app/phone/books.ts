@@ -8,7 +8,7 @@ import type { Shelf, ShelfFile } from "../../core/library.ts";
  */
 export type BooksFolderPlugin = {
   pick(): Promise<{ picked: boolean; name?: string }>;
-  read(): Promise<{ found: boolean; name?: string; files: ShelfFile[]; waiting?: number }>;
+  read(): Promise<{ found: boolean; name?: string; files: ShelfFile[]; waiting?: number; listed?: number; skipped?: string[] }>;
 };
 
 const MAX_FILE = 2_000_000;
@@ -29,7 +29,9 @@ export function phoneShelf(plugin: BooksFolderPlugin) {
       const base = r.name ? `${r.name}, ${WHERE}` : WHERE;
       const waiting = r.waiting ?? 0;
       const note = waiting ? ` (${waiting} ${waiting === 1 ? "summary is" : "summaries are"} still downloading from iCloud; they show up next time you open the Library)` : "";
-      shelf = { found: true, where: base + note, files };
+      const skipped = r.skipped ?? [];
+      const why = skipped.length ? ` (${skipped.length} could not be read: ${skipped.slice(0, 3).join("; ")})` : "";
+      shelf = { found: true, where: base + note + why, files };
     } catch (e) {
       // Keep what was read last time; the folder may be offline in iCloud for a moment.
       console.error("Reading the Books folder failed:", e);

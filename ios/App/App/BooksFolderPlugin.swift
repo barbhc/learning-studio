@@ -101,7 +101,10 @@ public class BooksFolderPlugin: CAPPlugin, CAPBridgedPlugin, UIDocumentPickerDel
                 candidates.append(dir.appendingPathComponent(name))
             }
         }
-        if !listed { return notFound }
+        if !listed {
+            NSLog("BooksFolder: could not list the folder (%@), access %@", coordinatorError?.localizedDescription ?? "no error", granted ? "granted" : "not granted")
+            return notFound
+        }
 
         // 2. Ask iCloud for every summary not on the phone yet, then give it a little time.
         func downloaded(_ file: URL) -> Bool {
@@ -123,19 +126,31 @@ public class BooksFolderPlugin: CAPPlugin, CAPBridgedPlugin, UIDocumentPickerDel
 
         // 3. Read each summary that is here, through the file coordinator, as iCloud expects.
         var files: [[String: Any]] = []
+        var skipped: [String] = []
         for file in candidates where !waitingSet.contains(file.lastPathComponent) {
             var readError: NSError?
+            var why: String?
             NSFileCoordinator().coordinate(readingItemAt: file, options: [], error: &readError) { at in
                 let values = try? at.resourceValues(forKeys: Set(keys))
-                if values?.isRegularFile == false { return }
-                if let size = values?.fileSize, size > maxFile { return }
-                guard let text = try? String(contentsOf: at, encoding: .utf8) else { return }
-                var entry: [String: Any] = ["name": file.lastPathComponent, "text": text]
-                if let modified = values?.contentModificationDate { entry["modified"] = day.string(from: modified) }
-                files.append(entry)
+                if values?.isRegularFile == false { why = "not a file"; return }
+                if let size = values?.fileSize, size > maxFile { why = "too large"; return }
+                do {
+                    let text = try String(contentsOf: at, encoding: .utf8)
+                    var entry: [String: Any] = ["name": file.lastPathComponent, "text": text]
+                    if let modified = values?.contentModificationDate { entry["modified"] = day.string(from: modified) }
+                    files.append(entry)
+                } catch {
+                    why = error.localizedDescription
+                }
+            }
+            if let e = readError { why = e.localizedDescription }
+            if let why = why {
+                skipped.append("\(file.lastPathComponent): \(why)")
+                NSLog("BooksFolder: skipped %@: %@", file.lastPathComponent, why)
             }
         }
+        NSLog("BooksFolder: %d listed, %d read, %d downloading, %d skipped, access %@", candidates.count, files.count, waitingSet.count, skipped.count, granted ? "granted" : "not granted")
         let waiting = waitingSet.count
-        return ["found": true, "name": url.lastPathComponent, "files": files, "waiting": waiting]
+        return ["found": true, "name": url.lastPathComponent, "files": files, "waiting": waiting, "listed": candidates.count, "skipped": skipped]
     }
 }
