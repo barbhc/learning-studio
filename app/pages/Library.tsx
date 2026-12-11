@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { shortDay } from "../../core/dates.ts";
 import type { LibraryBook, LibraryPayload } from "../../core/view.ts";
+import { booksFolderControl } from "../books-folder.ts";
 import { api } from "../api.ts";
 import { LeftPage, PageIndex, RightPage } from "../duo/Pages.tsx";
 import { useDuoPose } from "../duo/useDuoPose.ts";
@@ -47,9 +48,25 @@ export function LibraryPage() {
   const [error, setError] = useState<string | null>(null);
   const [q, setQ] = useState("");
   const [topic, setTopic] = useState<string | null>(null);
+  const folder = booksFolderControl();
+  const [picking, setPicking] = useState(false);
+  const load = async () => {
+    await folder?.refresh();
+    return api.library().then(setData, (e: Error) => setError(e.message));
+  };
   useEffect(() => {
-    api.library().then(setData, (e: Error) => setError(e.message));
+    void load();
   }, []);
+  const choose = async () => {
+    setPicking(true);
+    try {
+      if (await folder!.pick()) await load();
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setPicking(false);
+    }
+  };
 
   const topics = useMemo(() => [...new Set((data?.books ?? []).flatMap((b) => b.topics))].sort(), [data]);
   const shown = useMemo(() => {
@@ -86,10 +103,19 @@ export function LibraryPage() {
           <h1>Library</h1>
           <p className="lead">Your book summaries, from the Books folder in your Obsidian vault. Read here; they stay in the vault.</p>
         </header>
-        {!data.found && (
+        {!data.found && !folder && (
           <div className="card notice stack-s" role="status">
             <p>I can't find your Books folder, so there's nothing to show yet.</p>
             <p className="small muted">Looked in {data.where || "no folder on this device"}.</p>
+          </div>
+        )}
+        {!data.found && folder && (
+          <div className="card notice stack-s" role="status">
+            <p>Choose your vault's Books folder once, and the Library reads it from then on. Nothing in the vault is changed.</p>
+            <p className="small muted">In the picker: iCloud Drive, then Obsidian, then Obsidian Vault, then Books. Tap Open.</p>
+            <button type="button" className="btn" onClick={() => void choose()} disabled={picking}>
+              {picking ? "Opening Files…" : "Choose the Books folder"}
+            </button>
           </div>
         )}
         {data.found && data.books.length > 0 && (
@@ -116,6 +142,14 @@ export function LibraryPage() {
       </LeftPage>
       <RightPage>
         {data.found && data.books.length === 0 && <p className="muted">No book summaries in the Books folder yet.</p>}
+        {data.found && folder && (
+          <p className="small muted">
+            Reading {data.where}.{" "}
+            <button type="button" className="link-btn small" onClick={() => void choose()} disabled={picking}>
+              Choose another folder
+            </button>
+          </p>
+        )}
         {data.books.length > 0 && shown.length === 0 && <p className="muted">No summary matches that.</p>}
         {groups.map((g) => (
           <section key={g.id} aria-labelledby={`shelf-${g.id}`} className="stack">

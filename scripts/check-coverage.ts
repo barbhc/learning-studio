@@ -16,7 +16,7 @@ export const PHASES: Record<number, string[]> = {
   7: ["A10", "A11"], // approvals in one place (Barb, 4 December)
   8: ["B1", "B2", "B3", "B4", "B5", "B6"], // Book topics, piloted on Outlive (Barb, 6 December)
   9: ["P1", "P2", "P3", "P4", "P5"], // the iPhone app, laid out for her Duo (Barb, 6 December; docs/phone-app.md)
-  10: ["V1", "V2", "V3", "V4", "V5", "V6"], // the Library: her book summaries from the vault, read only (Barb, 10 December; docs/library.md)
+  10: ["V1", "V2", "V3", "V4", "V5", "V6", "V7"], // the Library: her book summaries from the vault, read only (Barb, 10 December; docs/library.md)
 };
 
 const files = ["tests/unit", "tests/e2e"].flatMap((d) => {
