@@ -63,6 +63,17 @@ describe("Library on the iPhone: the Books folder she picked", () => {
     expect((await library()).books.map((b) => b.title).sort()).toEqual(["Good Energy", "Tiny Habits"]);
   });
 
+  it("V7 summaries iCloud is still downloading are counted and said, not silently missing", async () => {
+    const plugin: BooksFolderPlugin = {
+      pick: async () => ({ picked: true }),
+      read: async () => ({ found: true, name: "Books", files: fixtureFiles().filter((f) => f.name.startsWith("Means")), waiting: 2 }),
+    };
+    const books = phoneShelf(plugin);
+    await books.refresh();
+    expect(books.get().where).toMatch(/2 summaries are still downloading from iCloud/);
+    expect(books.get().files).toHaveLength(1);
+  });
+
   it("V7 a failed read keeps the last good list instead of emptying the Library", async () => {
     const fake = fakePlugin(fixtureFiles());
     const books = phoneShelf(fake.plugin);

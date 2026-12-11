@@ -26,7 +26,10 @@ export function phoneShelf(plugin: BooksFolderPlugin) {
       const files = (r.files ?? [])
         .filter((f) => /\.md$/i.test(f.name) && !f.name.startsWith(".") && typeof f.text === "string" && f.text.length <= MAX_FILE)
         .sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
-      shelf = { found: true, where: r.name ? `${r.name}, ${WHERE}` : WHERE, files };
+      const base = r.name ? `${r.name}, ${WHERE}` : WHERE;
+      const waiting = r.waiting ?? 0;
+      const note = waiting ? ` (${waiting} ${waiting === 1 ? "summary is" : "summaries are"} still downloading from iCloud; they show up next time you open the Library)` : "";
+      shelf = { found: true, where: base + note, files };
     } catch (e) {
       // Keep what was read last time; the folder may be offline in iCloud for a moment.
       console.error("Reading the Books folder failed:", e);

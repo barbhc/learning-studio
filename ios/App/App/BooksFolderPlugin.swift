@@ -84,40 +84,58 @@ public class BooksFolderPlugin: CAPPlugin, CAPBridgedPlugin, UIDocumentPickerDel
         day.locale = Locale(identifier: "en_US_POSIX")
         day.dateFormat = "yyyy-MM-dd"
 
-        var files: [[String: Any]] = []
-        var waiting = 0
+        // 1. List the folder. A summary iCloud hasn't brought to the phone yet is either a
+        //    placeholder named ".Name.md.icloud" or a real name whose contents aren't here yet.
+        var candidates: [URL] = []
         var listed = false
         var coordinatorError: NSError?
         NSFileCoordinator().coordinate(readingItemAt: url, options: [], error: &coordinatorError) { dir in
             guard let items = try? fm.contentsOfDirectory(at: dir, includingPropertiesForKeys: keys, options: []) else { return }
             listed = true
             for item in items {
-                let name = item.lastPathComponent
-                // A file iCloud hasn't brought to the phone yet shows as ".Name.md.icloud": ask for it,
-                // and it appears on a later visit.
+                var name = item.lastPathComponent
                 if name.hasPrefix(".") && name.hasSuffix(".icloud") {
-                    try? fm.startDownloadingUbiquitousItem(at: item)
-                    waiting += 1
-                    continue
+                    name = String(name.dropFirst().dropLast(".icloud".count))
                 }
                 guard name.lowercased().hasSuffix(".md"), !name.hasPrefix(".") else { continue }
-                let values = try? item.resourceValues(forKeys: Set(keys))
-                if values?.isRegularFile == false { continue }
-                if let size = values?.fileSize, size > maxFile { continue }
-                if let status = values?.ubiquitousItemDownloadingStatus, status != .current {
-                    try? fm.startDownloadingUbiquitousItem(at: item)
-                    if status == .notDownloaded {
-                        waiting += 1
-                        continue
-                    }
-                }
-                guard let text = try? String(contentsOf: item, encoding: .utf8) else { continue }
-                var file: [String: Any] = ["name": name, "text": text]
-                if let modified = values?.contentModificationDate { file["modified"] = day.string(from: modified) }
-                files.append(file)
+                candidates.append(dir.appendingPathComponent(name))
             }
         }
         if !listed { return notFound }
+
+        // 2. Ask iCloud for every summary not on the phone yet, then give it a little time.
+        func downloaded(_ file: URL) -> Bool {
+            var f = file
+            f.removeAllCachedResourceValues()
+            guard let status = (try? f.resourceValues(forKeys: [.ubiquitousItemDownloadingStatusKey]))?.ubiquitousItemDownloadingStatus else {
+                return fm.fileExists(atPath: f.path) // not an iCloud file: it's here if it exists
+            }
+            return status == .current || status == .downloaded
+        }
+        var missing = candidates.filter { !downloaded($0) }
+        for file in missing { try? fm.startDownloadingUbiquitousItem(at: file) }
+        let deadline = Date().addingTimeInterval(20)
+        while !missing.isEmpty && Date() < deadline {
+            Thread.sleep(forTimeInterval: 0.5)
+            missing = missing.filter { !downloaded($0) }
+        }
+        let waitingSet = Set(missing.map { $0.lastPathComponent })
+
+        // 3. Read each summary that is here, through the file coordinator, as iCloud expects.
+        var files: [[String: Any]] = []
+        for file in candidates where !waitingSet.contains(file.lastPathComponent) {
+            var readError: NSError?
+            NSFileCoordinator().coordinate(readingItemAt: file, options: [], error: &readError) { at in
+                let values = try? at.resourceValues(forKeys: Set(keys))
+                if values?.isRegularFile == false { return }
+                if let size = values?.fileSize, size > maxFile { return }
+                guard let text = try? String(contentsOf: at, encoding: .utf8) else { return }
+                var entry: [String: Any] = ["name": file.lastPathComponent, "text": text]
+                if let modified = values?.contentModificationDate { entry["modified"] = day.string(from: modified) }
+                files.append(entry)
+            }
+        }
+        let waiting = waitingSet.count
         return ["found": true, "name": url.lastPathComponent, "files": files, "waiting": waiting]
     }
 }
