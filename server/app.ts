@@ -34,7 +34,7 @@ import {
   type SuggestionsPayload,
   type TopicPayload,
 } from "../core/view.ts";
-import { meta, placeTitle, shelfBooks, type Shelf } from "../core/library.ts";
+import { meta, partText, placeTitle, shelfBooks, squash, type Shelf } from "../core/library.ts";
 import type { BookPayload, LibraryPayload } from "../core/view.ts";
 import { ConflictError, TooLargeError, type Store } from "./store-shared.ts";
 import { checkReply, lessonMaterial, NotConnected, type TutorClient } from "./tutor.ts";
@@ -77,6 +77,7 @@ const Write = z.object({ seq: z.number().int().nonnegative(), action: Action });
 const Approval = z.object({ seq: z.number().int().nonnegative(), status: z.enum(["approved", "rejected"]), reason: z.string().max(2_000).optional() });
 const Seq = z.object({ seq: z.number().int().nonnegative() });
 const Part = z.string().regex(/^[a-z0-9-]+$/).max(200);
+const NewHighlight = z.object({ seq: z.number().int().nonnegative(), part: Part, text: z.string().min(2).max(4_000) });
 const Place = z.object({ seq: z.number().int().nonnegative(), section: Part.optional(), read: z.object({ part: Part, done: z.boolean() }).optional() });
 const ManyApprovals = z.object({ seq: z.number().int().nonnegative(), status: z.enum(["approved", "rejected"]), ids: z.array(z.string()).min(1).max(200) });
 
@@ -732,6 +733,39 @@ export function createApp(o: AppOptions) {
         p.read = [...set];
       }
       lib[b.id] = p;
+    }, seq);
+    return c.json({ seq: saved.seq, place: saved.library![b.id] });
+  });
+
+  // V6: she selects text in a summary to remember it. Kept in her record, never in the vault.
+  app.post("/api/library/:bookId/highlights", async (c) => {
+    const b = findBook(c.req.param("bookId"));
+    const { seq, part, text } = await body(c, NewHighlight);
+    const where = partText(b, part);
+    if (where === undefined) throw new HttpError(400, "no such part of this summary");
+    const words = text.replace(/\s+/g, " ").trim();
+    if (!squash(where).includes(squash(words))) throw new HttpError(400, "That text is not in this part of the summary.");
+    const saved = o.store.update((rec, today) => {
+      const lib = (rec.library ??= {});
+      const p = lib[b.id] ?? { opened: today };
+      const list = (p.highlights ??= []);
+      if (!list.some((h) => h.part === part && squash(h.text) === squash(words))) {
+        const n = list.reduce((m, h) => Math.max(m, Number(h.id.replace(/^h/, "")) || 0), 0) + 1;
+        list.push({ id: `h${n}`, part, text: words, on: today });
+      }
+      lib[b.id] = p;
+    }, seq);
+    return c.json({ seq: saved.seq, place: saved.library![b.id] });
+  });
+
+  app.post("/api/library/:bookId/highlights/:hid/remove", async (c) => {
+    const b = findBook(c.req.param("bookId"));
+    const { seq } = await body(c, Seq);
+    const hid = c.req.param("hid");
+    const saved = o.store.update((rec) => {
+      const p = rec.library?.[b.id];
+      if (!p?.highlights?.some((h) => h.id === hid)) throw new HttpError(404, "no such highlight");
+      p.highlights = p.highlights.filter((h) => h.id !== hid);
     }, seq);
     return c.json({ seq: saved.seq, place: saved.library![b.id] });
   });

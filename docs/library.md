@@ -17,6 +17,8 @@ Plan: https://claude.ai/artifact/1qrSYv8NgDADyEvvNFZpyU (approved 10 December).
 - **The page.** `core/library.ts` turns the markdown into blocks; `app/components/Markdown.tsx`
   builds each element itself, so no HTML from a file reaches the page and only web links are made.
   "Start here" and Part 1 are open; themes and chapters are folded.
+- **Highlights.** Select text in a summary and press Highlight. The text is checked against that part of the summary and saved in her record; the page paints it with the CSS Custom Highlight API, so the summary's markup is not changed. Copying highlights into the vault note waits on Barb's OK (it would be the first write to the vault).
+- **Wide windows.** At 1000px and up the contents sit in a sticky column on the left and the summary uses the rest of the screen (Barb, 10 December).
 - **Shelves.** Reading now (status `reading`, or she has opened it), To read (`to-read`: a reading
   guide made before she reads the book), Finished (`done`), Summaries (older notes with no status).
 
@@ -28,6 +30,7 @@ Plan: https://claude.ai/artifact/1qrSYv8NgDADyEvvNFZpyU (approved 10 December).
 | V2 | The app never writes to the vault. |
 | V3 | A summary is shown from its markdown with no HTML passed through and only http(s) links. |
 | V4 | It remembers the part she last opened and the chapters she marked read, in her record, and reopens there. |
+| V6 | She can highlight text in a summary to remember it: select, then Highlight. Highlights are kept in her record (not the vault), shown marked in the text and listed at the top, and can be removed. |
 | V5 | A missing Books folder is said plainly; a summary that has gone is a 404, not a crash. |
 
 ## Next (in the plan, not built yet)

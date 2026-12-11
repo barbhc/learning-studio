@@ -108,4 +108,22 @@ describe("Library: book summaries from the vault", () => {
     expect(body).toMatchObject({ found: false, books: [] });
     expect((await get("/api/library/means-good-energy")).status).toBe(404);
   });
+
+  it("V6 keeps what she highlights in her record, only text that is in that part, and lets her remove it", async () => {
+    const { get, post, store } = setup();
+    const lib = await get<LibraryPayload>("/api/library");
+    const book = await get<BookPayload>("/api/library/means-good-energy");
+    const ch1 = book.body.book.sections[2]!.parts[0]!.id;
+    const r1 = await post("/api/library/means-good-energy/highlights", { seq: lib.body.seq, part: ch1, text: "First   chapter\npoint" });
+    expect(r1.status).toBe(200);
+    expect((r1.body.place as { highlights: unknown[] }).highlights).toEqual([{ id: "h1", part: ch1, text: "First chapter point", on: "2026-12-11" }]);
+    // The same words again do not make a second highlight; words from elsewhere are refused.
+    const r2 = await post("/api/library/means-good-energy/highlights", { seq: r1.body.seq, part: ch1, text: "First chapter point" });
+    expect((r2.body.place as { highlights: unknown[] }).highlights).toHaveLength(1);
+    expect((await post("/api/library/means-good-energy/highlights", { seq: r2.body.seq, part: ch1, text: "Second chapter point" })).status).toBe(400);
+    expect(store.read().library?.["means-good-energy"]?.highlights?.[0]?.text).toBe("First chapter point");
+    const r3 = await post("/api/library/means-good-energy/highlights/h1/remove", { seq: r2.body.seq });
+    expect((r3.body.place as { highlights: unknown[] }).highlights).toEqual([]);
+    expect((await post("/api/library/means-good-energy/highlights/h1/remove", { seq: r3.body.seq })).status).toBe(404);
+  });
 });

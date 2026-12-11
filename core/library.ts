@@ -337,7 +337,24 @@ export function inline(s: string): Inline[] {
 
 // ——— Where she is in each book, kept in her record (record.library), never in the vault. ———
 
-export type Place = { opened: string; section?: string; read?: string[] };
+export type Highlight = { id: string; part: string; text: string; on: string };
+export type Place = { opened: string; section?: string; read?: string[]; highlights?: Highlight[] };
+
+/** Text with all whitespace taken out: how a selection is matched to the summary, whatever the line breaks. */
+export const squash = (s: string) => s.replace(/\s+/g, "");
+
+const blockText = (b: Block): string =>
+  b.t === "h" || b.t === "p" ? flat(b.c) : b.t === "quote" ? b.c.map(blockText).join(" ") : b.t === "hr" ? "" : b.items.map((i) => `${flat(i.c)} ${i.sub.map(blockText).join(" ")}`).join(" ");
+
+/** The plain text of a part (a "###") or of a section's opening (a "##"), or undefined if there is none. */
+export function partText(b: Book, partId: string): string | undefined {
+  for (const s of b.sections) {
+    if (s.id === partId) return s.intro.map(blockText).join(" ");
+    const p = s.parts.find((x) => x.id === partId);
+    if (p) return p.blocks.map(blockText).join(" ");
+  }
+  return undefined;
+}
 
 /** The label of the part she stopped at, for "Continue at ...". */
 export function placeTitle(b: Book, section: string | undefined): string | undefined {

@@ -101,5 +101,9 @@ export const api = {
   book: (id: string) => call<BookPayload>(`/api/library/${encodeURIComponent(id)}`),
   bookPlace: (seq: number, id: string, at: { section?: string; read?: { part: string; done: boolean } }) =>
     post<{ seq: number; place: NonNullable<BookPayload["place"]> }>(`/api/library/${encodeURIComponent(id)}/place`, { seq, ...at }),
+  highlight: (seq: number, id: string, part: string, text: string) =>
+    post<{ seq: number; place: NonNullable<BookPayload["place"]> }>(`/api/library/${encodeURIComponent(id)}/highlights`, { seq, part, text }),
+  unhighlight: (seq: number, id: string, hid: string) =>
+    post<{ seq: number; place: NonNullable<BookPayload["place"]> }>(`/api/library/${encodeURIComponent(id)}/highlights/${encodeURIComponent(hid)}/remove`, { seq }),
   retire: (seq: number, topicId: string, itemId: string, retired: boolean) => post<{ seq: number }>("/api/review/retire", { seq, topicId, itemId, retired }),
 };

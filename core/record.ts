@@ -114,7 +114,16 @@ export const LearnerRecord = z.object({
   notes: z.array(label()).optional(), // what the server restored, shown once on the home page
   // V4: where she is in each book summary in the Library (docs/library.md). Kept here, never in her vault.
   library: z
-    .record(id(), z.object({ opened: day(), section: id().optional(), read: z.array(id()).optional() }))
+    .record(
+      id(),
+      z.object({
+        opened: day(),
+        section: id().optional(),
+        read: z.array(id()).optional(),
+        // V6: what she highlighted to remember, exactly as she selected it, with the part it is in
+        highlights: z.array(z.object({ id: id(), part: id(), text: words(), on: day() })).optional(),
+      }),
+    )
     .optional(),
 });
 export type LearnerRecord = z.infer<typeof LearnerRecord>;
