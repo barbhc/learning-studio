@@ -34,6 +34,9 @@ html[data-duo="open"] .paged .duo-left { padding-top: 24px; padding-left: 24px; 
 html[data-duo="open"] .paged .duo-right { padding-top: 70px; padding-left: 16px; padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 /* Pinned pictures stick to the top of their own page, not the window. */
 html[data-duo="open"] .paged .duo-page :is(.system, .path-strip, .page) { top: 0; }
+/* A sticky top counts from inside the page's own padding, so the left page's pinned bars reach up
+   over its 24 of padding: nothing scrolls by above them. */
+html[data-duo="open"] .paged .duo-left :is(.system, .path-strip) { top: -24px; padding-top: 32px; margin-top: -24px; }
 
 /* Every screen has its two pages (Barb, 7 December). A page still loading, or showing an error, sits on the right page. */
 html[data-duo="open"] .wrap:not(.paged) { padding-left: calc(50% + 16px); padding-top: 70px; }
@@ -44,3 +47,7 @@ html[data-duo="open"] .options.two { display: flex; }
 
 /* Sheets open on the right page, never across the fold. */
 html[data-duo="open"] .ask { width: 50%; }
+
+/* A story's beats are on the right page, away from the path strip: they pin to the top of that
+   page, with a band that clears the inner camera so the verses never show above them. */
+html[data-duo="open"] .paged .duo-right .beat-stops { top: -70px; padding-top: 66px; } /* a sticky top counts from inside the page's 70 of padding */

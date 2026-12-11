@@ -48,8 +48,23 @@ export function PathStrip({ path, heading }: { path: PathView; heading?: string 
     if (ol && cur && ol.scrollWidth > ol.clientWidth)
       ol.scrollLeft += cur.getBoundingClientRect().left - ol.getBoundingClientRect().left - (ol.clientWidth - cur.offsetWidth) / 2;
   }, [here]);
+  // The beats bar pins itself just under this strip, so it needs the strip's height.
+  const strip = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const el = strip.current;
+    const root = document.documentElement;
+    if (!el) return;
+    const set = () => root.style.setProperty("--path-strip-h", `${el.offsetHeight}px`);
+    set();
+    const ro = new ResizeObserver(set);
+    ro.observe(el);
+    return () => {
+      ro.disconnect();
+      root.style.removeProperty("--path-strip-h");
+    };
+  }, []);
   return (
-    <nav className="path-strip" data-anchor="path" aria-label={heading ?? "Your place on the path"}>
+    <nav className="path-strip" data-anchor="path" ref={strip} aria-label={heading ?? "Your place on the path"}>
       <p className="micro">
         {heading ?? "The path"}
         {here >= 0 ? ` · story ${here + 1} of ${onPath.length} written so far` : ""}
@@ -74,9 +89,32 @@ export function BeatReader({ block, live }: { block: Of<"BeatReader">; live?: Li
   const start = Math.max(0, beats.findIndex((b) => b.id === live?.focus));
   const [cur, setCur] = useState(start);
   const beat = beats[cur]!;
+  const bar = useRef<HTMLDivElement>(null);
+  const card = useRef<HTMLDivElement>(null);
+  const first = useRef(true);
+  // A new beat starts at its first verse, just under the pinned bars, and its button is in view.
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    const b = bar.current;
+    const c = card.current;
+    if (!b || !c) return;
+    const on = b.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (on) b.scrollLeft += on.getBoundingClientRect().left - b.getBoundingClientRect().left - (b.clientWidth - on.offsetWidth) / 2;
+    // Where the bar rests once pinned (a short new beat can push it up out of place for now).
+    const page = c.closest<HTMLElement>(".duo-page");
+    const paged = !!page && page.scrollHeight > page.clientHeight && getComputedStyle(page).overflowY !== "visible";
+    const edge = paged ? page.getBoundingClientRect().top + parseFloat(getComputedStyle(page).paddingTop) : 0;
+    const gap = c.getBoundingClientRect().top - (edge + parseFloat(getComputedStyle(b).top) + b.offsetHeight);
+    if (gap >= 0) return;
+    if (paged) page.scrollTop += gap;
+    else window.scrollBy(0, gap);
+  }, [cur]);
   return (
     <div className="stack" id={block.id}>
-      <div className="stops" role="group" aria-label={`The ${beats.length} beats`}>
+      <div className="stops beat-stops" ref={bar} role="group" aria-label={`The ${beats.length} beats`}>
         {beats.map((b, i) => (
           <button key={b.id} type="button" className="stop" aria-pressed={i === cur} onClick={() => setCur(i)}>
             <span className="n">{i + 1}</span>
@@ -84,7 +122,7 @@ export function BeatReader({ block, live }: { block: Of<"BeatReader">; live?: Li
           </button>
         ))}
       </div>
-      <div className="card stack-s" aria-live="polite">
+      <div className="card stack-s" ref={card} aria-live="polite">
         <p className="micro">
           {beat.name} · {beat.range}
         </p>

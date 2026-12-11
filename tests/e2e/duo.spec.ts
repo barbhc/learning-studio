@@ -29,8 +29,17 @@ async function controlsHitting(page: Page, boxes: Box[]) {
     for (const el of document.querySelectorAll(".duo-page")) el.scrollTop = 0;
     const hits: string[] = [];
     for (const el of document.querySelectorAll<HTMLElement>("button, a[href], input, textarea, select, summary, [role=button]")) {
-      const r = el.getBoundingClientRect();
-      if (!r.width || !r.height || getComputedStyle(el).visibility === "hidden") continue;
+      const box = el.getBoundingClientRect();
+      if (!box.width || !box.height || getComputedStyle(el).visibility === "hidden") continue;
+      // A row that scrolls sideways (the path, a story's beats) hides what is past its ends.
+      const r = { left: box.left, right: box.right, top: box.top, bottom: box.bottom };
+      for (let p = el.parentElement; p; p = p.parentElement)
+        if (getComputedStyle(p).overflowX !== "visible") {
+          const pr = p.getBoundingClientRect();
+          r.left = Math.max(r.left, pr.left);
+          r.right = Math.min(r.right, pr.right);
+        }
+      if (r.right <= r.left) continue;
       for (const b of boxes)
         if (r.left < b.x + b.w && r.right > b.x && r.top < b.y + b.h && r.bottom > b.y) hits.push(`${el.tagName} "${(el.textContent ?? "").trim().slice(0, 40)}" at ${Math.round(r.left)},${Math.round(r.top)}`);
     }
@@ -113,6 +122,35 @@ test("P4 on the closed Duo nothing sits under the camera column", async ({ page,
     await expect(page.locator("h1").first()).toBeVisible();
     expect(await controlsHitting(page, [column]), path).toEqual([]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(466);
+  }
+});
+
+test("S3 P4 P5 a story's beats stay pinned while she reads, on the closed and the open Duo, with nothing showing above them", async ({ page, server }) => {
+  await approveEverything(page, server.url);
+  // The closed Duo with the status bar's inset the real phone reports (Barb's screenshot, 9 December).
+  for (const [s, pose] of [[{ ...CLOSED, insets: { ...CLOSED.insets, top: 59 } }, "closed"], [OPEN, "open"]] as const) {
+    await duo(page, s);
+    await page.goto(`${server.url}/lessons/bible/creation-eden?duo=${pose}`);
+    if (pose === "closed") {
+      await page.getByRole("button", { name: "It doesn't say" }).click();
+      await page.getByRole("button", { name: "The man", exact: true }).click();
+      await page.getByRole("button", { name: "Next: Learn" }).click();
+    } else await page.locator(".step-btn", { hasText: "Learn" }).click(); // her guesses are saved
+    await page.locator(".verses p").nth(12).scrollIntoViewIfNeeded();
+    const beats = page.getByRole("group", { name: /beats$/ });
+    await expect(beats, pose).toBeInViewport();
+    const top = (await beats.boundingBox())!;
+    if (pose === "closed") {
+      const strip = (await page.locator('[data-anchor="path"]').boundingBox())!;
+      expect(strip.y, pose).toBe(0); // the strip reaches up under the status bar
+      expect(Math.round(top.y), pose).toBe(Math.round(strip.y + strip.height));
+    } else expect(top.y, pose).toBe(0); // the top of the right page
+    // Switching beats brings the new beat's first verse up under the bar.
+    await beats.getByRole("button", { name: /The woman/ }).click();
+    const first = async () => (await page.locator(".verses p").first().boundingBox())!.y;
+    await expect.poll(first, pose).toBeGreaterThanOrEqual(top.y + top.height);
+    expect(await first(), pose).toBeLessThan(top.y + top.height + 120);
+    if (pose === "open") expect(await controlsHitting(page, [INNER_CAMERA, CAMERA_COLUMN_OPEN, FOLD]), pose).toEqual([]);
   }
 });
 
