@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { problemOf, readNumber, work, type Problem, type Worked } from "../../core/drills.ts";
+import { answerLabel, inWords, problemOf, readNumber, work, type Problem, type Worked } from "../../core/drills.ts";
 import type { Block } from "../../core/schemas.ts";
 import { ClaimView } from "./Claim.tsx";
 import { Options } from "./Options.tsx";
@@ -52,6 +52,12 @@ export function WorkedExample({ block }: { block: Of<"WorkedExample"> }) {
           <p className="micro">{heading ?? "Worked example"}</p>
           <p className="problem words">{worked.head}</p>
           <TileRow tiles={worked.tiles} named />
+        </div>
+      ) : inWords(worked.head) ? (
+        <div className="stack-s">
+          <p className="micro">{heading ?? "Worked example"}</p>
+          <p className="problem words">{worked.head}</p>
+          <Tape worked={worked} label="Each line is a smaller problem" />
         </div>
       ) : (
         <Tape worked={worked} label={heading ?? "Worked example: each line is a smaller problem"} />
@@ -288,7 +294,7 @@ export function ExerciseAnswer({
         {pick ? (
           <Options label={worked.head} options={pick} picked={picked} answer={answer} two={false} onPick={(i) => (done || disabled ? undefined : onCheck(i))} />
         ) : (
-          <TypedAnswer id={id} label={worked.steps[0]?.q ?? worked.head} picked={picked} mark={mark} disabled={disabled} onCheck={onCheck} />
+          <TypedAnswer id={id} label={answerLabel(worked)} picked={picked} mark={mark} disabled={disabled} onCheck={onCheck} />
         )}
         {named && <p className="small">The answer: {worked.answerText}.</p>}
       </div>
@@ -300,11 +306,13 @@ export function ExerciseAnswer({
     setBad(false);
     onCheck(n);
   };
+  const asked = inWords(worked.head);
   return (
     <div className="stack-s">
+      {asked && <p className="problem words">{worked.head}</p>}
       <div className="num-step">
-        <label htmlFor={`ex-${id}`} className="problem">
-          {worked.head.endsWith("?") ? worked.head : `${worked.head} =`}
+        <label htmlFor={`ex-${id}`} className={asked ? undefined : "problem"}>
+          {asked ? answerLabel(worked) : `${worked.head} =`}
         </label>
         <input
           id={`ex-${id}`}

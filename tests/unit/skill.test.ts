@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { checkContent, type TopicContent } from "../../core/check.ts";
 import { addDays } from "../../core/dates.ts";
-import { DRILLS, listOf, placesOf, problemOf, readNumber, work } from "../../core/drills.ts";
+import { answerLabel, DRILLS, inWords, listOf, placesOf, problemOf, readNumber, work } from "../../core/drills.ts";
 import { fingerprint, fnv1a } from "../../core/fingerprint.ts";
 import type { LessonPayload, ReviewAnswerPayload, ReviewSessionPayload } from "../../core/view.ts";
 import { createApp } from "../../server/app.ts";
@@ -156,6 +156,21 @@ describe("Skill lessons (L4)", () => {
     expect(work({ drill: "add-three", a: 538, b: 327 }).tape.map((r) => r.held ?? 0)).toEqual([6, 5, 4, 0]); // the book's six, five, four digits
     expect(readNumber(" 1,255 ")).toBe(1255);
     expect(readNumber("12a")).toBeNull();
+  });
+
+  it("L4 a question asked in words labels its answer box with the answer asked for, never a first step", () => {
+    for (const name of Object.keys(DRILLS)) {
+      for (let i = 0; i < 20; i++) {
+        const w = work(problemOf(name, `label-${i}`));
+        if (w.steps.length === 1 && w.steps[0]!.options) continue; // a pick, not a typed box
+        if (w.answerText === undefined && !inWords(w.head)) continue; // a sum finished in the box itself
+        const label = answerLabel(w);
+        if (w.steps.length > 1) expect(w.steps.map((s) => s.q), `${name}: ${label}`).not.toContain(label);
+      }
+    }
+    const collect = work({ drill: "collect-terms", a: 306, b: 4 });
+    expect(answerLabel(collect)).toBe("Number of xs:");
+    expect(answerLabel(work({ drill: "expand-bracket", a: 7, b: 7 }))).toBe("7x +");
   });
 
   it("L4 the content check accepts both mental math lessons once their sources are read, and holds exercises to their drills", () => {
