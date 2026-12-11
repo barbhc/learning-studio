@@ -19,6 +19,8 @@ import { Today } from "./pages/Today.tsx";
 import { TopicPage } from "./pages/Topic.tsx";
 import { CalendarPage } from "./pages/Calendar.tsx";
 import { WhatNext } from "./pages/WhatNext.tsx";
+import { LibraryPage } from "./pages/Library.tsx";
+import { BookSummaryPage } from "./pages/BookSummary.tsx";
 import { watchPose } from "./duo/pose.ts";
 
 // The phone app runs the routes inside the page (app/phone/boot.ts). The Mac build leaves this out.
@@ -50,6 +52,8 @@ createRoot(document.getElementById("root")!).render(
         <Route path="/next" element={<WhatNext />} />
         <Route path="/approvals" element={<ApprovalsPage />} />
         <Route path="/settings" element={<SettingsPage />} />
+        <Route path="/library" element={<LibraryPage />} />
+        <Route path="/library/:bookId" element={<BookSummaryPage />} />
         <Route path="/topics/:topicId" element={<TopicPage />} />
         <Route path="/lessons/:topicId/:lessonId" element={<LessonPage />} />
         <Route path="*" element={<NotFound />} />
