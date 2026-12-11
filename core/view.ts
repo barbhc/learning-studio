@@ -229,3 +229,9 @@ export function withAncestors(ids: string[], all: Map<string, import("./schemas.
   ids.forEach(visit);
   return [...out.values()];
 }
+
+/* ------------------------------------------------------------- library (docs/library.md) */
+
+export type LibraryBook = import("./library.ts").BookMeta & { chapters: number; place?: import("./library.ts").Place; at?: string };
+export type LibraryPayload = { seq: number; today: string; found: boolean; where: string; books: LibraryBook[] };
+export type BookPayload = { seq: number; book: import("./library.ts").Book; place?: import("./library.ts").Place };

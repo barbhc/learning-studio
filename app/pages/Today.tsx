@@ -138,6 +138,7 @@ export function Today() {
         <p className="micro">Learning Studio</p>
         <div className="row">
           <Link to="/topics">Topics</Link>
+          <Link to="/library">Library</Link>
           <Link to="/approvals">{data.approvals ? `Approvals (${data.approvals})` : "Approvals"}</Link>
           <Link to="/next">What next</Link>
           <Link to="/add">Add a topic</Link>

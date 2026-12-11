@@ -2,7 +2,7 @@ import type { Settings } from "../core/record.ts";
 import type { TodayPlan } from "../core/queue.ts";
 import type { ReviewCalendar } from "../core/calendar.ts";
 import type { Approvals } from "../core/approvals.ts";
-import type { HomePayload, LessonPayload, ReviewAnswerPayload, ReviewSessionPayload, SuggestionsPayload, TopicPayload, Unanswered } from "../core/view.ts";
+import type { BookPayload, LibraryPayload, HomePayload, LessonPayload, ReviewAnswerPayload, ReviewSessionPayload, SuggestionsPayload, TopicPayload, Unanswered } from "../core/view.ts";
 
 /** Every call carries the app header; the server refuses /api calls without it. */
 const HEADERS = { "x-learning-studio": "1" };
@@ -97,5 +97,13 @@ export const api = {
   suggestions: () => call<SuggestionsPayload>("/api/suggestions"),
   suggest: (seq: number, id: string, action: "add" | "not-now" | "not-interested") => post<SuggestionsPayload>(`/api/suggestions/${encodeURIComponent(id)}`, { seq, action }),
   calendar: () => call<ReviewCalendar>("/api/review/calendar"),
+  library: () => call<LibraryPayload>("/api/library"),
+  book: (id: string) => call<BookPayload>(`/api/library/${encodeURIComponent(id)}`),
+  bookPlace: (seq: number, id: string, at: { section?: string; read?: { part: string; done: boolean } }) =>
+    post<{ seq: number; place: NonNullable<BookPayload["place"]> }>(`/api/library/${encodeURIComponent(id)}/place`, { seq, ...at }),
+  highlight: (seq: number, id: string, part: string, text: string) =>
+    post<{ seq: number; place: NonNullable<BookPayload["place"]> }>(`/api/library/${encodeURIComponent(id)}/highlights`, { seq, part, text }),
+  unhighlight: (seq: number, id: string, hid: string) =>
+    post<{ seq: number; place: NonNullable<BookPayload["place"]> }>(`/api/library/${encodeURIComponent(id)}/highlights/${encodeURIComponent(hid)}/remove`, { seq }),
   retire: (seq: number, topicId: string, itemId: string, retired: boolean) => post<{ seq: number }>("/api/review/retire", { seq, topicId, itemId, retired }),
 };
