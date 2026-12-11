@@ -112,6 +112,10 @@ export const LearnerRecord = z.object({
   approvals: z.record(id(), Approvals),
   suggestions: z.record(id(), z.object({ status: z.enum(["declined", "not-now", "added"]), on: day() })), // G3
   notes: z.array(label()).optional(), // what the server restored, shown once on the home page
+  // V4: where she is in each book summary in the Library (docs/library.md). Kept here, never in her vault.
+  library: z
+    .record(id(), z.object({ opened: day(), section: id().optional(), read: z.array(id()).optional() }))
+    .optional(),
 });
 export type LearnerRecord = z.infer<typeof LearnerRecord>;
 

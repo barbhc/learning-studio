@@ -1,0 +1,39 @@
+# The Library: book summaries from the vault
+
+Barb asked on 10 December 2026 for a place to read her non-fiction book summaries that isn't
+Obsidian. She keeps the vault as the record but dislikes its UI and forgets to look there.
+Plan: https://claude.ai/artifact/1qrSYv8NgDADyEvvNFZpyU (approved 10 December).
+
+## How it works
+
+- **Where the summaries come from.** Her book-summarizer skill writes one file per book to the
+  vault's `Books` folder (`Author - Title.md`). The Mac server reads that folder on every visit
+  (`server/library.ts`), so a new summary shows up without a restart. `LEARNING_STUDIO_BOOKS`
+  points it at another folder; the tests use `tests/fixtures/books`.
+- **Which notes count.** Frontmatter `type: book-summary` (the upgraded summarizer), or the older
+  summarizer's `**Summarized:**` line. Literature and fiction notes in the same folder are left out.
+- **Read only.** Nothing in the app writes to the vault. Where she is in each book (the part she
+  last opened, the chapters she marked read) is kept in her record under `library`.
+- **The page.** `core/library.ts` turns the markdown into blocks; `app/components/Markdown.tsx`
+  builds each element itself, so no HTML from a file reaches the page and only web links are made.
+  "Start here" and Part 1 are open; themes and chapters are folded.
+- **Shelves.** Reading now (status `reading`, or she has opened it), To read (`to-read`: a reading
+  guide made before she reads the book), Finished (`done`), Summaries (older notes with no status).
+
+## Requirements
+
+| Id | Requirement |
+|---|---|
+| V1 | The Library lists every book summary in the vault's Books folder, old and new format, and no other note. |
+| V2 | The app never writes to the vault. |
+| V3 | A summary is shown from its markdown with no HTML passed through and only http(s) links. |
+| V4 | It remembers the part she last opened and the chapters she marked read, in her record, and reopens there. |
+| V5 | A missing Books folder is said plainly; a summary that has gone is a 404, not a crash. |
+
+## Next (in the plan, not built yet)
+
+1. The iPhone Duo: she picks the vault's Books folder once in the app (read only) and it reads it live.
+2. Today: one idea a day from a summary, a nudge for a half-read one, and the next chapter's primer
+   for a book she is reading. Recall questions from Candidate Insights in daily review. Cadence is a setting.
+3. "Make this a course" on a summary-only book, starting the usual source approval.
+4. A "To read" shelf of books in `~/Projects/books` that have no summary yet.

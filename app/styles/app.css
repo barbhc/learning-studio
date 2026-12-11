@@ -137,7 +137,7 @@ th { font-family: var(--font-mono); font-size: var(--t-micro); text-transform: u
 .week .day.learned { background: var(--accent-fill); border-color: var(--accent-fill); }
 .grid-2 { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 @media (min-width: 900px) { .grid-2 { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
-input[type="number"], input[type="text"] { min-height: var(--target); padding: 8px 12px; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
+input[type="number"], input[type="text"], input[type="search"] { min-height: var(--target); padding: 8px 12px; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
 input[type="number"] { width: 7em; }
 .field { display: flex; flex-direction: column; gap: 6px; }
 .progress-line { font-family: var(--font-mono); font-size: var(--t-small); color: var(--muted); }
@@ -420,3 +420,22 @@ html[data-native="ios"] :is(.btn, .opt, .step-btn, .stop):active:not(:disabled) 
 .review-list li { display: flex; flex-direction: column; gap: 2px; border-left: 3px solid var(--line); padding-left: 10px; }
 .review-list li[aria-current="step"] { border-left-color: var(--accent); }
 .group-titles { margin: 0; padding-left: 1.25em; }
+
+/* Library (docs/library.md): her book summaries, read from the vault */
+.chip { min-height: var(--target); padding: 8px 14px; border-radius: var(--radius-pill); border: 1px solid var(--muted); background: var(--panel); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
+.wrap-row { flex-wrap: wrap; gap: 8px; }
+.book-card h3 { margin: 0; }
+.book-contents .opt { width: 100%; }
+.book-contents .sub { padding-left: 16px; margin-top: 6px; }
+.book-contents .opt[aria-current="location"] { border-color: var(--accent); border-width: 2px; }
+.book-summary .md > * + * { margin-top: 10px; }
+.book-summary .md-list { padding-left: 1.25em; display: flex; flex-direction: column; gap: 6px; }
+.book-summary .md-list .md-list { margin-top: 6px; }
+.book-summary blockquote { margin: 0; padding-left: 14px; border-left: 3px solid var(--line); color: var(--muted); }
+.book-summary details.part { border-top: 1px solid var(--line); padding-top: 4px; }
+.book-summary details > summary h2 { display: inline; margin: 0; }
+.book-summary code { font-family: var(--font-mono); font-size: var(--t-small); white-space: pre-wrap; }
+.book-summary :is(h4, h5, h6) { font-family: var(--font-sans); font-size: var(--t-lead); font-weight: 600; line-height: 1.25; margin: 16px 0 0; }
+.book-contents > summary { font-size: var(--t-body); }
+.book-summary details.part > summary { font-size: var(--t-lead); }
