@@ -36,8 +36,10 @@ describe("iPhone Duo pose", () => {
     const css = readFileSync("app/styles/app.css", "utf8");
     const rule = (sel: string) => new RegExp(`(^|\\n|\\s)${sel.replace(/[.]/g, "\\.")} \\{([^}]*)\\}`).exec(css)?.[2] ?? "";
     expect(rule(".ask")).toMatch(/padding-right: max\(16px, env\(safe-area-inset-right/);
-    expect(rule(".ask-fab")).toMatch(/right: max\(16px, env\(safe-area-inset-right/);
-    for (const s of [".path-strip", ".system"]) expect(rule(s), s).toMatch(/top: env\(safe-area-inset-top/);
+    expect(rule(".ask-open")).not.toMatch(/position: fixed/); // Ask sits with the steps, never over the text
+    // Pinned bars rest at the very top and pad themselves below the status bar, so nothing scrolls by above them.
+    for (const s of [".path-strip", ".system", ".beat-stops"]) expect(rule(s), s).toMatch(/padding: calc\(env\(safe-area-inset-top, 0px\) \+ 8px\)/);
+    for (const s of [".path-strip", ".system"]) expect(rule(s), s).toMatch(/top: 0;/);
     expect(rule(".wrap")).toMatch(/padding-block: max\(24px, env\(safe-area-inset-top/);
     expect(rule(".wrap")).toMatch(/env\(safe-area-inset-right/);
   });

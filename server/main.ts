@@ -5,6 +5,7 @@ import { join, resolve } from "node:path";
 import { isDay } from "../core/dates.ts";
 import { createApp } from "./app.ts";
 import { loadContent, servedContent } from "./content.ts";
+import { readShelf } from "./library.ts";
 import { defaultDataDir, openStore, PREV, RECORD } from "./store.ts";
 import { AgentSdkTutor, NotConnected, type TutorClient } from "./tutor.ts";
 
@@ -14,6 +15,7 @@ import { AgentSdkTutor, NotConnected, type TutorClient } from "./tutor.ts";
  *   LEARNING_STUDIO_TODAY  YYYY-MM-DD: treat that date as today, against a copy of the record,
  *                          to try a review session without waiting. Her real record is not touched.
  *   LEARNING_STUDIO_ASK    "off" to leave the Ask box unconnected
+ *   LEARNING_STUDIO_BOOKS  the Books folder the Library reads (default: her Obsidian vault's Books)
  *   PORT                   default 4321
  */
 const port = Number(process.env.PORT ?? 4321);
@@ -57,6 +59,7 @@ const app = createApp({
   port,
   devPort: process.env.NODE_ENV === "production" ? undefined : 5173,
   tutor,
+  library: () => readShelf(),
   ...(trying ? { trying } : {}),
 });
 

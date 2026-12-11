@@ -120,7 +120,7 @@ th { font-family: var(--font-mono); font-size: var(--t-micro); text-transform: u
 .notice { border-left: 3px solid var(--gold); padding-left: 12px; }
 
 /* ask box */
-.ask-fab { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 5; }
+.ask-open { align-self: flex-start; justify-self: start; } /* in the page with the steps, never floating over the text */
 .ask { position: fixed; right: 0; bottom: 0; z-index: 6; width: min(440px, 100%); max-height: min(82%, 680px); overflow-y: auto; background: var(--panel); border: 1px solid var(--accent); border-radius: var(--radius) var(--radius) 0 0; padding: 16px; padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; }
 .ask textarea { min-height: 76px; }
 .plain { list-style: none; margin: 0; padding: 0; }
@@ -137,7 +137,7 @@ th { font-family: var(--font-mono); font-size: var(--t-micro); text-transform: u
 .week .day.learned { background: var(--accent-fill); border-color: var(--accent-fill); }
 .grid-2 { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 @media (min-width: 900px) { .grid-2 { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
-input[type="number"], input[type="text"] { min-height: var(--target); padding: 8px 12px; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
+input[type="number"], input[type="text"], input[type="search"] { min-height: var(--target); padding: 8px 12px; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
 input[type="number"] { width: 7em; }
 .field { display: flex; flex-direction: column; gap: 6px; }
 .progress-line { font-family: var(--font-mono); font-size: var(--t-small); color: var(--muted); }
@@ -145,12 +145,19 @@ input[type="number"] { width: 7em; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Story blocks (phase 3) */
-.path-strip { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 3; background: var(--surface); border-bottom: 1px solid var(--line); padding: 8px 0; display: flex; flex-direction: column; gap: 6px; }
+/* Pinned bars stick at the very top and pad themselves below the status bar, so the text going past
+   never shows above them (Barb, 9 December, on the closed Duo). */
+.path-strip { position: sticky; top: 0; z-index: 3; background: var(--surface); border-bottom: 1px solid var(--line); padding: calc(env(safe-area-inset-top, 0px) + 8px) 0 8px; display: flex; flex-direction: column; gap: 6px; }
 .path-stops { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; overflow-x: auto; }
 .path-stop { flex: none; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; min-height: var(--target); padding: 6px 12px; border: 1px solid var(--line); border-radius: var(--radius-pill); font-size: var(--t-small); }
 .path-stop .n { font-family: var(--font-mono); font-size: var(--t-micro); }
 .path-stop.done { background: var(--tint); }
 .path-stop.here { border-color: var(--accent-fill); background: var(--accent-fill); color: var(--on-fill); font-weight: 600; }
+/* A story's beats stay in reach while she reads: pinned just under the path strip (its height is
+   --path-strip-h, set by PathStrip), in one row that scrolls sideways. */
+.beat-stops { position: sticky; top: var(--path-strip-h, 0px); z-index: 2; background: var(--surface); padding: calc(env(safe-area-inset-top, 0px) + 8px) 0 8px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.lesson:has(.path-strip) .beat-stops { padding-top: 8px; }
+.beat-stops .stop { flex: none; white-space: nowrap; }
 .pair { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 @media (min-width: 720px) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .quote-side { margin: 0; border-left: 3px solid var(--accent); padding-left: 12px; display: flex; flex-direction: column; gap: 4px; }
@@ -167,7 +174,7 @@ input[type="number"] { width: 7em; }
 .seq { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 8px; }
 
 /* Mechanism blocks (phase 3) */
-.system { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 3; background: var(--surface); padding: 8px 0; border-bottom: 1px solid var(--line); }
+.system { position: sticky; top: 0; z-index: 3; background: var(--surface); padding: calc(env(safe-area-inset-top, 0px) + 8px) 0 8px; border-bottom: 1px solid var(--line); }
 .chain { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .chain li { display: flex; align-items: center; gap: 6px; }
 .chain li + li::before { content: ""; display: inline-block; width: 14px; border-top: 2px solid var(--water); }
@@ -420,3 +427,38 @@ html[data-native="ios"] :is(.btn, .opt, .step-btn, .stop):active:not(:disabled) 
 .review-list li { display: flex; flex-direction: column; gap: 2px; border-left: 3px solid var(--line); padding-left: 10px; }
 .review-list li[aria-current="step"] { border-left-color: var(--accent); }
 .group-titles { margin: 0; padding-left: 1.25em; }
+
+/* Library (docs/library.md): her book summaries, read from the vault */
+.chip { min-height: var(--target); padding: 8px 14px; border-radius: var(--radius-pill); border: 1px solid var(--muted); background: var(--panel); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-fill); }
+.wrap-row { flex-wrap: wrap; gap: 8px; }
+.book-card h3 { margin: 0; }
+.book-contents .opt { width: 100%; }
+.book-contents .sub { padding-left: 16px; margin-top: 6px; }
+.book-contents .opt[aria-current="location"] { border-color: var(--accent); border-width: 2px; }
+.book-summary .md > * + * { margin-top: 10px; }
+.book-summary .md-list { padding-left: 1.25em; display: flex; flex-direction: column; gap: 6px; }
+.book-summary .md-list .md-list { margin-top: 6px; }
+.book-summary blockquote { margin: 0; padding-left: 14px; border-left: 3px solid var(--line); color: var(--muted); }
+.book-summary details.part { border-top: 1px solid var(--line); padding-top: 4px; }
+.book-summary details > summary h2 { display: inline; margin: 0; }
+.book-summary code { font-family: var(--font-mono); font-size: var(--t-small); white-space: pre-wrap; }
+.book-summary :is(h4, h5, h6) { font-family: var(--font-sans); font-size: var(--t-lead); font-weight: 600; line-height: 1.25; margin: 16px 0 0; }
+.book-contents > summary { font-size: var(--t-body); }
+.book-summary details.part > summary { font-size: var(--t-lead); }
+/* Wide windows: contents in a sticky column on the left, the summary using the rest of the screen. */
+@media (min-width: 1000px) {
+  .wrap.book-summary { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(0, 3fr); column-gap: 48px; align-items: start; }
+  .book-summary > .duo-page { display: flex; flex-direction: column; gap: 32px; min-width: 0; }
+  .book-summary > .duo-left { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; gap: 24px; }
+  .book-summary > .duo-left .lead { font-size: var(--t-body); }
+}
+/* V6: her highlights in a summary */
+::highlight(ls-mark) { background-color: color-mix(in srgb, var(--gold) 30%, transparent); color: var(--ink); }
+.mark-btn { position: fixed; z-index: 10; box-shadow: 0 2px 10px color-mix(in srgb, var(--ink) 25%, transparent); }
+.my-marks ul { margin-top: 8px; }
+.mark-row { display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; padding: 12px 0; border-top: 1px solid var(--line); }
+.mark-row p { margin: 0; padding-left: 12px; border-left: 3px solid var(--gold); }
+.link-btn { background: none; border: 0; padding: 0 0 0 12px; min-height: var(--target); color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; text-align: left; }
+.book-contents .opt { border-color: transparent; background: transparent; }
+.book-contents .opt:hover { background: var(--tint); }
