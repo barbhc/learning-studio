@@ -473,7 +473,7 @@ A source with no entry is proposed, not approved. An approval counts only while 
 - It starts only from a clean working tree, on a branch of its own.
 - It changes files under `content/` and nothing else. The check fails if the branch touches any other path.
 - It reads the record and never writes to it.
-- It runs `npm run check` with the record, so approvals are checked as well, then opens a pull request. Nothing reaches the main branch, or her queue, before that pull request is merged.
+- It runs `npm run check` with the record, so approvals are checked as well, then (since 12 December 2026, `docs/content-folder.md`) commits straight to main with no pull request and copies the content to the live folder in iCloud Drive. The content check on every read, and her approvals in the app, are the gate.
 
 Each lesson ends with an audit: every claim is compared with its passage in the notes, and every label and question is read for hidden facts. The findings go in the pull request.
 

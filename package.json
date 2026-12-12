@@ -19,6 +19,7 @@
     "ask-probe": "tsx scripts/ask-probe.ts",
     "hash-notes": "tsx scripts/hash-notes.ts",
     "inbox": "tsx scripts/inbox.ts",
+    "publish-content": "tsx scripts/publish-content.ts",
     "build:phone": "vite build --mode phone",
     "ios": "npm run build:phone && cap sync ios && cap open ios"
   },

@@ -20,6 +20,7 @@ import { TopicPage } from "./pages/Topic.tsx";
 import { CalendarPage } from "./pages/Calendar.tsx";
 import { WhatNext } from "./pages/WhatNext.tsx";
 import { LibraryPage } from "./pages/Library.tsx";
+import { AddBookPage } from "./pages/AddBook.tsx";
 import { BookSummaryPage } from "./pages/BookSummary.tsx";
 import { watchPose } from "./duo/pose.ts";
 
@@ -53,6 +54,7 @@ createRoot(document.getElementById("root")!).render(
         <Route path="/approvals" element={<ApprovalsPage />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="/library" element={<LibraryPage />} />
+        <Route path="/add-book" element={<AddBookPage />} />
         <Route path="/library/:bookId" element={<BookSummaryPage />} />
         <Route path="/topics/:topicId" element={<TopicPage />} />
         <Route path="/lessons/:topicId/:lessonId" element={<LessonPage />} />

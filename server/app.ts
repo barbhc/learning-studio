@@ -37,6 +37,8 @@ import {
 import { meta, partText, placeTitle, shelfBooks, squash, type Shelf } from "../core/library.ts";
 import type { BookPayload, LibraryPayload } from "../core/view.ts";
 import { ConflictError, TooLargeError, type Store } from "./store-shared.ts";
+import type { Inbox } from "./add-book.ts";
+import { InboxError, type AddBookPayload } from "../core/add-book.ts";
 import { checkReply, lessonMaterial, NotConnected, type TutorClient } from "./tutor.ts";
 
 /** The header the page sends on every /api call. A page from another site cannot send it without a preflight. */
@@ -57,7 +59,14 @@ export type AppOptions = {
   inPage?: boolean;
   /** Her book summaries (docs/library.md): the Mac reads the vault's Books folder; read only. */
   library?: () => Shelf;
+  /** C4: where the content is read from, shown in Settings (docs/content-folder.md). */
+  contentWhere?: () => ContentWhere;
+  /** K2: the book inbox in iCloud Drive (docs/add-a-book.md). Only the Mac has it for now. */
+  inbox?: Inbox;
 };
+
+/** Where the app's lessons come from: the live folder in iCloud Drive, or the copy inside the app. */
+export type ContentWhere = { where: string; live: boolean; held: number; canPick?: boolean };
 
 const step = z.enum(STEPS);
 const Action = z.discriminatedUnion("kind", [
@@ -125,6 +134,7 @@ export function createApp(o: AppOptions) {
 
   app.onError((err, c) => {
     if (err instanceof HttpError) return c.json({ error: err.message, ...err.extra }, err.status);
+    if (err instanceof InboxError) return c.json({ error: err.message }, err.status);
     if (err instanceof ConflictError) return c.json({ error: err.message, seq: err.actual }, 409);
     if (err instanceof TooLargeError) return c.json({ error: err.message }, 413);
     if (err instanceof z.ZodError) return c.json({ error: "bad request", issues: err.issues.map((i) => i.message) }, 400);
@@ -533,7 +543,7 @@ export function createApp(o: AppOptions) {
 
   app.get("/api/settings", (c) => {
     const r = o.store.read();
-    return c.json({ seq: r.seq, settings: r.settings });
+    return c.json({ seq: r.seq, settings: r.settings, ...(o.contentWhere ? { content: o.contentWhere() } : {}) });
   });
 
   app.put("/api/settings", async (c) => {
@@ -683,6 +693,44 @@ export function createApp(o: AppOptions) {
     });
     const nums = new Map(lesson!.sources.map((sid, i) => [sid, i + 1]));
     return c.json({ seq: saved.seq, status: covered ? "answered" : "not-covered", parts: kept.map((p) => ({ ...p, n: nums.get(p.sourceId) })), dropped });
+  });
+
+  /* ------------------------------------------------------------ add a book */
+  // docs/add-a-book.md. The book files and its request live in the inbox folder, not in her record.
+
+  app.get("/api/books-inbox", (c) => {
+    if (!o.inbox) return c.json({ canAdd: false, where: "", loose: [], books: [] } satisfies AddBookPayload);
+    return c.json(o.inbox.list());
+  });
+
+  app.post("/api/books-inbox", async (c) => {
+    if (!o.inbox) throw new HttpError(409, "Add a book works in the Learning Studio app on your Mac.");
+    const b = await body(
+      c,
+      z.object({
+        title: z.string().trim().min(1).max(200),
+        kind: z.enum(["nonfiction", "fiction"]),
+        output: z.enum(["summary", "course", "both"]).optional(),
+        from: z.enum(["files", "libby"]),
+        pick: z.array(z.string().min(1).max(300)).max(20).optional(),
+        main: z.string().min(1).max(300).optional(),
+      }),
+    );
+    const book = o.inbox.add(b, o.store.today());
+    return c.json({ book, ...o.inbox.list() });
+  });
+
+  app.post("/api/books-inbox/:id/:action", async (c) => {
+    if (!o.inbox) throw new HttpError(409, "Add a book works in the Learning Studio app on your Mac.");
+    const id = c.req.param("id");
+    const action = c.req.param("action");
+    if (action === "main") {
+      const b = await body(c, z.object({ main: z.string().min(1).max(300) }));
+      o.inbox.setMain(id, b.main);
+    } else if (action === "start") o.inbox.start(id);
+    else if (action === "stop") o.inbox.stop(id);
+    else throw new HttpError(404, "no such action");
+    return c.json(o.inbox.list());
   });
 
   /* ------------------------------------------------------------- library */

@@ -3,16 +3,17 @@
 This is the procedure Claude follows when Barb asks it to work the Learning Studio list. It is the
 other half of "Adding a topic" in `technical-spec.md`. The app writes her requests and approvals
 into her record; this job reads that record, never writes to it, and changes only `content/`.
+Content goes to her with no pull request (Barb, 12 December 2026; `docs/content-folder.md`).
 
 ## Before anything
 
-1. Start from a clean working tree, on a new branch named `content/<topic>-<what>`.
+1. Start from a clean working tree on `main`, up to date with origin.
 2. Run `npm run inbox`. It prints, read-only, what waits on the job:
    - entries on her list that are not yet topics, in her words;
    - changes she asked for on a plan (type, path, her own sources), in her words;
    - topics whose plan and sources she has approved and whose next lesson is not written;
    - lessons waiting on a source she has not decided.
-3. Do one thing per branch: plan one topic, propose its sources, or write one lesson.
+3. Do one thing per commit: plan one topic, propose its sources, or write one lesson.
 
 ## 1. Plan a topic (state: Requested to Planned)
 
@@ -51,7 +52,7 @@ into her record; this job reads that record, never writes to it, and changes onl
 ## 4. Apply her changes to a plan (A4)
 
 - Read her requests in `npm run inbox`. Make each change in `topic.json`, raise `planRev`, and list
-  in the pull request which request each change answers. Her plan approval lapses with the new
+  in the commit message which request each change answers. Her plan approval lapses with the new
   revision, so the plan comes back to her.
 
 ## 5. Write ideas for What next (G1, G5, G7)
@@ -70,13 +71,16 @@ from a template.
 
 ## 6. Finish
 
-1. Run `npm run check:content -- --record --branch main`. It fails if anything outside `content/`
-   changed, if a lesson is ready but waiting on her, or if too many lessons are written ahead.
+1. Run `npm run check` and, on her Mac, `npm run check:content -- --record`. It fails if a lesson
+   is ready but waiting on her, or if too many lessons are written ahead. Commit only files under
+   `content/`; a change to code still goes through a pull request.
 2. Audit the lesson: compare every claim with its passage in the notes, and read every label and
-   question for a hidden fact. Put the findings in the pull request.
+   question for a hidden fact. Put the findings in the commit message and tell Barb in the thread.
 3. If a step fails, set `lastAttempt` on the topic (`on`, `step`, `ok: false`, `error`) so the app
-   tells her what was attempted and what went wrong, then open the pull request anyway.
-4. Open a pull request. Nothing reaches her queue until it is merged.
+   tells her what was attempted and what went wrong, then publish anyway, so the app shows it.
+4. Commit and push to `main`, then publish to the live folder: `npm run publish-content` on her Mac,
+   or copy the changed files into `iCloud Drive/Learning Studio/content/topics/` with the device
+   folder tools. The Mac shows it within seconds, the iPhone when the app next comes to the front.
 
 ## 7. A Book topic (B1 to B6)
 

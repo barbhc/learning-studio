@@ -17,6 +17,7 @@
 		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
 		9582B6832FE993A70072D4E8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9582B6822FE993A50072D4E8 /* SceneDelegate.swift */; };
 		5F68F0A3594C9A66302B1DC5 /* BooksFolderPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = D686DD0CDB825290964D77CB /* BooksFolderPlugin.swift */; };
+		7A1C3E5B2D4F6A8B9C0D1E2F /* ContentFolderPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B2D4F6A3E5C7B9DA0E1F203 /* ContentFolderPlugin.swift */; };
 		6211F7B94769B4C66EAF3C1C /* AppViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0204DE4437C49A77CE3F6EB /* AppViewController.swift */; };
 /* End PBXBuildFile section */
 
@@ -33,6 +34,7 @@
 		9582B6822FE993A50072D4E8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		958DCC722DB07C7200EA8C5F /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = debug.xcconfig; path = ../debug.xcconfig; sourceTree = SOURCE_ROOT; };
 		D686DD0CDB825290964D77CB /* BooksFolderPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BooksFolderPlugin.swift; sourceTree = "<group>"; };
+		8B2D4F6A3E5C7B9DA0E1F203 /* ContentFolderPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentFolderPlugin.swift; sourceTree = "<group>"; };
 		D0204DE4437C49A77CE3F6EB /* AppViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -71,6 +73,7 @@
 				9582B6822FE993A50072D4E8 /* SceneDelegate.swift */,
 				D0204DE4437C49A77CE3F6EB /* AppViewController.swift */,
 				D686DD0CDB825290964D77CB /* BooksFolderPlugin.swift */,
+				8B2D4F6A3E5C7B9DA0E1F203 /* ContentFolderPlugin.swift */,
 				50379B222058CBB4000EE86E /* capacitor.config.json */,
 				504EC3071FED79650016851F /* AppDelegate.swift */,
 				504EC30B1FED79650016851F /* Main.storyboard */,
@@ -168,6 +171,7 @@
 				9582B6832FE993A70072D4E8 /* SceneDelegate.swift in Sources */,
 				6211F7B94769B4C66EAF3C1C /* AppViewController.swift in Sources */,
 				5F68F0A3594C9A66302B1DC5 /* BooksFolderPlugin.swift in Sources */,
+				7A1C3E5B2D4F6A8B9C0D1E2F /* ContentFolderPlugin.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

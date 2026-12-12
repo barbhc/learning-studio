@@ -97,6 +97,7 @@ export function LibraryPage() {
         <nav className="topbar" aria-label="Library">
           <Link to="/">Back to today</Link>
           <Link to="/topics">Topics</Link>
+          <Link to="/add-book">Add a book</Link>
         </nav>
         <header className="stack-s">
           <p className="micro">Learning Studio · {shortDay(data.today)}</p>
