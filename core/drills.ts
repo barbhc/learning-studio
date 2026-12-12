@@ -19,11 +19,25 @@ export type TapeRow = { line: string; note?: string; held?: number; final?: bool
 export type Step = { q: string; ans: number; options?: string[] };
 /**
  * A problem worked through: what is asked, the steps she types, and the model tape. A tile drill
- * also carries the tiles to show, and the answer in words.
+ * also carries the tiles to show, and the answer in words. ask labels the answer box when the
+ * question is asked in words (for example "Number of xs:").
  */
-export type Worked = { head: string; steps: Step[]; tape: TapeRow[]; answer: number; tiles?: number[]; answerText?: string };
+export type Worked = { head: string; steps: Step[]; tape: TapeRow[]; answer: number; tiles?: number[]; answerText?: string; ask?: string };
 
 export type Drill = { make: (r: Rng) => [number, number]; work: (a: number, b: number) => Worked };
+
+/** A question asked in a sentence ("What is 3x + 5 when x = 4?"), not a sum to finish ("47 + 38"). */
+export const inWords = (head: string) => /[?.]$/.test(head.trim());
+
+/**
+ * What the answer box is labelled with when the question is asked in words. The box takes the
+ * final answer, never the first step, so a step ("3 + 6 =") is used only when it is the only one.
+ */
+export function answerLabel(worked: Worked): string {
+  if (worked.ask) return worked.ask;
+  if (worked.steps.length === 1) return worked.steps[0]!.q;
+  return "Answer:";
+}
 
 /** Keep drawing until the test passes. Every drill's test passes often, so this ends quickly. */
 function until(r: Rng, draw: (r: Rng) => [number, number], ok: (a: number, b: number) => boolean): [number, number] {
@@ -535,6 +549,7 @@ function dayOfWeek(a: number, b: number): Worked {
     tape: [{ line: `${mc} + ${d} + ${yc}`, note: "month + date + year" }, { line: `${mc + d + yc}` }, { line: `${day}`, note: DAYS[day], final: true }],
     answer: day,
     answerText: `${day}, ${DAYS[day]}`,
+    ask: "Day's number:",
   };
 }
 
@@ -812,7 +827,12 @@ function evalLinear(a: number, b: number): Worked {
   return {
     head: `What is ${m}x + ${c} when x = ${a}?`,
     steps: [{ q: `${m} × ${a} =`, ans: mx }, { q: `${mx} + ${c} =`, ans: mx + c }],
-    tape: [{ line: `${m} × ${a} + ${c}`, note: "put the number in for x" }, { line: `${mx} + ${c}`, note: "multiply first" }, { line: `${mx + c}`, final: true }],
+    tape: [
+      { line: `${m}x + ${c}`, note: `x is ${a}` },
+      { line: `${m} × ${a} + ${c}`, note: "put the number in for x" },
+      { line: `${mx} + ${c}`, note: "multiply first" },
+      { line: `${mx + c}`, note: "then add", final: true },
+    ],
     answer: mx + c,
   };
 }
@@ -823,9 +843,15 @@ function collectTerms(a: number, b: number): Worked {
   return {
     head: `Simplify ${p}x + ${q}x + ${r}x. How many xs is that?`,
     steps: [{ q: `${p} + ${q} =`, ans: p + q }, { q: `${p + q} + ${r} =`, ans: p + q + r }],
-    tape: [{ line: `${p}x + ${q}x + ${r}x`, note: "all the same kind of term" }, { line: `${p + q}x + ${r}x` }, { line: `${p + q + r}x`, note: "how many xs:" }, { line: `${p + q + r}`, final: true }],
+    tape: [
+      { line: `${p}x + ${q}x + ${r}x`, note: "all xs, so add the numbers in front" },
+      { line: `${p + q}x + ${r}x`, note: `${p} + ${q} = ${p + q}` },
+      { line: `${p + q + r}x`, note: `${p + q} + ${r} = ${p + q + r}` },
+      { line: `${p + q + r}`, note: "the number of xs", final: true },
+    ],
     answer: p + q + r,
     answerText: `${p + q + r}x`,
+    ask: "Number of xs:",
   };
 }
 
@@ -834,9 +860,15 @@ function expandBracket(a: number, b: number): Worked {
   return {
     head: `Expand ${a}(x + ${b}). It is ${a}x + what?`,
     steps: [{ q: `${a} × ${b} =`, ans: a * b }],
-    tape: [{ line: `${a} × x + ${a} × ${b}`, note: "multiply each term inside" }, { line: `${a}x + ${a * b}`, note: "the number term:" }, { line: `${a * b}`, final: true }],
+    tape: [
+      { line: `${a}(x + ${b})`, note: `${a} times everything in the bracket` },
+      { line: `${a} × x + ${a} × ${b}`, note: "multiply each term inside" },
+      { line: `${a}x + ${a * b}` },
+      { line: `${a * b}`, note: `the number after ${a}x`, final: true },
+    ],
     answer: a * b,
     answerText: `${a}x + ${a * b}`,
+    ask: `${a}x +`,
   };
 }
 
@@ -849,6 +881,7 @@ function solveTwoStep(a: number, b: number): Worked {
     tape: [{ line: `${m}x = ${b - c}`, note: "undo the + first" }, { line: `check: ${m} × ${x} + ${c} = ${b}`, note: "then undo the ×, and check" }, { line: `${x}`, final: true }],
     answer: x,
     answerText: `x = ${x}`,
+    ask: "x =",
   };
 }
 
@@ -866,6 +899,7 @@ function solveBothSides(a: number, b: number): Worked {
     tape: [{ line: `${k === 1 ? "" : k}x − ${q} = ${t}`, note: "xs on the left" }, { line: `${k === 1 ? "" : k}x = ${t + q}`, note: "numbers on the right" }, { line: `${x}`, final: true }],
     answer: x,
     answerText: `x = ${x}`,
+    ask: "x =",
   };
 }
 
@@ -915,6 +949,7 @@ function solveInequality(a: number, b: number): Worked {
     tape: [{ line: `${k === 1 ? "" : k}x − ${q} < ${t}` }, { line: `${k === 1 ? "" : k}x < ${t + q}` }, { line: `x < ${x}`, note: "so x is less than" }, { line: `${x}`, final: true }],
     answer: x,
     answerText: `x < ${x}`,
+    ask: "x <",
   };
 }
 
@@ -926,6 +961,7 @@ function flipInequality(a: number, b: number): Worked {
     tape: [{ line: `−${a}x < −${b}`, note: "dividing by a negative" }, { line: `x > ${b} ÷ ${a}`, note: "the sign turns round" }, { line: `x > ${b / a}`, note: "so x is more than" }, { line: `${b / a}`, final: true }],
     answer: b / a,
     answerText: `x > ${b / a}`,
+    ask: "x >",
   };
 }
 
@@ -976,6 +1012,7 @@ function systemAdd(a: number, b: number): Worked {
     tape: [{ line: `2x = ${a + b}`, note: "add: y − y is 0" }, { line: `x = ${x}`, note: "put x back in the first" }, { line: `${y}`, final: true }],
     answer: y,
     answerText: `x = ${x}, y = ${y}`,
+    ask: "y =",
   };
 }
 
@@ -988,6 +1025,7 @@ function factorQuadratic(a: number, _b: number): Worked {
     tape: [{ line: `(x − ${m})(x − ${n}) = 0`, note: "check: multiply back" }, { line: `x − ${m} = 0 or x − ${n} = 0`, note: "one factor must be 0" }, { line: `x = ${m} or x = ${n}`, note: "the larger:" }, { line: `${n}`, final: true }],
     answer: n,
     answerText: `x = ${m} or x = ${n}`,
+    ask: "The larger x =",
   };
 }
 
@@ -1000,6 +1038,7 @@ function squareRootSolve(a: number, _b: number): Worked {
     tape: [{ line: `x² = ${a}` }, { line: `x = ${r} or x = −${r}`, note: "both square to " + a }, { line: `x = ±${r}` }, { line: `${r}`, final: true }],
     answer: r,
     answerText: `x = ±${r}`,
+    ask: "x = ±",
   };
 }
 
