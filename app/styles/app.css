@@ -52,6 +52,8 @@ textarea { width: 100%; min-height: 130px; padding: 12px; font: inherit; color: 
 textarea.short { min-height: 76px; }
 .check { display: flex; gap: 10px; align-items: flex-start; min-height: var(--target); padding: 6px 0; cursor: pointer; }
 .check input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--accent-fill); flex: none; }
+fieldset.set { border: 0; margin: 0; padding: 0; min-width: 0; }
+fieldset.set legend { padding: 0; margin-bottom: 4px; }
 
 /* claims: a tag and numbered sources on every statement (S5) */
 .claim { display: block; }
@@ -137,7 +139,7 @@ th { font-family: var(--font-mono); font-size: var(--t-micro); text-transform: u
 .week .day.learned { background: var(--accent-fill); border-color: var(--accent-fill); }
 .grid-2 { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 @media (min-width: 900px) { .grid-2 { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
-input[type="number"], input[type="text"], input[type="search"] { min-height: var(--target); padding: 8px 12px; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
+input[type="number"], input[type="text"], input[type="search"], select { min-height: var(--target); padding: 8px 12px; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--muted); border-radius: var(--radius); }
 input[type="number"] { width: 7em; }
 .field { display: flex; flex-direction: column; gap: 6px; }
 .progress-line { font-family: var(--font-mono); font-size: var(--t-small); color: var(--muted); }

@@ -5,6 +5,7 @@ import { join, resolve } from "node:path";
 import { isDay } from "../core/dates.ts";
 import { createApp } from "./app.ts";
 import { contentDir, liveContent } from "./content.ts";
+import { AgentSdkBookRunner, openInbox } from "./add-book.ts";
 import { readShelf } from "./library.ts";
 import { defaultDataDir, openStore, PREV, RECORD } from "./store.ts";
 import { AgentSdkTutor, NotConnected, type TutorClient } from "./tutor.ts";
@@ -42,6 +43,10 @@ const content = liveContent(where.dir);
 content.get();
 console.log(`Content: ${where.dir}${where.live ? " (live folder)" : ""}`);
 
+// K5: Start runs Claude on this Mac, in this repository, unless LEARNING_STUDIO_ASK is off.
+const inbox = openInbox(process.env.LEARNING_STUDIO_ASK === "off" ? {} : { runner: new AgentSdkBookRunner(resolve(import.meta.dirname, "..")) });
+inbox.closeOrphans();
+
 let tutor: TutorClient = new NotConnected();
 if (process.env.LEARNING_STUDIO_ASK !== "off") {
   try {
@@ -60,6 +65,7 @@ const app = createApp({
   devPort: process.env.NODE_ENV === "production" ? undefined : 5173,
   tutor,
   library: () => readShelf(),
+  inbox,
   ...(trying ? { trying } : {}),
 });
 

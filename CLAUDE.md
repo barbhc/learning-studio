@@ -5,6 +5,7 @@
 - The app never writes to the repository. Her record is written only by `server/store.ts` on the Mac and `app/phone/store.ts` on the iPhone.
 - Book topics (B1 to B6): read the book in full before any chapter; chapter lessons never cite the book past their own chapter; see `docs/authoring.md` section 7.
 - **Content needs no pull request** (Barb, 12 Dec 2026; `docs/content-folder.md`): content-only commits go straight to `main` once `npm run check` passes, then `npm run publish-content` copies them to the live folder in iCloud Drive that the Mac and iPhone read. Code still goes through PRs.
+- **Add a book** (`docs/add-a-book.md`): Start on the Mac runs Claude with `.claude/skills/add-book/SKILL.md` on one book folder in `iCloud Drive/Learning Studio/inbox/`. The app writes only request.json and run.json there and never touches a book file.
 - Library: `docs/library.md`. It reads her vault's Books folder and never writes to the vault; her place in each book lives in her record.
 - Test names start with the requirement id they cover (`it("S8 ...")`); `scripts/check-coverage.ts` lists each phase's ids.
 

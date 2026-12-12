@@ -1,5 +1,6 @@
 import type { Settings } from "../core/record.ts";
 import type { ContentWhere } from "../server/app.ts";
+import type { AddBookPayload, BookView } from "../core/add-book.ts";
 import type { TodayPlan } from "../core/queue.ts";
 import type { ReviewCalendar } from "../core/calendar.ts";
 import type { Approvals } from "../core/approvals.ts";
@@ -89,6 +90,11 @@ export const api = {
     post<{ seq: number }>(`/api/topics/${topicId}/requests`, { seq, kind, words }),
   place: (seq: number, topicId: string, placement: "active" | "paused" | "up-next", pause?: string) =>
     post<{ seq: number; placement: string }>(`/api/topics/${topicId}/placement`, { seq, placement, ...(pause ? { pause } : {}) }),
+  booksInbox: () => call<AddBookPayload>("/api/books-inbox"),
+  addBook: (b: { title: string; kind: "nonfiction" | "fiction"; output?: "summary" | "course" | "both"; from: "files" | "libby"; pick?: string[]; main?: string }) =>
+    post<AddBookPayload & { book: BookView }>("/api/books-inbox", b),
+  bookAction: (id: string, action: "start" | "stop") => post<AddBookPayload>(`/api/books-inbox/${encodeURIComponent(id)}/${action}`, {}),
+  setBookMain: (id: string, main: string) => post<AddBookPayload>(`/api/books-inbox/${encodeURIComponent(id)}/main`, { main }),
   settings: () => call<{ seq: number; settings: Settings; content?: ContentWhere }>("/api/settings"),
   saveSettings: (seq: number, budgetMinutes: number, reviewCap: number) =>
     call<{ seq: number; settings: Settings }>("/api/settings", { method: "PUT", body: JSON.stringify({ seq, budgetMinutes, reviewCap }) }),
