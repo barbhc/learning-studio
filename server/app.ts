@@ -57,7 +57,12 @@ export type AppOptions = {
   inPage?: boolean;
   /** Her book summaries (docs/library.md): the Mac reads the vault's Books folder; read only. */
   library?: () => Shelf;
+  /** C4: where the content is read from, shown in Settings (docs/content-folder.md). */
+  contentWhere?: () => ContentWhere;
 };
+
+/** Where the app's lessons come from: the live folder in iCloud Drive, or the copy inside the app. */
+export type ContentWhere = { where: string; live: boolean; held: number; canPick?: boolean };
 
 const step = z.enum(STEPS);
 const Action = z.discriminatedUnion("kind", [
@@ -533,7 +538,7 @@ export function createApp(o: AppOptions) {
 
   app.get("/api/settings", (c) => {
     const r = o.store.read();
-    return c.json({ seq: r.seq, settings: r.settings });
+    return c.json({ seq: r.seq, settings: r.settings, ...(o.contentWhere ? { content: o.contentWhere() } : {}) });
   });
 
   app.put("/api/settings", async (c) => {

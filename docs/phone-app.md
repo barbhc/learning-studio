@@ -9,7 +9,9 @@ can learn on the go. This is the shell: the app itself, laid out for the Duo. Bo
 - **Same app, no server.** `npm run build:phone` builds the page into `dist-phone/` with the
   Mac server's own routes (`server/app.ts`) and every topic's content inside it. `app/phone/boot.ts`
   runs the routes in the page, so nothing needs a network or the Mac. Content is checked when the
-  app is built, exactly as the Mac server checks it at start.
+  app is built, exactly as the Mac server checks it. Once Barb picks the live content folder in
+  Settings, the phone reads new books and lessons from iCloud Drive with no rebuild
+  (`docs/content-folder.md`).
 - **Her record on the phone.** `app/phone/store.ts` keeps the same plain files as the Mac
   (`record.json`, `record.prev.json`, `backups/`), written the same safe way, in the app's
   Documents folder. The Files app shows them under On My iPhone > Learning Studio.

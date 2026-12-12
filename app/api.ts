@@ -1,4 +1,5 @@
 import type { Settings } from "../core/record.ts";
+import type { ContentWhere } from "../server/app.ts";
 import type { TodayPlan } from "../core/queue.ts";
 import type { ReviewCalendar } from "../core/calendar.ts";
 import type { Approvals } from "../core/approvals.ts";
@@ -88,7 +89,7 @@ export const api = {
     post<{ seq: number }>(`/api/topics/${topicId}/requests`, { seq, kind, words }),
   place: (seq: number, topicId: string, placement: "active" | "paused" | "up-next", pause?: string) =>
     post<{ seq: number; placement: string }>(`/api/topics/${topicId}/placement`, { seq, placement, ...(pause ? { pause } : {}) }),
-  settings: () => call<{ seq: number; settings: Settings }>("/api/settings"),
+  settings: () => call<{ seq: number; settings: Settings; content?: ContentWhere }>("/api/settings"),
   saveSettings: (seq: number, budgetMinutes: number, reviewCap: number) =>
     call<{ seq: number; settings: Settings }>("/api/settings", { method: "PUT", body: JSON.stringify({ seq, budgetMinutes, reviewCap }) }),
   session: () => call<ReviewSessionPayload>("/api/review/session"),

@@ -4,7 +4,7 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync } from "node:
 import { join, resolve } from "node:path";
 import { isDay } from "../core/dates.ts";
 import { createApp } from "./app.ts";
-import { loadContent, servedContent } from "./content.ts";
+import { contentDir, liveContent } from "./content.ts";
 import { readShelf } from "./library.ts";
 import { defaultDataDir, openStore, PREV, RECORD } from "./store.ts";
 import { AgentSdkTutor, NotConnected, type TutorClient } from "./tutor.ts";
@@ -34,14 +34,13 @@ if (trying) {
   console.log(`Trying ${trying} as today, on a copy of the record in ${copy}. Your real record is not changed.`);
 } else store = openStore();
 
-// Content is read once at start. A lesson that fails the content check is not served.
+// Content is read from the live folder in iCloud Drive once it exists (docs/content-folder.md), else
+// from the repository, and read again when it changes. A lesson that fails the content check is not served.
 // LEARNING_STUDIO_CONTENT points at another topics folder; the end-to-end tests use it for a fixture.
-const loaded = process.env.LEARNING_STUDIO_CONTENT ? loadContent(process.env.LEARNING_STUDIO_CONTENT) : loadContent();
-const { content, problems } = servedContent(loaded);
-if (problems.length) {
-  console.error(`The content check found ${problems.length} problem(s); the lessons involved are held back:`);
-  for (const p of problems) console.error(`  ${p}`);
-}
+const where = contentDir();
+const content = liveContent(where.dir);
+content.get();
+console.log(`Content: ${where.dir}${where.live ? " (live folder)" : ""}`);
 
 let tutor: TutorClient = new NotConnected();
 if (process.env.LEARNING_STUDIO_ASK !== "off") {
@@ -55,7 +54,8 @@ if (process.env.LEARNING_STUDIO_ASK !== "off") {
 
 const app = createApp({
   store,
-  content: () => content,
+  content: content.get,
+  contentWhere: () => ({ where: where.live ? where.dir : `the repository, ${where.dir} (the live folder in iCloud Drive is not there yet)`, live: where.live, held: content.problems().length }),
   port,
   devPort: process.env.NODE_ENV === "production" ? undefined : 5173,
   tutor,
