@@ -17,6 +17,8 @@ can learn on the go. This is the shell: the app itself, laid out for the Duo. Bo
 - **The Duo.** `app/duo/pose.ts` reads the pose from the window and the camera inset and puts it
   on `<html data-duo>`. Only the installed app on a Duo gets one. `app/duo/duo.css` holds every
   Duo rule, each behind `html[data-duo`. Sizes come from the Duo playbook in `~/Projects/Skills`.
+- **The Library.** It reads the vault's Books folder she picks once in the Files picker, through the
+  app's own plugin `ios/App/App/BooksFolderPlugin.swift` (docs/library.md, V7).
 - **Capacitor 8**, like her other iPhone apps, bundle id `com.bc.learningstudio`, team as Homehub.
 
 ## Requirements
